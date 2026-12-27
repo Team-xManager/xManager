@@ -128,14 +128,39 @@ class ApkInstaller @Inject constructor(
                 // "ready to install", since the build is no longer on the phone.
                 if (intent.action == ACTION_UNINSTALL_RESULT) {
                     val taskId = intent.getStringExtra(EXTRA_TASK_ID) ?: return
-                    if (statusCode == PackageInstaller.STATUS_SUCCESS) {
+                    val packageName = intent.getStringExtra(EXTRA_PACKAGE_NAME)
+                    val message = intent.getStringExtra(PackageInstaller.EXTRA_STATUS_MESSAGE)
+
+                    // Some phones ask the user to confirm the removal. Open that
+                    // prompt instead of reporting a failure.
+                    if (statusCode == PackageInstaller.STATUS_PENDING_USER_ACTION) {
+                        val confirm = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                            intent.getParcelableExtra(Intent.EXTRA_INTENT, Intent::class.java)
+                        } else {
+                            @Suppress("DEPRECATION")
+                            intent.getParcelableExtra(Intent.EXTRA_INTENT)
+                        }
+                        if (confirm != null) {
+                            confirm.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                            runCatching { context.startActivity(confirm) }
+                            setState(taskId, InstallState.Installing)
+                            return
+                        }
+                    }
+
+                    // The system sometimes sends no status at all. Ask the phone
+                    // whether the package is really gone before calling it a
+                    // failure, so a removal that worked is never reported as an error.
+                    val stillInstalled = packageName != null &&
+                        runCatching { installedInfo(context.packageManager, packageName) }.isSuccess
+                    if (statusCode == PackageInstaller.STATUS_SUCCESS || !stillInstalled) {
                         setState(taskId, InstallState.Idle)
                     } else {
                         setState(
                             taskId,
                             InstallState.Failed(
-                                intent.getStringExtra(PackageInstaller.EXTRA_STATUS_MESSAGE)
-                                    ?: "The app could not be uninstalled (code $statusCode)",
+                                message?.takeIf { it.isNotBlank() }
+                                    ?: "The app could not be uninstalled. Try again from Settings.",
                             ),
                         )
                     }
@@ -279,6 +304,7 @@ class ApkInstaller @Inject constructor(
             val intent = Intent(ACTION_UNINSTALL_RESULT)
                 .setPackage(context.packageName)
                 .putExtra(EXTRA_TASK_ID, taskId)
+                .putExtra(EXTRA_PACKAGE_NAME, packageName)
             val pending = android.app.PendingIntent.getBroadcast(
                 context,
                 requestCode,
@@ -317,6 +343,23 @@ class ApkInstaller @Inject constructor(
 
     fun reset(taskId: String) {
         _states.update { it - taskId }
+    }
+
+    /**
+     * Drops an "allow installs" refusal that is no longer true. Once the
+     * permission is granted, a row still sitting on [InstallState.NeedsPermission]
+     * would keep showing the grant prompt even though installing now works.
+     */
+    fun clearNeedsPermission() {
+        _states.update { states ->
+            if (states.none { it.value == InstallState.NeedsPermission }) {
+                states
+            } else {
+                states.mapValues { (_, state) ->
+                    if (state == InstallState.NeedsPermission) InstallState.Idle else state
+                }
+            }
+        }
     }
 
     /**
@@ -549,5 +592,6 @@ class ApkInstaller @Inject constructor(
         const val ACTION_INSTALL_RESULT = "com.xc3fff0e.xmanager.INSTALL_RESULT"
         const val ACTION_UNINSTALL_RESULT = "com.xc3fff0e.xmanager.UNINSTALL_RESULT"
         const val EXTRA_TASK_ID = "com.xc3fff0e.xmanager.extra.TASK_ID"
+        const val EXTRA_PACKAGE_NAME = "com.xc3fff0e.xmanager.extra.PACKAGE_NAME"
     }
 }

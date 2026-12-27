@@ -5,6 +5,9 @@
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <!-- In-app installer: xManager commits the APK itself, no other app opens it. -->
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <!-- Uninstall of a build xManager installed itself goes through the package
+         installer, which refuses any app that cannot request package deletion. -->
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
 
     <!-- Android 11+ hides other installed apps unless asked for. The installer
          must see the app already on the phone to compare its signature and
