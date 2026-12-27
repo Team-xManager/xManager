@@ -120,6 +120,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           TAG="${GITHUB_REF_NAME}"
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            echo "Release $TAG already exists - its notes and APK are kept as they are."
+            exit 0
+          fi
           gh release create "$TAG" dist/xManager.apk \
             --repo "$GITHUB_REPOSITORY" \
             --title "xManager $TAG" \
