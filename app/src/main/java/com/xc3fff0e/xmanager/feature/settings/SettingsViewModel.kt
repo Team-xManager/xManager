@@ -5,6 +5,7 @@ import android.os.PowerManager
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.xc3fff0e.xmanager.core.network.ApiResult
+import com.xc3fff0e.xmanager.core.util.formatReleaseNotes
 import com.xc3fff0e.xmanager.data.backend.BackendRepository
 import com.xc3fff0e.xmanager.data.catalogue.CatalogueRepository
 import com.xc3fff0e.xmanager.data.download.DownloadManager
@@ -332,26 +333,10 @@ class SettingsViewModel @Inject constructor(
     }
 
     /**
-     * Turns a GitHub release body into the same bullet style the app uses for
-     * catalogue changelogs: markdown checkboxes and dashes become "• ", and
-     * inline bold markers are dropped so the text reads cleanly.
+     * Turns a GitHub release body into the plain bullet lines the changelog
+     * dialog shows. Shared with the update dialog so both read the same way.
      */
-    private fun formatReleaseBody(raw: String): String {
-        return raw.lineSequence()
-            .map { it.trim() }
-            .filter { it.isNotEmpty() }
-            .map { line ->
-                val stripped = line
-                    .removePrefix("- [x] ").removePrefix("- [X] ").removePrefix("- [ ] ")
-                    .removePrefix("* [x] ").removePrefix("* [ ] ")
-                    .removePrefix("- ").removePrefix("* ").removePrefix("+ ")
-                    .replace("**", "")
-                    .trim()
-                if (stripped.isEmpty()) "" else "• $stripped"
-            }
-            .filter { it.isNotEmpty() }
-            .joinToString("\n")
-    }
+    private fun formatReleaseBody(raw: String): String = formatReleaseNotes(raw)
 
     private fun readUnrestricted(): Boolean = runCatching {
         val pm = context.getSystemService(Context.POWER_SERVICE) as PowerManager

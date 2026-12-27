@@ -11,6 +11,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.xc3fff0e.xmanager.R
 import com.xc3fff0e.xmanager.core.designsystem.XDialog
+import com.xc3fff0e.xmanager.core.util.formatReleaseNotes
 import com.xc3fff0e.xmanager.data.github.GitHubRelease
 
 /**
@@ -27,7 +28,7 @@ fun UpdateDialog(
     onDismiss: () -> Unit,
 ) {
     val tag = release.tag.ifBlank { release.name }
-    val notes = formatNotes(release.body)
+    val notes = formatReleaseNotes(release.body)
     XDialog(
         onDismissRequest = onDismiss,
         title = stringResource(R.string.update_dialog_title),
@@ -61,21 +62,3 @@ fun UpdateDialog(
         }
     }
 }
-
-/**
- * GitHub release bodies are markdown. The dialog shows plain lines: checkboxes
- * and list markers become a bullet, bold markers are dropped.
- */
-private fun formatNotes(raw: String): String = raw.lineSequence()
-    .map { it.trim() }
-    .filter { it.isNotEmpty() }
-    .map { line ->
-        line
-            .removePrefix("- [x] ").removePrefix("- [X] ").removePrefix("- [ ] ")
-            .removePrefix("* [x] ").removePrefix("* [ ] ")
-            .removePrefix("- ").removePrefix("* ").removePrefix("+ ")
-            .replace("**", "")
-            .trim()
-    }
-    .filter { it.isNotEmpty() }
-    .joinToString("\n") { "• $it" }
