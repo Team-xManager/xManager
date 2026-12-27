@@ -1,5 +1,79 @@
-**CODE CHANGE:** Pull request should be done on the **"Developer"** branch.  
+# Contributing to xManager
 
-**TRANSLATION CHANGE/UPDATE:** Pull request should be done on the **"Developer"** branch. The translations can be found at  `res/values/strings.xml`.  
+Thanks for wanting to help. This page covers the three things people usually send: code, translations and bug reports.
 
-**SUBMIT TRANSLATIONS:** Pull request should be done on the **"Developer"** branch. Please follow the `<--DEFAULT LANGUAGE-->` format that can be found at `res/values/strings.xml`.  
+## Before you start
+
+- Open an issue first if you plan to change something big, so we can agree on the approach before you write a lot of code.
+- Keep the style of the code around you. If a file already uses a pattern, follow it.
+- One pull request should do one thing. A fix and a refactor in the same request is hard to review.
+
+## Branches
+
+Send pull requests to the **`dev`** branch. That is where new work lands. `main` holds stable code and only gets updated when `dev` is ready.
+
+## Code changes
+
+1. Fork the repo and clone your fork.
+2. Create a branch from `dev`, for example `fix-download-pause`.
+3. Make your change.
+4. Build it and run it on a phone or an emulator. If your change touches downloads or installs, try it for real.
+5. Push your branch and open a pull request against `dev`. Say what the change does and how you tested it.
+
+Useful checks before you open the pull request:
+
+```
+./gradlew assembleRelease
+```
+
+On Windows use `gradlew.bat assembleRelease`. The build must pass. If you can, also build a debug version and install it, since a compile is not the same as a working app.
+
+## Translations
+
+Every language lives in its own folder under `app/src/main/res/`:
+
+```
+app/src/main/res/values/strings.xml          English, the default
+app/src/main/res/values-de/strings.xml       German
+app/src/main/res/values-gu/strings.xml       Gujarati
+```
+
+To add a language:
+
+1. Copy the English folder's `strings.xml` into a new folder named `values-<code>`, using the ISO language code. Regions use a hyphen and a capital letter, like `values-zh-rTW`.
+2. Translate the values. Leave the keys alone.
+3. Leave the placeholders alone. `%1$s`, `%1$d` and `%2$s` must stay in the translation, in the same order.
+4. Add the language to the picker in `SettingsGeneral.kt`, in the same list as the others.
+5. Open a pull request against `dev`.
+
+A few things to watch:
+
+- Do not translate `app_name`, the AdMob IDs, or the names of other products like GitHub, Discord or Telegram.
+- Keep `\n\n` where it is. Some of the longer descriptions use it for paragraph breaks.
+- If a value contains an apostrophe, escape it as `\'`, or Android will refuse to build.
+- Read the whole file once before you send it. Machine translation tends to sound stiff, and a quick pass by a human makes a real difference.
+
+If you only want to fix one wrong word in an existing language, that is welcome too. You do not need to touch the rest.
+
+## Bug reports
+
+Please include:
+
+- Your phone and Android version
+- The xManager version, from Settings then About
+- What you did, what you expected, and what happened instead
+- A screenshot or a screen recording if the problem is visual
+- Logcat output if you can get it
+
+## Asking questions
+
+- Check the [wiki](https://www.reddit.com/r/xManagerApp/wiki/index) and the [FAQ](https://xmanagerapp.com/faq) first.
+- Telegram: https://t.me/xManagerSupport
+- Discord: https://discord.gg/dnpKn5Wufm
+- Reddit: https://www.reddit.com/r/xManagerApp/
+
+Please do not send account details, logins or session codes to anyone. Nobody on the team will ever ask for them.
+
+## Code of conduct
+
+This project follows the [Code of Conduct](CODE_OF_CONDUCT.md). By taking part, you agree to it.
