@@ -78,57 +78,6 @@ jobs:
           echo "sha256=$SHA" >> "$GITHUB_OUTPUT"
           echo "SHA-256: $SHA"
 
-      - name: VirusTotal scan
-        id: vt
-        env:
-          VT_API_KEY: ${{ secrets.VT_API_KEY }}
-        run: |
-          if [ -z "$VT_API_KEY" ]; then
-            echo "::warning::VT_API_KEY secret is missing - skipping VirusTotal scan"
-            echo "status=skipped" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          SHA="${{ steps.hash.outputs.sha256 }}"
-          APK="app/build/outputs/apk/release/xManager.apk"
-          # Look the file up first, upload only when VirusTotal has never seen it.
-          CODE=$(curl -s -o vt_file.json -w "%{http_code}" \
-            -H "x-apikey: $VT_API_KEY" \
-            "https://www.virustotal.com/api/v3/files/$SHA")
-          if [ "$CODE" != "200" ]; then
-            echo "Not seen before, uploading for analysis"
-            UPLOAD=$(curl -s -X POST \
-              -H "x-apikey: $VT_API_KEY" \
-              -F "file=@$APK" \
-              "https://www.virustotal.com/api/v3/files")
-            echo "$UPLOAD" | head -c 400
-            ID=$(echo "$UPLOAD" | python3 -c "import sys,json;print(json.load(sys.stdin)['data']['id'])" 2>/dev/null || true)
-            for i in $(seq 1 40); do
-              curl -s -H "x-apikey: $VT_API_KEY" \
-                "https://www.virustotal.com/api/v3/analyses/$ID" -o vt_analysis.json
-              STATE=$(python3 -c "import json;print(json.load(open('vt_analysis.json'))['data']['attributes']['status'])" 2>/dev/null || echo queued)
-              echo "analysis: $STATE"
-              [ "$STATE" = "completed" ] && break
-              sleep 15
-            done
-            curl -s -H "x-apikey: $VT_API_KEY" \
-              "https://www.virustotal.com/api/v3/files/$SHA" -o vt_file.json
-          fi
-          VERDICT=$(python3 - <<'PY'
-          import json
-          try:
-              d = json.load(open("vt_file.json"))
-              s = d["data"]["attributes"]["last_analysis_stats"]
-              mal = int(s.get("malicious", 0))
-              sus = int(s.get("suspicious", 0))
-              print(f"{mal}/{mal + sus}")
-          except Exception:
-              print("unknown")
-          PY
-          )
-          echo "verdict=$VERDICT" >> "$GITHUB_OUTPUT"
-          echo "VirusTotal detections: $VERDICT"
-          echo "report https://www.virustotal.com/gui/file/$SHA/detection" >> "$GITHUB_STEP_SUMMARY"
-
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
@@ -158,19 +107,13 @@ jobs:
           SHA="${{ needs.build.outputs.apk_sha256 }}"
           BYTES=$(stat -c%s dist/xManager.apk)
           SIZE=$(python3 -c "import sys;print('%.1f MB' % (int(sys.argv[1])/1048576))" "$BYTES")
-          VT=$(curl -s -o vt.json -w "" -H "x-apikey: ${{ secrets.VT_API_KEY }}" \
-            "https://www.virustotal.com/api/v3/files/$SHA" 2>/dev/null; \
-            python3 -c "import json;s=json.load(open('vt.json'))['data']['attributes']['last_analysis_stats'];m=int(s.get('malicious',0));q=int(s.get('suspicious',0));print('0 detections - clean' if m+q==0 else f'{m+q} detections')" \
-            2>/dev/null || echo 'see report')
           python3 - <<PY
           import io
           t = io.open('.github/RELEASE_TEMPLATE.md', encoding='utf-8').read()
           t = t.replace('__VERSION__', '$TAG').replace('__SHA__', '$SHA')
           t = t.replace('__SIZE__', '$SIZE').replace('__BYTES__', '$BYTES')
-          t = t.replace('__VT_VERDICT__', '$VT')
           io.open('notes.md', 'w', encoding='utf-8').write(t)
           PY
-          echo "VirusTotal: $VT"
 
       - name: Publish release
         env:
