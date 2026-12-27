@@ -328,7 +328,7 @@ xManager has no analytics and no crash reporting. It sends nothing about you any
 <h2 align="center">Community</h2>
 
 - Telegram: https://t.me/xManagerSupport
-- Discord: https://discord.gg/dnpKn5Wufm
+- Discord: https://discord.gg/V92c5KExpr
 - Reddit: https://www.reddit.com/r/xManagerApp/
 - Ko-fi: https://ko-fi.com/xc3fff0e
 

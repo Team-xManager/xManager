@@ -84,7 +84,7 @@ Please include:
 
 - Check the [wiki](https://www.reddit.com/r/xManagerApp/wiki/index) and the [FAQ](https://xmanagerapp.com/faq) first.
 - Telegram: https://t.me/xManagerSupport
-- Discord: https://discord.gg/dnpKn5Wufm
+- Discord: https://discord.gg/V92c5KExpr
 - Reddit: https://www.reddit.com/r/xManagerApp/
 
 Please do not send account details, logins or session codes to anyone. Nobody on the team will ever ask for them.
