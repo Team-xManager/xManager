@@ -92,7 +92,11 @@ class DownloadsViewModel @Inject constructor(
 
     /** Called when the tab is shown again: the user may have granted access. */
     fun refreshPermission() {
-        canInstall.value = installer.canInstallPackages()
+        val allowed = installer.canInstallPackages()
+        canInstall.value = allowed
+        // A row refused earlier because of the missing permission should go
+        // back to a normal Install button once the permission is there.
+        if (allowed) installer.clearNeedsPermission()
         refreshOwnership()
     }
 

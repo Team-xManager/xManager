@@ -293,7 +293,6 @@ class SettingsViewModel @Inject constructor(
      */
     fun buildReport(): String = buildString {
         val version = updates.installedVersion()
-        val cat = catalogue.snapshot()
         val tasks = downloads.tasks.value
         appendLine("xManager $version")
         appendLine()
@@ -311,12 +310,6 @@ class SettingsViewModel @Inject constructor(
         appendLine("Downloads")
         appendLine("  Wi-Fi only: ${wifiOnly.value}")
         appendLine("  Tasks: ${tasks.size} (${tasks.count { it.isActive }} active)")
-        appendLine()
-        appendLine("Catalogue")
-        appendLine("  Source: ${cat?.sourceUrl ?: backend.defaultUrl()}")
-        appendLine("  Apps: ${cat?.apps?.size ?: 0}")
-        appendLine("  Custom sources: ${backend.customUrls().size}")
-        appendLine("  From cache: ${cat?.fromCache ?: false}")
         appendLine()
         appendLine("Updates")
         appendLine("  Launch check: ${launchCheck.value}")

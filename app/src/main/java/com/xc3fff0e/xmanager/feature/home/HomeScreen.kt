@@ -23,14 +23,12 @@ import androidx.compose.material.icons.outlined.Search
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -45,6 +43,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
+import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
 import com.xc3fff0e.xmanager.R
@@ -55,7 +54,6 @@ import com.xc3fff0e.xmanager.domain.model.CatalogueApp
 /** One size for the hero icon of an empty state, matching Downloads. */
 private val EmptyStateIconSize = 56.dp
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun HomeScreen(
     onAppClick: (String) -> Unit,
@@ -64,9 +62,16 @@ fun HomeScreen(
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     var query by remember { mutableStateOf("") }
 
-    // Button-triggered reload replaces the list with a centred spinner; a pull
-    // gesture keeps the rows on screen and uses the pull indicator instead.
-    val reloading = state.isRefreshing && !state.isPullRefreshing
+    // Coming back to the app re-reads the catalogue if the copy on screen has
+    // gone stale, so a build added to the bucket or an edited catalogue.json
+    // appears without a manual refresh.
+    LifecycleResumeEffect(Unit) {
+        viewModel.refreshIfStale()
+        onPauseOrDispose { }
+    }
+
+    // A reload from the header button replaces the list with a centred spinner.
+    val reloading = state.isRefreshing
 
     val filtered = remember(state.apps, query) {
         val needle = query.trim()
@@ -80,87 +85,81 @@ fun HomeScreen(
         }
     }
 
-    PullToRefreshBox(
-        isRefreshing = state.isPullRefreshing,
-        onRefresh = viewModel::pullRefresh,
-        modifier = Modifier.fillMaxSize(),
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .padding(horizontal = 20.dp, vertical = 24.dp),
     ) {
-        Column(
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(horizontal = 20.dp, vertical = 24.dp),
-        ) {
-            Header(
-                onRefresh = viewModel::refresh,
-                refreshing = state.isRefreshing,
-            )
+        Header(
+            onRefresh = viewModel::refresh,
+            refreshing = state.isRefreshing,
+        )
 
-            if (reloading) {
-                // Centred in everything under the header.
-                Box(
+        if (reloading) {
+            // Centred in everything under the header.
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .weight(1f),
+                contentAlignment = Alignment.Center,
+            ) {
+                RefreshingState()
+            }
+        } else {
+            // The search bar is always there, including while the first
+            // catalogue is still being fetched, so the layout never jumps.
+            Spacer(Modifier.height(12.dp))
+            OutlinedTextField(
+                value = query,
+                onValueChange = { query = it },
+                modifier = Modifier.fillMaxWidth(),
+                singleLine = true,
+                shape = RoundedCornerShape(14.dp),
+                placeholder = { Text(stringResource(R.string.home_search_hint)) },
+                leadingIcon = {
+                    Icon(Icons.Outlined.Search, contentDescription = null)
+                },
+            )
+            Spacer(Modifier.height(12.dp))
+
+            // Every waiting, empty and error state fills what is left of
+            // the body, so its spinner, card or message sits dead centre
+            // in that space rather than hugging the search bar.
+            val noResults =
+                filtered.isEmpty() && state.apps.isNotEmpty() && query.isNotBlank()
+
+            if (state.error != null || state.fetchingFirst || state.isEmpty || noResults) {
+                CenteredState(modifier = Modifier.weight(1f)) {
+                    when {
+                        state.error != null -> ErrorCard(
+                            message = state.error.orEmpty(),
+                            onRetry = viewModel::retry,
+                        )
+
+                        state.fetchingFirst -> FetchingState()
+
+                        state.isEmpty -> EmptyCard()
+
+                        else -> Text(
+                            text = stringResource(R.string.home_no_results, query.trim()),
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            textAlign = TextAlign.Center,
+                            modifier = Modifier.fillMaxWidth(),
+                        )
+                    }
+                }
+            } else {
+                LazyColumn(
                     modifier = Modifier
                         .fillMaxWidth()
                         .weight(1f),
-                    contentAlignment = Alignment.Center,
+                    verticalArrangement = Arrangement.spacedBy(12.dp),
+                    contentPadding = PaddingValues(top = 4.dp, bottom = 12.dp),
                 ) {
-                    RefreshingState()
-                }
-            } else {
-                // The search bar is always there, including while the first
-                // catalogue is still being fetched, so the layout never jumps.
-                Spacer(Modifier.height(12.dp))
-                OutlinedTextField(
-                    value = query,
-                    onValueChange = { query = it },
-                    modifier = Modifier.fillMaxWidth(),
-                    singleLine = true,
-                    shape = RoundedCornerShape(14.dp),
-                    placeholder = { Text(stringResource(R.string.home_search_hint)) },
-                    leadingIcon = {
-                        Icon(Icons.Outlined.Search, contentDescription = null)
-                    },
-                )
-                Spacer(Modifier.height(12.dp))
-
-                // Every waiting, empty and error state fills what is left of
-                // the body, so its spinner, card or message sits dead centre
-                // in that space rather than hugging the search bar.
-                val noResults =
-                    filtered.isEmpty() && state.apps.isNotEmpty() && query.isNotBlank()
-
-                if (state.error != null || state.fetchingFirst || state.isEmpty || noResults) {
-                    CenteredState(modifier = Modifier.weight(1f)) {
-                        when {
-                            state.error != null -> ErrorCard(
-                                message = state.error.orEmpty(),
-                                onRetry = viewModel::retry,
-                            )
-
-                            state.fetchingFirst -> FetchingState()
-
-                            state.isEmpty -> EmptyCard()
-
-                            else -> Text(
-                                text = stringResource(R.string.home_no_results, query.trim()),
-                                style = MaterialTheme.typography.bodyMedium,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                textAlign = TextAlign.Center,
-                                modifier = Modifier.fillMaxWidth(),
-                            )
-                        }
-                    }
-                } else {
-                    LazyColumn(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .weight(1f),
-                        verticalArrangement = Arrangement.spacedBy(12.dp),
-                        contentPadding = PaddingValues(top = 4.dp, bottom = 12.dp),
-                    ) {
-                        itemsIndexed(filtered, key = { _, app -> app.id }) { index, app ->
-                            RevealItem(index = index) {
-                                AppRow(app = app, onClick = { onAppClick(app.id) })
-                            }
+                    itemsIndexed(filtered, key = { _, app -> app.id }) { index, app ->
+                        RevealItem(index = index) {
+                            AppRow(app = app, onClick = { onAppClick(app.id) })
                         }
                     }
                 }
@@ -171,9 +170,8 @@ fun HomeScreen(
 
 /**
  * Holds one of the body states in the exact middle of the space it is given.
- * A lazy list with one full-height item means the content is centred in the
- * viewport of that space, and the list is still scrollable so a drag reaches
- * the pull-to-refresh gesture above it.
+ * A lazy list with one full-height item centres the content in the viewport of
+ * that space at any screen size, including when the keyboard shrinks it.
  */
 @Composable
 private fun CenteredState(

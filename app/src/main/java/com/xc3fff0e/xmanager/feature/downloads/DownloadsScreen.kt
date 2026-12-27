@@ -42,7 +42,6 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -62,6 +61,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
+import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
 import com.xc3fff0e.xmanager.R
@@ -91,10 +91,13 @@ fun DownloadsScreen(
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     var confirmClear by remember { mutableStateOf(false) }
 
-    // The user may have just granted "install unknown apps" in system settings.
-    DisposableEffect(Unit) {
+    // The user may have just granted "install unknown apps" in system
+    // settings. That screen pauses the app without closing this one, so a
+    // one-time effect would never see the new permission: re-check on every
+    // resume instead, or the row keeps offering "Allow installs".
+    LifecycleResumeEffect(Unit) {
         viewModel.refreshPermission()
-        onDispose { }
+        onPauseOrDispose { }
     }
 
     if (state.active.isEmpty() && state.history.isEmpty()) {
@@ -115,7 +118,7 @@ fun DownloadsScreen(
                 Text(
                     text = stringResource(R.string.downloads_title),
                     style = MaterialTheme.typography.headlineLarge,
-                    color = MaterialTheme.colorScheme.primary,
+                    color = MaterialTheme.colorScheme.onSurface,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.weight(1f),

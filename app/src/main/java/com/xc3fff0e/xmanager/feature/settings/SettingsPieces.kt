@@ -53,8 +53,8 @@ internal enum class SettingsSection(
     val icon: ImageVector,
 ) {
     General(R.string.settings_general_title, R.string.settings_general_subtitle, Icons.Filled.Settings),
-    Updates(R.string.settings_updates_title, R.string.settings_updates_subtitle, Icons.Filled.Refresh),
     Advanced(R.string.settings_advance_title, R.string.settings_advance_subtitle, Icons.Filled.Tune),
+    Updates(R.string.settings_updates_title, R.string.settings_updates_subtitle, Icons.Filled.Refresh),
     About(R.string.settings_about_title, R.string.settings_about_subtitle, Icons.Filled.Info),
 }
 

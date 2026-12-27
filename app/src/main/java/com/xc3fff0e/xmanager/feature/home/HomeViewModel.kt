@@ -22,7 +22,6 @@ import kotlinx.coroutines.withTimeoutOrNull
 data class HomeUiState(
     val isLoading: Boolean = false,
     val isRefreshing: Boolean = false,
-    val isPullRefreshing: Boolean = false,
     /**
      * True while the very first catalogue fetch is in flight. The list is empty
      * during that window, which used to render the "No catalogue yet" card for
@@ -33,6 +32,12 @@ data class HomeUiState(
     val shape: String = "",
     val error: String? = null,
     val fromCache: Boolean = false,
+    /**
+     * When the catalogue last arrived from the network. The home screen keeps a
+     * short copy of it, so coming back to the app can tell whether that copy is
+     * still fresh enough or whether the catalogue was changed in the meantime.
+     */
+    val lastLoadedAtMillis: Long = 0L,
 ) {
     val isEmpty: Boolean
         get() = apps.isEmpty() && !isLoading && !fetchingFirst && error == null
@@ -60,20 +65,37 @@ class HomeViewModel @Inject constructor(
         }
     }
 
-    fun refresh() = load(force = true, silent = false, pull = false)
+    fun refresh() = load(force = true, silent = false)
 
-    fun pullRefresh() = load(force = true, silent = false, pull = true)
+    /**
+     * Re-reads the catalogue when the app returns to the front, but only if what
+     * is on screen is older than [AUTO_REFRESH_AFTER_MS]. Adding a build to the
+     * bucket, or editing catalogue.json, then shows up without the user having
+     * to press refresh, while a quick trip out and back costs no request.
+     */
+    fun refreshIfStale() {
+        val current = _uiState.value
+        if (current.isLoading || current.isRefreshing || current.fetchingFirst) return
+        val age = System.currentTimeMillis() - current.lastLoadedAtMillis
+        if (age in 0 until AUTO_REFRESH_AFTER_MS) return
+        load(force = true, silent = true, quiet = true)
+    }
 
     fun retry() = load(force = true, silent = true)
 
-    private fun load(force: Boolean, silent: Boolean, pull: Boolean = false) {
+    private fun load(
+        force: Boolean,
+        silent: Boolean,
+        quiet: Boolean = false,
+    ) {
         viewModelScope.launch {
             val firstLoad = loadedApps.isEmpty()
             _uiState.update { current ->
                 current.copy(
                     isLoading = current.apps.isEmpty() && !silent,
-                    isRefreshing = current.apps.isNotEmpty() || !silent,
-                    isPullRefreshing = pull,
+                    // A quiet refresh leaves the rows untouched: no button spinner,
+                    // no centred spinner, the list simply swaps when the answer lands.
+                    isRefreshing = if (quiet) false else (current.apps.isNotEmpty() || !silent),
                     fetchingFirst = firstLoad,
                     error = null,
                 )
@@ -101,9 +123,11 @@ class HomeViewModel @Inject constructor(
                     current.copy(
                         isLoading = false,
                         isRefreshing = false,
-                        isPullRefreshing = false,
                         fetchingFirst = false,
-                        error = result.message,
+                        // A quiet background refresh has nothing on screen to apologise
+                        // for: the rows the user is reading stay put, and the older
+                        // copy is still valid, so the error card is not raised.
+                        error = if (quiet && current.apps.isNotEmpty()) null else result.message,
                     )
                 }
                 // Timed out: no catalogue, no error card. The empty state shows
@@ -112,7 +136,6 @@ class HomeViewModel @Inject constructor(
                     current.copy(
                         isLoading = false,
                         isRefreshing = false,
-                        isPullRefreshing = false,
                         fetchingFirst = false,
                         error = null,
                     )
@@ -128,12 +151,12 @@ class HomeViewModel @Inject constructor(
             current.copy(
                 isLoading = false,
                 isRefreshing = false,
-                isPullRefreshing = false,
                 fetchingFirst = false,
                 apps = loadedApps.sortedForHome(order),
                 shape = catalogue.shape.name,
                 error = null,
                 fromCache = catalogue.fromCache,
+                lastLoadedAtMillis = System.currentTimeMillis(),
             )
         }
     }
@@ -144,5 +167,11 @@ class HomeViewModel @Inject constructor(
 
         /** Keep the first-load spinner on screen at least this long. */
         const val MIN_FIRST_LOAD_MS = 900L
+
+        /**
+         * How long a catalogue stays fresh enough that returning to the app does
+         * not fetch it again. Matches the repository's own fresh window.
+         */
+        const val AUTO_REFRESH_AFTER_MS = 60_000L
     }
 }
