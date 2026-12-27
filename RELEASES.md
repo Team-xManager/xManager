@@ -13,7 +13,21 @@ The version code has to stay above the last one that shipped, otherwise Android 
 
 ## 2. Write the release notes
 
-Add the notes for this version to `CHANGELOG.md` and to the release body later. Keep it short: what changed, what was fixed, and what was removed.
+Notes follow the house style, so every release reads the same. The shape is in `.github/RELEASE_TEMPLATE.md`:
+
+- A one line intro, then the download line
+- **Features**, **Changed**, **Removed**: one line each, tagged with the commit or pull request link
+- **Contributors**: anyone whose pull request landed in this release, tagged by their handle
+- **File details**: size, version, SHA-256, MD5
+- **VirusTotal Analysis**: the scan table, every entry green before the release goes out
+
+Keep the wording plain. No em dashes.
+
+## 2b. Scan before it goes out
+
+The Android Build workflow hashes the APK and looks it up on VirusTotal, uploading it for analysis when the file has never been seen before. The result lands in the build summary and in the release notes table.
+
+Store a VirusTotal API key as the repository secret `VT_API_KEY`. Without it the scan step is skipped with a warning and the release notes show "pending scan", so set it once and the check runs by itself from then on. A build with any detection does not get published: check the report first.
 
 ## 3. Merge into `main`
 
@@ -21,7 +35,7 @@ Send the work from `dev` to `main`. Both branches run the same build, but `main`
 
 ## 4. Tag and publish
 
-Create the tag, then publish the release on GitHub. The release needs the APK attached as `xManager.apk`, because the download link on the website and in the app both point at that exact file name.
+Push a tag on `main`, for example `git tag 6.1 && git push origin 6.1`. That is all: the workflow builds the APK, signs it, scans it and publishes the release with the filled-in notes template. The release needs the APK attached as `xManager.apk`, because the download link on the website and in the app both point at that exact file name.
 
 ## 5. Check the build
 
