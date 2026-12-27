@@ -24,9 +24,8 @@ android {
         applicationId = "com.xc3fff0e.xmanager"
         minSdk = 24
         targetSdk = 36
-        // xManager 5.9 shipped versionCode 230224, so this must stay above it
-        // for Android to accept an in-place upgrade.
-        versionCode = 261227
+        // Date-based code, plus the hour for builds shipped on the same day.
+        versionCode = 26122715
         versionName = "6.0"
         vectorDrawables { useSupportLibrary = true }
     }
