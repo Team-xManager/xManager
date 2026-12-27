@@ -1,65 +1,92 @@
 name: Bug report
-description: Report an error or something that does not work the way it should
-labels: bug
+description: Something in the xManager app is broken or does not work the way it should
+labels: [bug]
 body:
-  - type: checkboxes
-    attributes:
-      label: Before you send this
-      description: These are the things that catch most reports. Please read them first.
-      options:
-        - label: I read the README
-          required: true
-        - label: I checked the open and closed issues for the same problem
-          required: true
-        - label: I did a clean install of xManager
-          required: true
-        - label: This is an xManager problem, not a problem with the Spotify build itself
-          required: true
   - type: markdown
     attributes:
       value: |
-        ---
-        The next box is about your phone and the app. It is the first thing we look at.
+        **Read this before you go on.**
+
+        This tracker is for the **xManager app** only: the app itself, its downloads, its installer, its updates, its settings and its translations.
+
+        We do not make Spotify. We do not mod Spotify here. We cannot help with a build crashing, a song not playing, lyrics missing, a login that fails, a subscription, or anything else that happens inside Spotify. Those reports are closed without a reply.
+
+        For questions, chat and general help use Telegram (https://t.me/xManagerSupport) or Reddit (https://www.reddit.com/r/xManagerApp/).
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope check
+      description: Every box here is required. A report with an unticked box is closed without a reply.
+      options:
+        - label: This report is about the xManager app, not about Spotify or a modified Spotify build
+          required: true
+        - label: I read the README and the FAQ
+          required: true
+        - label: I searched the open and closed issues for the same problem
+          required: true
+        - label: I am running the latest xManager release, or I say which version I am on below
+          required: true
+        - label: I did a clean install of xManager before reporting
+          required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the app is affected
+      options:
+        - Home or the catalogue list
+        - Downloading a build
+        - Installing a build
+        - The update check or the update dialog
+        - Settings, themes or language
+        - The in-app browser
+        - Ads
+        - Translations or wording
+        - Something else in the app
+    validations:
+      required: true
   - type: textarea
+    id: setup
     attributes:
       label: Your setup
-      description: |
-        Fill in the lines below. You can find the version in the app under Settings, then About.
+      description: The version is in the app under Settings, then About.
       value: |
         - Phone model:
         - Android version:
         - ROM version (write stock if you are on the standard system):
         - xManager version:
-      render: markdown
     validations:
       required: true
   - type: textarea
+    id: steps
     attributes:
       label: What happened
-      description: List the steps that lead to the problem, then say what you expected and what you got instead.
+      description: Number the steps that lead to the problem, then say what you expected and what you got.
       value: |
         1.
         2.
         3.
 
         Expected:
+
         Actual:
     validations:
       required: true
   - type: textarea
+    id: shots
     attributes:
       label: Screenshots or a recording
-      description: Add one if the problem is something you can see. Drag the file into this box.
+      description: Drag the file into this box if the problem is something you can see.
     validations:
       required: false
   - type: textarea
+    id: logs
     attributes:
       label: Logs
-      description: If you can get a logcat, paste it here. Leave this empty if you cannot.
+      description: Paste a logcat here if you can get one. Leave it empty if you cannot.
       render: shell
     validations:
       required: false
   - type: markdown
     attributes:
       value: |
-        Please do not paste your Spotify login, session cookies or account codes. Nobody on the team needs them.
+        Never paste a Spotify login, a session cookie or an account code. Nobody on the team needs them, and anyone who asks for them is not us.

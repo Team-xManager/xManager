@@ -1,0 +1,45 @@
+name: Close out of scope reports
+
+on:
+  issues:
+    types: [opened, labeled]
+  pull_request_target:
+    types: [opened, labeled]
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  close:
+    runs-on: ubuntu-latest
+    if: contains(github.event.issue.labels.*.name, 'out of scope') || contains(github.event.pull_request.labels.*.name, 'out of scope')
+    steps:
+      - name: Comment and close
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const isPr = Boolean(context.payload.pull_request);
+            const number = isPr ? context.payload.pull_request.number : context.payload.issue.number;
+            const body = [
+              'This is outside the scope of xManager, so it is being closed.',
+              '',
+              'xManager only downloads and installs builds. It does not build or patch Spotify, and it cannot change what a modified build does after it is installed.',
+              '',
+              'For help with the app itself, use the Telegram group (https://t.me/xManagerSupport) or Reddit (https://www.reddit.com/r/xManagerApp/).',
+            ].join('\n');
+
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: number,
+              body,
+            });
+
+            await github.rest.issues.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: number,
+              state: 'closed',
+              state_reason: 'not_planned',
+            });

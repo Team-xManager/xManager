@@ -50,6 +50,8 @@ It started in 2020 as a small manager written in Sketchware. Version 6.0 is a fu
 
 The app is free. No trackers, no analytics, no hidden code. Every link it uses is public, and you can point it at a catalogue you host yourself.
 
+**Scope.** This repository and its tracker are for the xManager app only. We do not build or patch Spotify, and we cannot fix what a modified build does after it is installed. Issues and pull requests about Spotify itself are closed without a reply. For chat and general help, use Telegram or Reddit.
+
 ---
 
 <h2 align="center">Features</h2>
@@ -257,6 +259,42 @@ GitHub Actions runs the same build on every push to `dev` and `main`. The workfl
 </table>
 
 <h2 align="center">For Contributors</h2>
+
+<p align="center">
+  This tracker is for the xManager app. Before you open anything, read the scope rule below.
+</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">In scope</h3>
+      <ul>
+        <li>The app itself: screens, navigation, themes and settings</li>
+        <li>Downloads: pausing, resuming, cancelling, Wi-Fi only</li>
+        <li>Installing a build and the signature check</li>
+        <li>The update check and the update dialog</li>
+        <li>The in-app browser and the links it opens</li>
+        <li>Translations, wording and typos</li>
+        <li>The build workflow and the catalogue format</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">Out of scope</h3>
+      <ul>
+        <li>Spotify crashing, freezing or skipping songs</li>
+        <li>Lyrics, playback, queues or audio quality</li>
+        <li>A login that fails, or a subscription problem</li>
+        <li>Asking for a build to be patched or cracked</li>
+        <li>Support for Android TV, Wear OS or a car head unit</li>
+        <li>Anything that happens after a build is installed</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  Reports outside that list are closed without a reply. The tracker is not a help desk: use <a href="https://t.me/xManagerSupport">Telegram</a> or <a href="https://www.reddit.com/r/xManagerApp/">Reddit</a> for questions and chat.
+</p>
 
 <table>
   <tr>

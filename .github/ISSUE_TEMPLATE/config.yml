@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and help
+    url: https://t.me/xManagerSupport
+    about: Ask about installing, updating or using xManager here, not in the issue tracker.
+  - name: Read the FAQ first
+    url: https://xmanagerapp.com/faq
+    about: Most questions about downloads, updates and installs are already answered.
+  - name: Chat with the community
+    url: https://www.reddit.com/r/xManagerApp/
+    about: General chat, builds and tips belong here or on Discord.

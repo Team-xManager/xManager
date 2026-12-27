@@ -2,6 +2,16 @@
 
 Thanks for wanting to help. This page covers the three things people usually send: code, translations and bug reports.
 
+## What belongs here
+
+This repository is for the **xManager app**: the app itself, its downloads, its installer, its update check, its settings, its themes, its in-app browser and its translations.
+
+It is not for Spotify. We do not build Spotify, we do not patch it and we cannot change how a modified build behaves once it is installed. Reports about a build crashing, songs not playing, lyrics missing, a login that fails or a subscription problem are closed without a reply.
+
+The same goes for pull requests. A change that tries to work around a Spotify problem, or that edits anything outside the app, is closed. If you are not sure whether your idea belongs here, open an issue and ask first.
+
+Questions, chat and general help belong on Telegram (https://t.me/xManagerSupport) or Reddit (https://www.reddit.com/r/xManagerApp/), not in the tracker.
+
 ## Before you start
 
 - Open an issue first if you plan to change something big, so we can agree on the approach before you write a lot of code.

@@ -1,0 +1,28 @@
+name: Spotify problem (not xManager)
+description: A modified Spotify build is crashing, not playing, not logging in, or missing something
+labels: [out of scope]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Stop. This is the wrong place for that.**
+
+        xManager only downloads and installs files. It does not build Spotify, it does not patch Spotify and it does not control what a modified build does after it is installed.
+
+        If Spotify crashes, skips songs, loses lyrics, refuses a login or asks for a subscription, that is a Spotify problem. We cannot fix it and no amount of detail will change that.
+
+        Use the form below only if you want the report kept for reference. It will be closed automatically.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirm
+      options:
+        - label: I understand this report will be closed automatically and no fix will come from it
+          required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened inside Spotify
+      description: One or two lines is enough.
+    validations:
+      required: true

@@ -1,11 +1,30 @@
 name: Suggest an idea
-description: Suggest a new feature or a change to something that already exists
-labels: enhancement
+description: Suggest a new feature or a change to something xManager already does
+labels: [enhancement]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        **Ideas are welcome. Requests about Spotify itself are not.**
+
+        This form is for the xManager app. We cannot change how Spotify looks, plays, caches or charges, and we cannot add features to a modified Spotify build. Those requests are closed without a reply.
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope check
+      description: Every box here is required. An idea with an unticked box is closed without a reply.
+      options:
+        - label: This idea is about the xManager app, not about Spotify or a modified Spotify build
+          required: true
+        - label: I read the README and the FAQ
+          required: true
+        - label: I searched the open and closed issues for the same idea
+          required: true
   - type: textarea
+    id: idea
     attributes:
       label: What would you like to see
-      description: Tell us what problem you run into and how a new feature would fix it. A sentence about how you would use it helps more than a long list.
+      description: Say what you are trying to do, what stops you today and what you want to happen instead. A short, concrete example helps more than a long list.
       value: |
         - What I am trying to do:
         - What stops me today:
@@ -13,12 +32,13 @@ body:
     validations:
       required: true
   - type: textarea
+    id: shots
     attributes:
       label: Screenshots or a mockup
-      description: Add one if it helps show what you mean. Drag the file into this box.
+      description: Drag a file into this box if it helps show what you mean.
     validations:
       required: false
   - type: markdown
     attributes:
       value: |
-        Ideas that come with a clear reason tend to get picked up faster. You do not need to know how to code to send one.
+        You do not need to know how to code to send an idea. Ideas with a clear reason behind them get picked up faster.
