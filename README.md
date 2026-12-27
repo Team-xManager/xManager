@@ -25,6 +25,12 @@
 </p>
 
 <p align="center">
+  <a href="https://trendshift.io/repositories/1841" target="_blank">
+    <img src="https://trendshift.io/api/badge/repositories/1841" width="250" height="55" alt="Trendshift - #1 Repository Of The Day">
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/Team-xManager/xManager/releases/latest">Latest release</a>
   &middot;
   <a href="https://xmanagerapp.com">Website</a>
@@ -42,17 +48,15 @@
   <a href="SECURITY.md">Security</a>
 </p>
 
----
-
 xManager is an Android app for finding, downloading and installing modified builds of Spotify. Every build sits in one list, the file is checked before it reaches your phone, and Android's own installer takes it from there.
 
 It started in 2020 as a small manager written in Sketchware. Version 6.0 is a full rewrite in Kotlin and Jetpack Compose, so the old Java source is gone. Same app, same idea, new bones.
 
 The app is free. No trackers, no analytics, no hidden code. Every link it uses is public, and you can point it at a catalogue you host yourself.
 
-**Scope.** This repository and its tracker are for the xManager app only. We do not build or patch Spotify, and we cannot fix what a modified build does after it is installed. Issues and pull requests about Spotify itself are closed without a reply. For chat and general help, use Telegram or Reddit.
+**Scope.** This repository and its tracker are for the xManager app only. We do not build or patch Spotify, and we cannot fix what a modified build does once it is installed. Issues and pull requests about Spotify itself are closed without a reply. For chat and general help, use Telegram or Reddit.
 
----
+<br>
 
 <h2 align="center">Features</h2>
 
@@ -75,9 +79,6 @@ The app is free. No trackers, no analytics, no hidden code. Every link it uses i
       <p>The file goes straight to Android's installer. No file manager, no share sheet. You can also open or uninstall a build from the same row.</p>
     </td>
   </tr>
-</table>
-
-<table>
   <tr>
     <td width="25%" valign="top" align="center">
       <h3>Themes</h3>
@@ -98,9 +99,9 @@ The app is free. No trackers, no analytics, no hidden code. Every link it uses i
   </tr>
 </table>
 
----
+<br>
 
-<h2 align="center">How To Use</h2>
+<h2 align="center">How to use</h2>
 
 <ol>
   <li><strong>Install xManager.</strong> Grab the APK from the releases page or from xmanagerapp.com. Android 7.0 or newer is required.</li>
@@ -111,7 +112,7 @@ The app is free. No trackers, no analytics, no hidden code. Every link it uses i
   <li><strong>Tune it in Settings.</strong> Themes, language, download rules, custom catalogue addresses and your backup all live there.</li>
 </ol>
 
-<h2 align="center">Advanced And Power Users</h2>
+<h2 align="center">Advanced and power users</h2>
 
 <p align="center">
   If you like shaping your own setup, there is room for that. Nothing here is on by default and nothing is hidden.
@@ -142,9 +143,9 @@ The app is free. No trackers, no analytics, no hidden code. Every link it uses i
   There is no root, no Xposed and no extra module to install. If a build needs one of those, xManager will tell you instead of failing quietly.
 </p>
 
----
+<br>
 
-<h2 align="center">Release Downloads</h2>
+<h2 align="center">Release downloads</h2>
 
 <p align="center">
   One APK covers every supported device. There are no separate builds per processor type.
@@ -167,9 +168,9 @@ The app is free. No trackers, no analytics, no hidden code. Every link it uses i
   Every release is signed with the original xManager key, so it installs over an older version and keeps your settings.
 </p>
 
----
+<br>
 
-<h2 align="center">How It Fits Together</h2>
+<h2 align="center">How it fits together</h2>
 
 ```mermaid
 flowchart LR
@@ -186,9 +187,9 @@ flowchart LR
   The catalogue is the only list the app reads. A build shows up there once the APK is uploaded, and the signature check is what stands between a download and your phone.
 </p>
 
----
+<br>
 
-<h2 align="center">Quick Start</h2>
+<h2 align="center">Quick start</h2>
 
 1. Clone the repository.
 2. Open the project in Android Studio, or use the command line from the project root.
@@ -225,16 +226,16 @@ keyPassword=your-password
 
 GitHub Actions runs the same build on every push to `dev` and `main`. The workflow reads the key from repository secrets, prints the certificate fingerprint in the log, and attaches the finished APK to the run as an artifact. If the secrets are missing it warns and builds unsigned rather than failing.
 
-<h2 align="center">Project Structure</h2>
+<h2 align="center">Project structure</h2>
 
 <ul>
   <li><code>app/src/main/java/com/xc3fff0e/xmanager/</code> - the Kotlin source, split by feature and data layer</li>
-  <li><code>app/src/main/res/</code> - layouts, drawables and the 47 string folders, one per language plus the English default</li>
+  <li><code>app/src/main/res/</code> - layouts, drawables and the 46 language folders beside the English default</li>
   <li><code>app/build.gradle.kts</code> - the app build, the version number and the signing setup</li>
   <li><code>gradle/libs.versions.toml</code> - every dependency version in one place</li>
   <li><code>.github/workflows/</code> - the Android build workflow</li>
   <li><code>.github/assets/</code> - the README banner, dark and light versions</li>
-  <li><code>.github/ISSUE_TEMPLATE/</code> - the bug report and idea forms</li>
+  <li><code>.github/ISSUE_TEMPLATE/</code> - the bug report, idea and out of scope forms</li>
   <li><code>CHANGELOG.md</code> - what changed in each version</li>
   <li><code>RELEASES.md</code> - the tag and publish checklist</li>
   <li><code>CONTRIBUTING.md</code> - how to send code, translations and bug reports</li>
@@ -258,7 +259,7 @@ GitHub Actions runs the same build on every push to `dev` and `main`. The workfl
   </tr>
 </table>
 
-<h2 align="center">For Contributors</h2>
+<h2 align="center">For contributors</h2>
 
 <p align="center">
   This tracker is for the xManager app. Before you open anything, read the scope rule below.
@@ -323,7 +324,7 @@ GitHub Actions runs the same build on every push to `dev` and `main`. The workfl
   Translations are just as welcome as code. See <a href="CONTRIBUTING.md">CONTRIBUTING.md</a> for the folder layout and the rules about placeholders.
 </p>
 
-<h2 align="center">Privacy And Safety</h2>
+<h2 align="center">Privacy and safety</h2>
 
 xManager has no analytics and no crash reporting. It sends nothing about you anywhere.
 
