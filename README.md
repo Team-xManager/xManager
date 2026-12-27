@@ -7,55 +7,193 @@
 </p>
 
 <p align="center">
-  <a href="https://xmanagerapp.com">Website</a> |
-  <a href="https://xmanagerapp.com/features">Features</a> |
-  <a href="https://xmanagerapp.com/faq">FAQ</a> |
-  <a href="https://xmanagerapp.com/links">Links</a>
+  <a href="https://github.com/Team-xManager/xManager/actions/workflows/android-build.yml">
+    <img src="https://github.com/Team-xManager/xManager/actions/workflows/android-build.yml/badge.svg?branch=main" alt="Android Build">
+  </a>
+  <a href="https://github.com/Team-xManager/xManager/releases/latest">
+    <img src="https://img.shields.io/github/v/release/Team-xManager/xManager?label=latest&color=238636&logo=github&logoColor=white" alt="Latest release">
+  </a>
+  <a href="https://xmanagerapp.com">
+    <img src="https://img.shields.io/badge/Website-xmanagerapp.com-555555?logo=googlechrome&logoColor=white" alt="xManager website">
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-GPL--3.0-555555" alt="License">
+  </a>
+  <a href="https://ko-fi.com/xc3fff0e">
+    <img src="https://img.shields.io/badge/Support-Ko--fi-ff5f5f?logo=kofi&logoColor=white" alt="Support on Ko-fi">
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Team-xManager/xManager/releases/latest"><img src="https://img.shields.io/github/v/release/Team-xManager/xManager?label=latest&style=for-the-badge" alt="Latest release"></a>
-  <a href="https://github.com/Team-xManager/xManager/releases/latest/download/xManager.apk"><img src="https://img.shields.io/badge/download-APK-brightgreen?style=for-the-badge" alt="Download APK"></a>
-  <a href="https://ko-fi.com/xc3fff0e"><img src="https://img.shields.io/badge/ko--fi-support%20the%20project-ff5e5b?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi"></a>
+  <a href="https://github.com/Team-xManager/xManager/releases/latest">Latest release</a>
+  &middot;
+  <a href="https://xmanagerapp.com">Website</a>
+  &middot;
+  <a href="https://xmanagerapp.com/faq">FAQ</a>
+  &middot;
+  <a href="https://ko-fi.com/xc3fff0e">Support</a>
+  &middot;
+  <a href="RELEASES.md">Release checklist</a>
+  &middot;
+  <a href="CHANGELOG.md">Changelog</a>
+  &middot;
+  <a href="CONTRIBUTING.md">Contributing</a>
+  &middot;
+  <a href="SECURITY.md">Security</a>
 </p>
 
 ---
 
-## What this is
+xManager is an Android app for finding, downloading and installing modified builds of Spotify. Every build sits in one list, the file is checked before it reaches your phone, and Android's own installer takes it from there.
 
-xManager is an Android app for finding, downloading and installing modified builds of Spotify. It keeps every build in one list, checks the file before it touches your phone, and installs it with the normal Android installer.
+It started in 2020 as a small manager written in Sketchware. Version 6.0 is a full rewrite in Kotlin and Jetpack Compose, so the old Java source is gone. Same app, same idea, new bones.
 
-It started in 2020 as a small manager written in Sketchware. Version 6.0 is a full rewrite in Kotlin with Jetpack Compose, so the old Java source and the old Sketchware project are gone. Same app, same idea, new bones.
+The app is free. No trackers, no analytics, no hidden code. Every link it uses is public, and you can point it at a catalogue you host yourself.
 
-The app is free. There are no trackers, no analytics and no hidden code. Every download link it uses is public, and you can point it at a catalogue you host yourself if you want.
+---
 
-## What it does
+<h2 align="center">Features</h2>
 
-| Area | What you get |
-| --- | --- |
-| Catalogue | Browse every build by app and version, see the size and the changelog before you download |
-| Downloads | Pause and resume, or cancel and start over. Pick Wi-Fi only or allow mobile data |
-| Safety | The APK signature is checked before install, so a file that has been swapped is refused |
-| Install | Hand the file straight to Android, or open it later from the Downloads tab |
-| Look | Four themes: System, Light, Dark and AMOLED |
-| Language | 46 translations, plus English as the default |
-| Updates | The app tells you when a new release is out and can install it for you |
-| Tools | Open the app's settings, clear its cached data, uninstall it or launch it |
-| Backup | Export your settings to a file and import them on another phone |
-| Support | A supporters screen listing the people who donated on Ko-fi |
+<table>
+  <tr>
+    <td width="25%" valign="top" align="center">
+      <h3>Catalogue</h3>
+      <p>Every build in one list, with the version, the file size and the notes shown before you download anything. Sort it the way you work.</p>
+    </td>
+    <td width="25%" valign="top" align="center">
+      <h3>Downloads</h3>
+      <p>Pause a download whenever you like, or stop it and throw the partial file away. Resuming asks the server only for the bytes still missing.</p>
+    </td>
+    <td width="25%" valign="top" align="center">
+      <h3>Signature check</h3>
+      <p>Before anything installs, the new file is compared with the copy on your phone. If the certificates differ, the install stops and tells you why.</p>
+    </td>
+    <td width="25%" valign="top" align="center">
+      <h3>Built-in installer</h3>
+      <p>The file goes straight to Android's installer. No file manager, no share sheet. You can also open or uninstall a build from the same row.</p>
+    </td>
+  </tr>
+</table>
 
-## Requirements
+<table>
+  <tr>
+    <td width="25%" valign="top" align="center">
+      <h3>Themes</h3>
+      <p>Pick System, Light, Dark or true-black AMOLED, then choose an accent colour or let it follow your wallpaper.</p>
+    </td>
+    <td width="25%" valign="top" align="center">
+      <h3>Translations</h3>
+      <p>46 languages cover every screen and every splash line, with right-to-left layouts for the languages that need them.</p>
+    </td>
+    <td width="25%" valign="top" align="center">
+      <h3>Updates</h3>
+      <p>The app tells you when a new release is out and installs it for you. The download lands in your Downloads tab, not in a browser.</p>
+    </td>
+    <td width="25%" valign="top" align="center">
+      <h3>Backup</h3>
+      <p>Export your settings and your custom catalogue addresses to a file, then restore them on another phone.</p>
+    </td>
+  </tr>
+</table>
 
-- Android 7.0 (API 24) or newer
-- No root, no Xposed, no extra modules
+---
 
-## Download
+<h2 align="center">How To Use</h2>
 
-Grab the latest APK from [the releases page](https://github.com/Team-xManager/xManager/releases/latest) or from [xmanagerapp.com](https://xmanagerapp.com).
+<ol>
+  <li><strong>Install xManager.</strong> Grab the APK from the releases page or from xmanagerapp.com. Android 7.0 or newer is required.</li>
+  <li><strong>Open the Home tab.</strong> Your builds are listed there with their version and size. Tap one to see what changed in it.</li>
+  <li><strong>Download the build.</strong> It lands in the Downloads tab, where you can pause it, cancel it or install it when it finishes.</li>
+  <li><strong>Install it.</strong> Android asks you to allow installs from xManager the first time. After that it is one tap.</li>
+  <li><strong>Come back for updates.</strong> When a new release is out, a card appears in the app and takes you straight to it.</li>
+  <li><strong>Tune it in Settings.</strong> Themes, language, download rules, custom catalogue addresses and your backup all live there.</li>
+</ol>
 
-The release APK is signed with the original xManager key, so it installs over an older version and keeps your settings.
+<h2 align="center">Advanced And Power Users</h2>
 
-## Build it yourself
+<p align="center">
+  If you like shaping your own setup, there is room for that. Nothing here is on by default and nothing is hidden.
+</p>
+
+<table>
+  <tr>
+    <td width="25%" valign="top" align="center">
+      <h3>Your own catalogue</h3>
+      <p>Add extra catalogue addresses in Settings. They are tried before the built-in one, so you can host your own list and keep it first.</p>
+    </td>
+    <td width="25%" valign="top" align="center">
+      <h3>Wi-Fi only</h3>
+      <p>Hold downloads back until you are on Wi-Fi, so a large build never eats into your data plan.</p>
+    </td>
+    <td width="25%" valign="top" align="center">
+      <h3>Ad switches</h3>
+      <p>Each ad format has its own switch. Turn off the ones you do not want and leave the rest alone.</p>
+    </td>
+    <td width="25%" valign="top" align="center">
+      <h3>App tools</h3>
+      <p>Open a build's app settings, clear its cached data, uninstall it or launch it, without leaving xManager.</p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  There is no root, no Xposed and no extra module to install. If a build needs one of those, xManager will tell you instead of failing quietly.
+</p>
+
+---
+
+<h2 align="center">Release Downloads</h2>
+
+<p align="center">
+  One APK covers every supported device. There are no separate builds per processor type.
+</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>From GitHub</h3>
+      <p>The release page carries the signed APK as <code>xManager.apk</code>. That is the same file the website links to.</p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>From the website</h3>
+      <p>xmanagerapp.com shows the current version and its notes, read straight from the latest release.</p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  Every release is signed with the original xManager key, so it installs over an older version and keeps your settings.
+</p>
+
+---
+
+<h2 align="center">How It Fits Together</h2>
+
+```mermaid
+flowchart LR
+    A["Website"] --> D["Catalogue"]
+    B["Release page"] --> D
+    D --> E["Downloads tab"]
+    E --> F["Signature check"]
+    F --> G["Android installer"]
+    F --> H["Refused with a reason"]
+    G --> I["Installed build"]
+```
+
+<p align="center">
+  The catalogue is the only list the app reads. A build shows up there once the APK is uploaded, and the signature check is what stands between a download and your phone.
+</p>
+
+---
+
+<h2 align="center">Quick Start</h2>
+
+1. Clone the repository.
+2. Open the project in Android Studio, or use the command line from the project root.
+3. Add `keystore.properties` if you want a signed release build. A debug build needs nothing.
+4. Build it, install it, and try the part you changed for real.
+
+<h2 align="center">Build</h2>
 
 You need JDK 17 and the Android SDK with platform 36.
 
@@ -65,11 +203,15 @@ cd xManager
 ./gradlew assembleRelease
 ```
 
-On Windows use `gradlew.bat assembleRelease`.
+On Windows use `gradlew.bat assembleRelease`. The APK lands in `app/build/outputs/apk/release/`.
 
-The APK lands in `app/build/outputs/apk/release/`.
+For a quick build that needs no signing key at all:
 
-Release builds read their signing details from a file called `keystore.properties` in the project root. That file is not in the repo, so a fresh clone builds unsigned until you add your own:
+```
+./gradlew assembleDebug
+```
+
+Release builds read their signing details from `keystore.properties` in the project root. That file is not in the repo, so a fresh clone builds unsigned until you add your own:
 
 ```
 storeFile=keystore/your-key.p12
@@ -79,36 +221,95 @@ storePassword=your-password
 keyPassword=your-password
 ```
 
-GitHub Actions runs the same build on every push to `dev` and `main`. The workflow reads the key from repository secrets, and the finished APK is attached to the run as an artifact.
+GitHub Actions runs the same build on every push to `dev` and `main`. The workflow reads the key from repository secrets, prints the certificate fingerprint in the log, and attaches the finished APK to the run as an artifact. If the secrets are missing it warns and builds unsigned rather than failing.
 
-## Branches
+<h2 align="center">Project Structure</h2>
 
-| Branch | What happens here |
-| --- | --- |
-| `dev` | Work in progress. Send pull requests here |
-| `main` | Stable code, the same build that goes out in a release |
+<ul>
+  <li><code>app/src/main/java/com/xc3fff0e/xmanager/</code> - the Kotlin source, split by feature and data layer</li>
+  <li><code>app/src/main/res/</code> - layouts, drawables and the 47 string folders, one per language plus the English default</li>
+  <li><code>app/build.gradle.kts</code> - the app build, the version number and the signing setup</li>
+  <li><code>gradle/libs.versions.toml</code> - every dependency version in one place</li>
+  <li><code>.github/workflows/</code> - the Android build workflow</li>
+  <li><code>.github/assets/</code> - the README banner, dark and light versions</li>
+  <li><code>.github/ISSUE_TEMPLATE/</code> - the bug report and idea forms</li>
+  <li><code>CHANGELOG.md</code> - what changed in each version</li>
+  <li><code>RELEASES.md</code> - the tag and publish checklist</li>
+  <li><code>CONTRIBUTING.md</code> - how to send code, translations and bug reports</li>
+  <li><code>SECURITY.md</code> - how to report a security problem</li>
+  <li><code>CODE_OF_CONDUCT.md</code> - the rules for taking part</li>
+  <li><code>LICENSE</code> - GPL-3.0</li>
+</ul>
 
-## Contributing
+<h2 align="center">Branches</h2>
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) first. Short version: send code changes and translations to the `dev` branch.
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>dev</h3>
+      <p>Work in progress. Send pull requests here. Both branches run the same build, so a broken push shows up straight away.</p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>main</h3>
+      <p>Stable code. This is the branch a release is cut from, so it only moves when dev is ready.</p>
+    </td>
+  </tr>
+</table>
 
-Translations live in `app/src/main/res/values-<code>/strings.xml`. Copy the English file, translate the values, keep the keys and the `%1$s` style placeholders exactly as they are.
+<h2 align="center">For Contributors</h2>
 
-## Credits
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">Before you send a pull request</h3>
+      <ul>
+        <li>Build it and install it. A compile is not the same as a working app.</li>
+        <li>Try the part you changed for real, especially downloads and installs.</li>
+        <li>One pull request, one thing. A fix and a refactor together is hard to review.</li>
+        <li>Send it to <code>dev</code>, not <code>main</code>.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">Keep an eye on</h3>
+      <ul>
+        <li>Keep the style of the code around you. If a file already uses a pattern, follow it.</li>
+        <li>Do not commit a keystore, a password or anything from <code>keystore.properties</code>.</li>
+        <li>Keep release artifacts out of the repo. CI builds them.</li>
+        <li>If you touch a visible screen, say so in the pull request.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-- xC3FFF0E, creator and maintainer
-- Sherlock Holmes, co-founder of the original 2020 app
+<p align="center">
+  Translations are just as welcome as code. See <a href="CONTRIBUTING.md">CONTRIBUTING.md</a> for the folder layout and the rules about placeholders.
+</p>
+
+<h2 align="center">Privacy And Safety</h2>
+
+xManager has no analytics and no crash reporting. It sends nothing about you anywhere.
+
+- The app only talks to the catalogue address, the download server and GitHub, for the update check.
+- Links open in the in-app browser, except Discord, the Play Store, and mail or phone links, which hand off to the system.
+- The in-app browser cannot reach local files and does not allow mixed insecure content.
+- The APK signature is checked before install, so a file that has been swapped is refused.
+- Nobody on the team will ever ask for your Spotify login, session cookie or account code. If someone does, they are not us.
+
+<h2 align="center">Credits</h2>
+
+- **xC3FFF0E** - creator and maintainer
+- **Sherlock Holmes** - co-founder of the original 2020 app
 - Everyone who sent translations, fixes and ideas over the years
 - Everyone on the supporters list
 
-## Community
+<h2 align="center">Community</h2>
 
 - Telegram: https://t.me/xManagerSupport
 - Discord: https://discord.gg/dnpKn5Wufm
 - Reddit: https://www.reddit.com/r/xManagerApp/
 - Ko-fi: https://ko-fi.com/xc3fff0e
 
-## Licence
+<h2 align="center">License</h2>
 
 GPL-3.0. See [LICENSE](LICENSE).
 

@@ -12,6 +12,10 @@ Thanks for wanting to help. This page covers the three things people usually sen
 
 Send pull requests to the **`dev`** branch. That is where new work lands. `main` holds stable code and only gets updated when `dev` is ready.
 
+## Reporting a security problem
+
+Do not open a public issue for a security problem. Send it to **support@xmanagerapp.com** with "security" in the subject. See [SECURITY.md](SECURITY.md) for what to include.
+
 ## Code changes
 
 1. Fork the repo and clone your fork.
@@ -19,6 +23,7 @@ Send pull requests to the **`dev`** branch. That is where new work lands. `main`
 3. Make your change.
 4. Build it and run it on a phone or an emulator. If your change touches downloads or installs, try it for real.
 5. Push your branch and open a pull request against `dev`. Say what the change does and how you tested it.
+6. If the change is something a user will notice, add a line to `CHANGELOG.md` under the next version.
 
 Useful checks before you open the pull request:
 

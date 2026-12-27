@@ -1,20 +1,24 @@
-name: 💡 Suggest an idea
-description: Suggest a new feature or improvement
-labels: 💡 enhancement
+name: Suggest an idea
+description: Suggest a new feature or a change to something that already exists
+labels: enhancement
 body:
-- type: textarea
-  attributes:
-    label: Description of the new feature / enhancement
-    description: A clear and concise description of what the problem is that the new feature would solve. Describe why and how a user would use this new functionality (if applicable)
-    value: |
-        - 1
-        - 2
-        - 3
-  validations:
-    required: true
-- type: textarea
-  attributes:
-    label: 📸 Screenshots
-    description: Place any screenshots of the issue here if needed
-  validations:
-    required: false
+  - type: textarea
+    attributes:
+      label: What would you like to see
+      description: Tell us what problem you run into and how a new feature would fix it. A sentence about how you would use it helps more than a long list.
+      value: |
+        - What I am trying to do:
+        - What stops me today:
+        - What I would like to happen:
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Screenshots or a mockup
+      description: Add one if it helps show what you mean. Drag the file into this box.
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: |
+        Ideas that come with a clear reason tend to get picked up faster. You do not need to know how to code to send one.

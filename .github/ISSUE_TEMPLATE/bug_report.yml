@@ -1,61 +1,65 @@
-name: ❌ Bug report
-description: Report errors or unexpected behavior
-labels: ❌ bug
+name: Bug report
+description: Report an error or something that does not work the way it should
+labels: bug
 body:
-- type: checkboxes
-  attributes:
-      label: 🧐 Have you fully read the README and viewed similar issues?
-      description: Please read the <a href="https://github.com/xManager-v2/xManager-Spotify/blob/main/README.md">README</a>. Also check the open and closed <a href="https://github.com/xManager-v2/xManager-Spotify/issues">issue</a> because your issue may have already been fixed.
+  - type: checkboxes
+    attributes:
+      label: Before you send this
+      description: These are the things that catch most reports. Please read them first.
       options:
-        - label: I have read the README
+        - label: I read the README
           required: true
-        - label: I have checked older issues, open and closed
+        - label: I checked the open and closed issues for the same problem
           required: true
         - label: I did a clean install of xManager
           required: true
-        - label: This is an xManager app issue -- NOT a Spotify mod issue
+        - label: This is an xManager problem, not a problem with the Spotify build itself
           required: true
-- type: markdown
-  attributes:
-    value: "###"    
-- type: textarea
-  attributes:
-    label: ℹ Information
-    description: |
-      - Device Model: e.g. <kbd>Pixel 7 Pro</kbd> 
-      - Android Version: e.g. <kbd>Android 13</kbd>
-      - ROM Version: e.g. <kbd>stock</kbd>
-        - If using unmodified device, list as `stock`. If using a custom ROM, list ROM used, e.g. `LineageOS 20`
-      - xManager Version: e.g. <kbd>4.1</kbd>
-        - Open xManager, in the bottom section, click <kbd>About ℹ</kbd>
-        - Report version # at top of screen
-    placeholder: |
-        - Device Model:  
-        - Android Version:  
-        - ROM Version:  
-        - xManager Version:  
-    value: |
-        - Device Model:  
-        - Android Version:  
-        - ROM Version:  
-        - xManager Version:  
-    render: markdown   
-  validations:
-    required: true    
-- type: textarea
-  attributes:
-    label: 📝 Description
-    description: List steps to reproduce the error and details on what happens and what you expected to happen.
-    value: |
-      1.
-      2.
-      3.
-      ...
-  validations:
-    required: true
-- type: textarea
-  attributes:
-    label: 📸 Screenshots
-    description: Place any screenshots of the issue here if needed
-  validations:
-    required: false    
+  - type: markdown
+    attributes:
+      value: |
+        ---
+        The next box is about your phone and the app. It is the first thing we look at.
+  - type: textarea
+    attributes:
+      label: Your setup
+      description: |
+        Fill in the lines below. You can find the version in the app under Settings, then About.
+      value: |
+        - Phone model:
+        - Android version:
+        - ROM version (write stock if you are on the standard system):
+        - xManager version:
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What happened
+      description: List the steps that lead to the problem, then say what you expected and what you got instead.
+      value: |
+        1.
+        2.
+        3.
+
+        Expected:
+        Actual:
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Screenshots or a recording
+      description: Add one if the problem is something you can see. Drag the file into this box.
+    validations:
+      required: false
+  - type: textarea
+    attributes:
+      label: Logs
+      description: If you can get a logcat, paste it here. Leave this empty if you cannot.
+      render: shell
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: |
+        Please do not paste your Spotify login, session cookies or account codes. Nobody on the team needs them.

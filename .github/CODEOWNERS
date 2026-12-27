@@ -1,0 +1,9 @@
+# Review ownership.
+# The maintainer keeps an eye on repository config and build automation.
+
+*                       @xC3FFF0E
+/.github/               @xC3FFF0E
+/gradle/                @xC3FFF0E
+/build.gradle.kts       @xC3FFF0E
+/settings.gradle.kts    @xC3FFF0E
+/gradle.properties      @xC3FFF0E
