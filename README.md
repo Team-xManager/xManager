@@ -1,8 +1,10 @@
 <p align="center">
-  <img width="200" src="https://xmanagerapp.com/assets/logo.png" alt="xManager">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner.png">
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/banner-light.png">
+    <img width="720" src=".github/assets/banner-light.png" alt="xManager - Freedom For Everyone">
+  </picture>
 </p>
-
-<h3 align="center">Freedom For Everyone</h3>
 
 <p align="center">
   <a href="https://xmanagerapp.com">Website</a> |
