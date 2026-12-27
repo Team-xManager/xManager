@@ -2,6 +2,7 @@ package com.xc3fff0e.xmanager.data.github
 
 import com.xc3fff0e.xmanager.core.network.ApiResult
 import com.xc3fff0e.xmanager.core.util.USER_AGENT
+import com.xc3fff0e.xmanager.core.util.releaseHtmlToMarkdown
 import javax.inject.Inject
 import javax.inject.Singleton
 import kotlinx.coroutines.CoroutineDispatcher
@@ -48,7 +49,14 @@ class GitHubRepository @Inject constructor(
     suspend fun latestRelease(): ApiResult<GitHubRelease> = withContext(io) {
         val result = get("$API/repos/$OWNER/$REPO/releases/latest")
         when (result) {
-            is ApiResult.Error -> result
+            is ApiResult.Error -> {
+                // GitHub allows only 60 anonymous API calls an hour per IP, and a
+                // shared carrier address burns through them fast. The releases
+                // feed is a plain static file with no such limit, so the app still
+                // shows the notes instead of a "could not reach GitHub" message.
+                val fallback = latestReleaseFromFeed()
+                if (fallback != null) ApiResult.Success(fallback) else result
+            }
             is ApiResult.Success -> {
                 val parsed = runCatching { parseRelease(result.data) }.getOrNull()
                 if (parsed == null) {
@@ -59,6 +67,66 @@ class GitHubRepository @Inject constructor(
             }
         }
     }
+
+    /**
+     * Reads the newest release from the public Atom feed. The feed carries the
+     * notes as HTML rather than markdown, so the body is converted first.
+     */
+    private fun latestReleaseFromFeed(): GitHubRelease? {
+        val xml = when (val result = get("$WEB/$OWNER/$REPO/releases.atom")) {
+            is ApiResult.Success -> result.data
+            is ApiResult.Error -> return null
+        }
+        val parser = runCatching {
+            android.util.Xml.newPullParser().apply { setInput(xml.reader()) }
+        }.getOrNull() ?: return null
+
+        var tag = ""
+        var name = ""
+        var updated: String? = null
+        var htmlUrl: String? = null
+        var body = ""
+        var inEntry = false
+       
+        runCatching {
+            var event = parser.eventType
+            while (event != org.xmlpull.v1.XmlPullParser.END_DOCUMENT) {
+                if (event == org.xmlpull.v1.XmlPullParser.START_TAG) {
+                    when (parser.name) {
+                        "entry" -> inEntry = true
+                        "title" -> if (inEntry) name = parser.nextText()
+                        "updated" -> if (inEntry) updated = parser.nextText()
+                        "content" -> if (inEntry) body = parser.nextText()
+                        "link" -> if (inEntry && parser.getAttributeValue(null, "rel") == "alternate") {
+                            htmlUrl = parser.getAttributeValue(null, "href")
+                        }
+                    }
+                    if (inEntry && parser.name == "id" && tag.isEmpty()) {
+                        tag = parser.nextText().substringAfterLast('/')
+                    }
+                } else if (event == org.xmlpull.v1.XmlPullParser.END_TAG && parser.name == "entry") {
+                    // The feed lists newest first, so the first entry is enough.
+                    return@runCatching
+                }
+                event = parser.next()
+            }
+        }
+
+        if (tag.isEmpty() && name.isEmpty()) return null
+        val markdown = releaseHtmlToMarkdown(body)
+        return GitHubRelease(
+            tag = tag,
+            name = name.ifBlank { tag },
+            publishedAt = updated,
+            body = markdown,
+            htmlUrl = htmlUrl,
+            apkUrl = firstApkLinkIn(markdown),
+        )
+    }
+
+    /** Finds the release's own APK link inside the feed's notes. */
+    private fun firstApkLinkIn(markdown: String): String? =
+        Regex("""https?://[^\s)"]+\.apk""").find(markdown)?.value
 
     suspend fun contributors(): ApiResult<List<GitHubContributor>> = withContext(io) {
         val result = get("$API/repos/$OWNER/$REPO/contributors?per_page=100")
@@ -140,5 +208,6 @@ class GitHubRepository @Inject constructor(
         const val RELEASES_URL = "https://github.com/$OWNER/$REPO/releases"
         const val ISSUES_URL = "https://github.com/$OWNER/$REPO/issues"
         private const val API = "https://api.github.com"
+        private const val WEB = "https://github.com"
     }
 }
