@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/1841" target="_blank"><img src="https://trendshift.io/api/badge/repositories/1841" width="132" height="28" alt="Trendshift - #1 Repository Of The Day"></a>
+  <a href="https://trendshift.io/repositories/1841" target="_blank"><img src="https://trendshift.io/api/badge/repositories/1841" width="250" height="55" alt="Trendshift - #1 Repository Of The Day"></a>
 </p>
 
 xManager is an Android app for finding, downloading and installing modified builds of Spotify. Every build sits in one list, the file is checked before it reaches your phone, and Android's own installer takes it from there.
