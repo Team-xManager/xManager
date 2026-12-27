@@ -43,6 +43,12 @@ class MainActivity : ComponentActivity() {
             super.attachBaseContext(newBase)
             return
         }
+        // Anything that is not a plain language tag falls back to the system
+        // locale instead of being handed to Locale.forLanguageTag.
+        if (!LANGUAGE_TAG.matches(tag)) {
+            super.attachBaseContext(newBase)
+            return
+        }
         val locale = Locale.forLanguageTag(tag)
         Locale.setDefault(locale)
         val config = Configuration(newBase.resources.configuration)
@@ -93,6 +99,9 @@ class MainActivity : ComponentActivity() {
     }
 
     private companion object {
+        /** A short BCP-47 tag, same rule the settings store keeps. */
+        val LANGUAGE_TAG = Regex("^[A-Za-z]{2,8}([-_][A-Za-z0-9]{2,8})*$")
+
         const val PREFS = "xmanager_settings"
         const val KEY_LANGUAGE = "language"
     }

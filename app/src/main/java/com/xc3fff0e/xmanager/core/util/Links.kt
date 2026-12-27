@@ -31,6 +31,15 @@ object Links {
         "mailto", "tel", "sms", "smsto", "market", "intent", "tg", "magnet", "geo",
     )
 
+    /**
+     * Schemes xManager is actually willing to hand to another app. `intent:` is
+     * deliberately absent: a crafted link in that form can start any exported
+     * activity with attacker-chosen extras, so it must never leave the app.
+     */
+    private val LAUNCHABLE_SCHEMES = setOf(
+        "mailto", "tel", "sms", "smsto", "market", "tg", "magnet", "geo",
+    )
+
     /** True when the link should be handed to the system instead of our WebView. */
     fun isExternal(url: String): Boolean {
         val uri = runCatching { Uri.parse(url) }.getOrNull() ?: return false
@@ -42,10 +51,26 @@ object Links {
         return EXTERNAL_HOSTS.any { host == it || host.endsWith(".$it") }
     }
 
-    /** Opens the link with whatever app the system picks. */
+    /** True when [url] may be handed to another app at all. */
+    fun canLaunchExternally(url: String): Boolean {
+        val scheme = runCatching { Uri.parse(url).scheme }.getOrNull()?.lowercase().orEmpty()
+        if (scheme == "http" || scheme == "https") return true
+        return scheme in LAUNCHABLE_SCHEMES
+    }
+
+    /**
+     * Opens the link with whatever app the system picks. Only the schemes on
+     * the allowlist are launched; anything else (an `intent:` URL, a `file:`
+     * or `content:` link) is dropped instead of being handed to the system.
+     */
     fun openExternal(context: Context, url: String) {
-        if (url.isBlank()) return
-        runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url))) }
+        if (url.isBlank() || !canLaunchExternally(url)) return
+        runCatching {
+            val intent = Intent(Intent.ACTION_VIEW, Uri.parse(url))
+            if (intent.resolveActivity(context.packageManager) != null) {
+                context.startActivity(intent)
+            }
+        }
     }
 
     /**

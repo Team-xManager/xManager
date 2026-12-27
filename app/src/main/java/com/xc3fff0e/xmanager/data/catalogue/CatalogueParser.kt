@@ -51,7 +51,13 @@ object CatalogueParser {
         val seen = mutableMapOf<String, Int>()
         val cleaned = catalogue.apps.mapNotNull { app ->
             val versions = app.versions
-                .filter { it.downloadUrl.isNotBlank() || !it.mirrorUrl.isNullOrBlank() }
+                .filter {
+                    // https only: a cleartext link would fail anyway, and
+                    // dropping it here keeps a bad catalogue from offering a
+                    // build the app cannot securely fetch.
+                    CatalogueHosts.isSecure(it.downloadUrl) ||
+                        (!it.mirrorUrl.isNullOrBlank() && CatalogueHosts.isSecure(it.mirrorUrl))
+                }
                 .distinctBy { it.versionName }
             if (versions.isEmpty() || app.name.isBlank()) return@mapNotNull null
 

@@ -165,7 +165,10 @@ class AdsManager @Inject constructor(
      */
     fun setUnitId(id: String?) {
         val clean = id?.trim().orEmpty()
-        if (clean.isEmpty() || !clean.startsWith("ca-app-pub-", ignoreCase = true)) return
+        // Only a well-formed AdMob rewarded unit is accepted: the catalogue is
+        // remote content, and a loose prefix check would let any source point
+        // rewarded video at its own ad unit.
+        if (!AD_UNIT.matches(clean)) return
         if (clean == unitId) return
         main.post {
             unitId = clean
@@ -452,7 +455,13 @@ class AdsManager @Inject constructor(
         }
     }
 
-    private companion object {
+    companion object {
+        /** `ca-app-pub-` + 16 digits, `/` + 10 digits — the only shape AdMob issues. */
+        private val AD_UNIT = Regex("^ca-app-pub-[0-9]{16}/[0-9]{10}$", RegexOption.IGNORE_CASE)
+
+        /** True when [id] has the shape of a real AdMob ad unit id. */
+        fun isValidUnitId(id: String?): Boolean = AD_UNIT.matches(id?.trim().orEmpty())
+
         /** At least five minutes between two interstitials. */
         const val MIN_INTERSTITIAL_GAP_MS = 300_000L
 

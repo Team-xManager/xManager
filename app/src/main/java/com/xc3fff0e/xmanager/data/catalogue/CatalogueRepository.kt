@@ -116,6 +116,9 @@ class CatalogueRepository @Inject constructor(
     private fun applyRewardedUnit(catalogue: Catalogue) {
         val unit = catalogue.meta.rewardedAdsUnitId?.trim().orEmpty()
         if (unit.isEmpty()) return
+        // Only a well-formed AdMob unit is remembered, so a bad catalogue
+        // cannot leave a junk value behind in preferences.
+        if (!AdsManager.isValidUnitId(unit)) return
         if (unit == settings.adUnitId.value) return
         settings.setAdUnitId(unit)
         ads.setUnitId(unit)

@@ -103,8 +103,8 @@ class LinkResolver @Inject constructor(
                 val reason = (parsed["error"] as? JsonPrimitive)?.contentOrNull
                 return ApiResult.Error(reason ?: "The token response had no download link")
             }
-            if (!fileUrl.startsWith("http://", true) && !fileUrl.startsWith("https://", true)) {
-                return ApiResult.Error("The token response had an invalid download link")
+            if (!fileUrl.startsWith("https://", true)) {
+                return ApiResult.Error("The token response had an insecure download link")
             }
 
             val head = head(fileUrl)

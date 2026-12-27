@@ -145,9 +145,17 @@ class SettingsRepository @Inject constructor(
         _wifiOnly.value = enabled
     }
 
+    /**
+     * Stores the language tag. Only a short, well-formed BCP-47 tag is kept —
+     * letters, digits and dashes, at most 20 characters — so a hand-edited or
+     * restored backup cannot hand [java.util.Locale.forLanguageTag] a value it
+     * has to guess at.
+     */
     fun setLanguage(tag: String) {
-        prefs.edit { putString(KEY_LANGUAGE, tag) }
-        _language.value = tag
+        val clean = tag.trim()
+        val safe = if (clean == "system" || LANGUAGE_TAG.matches(clean)) clean else "system"
+        prefs.edit { putString(KEY_LANGUAGE, safe) }
+        _language.value = safe
     }
 
     fun setHomeSort(order: SortOrder) {
@@ -286,6 +294,9 @@ class SettingsRepository @Inject constructor(
     }
 
     companion object {
+        /** `en`, `pt-rBR`, `zh-rTW`, `gu` and the like. */
+        private val LANGUAGE_TAG = Regex("^[A-Za-z]{2,8}([-_][A-Za-z0-9]{2,8})*$")
+
         private const val PREFS = "xmanager_settings"
         private const val KEY_THEME = "theme_mode"
         private const val KEY_DYNAMIC = "dynamic_color"

@@ -1,7 +1,6 @@
 package com.xc3fff0e.xmanager.feature.browser
 
 import android.annotation.SuppressLint
-import android.content.Intent
 import android.graphics.Bitmap
 import android.net.Uri
 import android.os.Build
@@ -20,6 +19,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.systemBarsPadding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.OpenInNew
@@ -46,6 +46,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
 import com.xc3fff0e.xmanager.R
+import com.xc3fff0e.xmanager.core.util.Links
 
 /**
  * A page opened inside xManager rather than in the system browser.
@@ -86,8 +87,13 @@ fun WebScreen(
         }
     }
 
+    // The app draws edge to edge, and this overlay lives outside the tab
+    // Scaffold, so nothing insets it: without this the toolbar would sit
+    // underneath the status bar and the page under the gesture bar.
     Surface(
-        modifier = Modifier.fillMaxSize(),
+        modifier = Modifier
+            .fillMaxSize()
+            .systemBarsPadding(),
         color = MaterialTheme.colorScheme.background,
     ) {
         Column(modifier = Modifier.fillMaxSize()) {
@@ -201,11 +207,14 @@ fun WebScreen(
                                         .orEmpty()
                                         .lowercase()
                                     // http(s) stays in the WebView. Anything else
-                                    // (tg:, mailto:, market:, intent:) belongs to
-                                    // another app, so hand it over instead of
-                                    // letting WebView fail silently.
+                                    // (tg:, mailto:, market:) belongs to another app, so
+                                    // hand it over only when its scheme is on the
+                                    // allowlist: an `intent:` or `file:` link is
+                                    // dropped instead of being launched.
                                     if (scheme == "http" || scheme == "https") return false
-                                    openInSystemBrowser(context, target)
+                                    if (Links.canLaunchExternally(target)) {
+                                        Links.openExternal(context, target)
+                                    }
                                     return true
                                 }
 
@@ -272,7 +281,5 @@ private fun hostOf(url: String): String = runCatching {
 }.getOrNull().orEmpty().ifBlank { url }
 
 private fun openInSystemBrowser(context: android.content.Context, url: String) {
-    runCatching {
-        context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
-    }
+    Links.openExternal(context, url)
 }

@@ -15,11 +15,20 @@ object CatalogueHosts {
     fun normalize(url: String): String {
         val trimmed = url.trim()
         if (trimmed.isEmpty()) return trimmed
-        val scheme = when {
-            trimmed.startsWith("https://$LEGACY_HOST/", ignoreCase = true) -> "https://"
-            trimmed.startsWith("http://$LEGACY_HOST/", ignoreCase = true) -> "http://"
-            else -> return trimmed
+        val legacy = "https://$LEGACY_HOST/"
+        return when {
+            trimmed.startsWith(legacy, ignoreCase = true) ||
+                trimmed.startsWith("http://$LEGACY_HOST/", ignoreCase = true) ->
+                "https://" + CURRENT_HOST + trimmed.substring(legacy.length)
+            else -> trimmed
         }
-        return scheme + CURRENT_HOST + trimmed.substring(scheme.length + LEGACY_HOST.length)
     }
+
+    /**
+     * True when [url] is a link xManager is willing to download from: https
+     * only. The app blocks cleartext traffic, so an `http://` entry would fail
+     * anyway — refusing it here keeps a bad catalogue from downgrading a build.
+     */
+    fun isSecure(url: String): Boolean =
+        normalize(url).startsWith("https://", ignoreCase = true)
 }
