@@ -9,43 +9,43 @@
 <p align="center">
   <a href="https://github.com/Team-xManager/xManager/actions/workflows/android-build.yml">
     <img src="https://github.com/Team-xManager/xManager/actions/workflows/android-build.yml/badge.svg?branch=main" alt="Android Build">
-  </a>
+  </a>&nbsp;
   <a href="https://github.com/Team-xManager/xManager/releases/latest">
     <img src="https://img.shields.io/github/v/release/Team-xManager/xManager?label=latest&color=238636&logo=github&logoColor=white" alt="Latest release">
-  </a>
+  </a>&nbsp;
   <a href="https://xmanagerapp.com">
     <img src="https://img.shields.io/badge/Website-xmanagerapp.com-555555?logo=googlechrome&logoColor=white" alt="xManager website">
-  </a>
+  </a>&nbsp;
   <a href="LICENSE">
     <img src="https://img.shields.io/badge/License-GPL--3.0-555555" alt="License">
-  </a>
+  </a>&nbsp;
   <a href="https://ko-fi.com/xc3fff0e">
     <img src="https://img.shields.io/badge/Support-Ko--fi-ff5f5f?logo=kofi&logoColor=white" alt="Support on Ko-fi">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/1841" target="_blank">
-    <img src="https://trendshift.io/api/badge/repositories/1841" width="250" height="55" alt="Trendshift - #1 Repository Of The Day">
-  </a>
+  <a href="https://github.com/Team-xManager/xManager/releases/latest">Latest release</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://xmanagerapp.com">Website</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://xmanagerapp.com/faq">FAQ</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://ko-fi.com/xc3fff0e">Support</a>
+  &nbsp;&middot;&nbsp;
+  <a href="RELEASES.md">Release checklist</a>
+  &nbsp;&middot;&nbsp;
+  <a href="CHANGELOG.md">Changelog</a>
+  &nbsp;&middot;&nbsp;
+  <a href="CONTRIBUTING.md">Contributing</a>
+  &nbsp;&middot;&nbsp;
+  <a href="SECURITY.md">Security</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Team-xManager/xManager/releases/latest">Latest release</a>
-  &middot;
-  <a href="https://xmanagerapp.com">Website</a>
-  &middot;
-  <a href="https://xmanagerapp.com/faq">FAQ</a>
-  &middot;
-  <a href="https://ko-fi.com/xc3fff0e">Support</a>
-  &middot;
-  <a href="RELEASES.md">Release checklist</a>
-  &middot;
-  <a href="CHANGELOG.md">Changelog</a>
-  &middot;
-  <a href="CONTRIBUTING.md">Contributing</a>
-  &middot;
-  <a href="SECURITY.md">Security</a>
+  <a href="https://trendshift.io/repositories/1841" target="_blank">
+    <img src="https://trendshift.io/api/badge/repositories/1841" width="200" height="44" alt="Trendshift - #1 Repository Of The Day">
+  </a>
 </p>
 
 xManager is an Android app for finding, downloading and installing modified builds of Spotify. Every build sits in one list, the file is checked before it reaches your phone, and Android's own installer takes it from there.
