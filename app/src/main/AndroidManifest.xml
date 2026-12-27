@@ -22,7 +22,7 @@
          usesCleartextTraffic is off too: every endpoint is https and a URL the
          user typed should not silently fall back to plain http. -->
     <application
-        android:name=".XManagerApp"
+        android:name=".xManagerApp"
         android:allowBackup="false"
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"

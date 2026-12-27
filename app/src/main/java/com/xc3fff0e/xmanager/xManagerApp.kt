@@ -7,7 +7,7 @@ import java.util.concurrent.Executors
 import javax.inject.Inject
 
 @HiltAndroidApp
-class XManagerApp : Application() {
+class xManagerApp : Application() {
 
     @Inject
     lateinit var ads: AdsManager

@@ -32,8 +32,33 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
+      - name: Decode release keystore
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+        run: |
+          if [ -z "$KEYSTORE_BASE64" ]; then
+            echo "::warning::KEYSTORE_BASE64 secret is missing - the APK will be unsigned"
+            exit 0
+          fi
+          mkdir -p keystore
+          printf '%s' "$KEYSTORE_BASE64" | base64 -d > keystore/xmanager-release.p12
+          cat > keystore.properties <<'EOF'
+          storeFile=keystore/xmanager-release.p12
+          storeType=PKCS12
+          keyAlias=${{ secrets.KEY_ALIAS }}
+          storePassword=${{ secrets.KEYSTORE_PASSWORD }}
+          keyPassword=${{ secrets.KEY_PASSWORD }}
+          EOF
+          echo "keystore decoded: $(stat -c%s keystore/xmanager-release.p12) bytes"
+
       - name: Build release APK
         run: ./gradlew assembleRelease --no-daemon --console=plain
+
+      - name: Show signing certificate
+        run: |
+          APK=$(ls app/build/outputs/apk/release/*.apk | head -n1)
+          echo "APK: $APK"
+          "$ANDROID_HOME"/build-tools/36.0.0/apksigner verify --print-certs "$APK" || true
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
