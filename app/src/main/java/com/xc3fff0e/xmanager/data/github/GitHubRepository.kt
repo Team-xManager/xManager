@@ -131,7 +131,14 @@ class GitHubRepository @Inject constructor(
     suspend fun contributors(): ApiResult<List<GitHubContributor>> = withContext(io) {
         val result = get("$API/repos/$OWNER/$REPO/contributors?per_page=100")
         when (result) {
-            is ApiResult.Error -> result
+            is ApiResult.Error -> {
+                // Same rate limit as the release call: the anonymous API gives 60
+                // calls an hour per IP. GitHub's own contributors page reads the
+                // same list from a static JSON file with no such limit, so fall
+                // back to it rather than showing an empty dialog.
+                val fallback = contributorsFromWeb()
+                if (fallback != null) ApiResult.Success(fallback) else result
+            }
             is ApiResult.Success -> {
                 val parsed = runCatching { parseContributors(result.data) }.getOrNull()
                 if (parsed == null) {
@@ -143,12 +150,48 @@ class GitHubRepository @Inject constructor(
         }
     }
 
-    private fun get(url: String): ApiResult<String> = runCatching {
-        val request = Request.Builder()
+    /**
+     * Reads the commit graph from the repository's contributors page instead of
+     * the REST API. Each row carries the author's login, avatar and commit
+     * count, which is everything the About dialog lists.
+     */
+    private fun contributorsFromWeb(): List<GitHubContributor>? {
+        val raw = when (val result = get("$WEB/$OWNER/$REPO/graphs/contributors-data", xhr = true)) {
+            is ApiResult.Success -> result.data
+            is ApiResult.Error -> return null
+        }
+        val parsed = runCatching { parseWebContributors(raw) }.getOrNull() ?: return null
+        return parsed.ifEmpty { null }
+    }
+
+    private fun parseWebContributors(raw: String): List<GitHubContributor> {
+        val array = json.parseToJsonElement(raw) as? JsonArray ?: return emptyList()
+        return array.mapNotNull { element ->
+            val obj = element as? JsonObject ?: return@mapNotNull null
+            val author = obj["author"] as? JsonObject ?: return@mapNotNull null
+            val login = author.str("login") ?: return@mapNotNull null
+            val avatar = author.str("avatar") ?: return@mapNotNull null
+            val path = author.str("path") ?: "/$login"
+            GitHubContributor(
+                login = login,
+                avatarUrl = avatar,
+                contributions = obj.str("total")?.toIntOrNull() ?: 0,
+                htmlUrl = "$WEB$path",
+            )
+        }
+    }
+
+    private fun get(url: String, xhr: Boolean = false): ApiResult<String> = runCatching {
+        val builder = Request.Builder()
             .url(url)
-            .header("Accept", "application/vnd.github+json")
             .header("User-Agent", USER_AGENT)
-            .build()
+        if (xhr) {
+            builder.header("Accept", "application/json")
+            builder.header("X-Requested-With", "XMLHttpRequest")
+        } else {
+            builder.header("Accept", "application/vnd.github+json")
+        }
+        val request = builder.build()
         client.newCall(request).execute().use { response ->
             val body = response.body?.string().orEmpty()
             if (response.isSuccessful) ApiResult.Success(body)
