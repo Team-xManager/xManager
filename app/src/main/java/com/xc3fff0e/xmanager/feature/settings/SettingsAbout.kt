@@ -149,7 +149,7 @@ internal fun QuickLinksCard() {
             LinkCard(
                 title = stringResource(R.string.about_link_discord),
                 body = stringResource(R.string.about_link_discord_summary),
-                onClick = { openLink("https://github.com/Team-xManager/xManager") },
+                onClick = { openLink("https://discord.gg/V92c5KExpr") },
                 modifier = Modifier.weight(1f),
             )
         }
