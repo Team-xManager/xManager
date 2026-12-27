@@ -26,7 +26,7 @@ android {
         targetSdk = 36
         // xManager 5.9 shipped versionCode 230224, so this must stay above it
         // for Android to accept an in-place upgrade.
-        versionCode = 261211
+        versionCode = 261227
         versionName = "6.0"
         vectorDrawables { useSupportLibrary = true }
     }
