@@ -25,7 +25,7 @@ android {
         minSdk = 24
         targetSdk = 36
         // Date-based code, plus the hour for builds shipped on the same day.
-        versionCode = 26122715
+        versionCode = 26122716
         versionName = "6.0"
         vectorDrawables { useSupportLibrary = true }
     }
