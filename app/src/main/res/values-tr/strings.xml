@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>Herkes için özgürlük</item>
+        <item>Geri döndük!</item>
+        <item>Yine sahalardayız</item>
+        <item>Senin Spotify\'ın, senin kuralların.</item>
+        <item>Reklamsız, yeni özellikler ve özgürlük</item>
+        <item>Sevgiyle yamalandı</item>
+        <item>Reklam yok, dert yok</item>
+        <item>Sınırsız müzik</item>
+        <item>Taze derleme, taze şarkılar</item>
+        <item>Aynı uygulama, yeni bir iskelet</item>
+        <item>Asla gitmiyoruz</item>
+        <item>Bizi bir daha popüler yapmayın.</item>
+        <item>Her zaman bir yol buluruz</item>
+        <item>Daha güçlü döndük</item>
+    </string-array>
+
+    <string name="nav_home">Ana sayfa</string>
+    <string name="nav_downloads">İndirmeler</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <string name="home_subtitle">Reklamsız, yeni özellikler ve özgürlük</string>
+    <string name="home_empty_title">Henüz katalog yok</string>
+    <string name="home_empty_body">Sunucu bağlandığında sürüm listesi burada görünecek.</string>
+    <string name="home_installed_title">Yüklü</string>
+    <string name="home_installed_none">Spotify bu cihazda yüklü değil.</string>
+
+    <string name="downloads_title">İndirmeler</string>
+    <string name="downloads_empty_title">İndirilen bir şey yok</string>
+    <string name="downloads_empty_body">İndirdiğin derlemeler ilerleme, hız ve devam ettirme bilgileriyle burada görünecek.</string>
+    <string name="downloads_active">Şimdi</string>
+    <string name="downloads_history">Geçmiş</string>
+    <string name="downloads_clear">Temizle</string>
+    <string name="downloads_clear_title">İndirmeler temizlensin mi?</string>
+    <string name="downloads_clear_body">Bu işlem tüm indirme geçmişini kaldırır ve indirilen her dosyayı cihazından siler.</string>
+    <string name="downloads_clear_continue">Devam et</string>
+    <string name="download_started">İndirme başladı</string>
+    <string name="download_paused">Duraklatıldı</string>
+    <string name="download_queued">Başlaması bekleniyor…</string>
+    <string name="download_of">%1$s / %2$s</string>
+    <string name="download_eta">%1$s kaldı</string>
+    <string name="download_failed">İndirme başarısız oldu</string>
+    <string name="download_cancelled">İptal edildi</string>
+    <string name="download_ready">%1$s · yüklemeye hazır</string>
+    <string name="install_done">Yüklendi</string>
+    <string name="install_checking">Derleme denetleniyor…</string>
+    <string name="install_installing">Yükleniyor…</string>
+    <string name="install_permission_body">xManager\'ın uygulama yüklemesine izin verin, ardından tekrar deneyin.</string>
+    <string name="install_permission_action">Yüklemelere izin ver</string>
+
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_back">Geri</string>
+    <string name="settings_save">Kaydet</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">Genel</string>
+    <string name="settings_general_subtitle">Tema ve liste tercihleri</string>
+    <string name="settings_updates_title">Güncellemeler</string>
+    <string name="settings_updates_subtitle">Güncelleme ayarları ve değişiklik günlüğü</string>
+    <string name="settings_advance_title">Gelişmiş</string>
+    <string name="settings_advance_subtitle">Ek araçlar, bağlantı ve güç seçenekleri</string>
+    <string name="settings_about_title">Hakkında</string>
+    <string name="settings_about_subtitle">Uygulama bilgisi ve destek ayrıntıları</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">Görünüm</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Açık</string>
+    <string name="settings_theme_dark">Koyu</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">Sistem, telefonunun ayarını izler. AMOLED, pil tasarrufu için gerçek siyahı kullanır.</string>
+    <string name="app_icon_section_title">Uygulama simgesi</string>
+    <string name="app_icon_section_summary">xManager\'ın hangi başlatıcı simgesini kullanacağını seç.</string>
+    <string name="app_icon_default_title">Varsayılan</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">Dinamik renk</string>
+    <string name="dynamic_color_summary">Cihazının sağladığı renkleri kullan</string>
+    <string name="dynamic_color_needs_default">Yalnızca varsayılan Zümrüt vurgu rengiyle kullanılabilir</string>
+    <string name="accent_title">Vurgu rengi</string>
+    <string name="accent_summary">Uygulamanın vurgu rengini seç. Zümrüt, dinamik rengi kullanılabilir tutar.</string>
+    <string name="pure_black_title">Saf siyah tema</string>
+    <string name="pure_black_summary">Koyu temada saf siyah arka planlar kullan</string>
+    <string name="language_title">Dil</string>
+    <string name="language_summary">Uygulamanın görüntüleme dilini seç</string>
+    <string name="language_system">Sistem varsayılanı</string>
+    <string name="download_via_title">İndirme yolu</string>
+    <string name="download_via_summary">Yalnızca Wi-Fi ya da mobil veriye izin ver</string>
+    <string name="download_via_wifi">Yalnızca Wi-Fi</string>
+    <string name="download_via_any">Wi-Fi veya mobil veri</string>
+    <string name="settings_section_lists">Listeler</string>
+    <string name="home_sort_title">Ana sayfa sıralaması</string>
+    <string name="home_sort_summary">Ana sayfadaki uygulamaların nasıl sıralanacağını seç</string>
+    <string name="download_sort_title">İndirme sıralaması</string>
+    <string name="download_sort_summary">İndirmelerin nasıl sıralanacağını seç</string>
+    <string name="version_sort_title">Sürüm sıralaması</string>
+    <string name="version_sort_summary">Sürümlerin nasıl sıralanacağını seç</string>
+    <string name="sort_newest">Önce en yeni</string>
+    <string name="sort_oldest">Önce en eski</string>
+    <string name="sort_name">Ad (A\'dan Z\'ye)</string>
+    <string name="sort_size">Boyut (önce en büyük)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">Açılışta güncelleme denetle</string>
+    <string name="updates_launch_check_summary">xManager\'ı her açtığında en son sürümü otomatik olarak denetle.</string>
+    <string name="updates_launch_message_title">Açılışta güncelleme iletisi göster</string>
+    <string name="updates_launch_message_summary">En son sürüm değiştiğinde uygulama içinde bir ileti göster.</string>
+    <string name="updates_check_now">Güncellemeleri denetle</string>
+    <string name="updates_download_update">Güncellemeyi indir</string>
+    <string name="update_notifications_title">Güncelleme bildirimleri</string>
+    <string name="update_notifications_summary">Uygulamada yeni değişiklikler göründüğünde bildirim al</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">Sunucu</string>
+    <string name="backend_summary">Uygulama kataloğunun kaynak bağlantısını değiştir</string>
+    <string name="settings_backend_body">Ek katalog URL\'leri yerleşik olandan önce denenir.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">Reklamları destekle</string>
+    <string name="ads_support_summary">Reklamları açık tutmak; geliştirmeyi, düzeltmeleri ve süregelen bakımı desteklemeye yardımcı olur.</string>
+    <string name="ads_banner_title">Banner reklamlar</string>
+    <string name="ads_banner_summary">Sekme çubuğunun üzerinde gösterilen şerit.</string>
+    <string name="ads_interstitial_title">Geçiş reklamları</string>
+    <string name="ads_interstitial_summary">Uygulamada gezinirken ve uygulamaya dönerken gösterilen tam ekran reklamlar.</string>
+    <string name="ads_rewarded_title">Ödüllü reklamlar</string>
+    <string name="ads_rewarded_summary">İndirme başlamadan önce gösterilen video.</string>
+    <string name="battery_optimization_title">Pil optimizasyonu</string>
+    <string name="battery_optimization_summary">İsteğe bağlı. Optimizasyonu kapatmak, arka plan denetimlerinin daha güvenilir çalışmasına yardımcı olabilir.</string>
+    <string name="debug_section_title">Araçlar</string>
+    <string name="backend_health_title">Uygulama durumu</string>
+    <string name="backend_health_summary">Katalog kaynağının yanıt verip vermediğini ve kaç uygulama listelediğini denetle.</string>
+    <string name="settings_backup_export_title">Ayar yedeğini dışa aktar</string>
+    <string name="settings_backup_export_summary">Tercihleri ve özel sunucuları bir dosyaya kaydet</string>
+    <string name="settings_backup_import_title">Ayar yedeğini içe aktar</string>
+    <string name="settings_backup_import_summary">Önceki bir xManager yedek dosyasını geri yükle</string>
+    <string name="settings_clear_downloads">İndirmeleri temizle</string>
+    <string name="settings_clear_downloads_body">İndirilen her derlemeyi ve geçmiş satırını sil.</string>
+    <string name="status_checking">Denetleniyor…</string>
+    <string name="status_backup_saved">Yedek kaydedildi</string>
+    <string name="status_backup_restored">Yedek geri yüklendi</string>
+    <string name="status_backup_failed">Bu yedek dosyası okunamadı</string>
+    <string name="status_cleared">İndirmeler temizlendi</string>
+
+    <!-- About -->
+    <string name="device_info_title">Cihaz hakkında</string>
+    <string name="about_tagline">Herkes için özgürlük</string>
+    <string name="about_description_title">xManager hakkında</string>
+    <string name="settings_about_body">xManager 6.0 · Kotlin ve Jetpack Compose ile baştan yazıldı</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">Sorun bildir</string>
+    <string name="about_issue_summary">xManager\'ı daha iyi yapabilecek hataları, pürüzleri ya da fikirleri gönder.</string>
+    <string name="about_contributors_title">xManager\'ın arkasındaki kişiler</string>
+    <string name="about_contributors_summary">Projenin arkasındaki GitHub katkıda bulunanlarıyla tanış.</string>
+    <string name="about_supporters_title">xManager destekçileri</string>
+    <string name="about_supporters_summary">Ko-fi\'de katkıda bulunan herkes.</string>
+    <string name="about_supporters_open">Ko-fi\'de aç</string>
+    <string name="about_supporters_loading">Destekçiler yükleniyor…</string>
+    <string name="about_supporters_failed">Destekçiler Ko-fi\'den yüklenemedi.</string>
+    <string name="about_supporters_loaded">Tüm %1$d destekçiye teşekkürler.</string>
+    <string name="about_licenses_title">Kitaplıklar ve emeği geçenler</string>
+    <string name="about_licenses_summary">xManager\'ı çalıştıran açık kaynak araçlara ve bileşenlere göz at.</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">Son denetim: %1$s</string>
+    <string name="updates_last_seen">Son görülen sürüm: %1$s</string>
+    <string name="updates_last_notified">Son bildirilen sürüm: %1$s</string>
+    <string name="updates_never">Hiç</string>
+    <string name="updates_notifications_on">Bildirimler: Açık</string>
+    <string name="updates_notifications_off">Bildirimler: Kapalı</string>
+    <string name="updates_view_changelog">Değişiklik günlüğünü görüntüle</string>
+    <string name="updates_checking">Denetleniyor…</string>
+    <string name="updates_up_to_date">Yeni sürüm bulunamadı.</string>
+    <string name="updates_check_failed">GitHub\'a ulaşılamadı.</string>
+    <string name="updates_new_release">Yeni bir sürüm mevcut.</string>
+    <string name="updates_latest_release">En son sürüm: %1$s</string>
+    <string name="updates_changelog_loading">Sürüm notları yükleniyor…</string>
+    <string name="updates_open_on_github">GitHub\'da aç</string>
+    <string name="updates_no_notes">Bu sürümün notları yok.</string>
+    <string name="about_contributors_failed">Katkıda bulunanlar GitHub\'dan yüklenemedi.</string>
+    <string name="about_contributors_loading">Katkıda bulunanlar yükleniyor.</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">Varsayılan</string>
+    <string name="settings_value_custom">Özel</string>
+    <string name="battery_optimization_value_optimized">Optimize edilmiş</string>
+    <string name="battery_optimization_value_unrestricted">Kısıtsız</string>
+    <string name="backend_what_title">Bu ne için</string>
+    <string name="backend_what_body">Bu, uygulama verilerinin, sürümlerin ve sunucu güncellemelerinin nereden yükleneceğini belirler. Yerleşik varsayılan sunucuyu kullanmaya devam etmek için boş bırak.\n\n.json ile biten bir katalog JSON dosyasına doğrudan bir bağlantı yapıştır; bu bağlantı https kullanmalıdır. İçindeki indirme bağlantıları doğrudan APK dosyalarını göstermelidir, aksi halde uygulama içi indirme başlayamaz. Yalnızca güvendiğin bir kaynak ekle.</string>
+    <string name="app_status_title">Uygulama durumu</string>
+    <string name="app_status_summary">Sunucu, önbellek, bildirim ve güncelleme durumunu görüntüle</string>
+    <string name="export_report_title">Uygulama raporunu dışa aktar</string>
+    <string name="export_report_summary">Uygulama durumunun metin raporunu bir dosyaya kaydet</string>
+    <string name="status_report_saved">Rapor kaydedildi</string>
+    <string name="status_urls_rejected">Yalnızca https kullanan ve .json ile biten katalog JSON bağlantıları kabul edilir</string>
+    <string name="settings_close">Kapat</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">Yeni güncelleme mevcut</string>
+    <string name="update_dialog_installed">%1$s sürümünü kullanıyorsun.</string>
+    <string name="update_dialog_download">Şimdi indir</string>
+    <string name="update_dialog_update">Güncelle</string>
+    <string name="update_dialog_later">Daha sonra</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">%1$s hakkında</string>
+    <string name="about_section_body">Değiştirilmiş tüm sürümlere göz at ve imzalı indirmeleri yönet.</string>
+    <string name="about_quick_links">Hızlı bağlantılar</string>
+    <string name="about_link_website">Web sitesi</string>
+    <string name="about_link_website_summary">Resmî site ve proje güncellemeleri</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">Topluluk sohbeti ve duyurular</string>
+    <string name="about_link_donate">Bağış yap</string>
+    <string name="about_link_donate_summary">Uygulamanın süregelen bakımını destekle</string>
+    <string name="about_link_github_summary">Kaynak kod, commit\'ler ve sorun geçmişi</string>
+    <string name="about_contributors_loaded">GitHub\'dan %1$d katkıda bulunan yüklendi.</string>
+    <string name="about_contributors_thanks">%1$s adlı projeyi ileri taşımaya yardım ettiğin için teşekkürler.</string>
+    <string name="about_contributors_open">GitHub\'da aç</string>
+    <string name="device_line_version">Sürüm: %1$s (%2$d)</string>
+    <string name="device_line_build">Derleme türü: %1$s</string>
+    <string name="device_line_model">Model: %1$s</string>
+    <string name="device_line_android">Android sürümü: %1$s (%2$d)</string>
+    <string name="device_line_arch">Desteklenen mimariler: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">Reklam yükleniyor…</string>
+
+    <string name="action_refresh">Yenile</string>
+    <string name="action_open">Aç</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_close">Kapat</string>
+    <string name="action_pause">Duraklat</string>
+    <string name="action_resume">Devam ettir</string>
+    <string name="action_stop">Durdur</string>
+    <string name="action_remove">Kaldır</string>
+    <string name="action_retry">Tekrar dene</string>
+    <string name="action_install">Yükle</string>
+    <string name="action_uninstall">Kaldır</string>
+    <string name="action_continue">Devam et</string>
+
+    <string name="home_search_hint">Uygulama ara</string>
+    <string name="home_retry">Tekrar dene</string>
+    <string name="home_versions_count">%1$d derleme</string>
+    <string name="home_latest">En son</string>
+    <string name="home_source">Kaynak: %1$s</string>
+    <string name="home_error_title">Katalog yüklenemedi</string>
+    <string name="home_no_results">\"%1$s\" ile eşleşen uygulama yok</string>
+    <string name="home_refreshing">Yenileniyor…</string>
+    <string name="home_fetching">Kataloglar getiriliyor…</string>
+
+    <string name="sheet_missing_title">Derleme bulunamadı</string>
+    <string name="sheet_missing_body">Bu sayfa açıkken katalog yenilendi.</string>
+    <string name="sheet_builds">Derlemeler</string>
+    <string name="sheet_version_label">Kullanılabilir sürüm</string>
+    <string name="sheet_information">Bilgi</string>
+    <string name="sheet_arch">Mimariler</string>
+    <string name="sheet_hash">MD5 karması</string>
+    <string name="sheet_arch_unknown">Bilinmiyor</string>
+    <string name="sheet_arch_universal">Evrensel</string>
+    <string name="sheet_arch_reading">APK okunuyor…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">Değişiklik günlüğü</string>
+    <string name="sheet_link_checking">Bağlantı denetleniyor…</string>
+    <string name="sheet_link_ready">İndirmeye hazır</string>
+    <string name="sheet_link_idle">Bağlantı bekleniyor</string>
+    <string name="sheet_link_failed">Bağlantı kullanılamıyor</string>
+    <string name="sheet_file_name">Dosya</string>
+    <string name="sheet_file_size">Boyut</string>
+    <string name="sheet_file_unknown">Bilinmiyor</string>
+    <string name="sheet_resume">Devam ettirme</string>
+    <string name="sheet_resume_yes">Destekleniyor</string>
+    <string name="sheet_resume_no">Desteklenmiyor</string>
+    <string name="sheet_browser_body">Bu bağlantı dosya değil bir sayfa açar. Devam etmek için tarayıcıyı kullan.</string>
+    <string name="sheet_open_browser">Tarayıcıda aç</string>
+    <string name="sheet_download_soon">İndir</string>
+    <string name="sheet_tag_latest">En son</string>
+    <string name="sheet_tag_recent">Yeni</string>
+    <string name="sheet_tag_older">Daha eski</string>
+</resources>

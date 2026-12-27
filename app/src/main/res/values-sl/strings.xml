@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>Svoboda za vse</item>
+        <item>Spet smo nazaj!</item>
+        <item>Ponovno v akciji</item>
+        <item>Tvoj Spotify, tvoja pravila.</item>
+        <item>Brez oglasov, nove funkcije in svoboda</item>
+        <item>Zakrpano z ljubeznijo</item>
+        <item>Brez oglasov, brez skrbi</item>
+        <item>Glasba brez meja</item>
+        <item>Svež build, sveže pesmi</item>
+        <item>Ista aplikacija, nove kosti</item>
+        <item>Nikoli ne odidemo</item>
+        <item>Ne delajte nas spet priljubljenih.</item>
+        <item>Vedno najdemo pot</item>
+        <item>Vrnili smo se močnejši</item>
+    </string-array>
+
+    <string name="nav_home">Domov</string>
+    <string name="nav_downloads">Prenosi</string>
+    <string name="nav_settings">Nastavitve</string>
+
+    <string name="home_subtitle">Brez oglasov, nove funkcije in svoboda</string>
+    <string name="home_empty_title">Kataloga še ni</string>
+    <string name="home_empty_body">Seznam različic se bo pojavil tukaj, ko bo povezan backend.</string>
+    <string name="home_installed_title">Nameščeno</string>
+    <string name="home_installed_none">Spotify na tej napravi ni nameščen.</string>
+
+    <string name="downloads_title">Prenosi</string>
+    <string name="downloads_empty_title">Nič se ne prenaša</string>
+    <string name="downloads_empty_body">Buildi, ki jih preneseš, se bodo pojavili tukaj z napredkom, hitrostjo in nadaljevanjem.</string>
+    <string name="downloads_active">Zdaj</string>
+    <string name="downloads_history">Zgodovina</string>
+    <string name="downloads_clear">Počisti</string>
+    <string name="downloads_clear_title">Počistiti prenose?</string>
+    <string name="downloads_clear_body">To odstrani celotno zgodovino prenosov in izbriše vsako preneseno datoteko iz tvoje naprave.</string>
+    <string name="downloads_clear_continue">Nadaljuj</string>
+    <string name="download_started">Prenos se je začel</string>
+    <string name="download_paused">Zaustavljeno</string>
+    <string name="download_queued">Čakanje na začetek…</string>
+    <string name="download_of">%1$s od %2$s</string>
+    <string name="download_eta">še %1$s</string>
+    <string name="download_failed">Prenos ni uspel</string>
+    <string name="download_cancelled">Preklicano</string>
+    <string name="download_ready">%1$s · pripravljeno za namestitev</string>
+    <string name="install_done">Nameščeno</string>
+    <string name="install_checking">Preverjanje builda…</string>
+    <string name="install_installing">Nameščanje…</string>
+    <string name="install_permission_body">Dovoli xManagerju nameščanje aplikacij, nato poskusi znova.</string>
+    <string name="install_permission_action">Dovoli namestitve</string>
+
+    <string name="settings_title">Nastavitve</string>
+    <string name="settings_back">Nazaj</string>
+    <string name="settings_save">Shrani</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">Splošno</string>
+    <string name="settings_general_subtitle">Tema in nastavitve seznamov</string>
+    <string name="settings_updates_title">Posodobitve</string>
+    <string name="settings_updates_subtitle">Nastavitve posodobitev in dnevnik sprememb</string>
+    <string name="settings_advance_title">Napredno</string>
+    <string name="settings_advance_subtitle">Dodatna orodja, povezava in možnosti napajanja</string>
+    <string name="settings_about_title">O aplikaciji</string>
+    <string name="settings_about_subtitle">Podatki o aplikaciji in podpora</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">Videz</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">Sistemska</string>
+    <string name="settings_theme_light">Svetla</string>
+    <string name="settings_theme_dark">Temna</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">Sistemska sledi tvojemu telefonu. AMOLED uporablja pravo črno, da prihrani baterijo.</string>
+    <string name="app_icon_section_title">Ikona aplikacije</string>
+    <string name="app_icon_section_summary">Izberi, katero ikono zaganjalnika uporablja xManager.</string>
+    <string name="app_icon_default_title">Privzeta</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">Dinamične barve</string>
+    <string name="dynamic_color_summary">Uporabi barve tvoje naprave</string>
+    <string name="dynamic_color_needs_default">Na voljo le s privzetim poudarkom Emerald</string>
+    <string name="accent_title">Barva poudarka</string>
+    <string name="accent_summary">Izberi barvo poudarka aplikacije. Dinamične barve ostanejo na voljo samo z Emerald.</string>
+    <string name="pure_black_title">Povsem črna tema</string>
+    <string name="pure_black_summary">Uporabi povsem črno ozadje v temni temi</string>
+    <string name="language_title">Jezik</string>
+    <string name="language_summary">Izberi jezik vmesnika aplikacije</string>
+    <string name="language_system">Privzeto po sistemu</string>
+    <string name="download_via_title">Prenašaj prek</string>
+    <string name="download_via_summary">Izberi samo Wi-Fi ali dovoli tudi mobilne podatke</string>
+    <string name="download_via_wifi">Samo Wi-Fi</string>
+    <string name="download_via_any">Wi-Fi ali mobilni podatki</string>
+    <string name="settings_section_lists">Seznami</string>
+    <string name="home_sort_title">Razvrščanje doma</string>
+    <string name="home_sort_summary">Izberi, kako so aplikacije razvrščene na domačem zaslonu</string>
+    <string name="download_sort_title">Razvrščanje prenosov</string>
+    <string name="download_sort_summary">Izberi, kako so razvrščeni prenosi</string>
+    <string name="version_sort_title">Razvrščanje različic</string>
+    <string name="version_sort_summary">Izberi, kako so razvrščene različice</string>
+    <string name="sort_newest">Najnovejše najprej</string>
+    <string name="sort_oldest">Najstarejše najprej</string>
+    <string name="sort_name">Ime (od A do Z)</string>
+    <string name="sort_size">Velikost (največje najprej)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">Preveri posodobitve ob zagonu</string>
+    <string name="updates_launch_check_summary">Samodejno preveri najnovejšo izdajo vsakič, ko odpreš xManager.</string>
+    <string name="updates_launch_message_title">Prikaži sporočilo o posodobitvi ob zagonu</string>
+    <string name="updates_launch_message_summary">Prikaži sporočilo v aplikaciji, ko se pojavi nova izdaja.</string>
+    <string name="updates_check_now">Preveri posodobitve</string>
+    <string name="updates_download_update">Prenesi posodobitev</string>
+    <string name="update_notifications_title">Obvestila o posodobitvah</string>
+    <string name="update_notifications_summary">Prejemaj obvestila, ko se v aplikaciji pojavijo nove spremembe</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">Backend</string>
+    <string name="backend_summary">Spremeni povezavo do vira kataloga aplikacij</string>
+    <string name="settings_backend_body">Dodatni URL-ji katalogov se preizkusijo pred vgrajenim.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">Podpri z oglasi</string>
+    <string name="ads_support_summary">Ohranjanje oglasov pomaga pri razvoju, popravkih in tekočem vzdrževanju.</string>
+    <string name="ads_banner_title">Pasice</string>
+    <string name="ads_banner_summary">Pas, prikazan nad vrstico zavihtkov.</string>
+    <string name="ads_interstitial_title">Vmesni oglasi</string>
+    <string name="ads_interstitial_summary">Oglasi čez cel zaslon pri premikanju in vrnitvi v aplikacijo.</string>
+    <string name="ads_rewarded_title">Oglasi z nagrado</string>
+    <string name="ads_rewarded_summary">Video, prikazan pred začetkom prenosa.</string>
+    <string name="battery_optimization_title">Optimizacija baterije</string>
+    <string name="battery_optimization_summary">Neobvezno. Izklop optimizacije lahko pomaga, da preverjanja v ozadju delujejo bolj zanesljivo.</string>
+    <string name="debug_section_title">Orodja</string>
+    <string name="backend_health_title">Stanje aplikacije</string>
+    <string name="backend_health_summary">Preveri, ali se vir kataloga odziva in koliko aplikacij navaja.</string>
+    <string name="settings_backup_export_title">Izvozi varnostno kopijo nastavitev</string>
+    <string name="settings_backup_export_summary">Shrani nastavitve in lastne backende v datoteko</string>
+    <string name="settings_backup_import_title">Uvozi varnostno kopijo nastavitev</string>
+    <string name="settings_backup_import_summary">Obnovi prejšnjo datoteko varnostne kopije xManagera</string>
+    <string name="settings_clear_downloads">Počisti prenose</string>
+    <string name="settings_clear_downloads_body">Izbriši vsak prenesen build in njegovo vrstico v zgodovini.</string>
+    <string name="status_checking">Preverjanje…</string>
+    <string name="status_backup_saved">Kopija shranjena</string>
+    <string name="status_backup_restored">Kopija obnovljena</string>
+    <string name="status_backup_failed">Te datoteke varnostne kopije ni bilo mogoče prebrati</string>
+    <string name="status_cleared">Prenosi počiščeni</string>
+
+    <!-- About -->
+    <string name="device_info_title">O napravi</string>
+    <string name="about_tagline">Svoboda za vse</string>
+    <string name="about_description_title">O xManagerju</string>
+    <string name="settings_about_body">xManager 6.0 · napisan na novo v Kotlinu in Jetpack Compose</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">Prijavi težavo</string>
+    <string name="about_issue_summary">Pošlji hrošče, grobe robove ali ideje, ki bi lahko izboljšale xManager.</string>
+    <string name="about_contributors_title">Ljudje za xManagerjem</string>
+    <string name="about_contributors_summary">Spoznaj sodelavce projekta na GitHubu.</string>
+    <string name="about_supporters_title">Podporniki xManager</string>
+    <string name="about_supporters_summary">Vsi, ki so prispevali na Ko-fi.</string>
+    <string name="about_supporters_open">Odpri na Ko-fi</string>
+    <string name="about_supporters_loading">Nalaganje podpornikov…</string>
+    <string name="about_supporters_failed">Podpornikov ni bilo mogoče naložiti s Ko-fi.</string>
+    <string name="about_supporters_loaded">Hvala vsem %1$d podpornikom.</string>
+    <string name="about_licenses_title">Knjižnice in zahvale</string>
+    <string name="about_licenses_summary">Prebrskaj odprtokodna orodja in komponente, ki poganjajo xManager.</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">Nazadnje preverjeno: %1$s</string>
+    <string name="updates_last_seen">Nazadnje videna izdaja: %1$s</string>
+    <string name="updates_last_notified">Nazadnja izdaja z obvestilom: %1$s</string>
+    <string name="updates_never">Nikoli</string>
+    <string name="updates_notifications_on">Obvestila: vklopljena</string>
+    <string name="updates_notifications_off">Obvestila: izklopljena</string>
+    <string name="updates_view_changelog">Prikaži dnevnik sprememb</string>
+    <string name="updates_checking">Preverjanje…</string>
+    <string name="updates_up_to_date">Nova izdaja ni bila najdena.</string>
+    <string name="updates_check_failed">GitHub ni bil dosegljiv.</string>
+    <string name="updates_new_release">Na voljo je nova izdaja.</string>
+    <string name="updates_latest_release">Najnovejša izdaja: %1$s</string>
+    <string name="updates_changelog_loading">Nalaganje opomb izdaje…</string>
+    <string name="updates_open_on_github">Odpri na GitHubu</string>
+    <string name="updates_no_notes">Ta izdaja nima opomb.</string>
+    <string name="about_contributors_failed">Sodelavcev z GitHuba ni bilo mogoče naložiti.</string>
+    <string name="about_contributors_loading">Nalaganje sodelavcev.</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">Privzeto</string>
+    <string name="settings_value_custom">Po meri</string>
+    <string name="battery_optimization_value_optimized">Optimizirano</string>
+    <string name="battery_optimization_value_unrestricted">Brez omejitev</string>
+    <string name="backend_what_title">Čemu je to namenjeno</string>
+    <string name="backend_what_body">To določa, od kod se nalagajo podatki o aplikacijah, različice in posodobitve backenda. Pusti polje prazno, če želiš še naprej uporabljati vgrajeni privzeti backend.\n\nPrilepi neposredno povezavo do kataloga JSON, ki se konča z .json in uporablja https. Njegove povezave za prenos morajo kazati neposredno na datoteke APK, sicer se prenos v aplikaciji ne more začeti. Dodaj samo vir, ki mu zaupaš.</string>
+    <string name="app_status_title">Stanje aplikacije</string>
+    <string name="app_status_summary">Prikaži stanje backenda, predpomnilnika, obvestil in posodobitev</string>
+    <string name="export_report_title">Izvozi poročilo o aplikaciji</string>
+    <string name="export_report_summary">Shrani besedilno poročilo o stanju aplikacije v datoteko</string>
+    <string name="status_report_saved">Poročilo shranjeno</string>
+    <string name="status_urls_rejected">Sprejete so le povezave https do kataloga JSON, ki se končajo z .json</string>
+    <string name="settings_close">Zapri</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">Na voljo je nova posodobitev</string>
+    <string name="update_dialog_installed">Uporabljaš različico %1$s.</string>
+    <string name="update_dialog_download">Prenesi zdaj</string>
+    <string name="update_dialog_update">Posodobi</string>
+    <string name="update_dialog_later">Pozneje</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">O %1$s</string>
+    <string name="about_section_body">Prebrskaj vse spremenjene izdaje in upravljaj podpisane prenose.</string>
+    <string name="about_quick_links">Hitre povezave</string>
+    <string name="about_link_website">Spletna stran</string>
+    <string name="about_link_website_summary">Uradna stran in novosti projekta</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">Klepet skupnosti in objave</string>
+    <string name="about_link_donate">Doniraj</string>
+    <string name="about_link_donate_summary">Podpri tekoče vzdrževanje aplikacije</string>
+    <string name="about_link_github_summary">Izvorna koda, commiti in zgodovina težav</string>
+    <string name="about_contributors_loaded">Naloženih %1$d sodelavcev z GitHuba.</string>
+    <string name="about_contributors_thanks">Hvala, da pomagaš, da %1$s gre naprej.</string>
+    <string name="about_contributors_open">Odpri na GitHubu</string>
+    <string name="device_line_version">Različica: %1$s (%2$d)</string>
+    <string name="device_line_build">Vrsta builda: %1$s</string>
+    <string name="device_line_model">Model: %1$s</string>
+    <string name="device_line_android">Različica Androida: %1$s (%2$d)</string>
+    <string name="device_line_arch">Podprte arhitekture: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">Nalaganje oglasa…</string>
+
+    <string name="action_refresh">Osveži</string>
+    <string name="action_open">Odpri</string>
+    <string name="action_cancel">Prekliči</string>
+    <string name="action_close">Zapri</string>
+    <string name="action_pause">Zaustavi</string>
+    <string name="action_resume">Nadaljuj</string>
+    <string name="action_stop">Ustavi</string>
+    <string name="action_remove">Odstrani</string>
+    <string name="action_retry">Poskusi znova</string>
+    <string name="action_install">Namesti</string>
+    <string name="action_uninstall">Odstrani</string>
+    <string name="action_continue">Nadaljuj</string>
+
+    <string name="home_search_hint">Išči aplikacije</string>
+    <string name="home_retry">Poskusi znova</string>
+    <string name="home_versions_count">%1$d buildov</string>
+    <string name="home_latest">Najnovejše</string>
+    <string name="home_source">Vir: %1$s</string>
+    <string name="home_error_title">Kataloga ni bilo mogoče naložiti</string>
+    <string name="home_no_results">Nobena aplikacija ne ustreza \"%1$s\"</string>
+    <string name="home_refreshing">Osveževanje…</string>
+    <string name="home_fetching">Nalaganje katalogov…</string>
+
+    <string name="sheet_missing_title">Builda ni bilo mogoče najti</string>
+    <string name="sheet_missing_body">Katalog se je osvežil, medtem ko je bil ta zaslon odprt.</string>
+    <string name="sheet_builds">Buildi</string>
+    <string name="sheet_version_label">Razpoložljiva različica</string>
+    <string name="sheet_information">Informacije</string>
+    <string name="sheet_arch">Arhitekture</string>
+    <string name="sheet_hash">Zgoščena vrednost MD5</string>
+    <string name="sheet_arch_unknown">Neznano</string>
+    <string name="sheet_arch_universal">Univerzalna</string>
+    <string name="sheet_arch_reading">Branje APK…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">Dnevnik sprememb</string>
+    <string name="sheet_link_checking">Preverjanje povezave…</string>
+    <string name="sheet_link_ready">Pripravljeno za prenos</string>
+    <string name="sheet_link_idle">Čakanje na povezavo</string>
+    <string name="sheet_link_failed">Povezava ni na voljo</string>
+    <string name="sheet_file_name">Datoteka</string>
+    <string name="sheet_file_size">Velikost</string>
+    <string name="sheet_file_unknown">Neznano</string>
+    <string name="sheet_resume">Nadaljevanje</string>
+    <string name="sheet_resume_yes">Podprto</string>
+    <string name="sheet_resume_no">Ni podprto</string>
+    <string name="sheet_browser_body">Ta povezava odpre stran, ne datoteke. Za nadaljevanje uporabi brskalnik.</string>
+    <string name="sheet_open_browser">Odpri v brskalniku</string>
+    <string name="sheet_download_soon">Prenesi</string>
+    <string name="sheet_tag_latest">Najnovejše</string>
+    <string name="sheet_tag_recent">Nedavno</string>
+    <string name="sheet_tag_older">Starejše</string>
+</resources>

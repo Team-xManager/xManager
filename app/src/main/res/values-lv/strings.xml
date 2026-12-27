@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>Brīvība visiem</item>
+        <item>Mēs esam atpakaļ!</item>
+        <item>Atkal pie darba</item>
+        <item>Tavs Spotify, tavi noteikumi.</item>
+        <item>Bez reklāmām, jaunas funkcijas &amp; brīvība</item>
+        <item>Salabots ar mīlestību</item>
+        <item>Nav reklāmu, nav raižu</item>
+        <item>Mūzika bez robežām</item>
+        <item>Svaigs build, svaigas dziesmas</item>
+        <item>Tā pati lietotne, jauni kauli</item>
+        <item>Mēs nekad nepazūdam</item>
+        <item>Nepadarīsim mūs atkal populārus.</item>
+        <item>Mēs vienmēr atrodam ceļu</item>
+        <item>Atgriezāmies stiprāki</item>
+    </string-array>
+
+    <string name="nav_home">Sākums</string>
+    <string name="nav_downloads">Lejupielādes</string>
+    <string name="nav_settings">Iestatījumi</string>
+
+    <string name="home_subtitle">Bez reklāmām, jaunas funkcijas &amp; brīvība</string>
+    <string name="home_empty_title">Kataloga vēl nav</string>
+    <string name="home_empty_body">Versiju saraksts parādīsies šeit, tiklīdz būs pievienots aizmugursistēma.</string>
+    <string name="home_installed_title">Instalēts</string>
+    <string name="home_installed_none">Spotify nav instalēts šajā ierīcē.</string>
+
+    <string name="downloads_title">Lejupielādes</string>
+    <string name="downloads_empty_title">Nekas netiek lejupielādēts</string>
+    <string name="downloads_empty_body">Lejupielādētie buildi parādīsies šeit ar progresu, ātrumu un atsākšanu.</string>
+    <string name="downloads_active">Tagad</string>
+    <string name="downloads_history">Vēsture</string>
+    <string name="downloads_clear">Notīrīt</string>
+    <string name="downloads_clear_title">Notīrīt lejupielādes?</string>
+    <string name="downloads_clear_body">Tas noņems visu lejupielāžu vēsturi un dzēsīs katru lejupielādēto failu no tavas ierīces.</string>
+    <string name="downloads_clear_continue">Turpināt</string>
+    <string name="download_started">Lejupielāde sākta</string>
+    <string name="download_paused">Pauzēta</string>
+    <string name="download_queued">Gaida sākšanu…</string>
+    <string name="download_of">%1$s no %2$s</string>
+    <string name="download_eta">atlicis %1$s</string>
+    <string name="download_failed">Lejupielāde neizdevās</string>
+    <string name="download_cancelled">Atcelta</string>
+    <string name="download_ready">%1$s · gatavs instalēšanai</string>
+    <string name="install_done">Instalēts</string>
+    <string name="install_checking">Pārbauda buildu…</string>
+    <string name="install_installing">Instalē…</string>
+    <string name="install_permission_body">Ļauj xManager instalēt lietotnes un mēģini vēlreiz.</string>
+    <string name="install_permission_action">Atļaut instalēšanu</string>
+
+    <string name="settings_title">Iestatījumi</string>
+    <string name="settings_back">Atpakaļ</string>
+    <string name="settings_save">Saglabāt</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">Vispārīgi</string>
+    <string name="settings_general_subtitle">Motīvs un sarakstu preferences</string>
+    <string name="settings_updates_title">Atjauninājumi</string>
+    <string name="settings_updates_subtitle">Atjauninājumu iestatījumi un izmaiņu žurnāls</string>
+    <string name="settings_advance_title">Papildu</string>
+    <string name="settings_advance_subtitle">Papildu rīki, savienojums un enerģijas opcijas</string>
+    <string name="settings_about_title">Par</string>
+    <string name="settings_about_subtitle">Lietotnes informācija un atbalsta detaļas</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">Izskats</string>
+    <string name="settings_theme">Motīvs</string>
+    <string name="settings_theme_system">Sistēma</string>
+    <string name="settings_theme_light">Gaišs</string>
+    <string name="settings_theme_dark">Tumšs</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">Sistēma seko tālrunim. AMOLED izmanto īstu melnu, lai taupītu akumulatoru.</string>
+    <string name="app_icon_section_title">Lietotnes ikona</string>
+    <string name="app_icon_section_summary">Izvēlies, kuru palaišanas ikonu xManager izmanto.</string>
+    <string name="app_icon_default_title">Noklusējums</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">Dinamiskās krāsas</string>
+    <string name="dynamic_color_summary">Izmantot tavas ierīces nodrošinātās krāsas</string>
+    <string name="dynamic_color_needs_default">Pieejama tikai ar noklusējuma smaragda akcentu</string>
+    <string name="accent_title">Akcenta krāsa</string>
+    <string name="accent_summary">Izvēlies lietotnes akcenta krāsu. Smaragds saglabā dinamiskās krāsas pieejamas.</string>
+    <string name="pure_black_title">Tīri melns motīvs</string>
+    <string name="pure_black_summary">Izmantot tīri melnu fonu tumšajā motīvā</string>
+    <string name="language_title">Valoda</string>
+    <string name="language_summary">Izvēlies lietotnes attēlošanas valodu</string>
+    <string name="language_system">Sistēmas noklusējums</string>
+    <string name="download_via_title">Lejupielādēt ar</string>
+    <string name="download_via_summary">Izvēlies tikai Wi-Fi vai atļauj mobilos datus</string>
+    <string name="download_via_wifi">Tikai Wi-Fi</string>
+    <string name="download_via_any">Wi-Fi vai mobilie dati</string>
+    <string name="settings_section_lists">Saraksti</string>
+    <string name="home_sort_title">Sākuma kārtošana</string>
+    <string name="home_sort_summary">Izvēlies, kā lietotnes tiek kārtotas sākumlapā</string>
+    <string name="download_sort_title">Lejupielāžu kārtošana</string>
+    <string name="download_sort_summary">Izvēlies, kā lejupielādes tiek kārtotas</string>
+    <string name="version_sort_title">Versiju kārtošana</string>
+    <string name="version_sort_summary">Izvēlies, kā versijas tiek kārtotas</string>
+    <string name="sort_newest">Jaunākās vispirms</string>
+    <string name="sort_oldest">Vecākās vispirms</string>
+    <string name="sort_name">Nosaukums (no A līdz Z)</string>
+    <string name="sort_size">Izmērs (lielākās vispirms)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">Pārbaudīt atjauninājumus palaižot</string>
+    <string name="updates_launch_check_summary">Automātiski pārbaudīt jaunāko laidienu katru reizi, kad atver xManager.</string>
+    <string name="updates_launch_message_title">Rādīt atjauninājuma ziņojumu palaižot</string>
+    <string name="updates_launch_message_summary">Rādīt ziņojumu lietotnē, kad mainās jaunākais laidiena numurs.</string>
+    <string name="updates_check_now">Pārbaudīt atjauninājumus</string>
+    <string name="updates_download_update">Lejupielādēt atjauninājumu</string>
+    <string name="update_notifications_title">Atjauninājumu paziņojumi</string>
+    <string name="update_notifications_summary">Saņem paziņojumu, kad lietotnē parādās jaunas izmaiņas</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">Aizmugursistēma</string>
+    <string name="backend_summary">Mainīt lietotņu kataloga avota saiti</string>
+    <string name="settings_backend_body">Papildu kataloga URL tiek izmēģināti pirms iebūvētā.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">Atbalstīt reklāmas</string>
+    <string name="ads_support_summary">Reklāmu atstāšana ieslēgtas palīdz attīstībai, labojumiem un pastāvīgai uzturēšanai.</string>
+    <string name="ads_banner_title">Reklāmbaneri</string>
+    <string name="ads_banner_summary">Josla, kas redzama virs cilņu joslas.</string>
+    <string name="ads_interstitial_title">Starpkadru reklāmas</string>
+    <string name="ads_interstitial_summary">Pilnekrāna reklāmas, pārvietojoties un atgriežoties lietotnē.</string>
+    <string name="ads_rewarded_title">Apbalvotās reklāmas</string>
+    <string name="ads_rewarded_summary">Video, kas tiek rādīts pirms lejupielādes sākuma.</string>
+    <string name="battery_optimization_title">Akumulatora optimizācija</string>
+    <string name="battery_optimization_summary">Neobligāti. Optimizācijas atslēgšana var palīdzēt fona pārbaudēm darboties uzticamāk.</string>
+    <string name="debug_section_title">Rīki</string>
+    <string name="backend_health_title">Lietotnes statuss</string>
+    <string name="backend_health_summary">Pārbaudi, vai kataloga avots atbild un cik lietotnes tas uzskaita.</string>
+    <string name="settings_backup_export_title">Eksportēt iestatījumu dublējumu</string>
+    <string name="settings_backup_export_summary">Saglabāt preferences un pielāgotās aizmugursistēmas failā</string>
+    <string name="settings_backup_import_title">Importēt iestatījumu dublējumu</string>
+    <string name="settings_backup_import_summary">Atjaunot iepriekšēju xManager dublējuma failu</string>
+    <string name="settings_clear_downloads">Notīrīt lejupielādes</string>
+    <string name="settings_clear_downloads_body">Dzēst katru lejupielādēto buildu un tā vēstures rindu.</string>
+    <string name="status_checking">Pārbauda…</string>
+    <string name="status_backup_saved">Dublējums saglabāts</string>
+    <string name="status_backup_restored">Dublējums atjaunots</string>
+    <string name="status_backup_failed">Nevarēja nolasīt šo dublējuma failu</string>
+    <string name="status_cleared">Lejupielādes notīrītas</string>
+
+    <!-- About -->
+    <string name="device_info_title">Par ierīci</string>
+    <string name="about_tagline">Brīvība visiem</string>
+    <string name="about_description_title">Par xManager</string>
+    <string name="settings_about_body">xManager 6.0 · pārrakstīts Kotlin un Jetpack Compose</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">Ziņot par problēmu</string>
+    <string name="about_issue_summary">Sūti kļūdas, raupjās malas vai idejas, kas varētu padarīt xManager labāku.</string>
+    <string name="about_contributors_title">Cilvēki aiz xManager</string>
+    <string name="about_contributors_summary">Iepazīsti GitHub līdzautorus aiz projekta.</string>
+    <string name="about_supporters_title">xManager atbalstītāji</string>
+    <string name="about_supporters_summary">Visi, kas ziedoja Ko-fi.</string>
+    <string name="about_supporters_open">Atvērt Ko-fi</string>
+    <string name="about_supporters_loading">Ielādē atbalstītājus…</string>
+    <string name="about_supporters_failed">Neizdevās ielādēt atbalstītājus no Ko-fi.</string>
+    <string name="about_supporters_loaded">Paldies visiem %1$d atbalstītājiem.</string>
+    <string name="about_licenses_title">Bibliotēkas un pateicības</string>
+    <string name="about_licenses_summary">Pārlūko atvērtā koda rīkus un komponentus, kas darbina xManager.</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">Pēdējoreiz pārbaudīts: %1$s</string>
+    <string name="updates_last_seen">Pēdējais redzētais laidiena numurs: %1$s</string>
+    <string name="updates_last_notified">Pēdējais paziņotais laidiena numurs: %1$s</string>
+    <string name="updates_never">Nekad</string>
+    <string name="updates_notifications_on">Paziņojumi: ieslēgti</string>
+    <string name="updates_notifications_off">Paziņojumi: izslēgti</string>
+    <string name="updates_view_changelog">Skatīt izmaiņu žurnālu</string>
+    <string name="updates_checking">Pārbauda…</string>
+    <string name="updates_up_to_date">Jauns laidiena numurs nav atrasts.</string>
+    <string name="updates_check_failed">Nevarēja sazināties ar GitHub.</string>
+    <string name="updates_new_release">Ir pieejams jauns laidiena numurs.</string>
+    <string name="updates_latest_release">Jaunākais laidiena numurs: %1$s</string>
+    <string name="updates_changelog_loading">Ielādē laidiena piezīmes…</string>
+    <string name="updates_open_on_github">Atvērt GitHub</string>
+    <string name="updates_no_notes">Šim laidienam nav piezīmju.</string>
+    <string name="about_contributors_failed">Nevarēja ielādēt līdzautorus no GitHub.</string>
+    <string name="about_contributors_loading">Ielādē līdzautorus.</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">Noklusējums</string>
+    <string name="settings_value_custom">Pielāgots</string>
+    <string name="battery_optimization_value_optimized">Optimizēts</string>
+    <string name="battery_optimization_value_unrestricted">Neierobežots</string>
+    <string name="backend_what_title">Kam tas domāts</string>
+    <string name="backend_what_body">Tas nosaka, no kurienes ielādē lietotņu datus, versijas un aizmugursistēmas atjauninājumus. Atstāj tukšu, lai turpinātu izmantot iebūvēto noklusējuma aizmugursistēmu.\n\nIelīmē tiešu saiti uz kataloga JSON, kas beidzas ar .json un kuram jāizmanto https. Tā lejupielādes saitēm jānorāda tieši uz APK failiem, citādi lejupielāde lietotnē nevar sākties. Pievieno tikai avotu, kuram uzticies.</string>
+    <string name="app_status_title">Lietotnes statuss</string>
+    <string name="app_status_summary">Skatīt aizmugursistēmas, kešatmiņas, paziņojumu un atjauninājumu statusu</string>
+    <string name="export_report_title">Eksportēt lietotnes atskaiti</string>
+    <string name="export_report_summary">Saglabāt teksta atskaiti par lietotnes stāvokli failā</string>
+    <string name="status_report_saved">Atskaite saglabāta</string>
+    <string name="status_urls_rejected">Tiek pieņemtas tikai https kataloga saites, kas beidzas ar .json</string>
+    <string name="settings_close">Aizvērt</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">Pieejams jauns atjauninājums</string>
+    <string name="update_dialog_installed">Tev ir versija %1$s.</string>
+    <string name="update_dialog_download">Lejupielādēt tagad</string>
+    <string name="update_dialog_update">Atjaunināt</string>
+    <string name="update_dialog_later">Vēlāk</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">Par %1$s</string>
+    <string name="about_section_body">Pārlūko visus modificētos laidienus un pārvaldi parakstītās lejupielādes.</string>
+    <string name="about_quick_links">Ātrās saites</string>
+    <string name="about_link_website">Tīmekļa vietne</string>
+    <string name="about_link_website_summary">Oficiālā lapa un projekta atjauninājumi</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">Kopienas čats un paziņojumi</string>
+    <string name="about_link_donate">Ziedot</string>
+    <string name="about_link_donate_summary">Atbalstīt pastāvīgu lietotnes uzturēšanu</string>
+    <string name="about_link_github_summary">Pirmkods, commit ieraksti un problēmu vēsture</string>
+    <string name="about_contributors_loaded">%1$d līdzautori ielādēti no GitHub.</string>
+    <string name="about_contributors_thanks">Paldies, ka palīdzi virzīt %1$s uz priekšu.</string>
+    <string name="about_contributors_open">Atvērt GitHub</string>
+    <string name="device_line_version">Versija: %1$s (%2$d)</string>
+    <string name="device_line_build">Build tips: %1$s</string>
+    <string name="device_line_model">Modelis: %1$s</string>
+    <string name="device_line_android">Android versija: %1$s (%2$d)</string>
+    <string name="device_line_arch">Atbalstītās arhitektūras: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">Ielādē reklāmu…</string>
+
+    <string name="action_refresh">Atsvaidzināt</string>
+    <string name="action_open">Atvērt</string>
+    <string name="action_cancel">Atcelt</string>
+    <string name="action_close">Aizvērt</string>
+    <string name="action_pause">Pauzēt</string>
+    <string name="action_resume">Atsākt</string>
+    <string name="action_stop">Apturēt</string>
+    <string name="action_remove">Noņemt</string>
+    <string name="action_retry">Mēģināt vēlreiz</string>
+    <string name="action_install">Instalēt</string>
+    <string name="action_uninstall">Atinstalēt</string>
+    <string name="action_continue">Turpināt</string>
+
+    <string name="home_search_hint">Meklēt lietotnes</string>
+    <string name="home_retry">Mēģināt vēlreiz</string>
+    <string name="home_versions_count">%1$d buildi</string>
+    <string name="home_latest">Jaunākais</string>
+    <string name="home_source">Avots: %1$s</string>
+    <string name="home_error_title">Nevarēja ielādēt katalogu</string>
+    <string name="home_no_results">Neviena lietotne neatbilst \"%1$s\"</string>
+    <string name="home_refreshing">Atsvaidzina…</string>
+    <string name="home_fetching">Ielādē katalogus…</string>
+
+    <string name="sheet_missing_title">Build nav atrasts</string>
+    <string name="sheet_missing_body">Katalogs tika atsvaidzināts, kamēr šī lapa bija atvērta.</string>
+    <string name="sheet_builds">Buildi</string>
+    <string name="sheet_version_label">Pieejamā versija</string>
+    <string name="sheet_information">Informācija</string>
+    <string name="sheet_arch">Arhitektūras</string>
+    <string name="sheet_hash">MD5 hash</string>
+    <string name="sheet_arch_unknown">Nezināms</string>
+    <string name="sheet_arch_universal">Universāls</string>
+    <string name="sheet_arch_reading">Nolasa APK…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">Izmaiņu žurnāls</string>
+    <string name="sheet_link_checking">Pārbauda saiti…</string>
+    <string name="sheet_link_ready">Gatavs lejupielādei</string>
+    <string name="sheet_link_idle">Gaida saiti</string>
+    <string name="sheet_link_failed">Saite nav pieejama</string>
+    <string name="sheet_file_name">Fails</string>
+    <string name="sheet_file_size">Izmērs</string>
+    <string name="sheet_file_unknown">Nezināms</string>
+    <string name="sheet_resume">Atsākšana</string>
+    <string name="sheet_resume_yes">Atbalstīta</string>
+    <string name="sheet_resume_no">Nav atbalstīta</string>
+    <string name="sheet_browser_body">Šī saite atver lapu, nevis failu. Izmanto pārlūku, lai turpinātu.</string>
+    <string name="sheet_open_browser">Atvērt pārlūkā</string>
+    <string name="sheet_download_soon">Lejupielādēt</string>
+    <string name="sheet_tag_latest">Jaunākais</string>
+    <string name="sheet_tag_recent">Nesenie</string>
+    <string name="sheet_tag_older">Vecāki</string>
+</resources>

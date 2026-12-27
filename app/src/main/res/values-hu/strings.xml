@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>Szabadság mindenkinek</item>
+        <item>Újra itt vagyunk!</item>
+        <item>Megint akcióban</item>
+        <item>A te Spotify-od, a te szabályaid.</item>
+        <item>Reklámmentes, új funkciók &amp; szabadság</item>
+        <item>Szeretettel patchelve</item>
+        <item>Nincs reklám, nincs gond</item>
+        <item>Zene határok nélkül</item>
+        <item>Friss build, friss dalok</item>
+        <item>Ugyanaz az app, új csontváz</item>
+        <item>Soha nem tűnünk el</item>
+        <item>Ne tegyél minket újra népszerűvé.</item>
+        <item>Mindig találunk megoldást</item>
+        <item>Erősebben tértünk vissza</item>
+    </string-array>
+
+    <string name="nav_home">Főoldal</string>
+    <string name="nav_downloads">Letöltések</string>
+    <string name="nav_settings">Beállítások</string>
+
+    <string name="home_subtitle">Reklámmentes, új funkciók &amp; szabadság</string>
+    <string name="home_empty_title">Még nincs katalógus</string>
+    <string name="home_empty_body">A verziólista itt jelenik meg, amint a háttérrendszer csatlakozik.</string>
+    <string name="home_installed_title">Telepítve</string>
+    <string name="home_installed_none">A Spotify nincs telepítve ezen az eszközön.</string>
+
+    <string name="downloads_title">Letöltések</string>
+    <string name="downloads_empty_title">Semmi sem töltődik le</string>
+    <string name="downloads_empty_body">A letöltött buildek itt jelennek meg folyamatjelzővel, sebességgel és folytatással.</string>
+    <string name="downloads_active">Most</string>
+    <string name="downloads_history">Előzmények</string>
+    <string name="downloads_clear">Törlés</string>
+    <string name="downloads_clear_title">Törlöd a letöltéseket?</string>
+    <string name="downloads_clear_body">Ez törli a teljes letöltési előzményt, és minden letöltött fájlt eltávolít az eszközödről.</string>
+    <string name="downloads_clear_continue">Folytatás</string>
+    <string name="download_started">Letöltés elindítva</string>
+    <string name="download_paused">Szüneteltetve</string>
+    <string name="download_queued">Indulásra vár…</string>
+    <string name="download_of">%1$s / %2$s</string>
+    <string name="download_eta">%1$s van hátra</string>
+    <string name="download_failed">A letöltés nem sikerült</string>
+    <string name="download_cancelled">Megszakítva</string>
+    <string name="download_ready">%1$s · telepítésre kész</string>
+    <string name="install_done">Telepítve</string>
+    <string name="install_checking">A build ellenőrzése…</string>
+    <string name="install_installing">Telepítés…</string>
+    <string name="install_permission_body">Engedélyezd, hogy az xManager appokat telepítsen, majd próbáld újra.</string>
+    <string name="install_permission_action">Telepítések engedélyezése</string>
+
+    <string name="settings_title">Beállítások</string>
+    <string name="settings_back">Vissza</string>
+    <string name="settings_save">Mentés</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">Általános</string>
+    <string name="settings_general_subtitle">Téma és listabeállítások</string>
+    <string name="settings_updates_title">Frissítések</string>
+    <string name="settings_updates_subtitle">Frissítési beállítások és változáslista</string>
+    <string name="settings_advance_title">Speciális</string>
+    <string name="settings_advance_subtitle">Extra eszközök, kapcsolat és energiaopciók</string>
+    <string name="settings_about_title">Névjegy</string>
+    <string name="settings_about_subtitle">Appinfók és támogatási adatok</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">Megjelenés</string>
+    <string name="settings_theme">Téma</string>
+    <string name="settings_theme_system">Rendszer</string>
+    <string name="settings_theme_light">Világos</string>
+    <string name="settings_theme_dark">Sötét</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">A Rendszer a telefonodat követi. Az AMOLED igazi feketét használ az akkumulátor kímélése érdekében.</string>
+    <string name="app_icon_section_title">Appikon</string>
+    <string name="app_icon_section_summary">Válaszd ki, melyik launcher ikont használja az xManager.</string>
+    <string name="app_icon_default_title">Alapértelmezett</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">Dinamikus színek</string>
+    <string name="dynamic_color_summary">Az eszközöd által kínált színek használata</string>
+    <string name="dynamic_color_needs_default">Csak az alapértelmezett smaragd kiemelőszínnel érhető el</string>
+    <string name="accent_title">Kiemelőszín</string>
+    <string name="accent_summary">Válaszd ki az app kiemelőszínét. A smaragd megtartja a dinamikus színeket.</string>
+    <string name="pure_black_title">Teljesen fekete téma</string>
+    <string name="pure_black_summary">Teljesen fekete háttér használata a sötét témában</string>
+    <string name="language_title">Nyelv</string>
+    <string name="language_summary">Válaszd ki az app megjelenítési nyelvét</string>
+    <string name="language_system">Rendszer alapértelmezett</string>
+    <string name="download_via_title">Letöltés módja</string>
+    <string name="download_via_summary">Csak Wi-Fi választása vagy a mobiladatok engedélyezése</string>
+    <string name="download_via_wifi">Csak Wi-Fi</string>
+    <string name="download_via_any">Wi-Fi vagy mobiladat</string>
+    <string name="settings_section_lists">Listák</string>
+    <string name="home_sort_title">Főoldal rendezése</string>
+    <string name="home_sort_summary">Válaszd ki, hogyan legyenek az appok sorba rendezve a Főoldalon</string>
+    <string name="download_sort_title">Letöltések rendezése</string>
+    <string name="download_sort_summary">Válaszd ki, hogyan legyenek a letöltések sorba rendezve</string>
+    <string name="version_sort_title">Verziók rendezése</string>
+    <string name="version_sort_summary">Válaszd ki, hogyan legyenek a verziók sorba rendezve</string>
+    <string name="sort_newest">Legújabb elöl</string>
+    <string name="sort_oldest">Legrégebbi elöl</string>
+    <string name="sort_name">Név (A-tól Z-ig)</string>
+    <string name="sort_size">Méret (legnagyobb elöl)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">Frissítések keresése indításkor</string>
+    <string name="updates_launch_check_summary">Automatikusan ellenőrizd a legújabb kiadást, valahányszor megnyitod az xManagert.</string>
+    <string name="updates_launch_message_title">Frissítési üzenet megjelenítése indításkor</string>
+    <string name="updates_launch_message_summary">Üzenet megjelenítése az appban, amikor a legújabb kiadás változik.</string>
+    <string name="updates_check_now">Frissítések keresése</string>
+    <string name="updates_download_update">Frissítés letöltése</string>
+    <string name="update_notifications_title">Frissítési értesítések</string>
+    <string name="update_notifications_summary">Értesítés, amikor új változások jelennek meg az appban</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">Háttérrendszer</string>
+    <string name="backend_summary">Az appkatalógus forráslinkjének módosítása</string>
+    <string name="settings_backend_body">Az extra katalógus-URL\'eket a beépített előtt próbálja ki.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">Reklámok támogatása</string>
+    <string name="ads_support_summary">A reklámok bekapcsolva hagyása segíti a fejlesztést, a javításokat és a folyamatos karbantartást.</string>
+    <string name="ads_banner_title">Bannerreklámok</string>
+    <string name="ads_banner_summary">A fülsáv fölött látható csík.</string>
+    <string name="ads_interstitial_title">Köztes reklámok</string>
+    <string name="ads_interstitial_summary">Teljes képernyős reklámok navigáláskor és az appba való visszatéréskor.</string>
+    <string name="ads_rewarded_title">Jutalmazott reklámok</string>
+    <string name="ads_rewarded_summary">A videó, amely a letöltés indítása előtt jelenik meg.</string>
+    <string name="battery_optimization_title">Akkumulátor-optimalizálás</string>
+    <string name="battery_optimization_summary">Opcionális. Az optimalizálás kikapcsolása segíthet a háttérellenőrzések megbízhatóbb futásában.</string>
+    <string name="debug_section_title">Eszközök</string>
+    <string name="backend_health_title">App állapota</string>
+    <string name="backend_health_summary">Ellenőrizd, hogy válaszol-e a katalógusforrás, és hány appot listáz.</string>
+    <string name="settings_backup_export_title">Beállítások biztonsági mentésének exportálása</string>
+    <string name="settings_backup_export_summary">Beállítások és egyéni háttérrendszerek mentése fájlba</string>
+    <string name="settings_backup_import_title">Beállítások biztonsági mentésének importálása</string>
+    <string name="settings_backup_import_summary">Korábbi xManager biztonsági mentési fájl visszaállítása</string>
+    <string name="settings_clear_downloads">Letöltések törlése</string>
+    <string name="settings_clear_downloads_body">Minden letöltött build és előzménysora törlése.</string>
+    <string name="status_checking">Ellenőrzés…</string>
+    <string name="status_backup_saved">Biztonsági mentés elmentve</string>
+    <string name="status_backup_restored">Biztonsági mentés visszaállítva</string>
+    <string name="status_backup_failed">A biztonsági mentési fájl nem olvasható</string>
+    <string name="status_cleared">Letöltések törölve</string>
+
+    <!-- About -->
+    <string name="device_info_title">Az eszközről</string>
+    <string name="about_tagline">Szabadság mindenkinek</string>
+    <string name="about_description_title">Az xManagerről</string>
+    <string name="settings_about_body">xManager 6.0 · újraírva Kotlinban és Jetpack Compose-ban</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">Hiba bejelentése</string>
+    <string name="about_issue_summary">Küldj bugokat, durva éleket vagy ötleteket, amelyek jobbá tehetik az xManagert.</string>
+    <string name="about_contributors_title">Az xManager mögötti emberek</string>
+    <string name="about_contributors_summary">Ismerd meg a projekt mögötti GitHub közreműködőket.</string>
+    <string name="about_supporters_title">Az xManager támogatói</string>
+    <string name="about_supporters_summary">Mindenki, aki hozzájárult a Ko-fin.</string>
+    <string name="about_supporters_open">Megnyitás a Ko-fin</string>
+    <string name="about_supporters_loading">Támogatók betöltése…</string>
+    <string name="about_supporters_failed">A támogatók nem tölthetők be a Ko-firól.</string>
+    <string name="about_supporters_loaded">Köszönjük mind a %1$d támogatónak.</string>
+    <string name="about_licenses_title">Könyvtárak és köszönet</string>
+    <string name="about_licenses_summary">Böngészd az xManagert működtető nyílt forráskódú eszközöket és komponenseket.</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">Utolsó ellenőrzés: %1$s</string>
+    <string name="updates_last_seen">Utoljára látott kiadás: %1$s</string>
+    <string name="updates_last_notified">Utoljára jelzett kiadás: %1$s</string>
+    <string name="updates_never">Soha</string>
+    <string name="updates_notifications_on">Értesítések: bekapcsolva</string>
+    <string name="updates_notifications_off">Értesítések: kikapcsolva</string>
+    <string name="updates_view_changelog">Változáslista megtekintése</string>
+    <string name="updates_checking">Ellenőrzés…</string>
+    <string name="updates_up_to_date">Nem található új kiadás.</string>
+    <string name="updates_check_failed">A GitHub nem érhető el.</string>
+    <string name="updates_new_release">Új kiadás érhető el.</string>
+    <string name="updates_latest_release">Legújabb kiadás: %1$s</string>
+    <string name="updates_changelog_loading">Kiadási megjegyzések betöltése…</string>
+    <string name="updates_open_on_github">Megnyitás a GitHubon</string>
+    <string name="updates_no_notes">Ehhez a kiadáshoz nincsenek megjegyzések.</string>
+    <string name="about_contributors_failed">A közreműködők nem tölthetők be a GitHubról.</string>
+    <string name="about_contributors_loading">Közreműködők betöltése.</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">Alapértelmezett</string>
+    <string name="settings_value_custom">Egyéni</string>
+    <string name="battery_optimization_value_optimized">Optimalizált</string>
+    <string name="battery_optimization_value_unrestricted">Korlátozás nélküli</string>
+    <string name="backend_what_title">Mire való ez</string>
+    <string name="backend_what_body">Ez szabályozza, honnan töltődnek be az appadatok, a verziók és a háttérrendszer frissítései. Hagyd üresen, hogy a beépített alapértelmezett háttérrendszer maradjon használatban.\n\nIllessz be egy közvetlen linket egy katalógus-JSON-hez, amely .json-ra végződik, és https-t kell használnia. A letöltési linkjeinek közvetlenül az APK-fájlokra kell mutatniuk, különben az appon belüli letöltés nem indul el. Csak olyan forrást adj hozzá, amelyben megbízol.</string>
+    <string name="app_status_title">App állapota</string>
+    <string name="app_status_summary">Háttérrendszer, gyorsítótár, értesítések és frissítések állapotának megtekintése</string>
+    <string name="export_report_title">Appjelentés exportálása</string>
+    <string name="export_report_summary">Szöveges jelentés mentése az app állapotáról fájlba</string>
+    <string name="status_report_saved">Jelentés elmentve</string>
+    <string name="status_urls_rejected">Csak .json-ra végződő https katalóguslinkeket fogad el</string>
+    <string name="settings_close">Bezárás</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">Új frissítés érhető el</string>
+    <string name="update_dialog_installed">A(z) %1$s verziót használod.</string>
+    <string name="update_dialog_download">Letöltés most</string>
+    <string name="update_dialog_update">Frissítés</string>
+    <string name="update_dialog_later">Később</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">A(z) %1$s névjegye</string>
+    <string name="about_section_body">Böngészd az összes módosított kiadást, és kezeld az aláírt letöltéseket.</string>
+    <string name="about_quick_links">Gyorslinkek</string>
+    <string name="about_link_website">Weboldal</string>
+    <string name="about_link_website_summary">Hivatalos oldal és projektfrissítések</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">Közösségi chat és bejelentések</string>
+    <string name="about_link_donate">Adományozás</string>
+    <string name="about_link_donate_summary">Az app folyamatos karbantartásának támogatása</string>
+    <string name="about_link_github_summary">Forráskód, commitok és hibajegyek előzményei</string>
+    <string name="about_contributors_loaded">%1$d közreműködő betöltve a GitHubról.</string>
+    <string name="about_contributors_thanks">Köszönjük, hogy segítesz a(z) %1$s előrevitelében.</string>
+    <string name="about_contributors_open">Megnyitás a GitHubon</string>
+    <string name="device_line_version">Verzió: %1$s (%2$d)</string>
+    <string name="device_line_build">Build típusa: %1$s</string>
+    <string name="device_line_model">Modell: %1$s</string>
+    <string name="device_line_android">Android verzió: %1$s (%2$d)</string>
+    <string name="device_line_arch">Támogatott architektúrák: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">Reklám betöltése…</string>
+
+    <string name="action_refresh">Frissítés</string>
+    <string name="action_open">Megnyitás</string>
+    <string name="action_cancel">Mégse</string>
+    <string name="action_close">Bezárás</string>
+    <string name="action_pause">Szünet</string>
+    <string name="action_resume">Folytatás</string>
+    <string name="action_stop">Leállítás</string>
+    <string name="action_remove">Eltávolítás</string>
+    <string name="action_retry">Újrapróbálás</string>
+    <string name="action_install">Telepítés</string>
+    <string name="action_uninstall">Deinstallálás</string>
+    <string name="action_continue">Folytatás</string>
+
+    <string name="home_search_hint">Appok keresése</string>
+    <string name="home_retry">Újrapróbálás</string>
+    <string name="home_versions_count">%1$d build</string>
+    <string name="home_latest">Legújabb</string>
+    <string name="home_source">Forrás: %1$s</string>
+    <string name="home_error_title">A katalógus nem tölthető be</string>
+    <string name="home_no_results">Nincs app a(z) \"%1$s\" keresésre</string>
+    <string name="home_refreshing">Frissítés…</string>
+    <string name="home_fetching">Katalógusok lekérése…</string>
+
+    <string name="sheet_missing_title">A build nem található</string>
+    <string name="sheet_missing_body">A katalógus frissült, miközben ez a lap nyitva volt.</string>
+    <string name="sheet_builds">Buildek</string>
+    <string name="sheet_version_label">Elérhető verzió</string>
+    <string name="sheet_information">Információ</string>
+    <string name="sheet_arch">Architektúrák</string>
+    <string name="sheet_hash">MD5 hash</string>
+    <string name="sheet_arch_unknown">Ismeretlen</string>
+    <string name="sheet_arch_universal">Univerzális</string>
+    <string name="sheet_arch_reading">Az APK olvasása…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">Változáslista</string>
+    <string name="sheet_link_checking">Link ellenőrzése…</string>
+    <string name="sheet_link_ready">Kész a letöltésre</string>
+    <string name="sheet_link_idle">Várakozás a linkre</string>
+    <string name="sheet_link_failed">A link nem elérhető</string>
+    <string name="sheet_file_name">Fájl</string>
+    <string name="sheet_file_size">Méret</string>
+    <string name="sheet_file_unknown">Ismeretlen</string>
+    <string name="sheet_resume">Folytatás</string>
+    <string name="sheet_resume_yes">Támogatott</string>
+    <string name="sheet_resume_no">Nem támogatott</string>
+    <string name="sheet_browser_body">Ez a link egy oldalt nyit meg, nem egy fájlt. Folytasd a böngészőben.</string>
+    <string name="sheet_open_browser">Megnyitás böngészőben</string>
+    <string name="sheet_download_soon">Letöltés</string>
+    <string name="sheet_tag_latest">Legújabb</string>
+    <string name="sheet_tag_recent">Friss</string>
+    <string name="sheet_tag_older">Régebbi</string>
+</resources>

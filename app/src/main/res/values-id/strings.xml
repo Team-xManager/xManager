@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>Kebebasan untuk semua</item>
+        <item>Kami kembali!</item>
+        <item>Kembali lagi</item>
+        <item>Spotify kamu, aturan kamu.</item>
+        <item>Tanpa iklan, fitur baru dan kebebasan</item>
+        <item>Dibuat dengan cinta</item>
+        <item>Tanpa iklan, tanpa khawatir</item>
+        <item>Musik tanpa batas</item>
+        <item>Build baru, lagu baru</item>
+        <item>Aplikasi sama, tulang baru</item>
+        <item>Kami tidak pernah pergi</item>
+        <item>Jangan jadikan kami populer lagi.</item>
+        <item>Kami selalu punya cara</item>
+        <item>Kembali lebih kuat</item>
+    </string-array>
+
+    <string name="nav_home">Beranda</string>
+    <string name="nav_downloads">Unduhan</string>
+    <string name="nav_settings">Setelan</string>
+
+    <string name="home_subtitle">Tanpa iklan, fitur baru dan kebebasan</string>
+    <string name="home_empty_title">Belum ada katalog</string>
+    <string name="home_empty_body">Daftar versi akan muncul di sini setelah backend tersambung.</string>
+    <string name="home_installed_title">Terpasang</string>
+    <string name="home_installed_none">Spotify tidak terpasang di perangkat ini.</string>
+
+    <string name="downloads_title">Unduhan</string>
+    <string name="downloads_empty_title">Tidak ada yang diunduh</string>
+    <string name="downloads_empty_body">Build yang kamu unduh akan muncul di sini lengkap dengan progres, kecepatan dan lanjutkan.</string>
+    <string name="downloads_active">Sekarang</string>
+    <string name="downloads_history">Riwayat</string>
+    <string name="downloads_clear">Hapus</string>
+    <string name="downloads_clear_title">Hapus unduhan?</string>
+    <string name="downloads_clear_body">Ini menghapus seluruh riwayat unduhan dan menghapus setiap berkas yang diunduh dari perangkat kamu.</string>
+    <string name="downloads_clear_continue">Lanjutkan</string>
+    <string name="download_started">Unduhan dimulai</string>
+    <string name="download_paused">Dijeda</string>
+    <string name="download_queued">Menunggu untuk mulai…</string>
+    <string name="download_of">%1$s dari %2$s</string>
+    <string name="download_eta">sisa %1$s</string>
+    <string name="download_failed">Unduhan gagal</string>
+    <string name="download_cancelled">Dibatalkan</string>
+    <string name="download_ready">%1$s · siap dipasang</string>
+    <string name="install_done">Terpasang</string>
+    <string name="install_checking">Memeriksa build…</string>
+    <string name="install_installing">Memasang…</string>
+    <string name="install_permission_body">Izinkan xManager memasang aplikasi, lalu coba lagi.</string>
+    <string name="install_permission_action">Izinkan pemasangan</string>
+
+    <string name="settings_title">Setelan</string>
+    <string name="settings_back">Kembali</string>
+    <string name="settings_save">Simpan</string>
+
+    <string name="settings_general_title">Umum</string>
+    <string name="settings_general_subtitle">Tema dan preferensi daftar</string>
+    <string name="settings_updates_title">Pembaruan</string>
+    <string name="settings_updates_subtitle">Setelan pembaruan dan changelog</string>
+    <string name="settings_advance_title">Lanjutan</string>
+    <string name="settings_advance_subtitle">Alat tambahan, koneksi, dan opsi daya</string>
+    <string name="settings_about_title">Tentang</string>
+    <string name="settings_about_subtitle">Info aplikasi dan dukungan</string>
+
+    <string name="settings_section_appearance">Tampilan</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Terang</string>
+    <string name="settings_theme_dark">Gelap</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">Sistem mengikuti ponselmu. AMOLED memakai hitam pekat untuk menghemat baterai.</string>
+    <string name="app_icon_section_title">Ikon aplikasi</string>
+    <string name="app_icon_section_summary">Pilih ikon launcher yang dipakai xManager.</string>
+    <string name="app_icon_default_title">Bawaan</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">Warna dinamis</string>
+    <string name="dynamic_color_summary">Pakai warna dari perangkat kamu</string>
+    <string name="dynamic_color_needs_default">Hanya tersedia dengan aksen Emerald bawaan</string>
+    <string name="accent_title">Warna aksen</string>
+    <string name="accent_summary">Pilih warna aksen aplikasi. Emerald menjaga warna dinamis tetap tersedia.</string>
+    <string name="pure_black_title">Tema hitam pekat</string>
+    <string name="pure_black_summary">Pakai latar hitam pekat di tema gelap</string>
+    <string name="language_title">Bahasa</string>
+    <string name="language_summary">Pilih bahasa tampilan aplikasi</string>
+    <string name="language_system">Bawaan sistem</string>
+    <string name="download_via_title">Unduh lewat</string>
+    <string name="download_via_summary">Pilih hanya Wi-Fi atau izinkan data seluler</string>
+    <string name="download_via_wifi">Hanya Wi-Fi</string>
+    <string name="download_via_any">Wi-Fi atau data seluler</string>
+    <string name="settings_section_lists">Daftar</string>
+    <string name="home_sort_title">Urutan Beranda</string>
+    <string name="home_sort_summary">Pilih cara aplikasi diurutkan di Beranda</string>
+    <string name="download_sort_title">Urutan unduhan</string>
+    <string name="download_sort_summary">Pilih cara unduhan diurutkan</string>
+    <string name="version_sort_title">Urutan versi</string>
+    <string name="version_sort_summary">Pilih cara versi diurutkan</string>
+    <string name="sort_newest">Terbaru dulu</string>
+    <string name="sort_oldest">Terlama dulu</string>
+    <string name="sort_name">Nama (A sampai Z)</string>
+    <string name="sort_size">Ukuran (terbesar dulu)</string>
+
+    <string name="updates_launch_check_title">Periksa pembaruan saat dibuka</string>
+    <string name="updates_launch_check_summary">Periksa versi terbaru otomatis setiap kali kamu membuka xManager.</string>
+    <string name="updates_launch_message_title">Tampilkan pesan pembaruan saat dibuka</string>
+    <string name="updates_launch_message_summary">Tampilkan pesan di aplikasi saat versi terbaru berubah.</string>
+    <string name="updates_check_now">Periksa pembaruan</string>
+    <string name="updates_download_update">Unduh pembaruan</string>
+    <string name="update_notifications_title">Notifikasi pembaruan</string>
+    <string name="update_notifications_summary">Dapatkan pemberitahuan saat ada perubahan baru di aplikasi</string>
+
+    <string name="backend_title">Backend</string>
+    <string name="backend_summary">Ubah tautan sumber katalog aplikasi</string>
+    <string name="settings_backend_body">URL katalog tambahan dicoba sebelum yang bawaan.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">Dukung iklan</string>
+    <string name="ads_support_summary">Menjaga iklan membantu pengembangan, perbaikan, dan perawatan berkelanjutan.</string>
+    <string name="ads_rewarded_summary">Video yang tampil sebelum unduhan dimulai.</string>
+    <string name="ads_rewarded_title">Iklan Berhadiah</string>
+    <string name="ads_interstitial_summary">Iklan layar penuh saat berpindah dan kembali ke aplikasi.</string>
+    <string name="ads_interstitial_title">Iklan Interstisial</string>
+    <string name="ads_banner_summary">Strip yang tampil di atas bilah tab.</string>
+    <string name="ads_banner_title">Iklan Banner</string>
+    <string name="battery_optimization_title">Optimasi baterai</string>
+    <string name="battery_optimization_summary">Opsional. Menonaktifkannya membantu pemeriksaan latar belakang berjalan lebih andal.</string>
+    <string name="debug_section_title">Alat</string>
+    <string name="backend_health_title">Status aplikasi</string>
+    <string name="backend_health_summary">Periksa apakah sumber katalog menjawab dan berapa aplikasi yang terdaftar.</string>
+    <string name="settings_backup_export_title">Ekspor cadangan setelan</string>
+    <string name="settings_backup_export_summary">Simpan preferensi dan backend khusus ke berkas</string>
+    <string name="settings_backup_import_title">Impor cadangan setelan</string>
+    <string name="settings_backup_import_summary">Pulihkan berkas cadangan xManager sebelumnya</string>
+    <string name="settings_clear_downloads">Hapus unduhan</string>
+    <string name="settings_clear_downloads_body">Hapus setiap build yang diunduh dan baris riwayatnya.</string>
+    <string name="status_checking">Memeriksa…</string>
+    <string name="status_backup_saved">Cadangan disimpan</string>
+    <string name="status_backup_restored">Cadangan dipulihkan</string>
+    <string name="status_backup_failed">Tidak bisa membaca berkas cadangan itu</string>
+    <string name="status_cleared">Unduhan dihapus</string>
+
+    <string name="device_info_title">Tentang perangkat</string>
+    <string name="about_tagline">Kebebasan untuk semua</string>
+    <string name="about_description_title">Tentang xManager</string>
+    <string name="settings_about_body">xManager 6.0 · ditulis ulang dalam Kotlin dan Jetpack Compose</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">Laporkan masalah</string>
+    <string name="about_issue_summary">Kirim bug, detail kasar, atau ide yang bisa membuat xManager lebih baik.</string>
+    <string name="about_contributors_title">Orang di balik xManager</string>
+    <string name="about_contributors_summary">Kenali kontributor GitHub proyek ini.</string>
+    <string name="about_supporters_title">Pendukung xManager</string>
+    <string name="about_supporters_summary">Semua yang telah membantu di Ko-fi.</string>
+    <string name="about_supporters_open">Buka di Ko-fi</string>
+    <string name="about_supporters_loading">Memuat pendukung…</string>
+    <string name="about_supporters_failed">Tidak bisa memuat pendukung dari Ko-fi.</string>
+    <string name="about_supporters_loaded">Terima kasih kepada %1$d pendukung.</string>
+    <string name="about_licenses_title">Pustaka dan kredit</string>
+    <string name="about_licenses_summary">Jelajahi alat dan komponen open source yang menghidupkan xManager.</string>
+
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">Terakhir diperiksa: %1$s</string>
+    <string name="updates_last_seen">Rilis terakhir terlihat: %1$s</string>
+    <string name="updates_last_notified">Rilis terakhir diberitahukan: %1$s</string>
+    <string name="updates_never">Tidak pernah</string>
+    <string name="updates_notifications_on">Notifikasi: Aktif</string>
+    <string name="updates_notifications_off">Notifikasi: Nonaktif</string>
+    <string name="updates_view_changelog">Lihat changelog</string>
+    <string name="updates_checking">Memeriksa…</string>
+    <string name="updates_up_to_date">Tidak ada rilis baru.</string>
+    <string name="updates_check_failed">Tidak bisa menghubungi GitHub.</string>
+    <string name="updates_new_release">Ada rilis baru yang tersedia.</string>
+    <string name="updates_latest_release">Rilis terbaru: %1$s</string>
+    <string name="updates_changelog_loading">Memuat catatan rilis…</string>
+    <string name="updates_open_on_github">Buka di GitHub</string>
+    <string name="updates_no_notes">Rilis ini tidak memiliki catatan.</string>
+    <string name="about_contributors_failed">Tidak bisa memuat kontributor dari GitHub.</string>
+    <string name="about_contributors_loading">Memuat kontributor.</string>
+
+    <string name="settings_value_default">Bawaan</string>
+    <string name="settings_value_custom">Khusus</string>
+    <string name="battery_optimization_value_optimized">Dioptimalkan</string>
+    <string name="battery_optimization_value_unrestricted">Tanpa batas</string>
+    <string name="backend_what_title">Untuk apa ini</string>
+    <string name="backend_what_body">Ini mengatur dari mana data aplikasi, versi, dan pembaruan backend dimuat. Biarkan kosong untuk tetap memakai backend bawaan.\n\nTempel tautan langsung ke JSON katalog yang berakhiran .json dan harus https. Tautan unduhannya harus langsung mengarah ke file APK, jika tidak pengunduhan dalam aplikasi tidak dapat dimulai. Hanya tambahkan sumber yang Anda percayai.</string>
+    <string name="app_status_title">Status aplikasi</string>
+    <string name="app_status_summary">Lihat status backend, cache, notifikasi, dan pembaruan</string>
+    <string name="export_report_title">Ekspor laporan aplikasi</string>
+    <string name="export_report_summary">Simpan laporan teks tentang keadaan aplikasi ke berkas</string>
+    <string name="status_report_saved">Laporan disimpan</string>
+
+    <string name="about_section_title">Tentang %1$s</string>
+    <string name="about_section_body">Telusuri semua rilis yang dimodifikasi dan kelola unduhan bertanda tangan.</string>
+    <string name="about_quick_links">Tautan cepat</string>
+    <string name="about_link_website">Situs web</string>
+    <string name="about_link_website_summary">Situs resmi dan kabar proyek</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">Obrolan dan pengumuman komunitas</string>
+    <string name="about_link_donate">Donasi</string>
+    <string name="about_link_donate_summary">Dukung perawatan aplikasi</string>
+    <string name="about_link_github_summary">Kode, commit, dan riwayat masalah</string>
+    <string name="about_contributors_loaded">%1$d kontributor dimuat dari GitHub.</string>
+    <string name="about_contributors_thanks">Terima kasih sudah membantu %1$s terus maju.</string>
+    <string name="about_contributors_open">Buka di GitHub</string>
+    <string name="device_line_version">Versi: %1$s (%2$d)</string>
+    <string name="device_line_build">Jenis build: %1$s</string>
+    <string name="device_line_model">Model: %1$s</string>
+    <string name="device_line_android">Versi Android: %1$s (%2$d)</string>
+    <string name="device_line_arch">Arch yang didukung: %1$s</string>
+
+    <string name="ad_loading">Memuat iklan…</string>
+
+    <string name="action_refresh">Muat ulang</string>
+    <string name="action_open">Buka</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_pause">Jeda</string>
+    <string name="action_resume">Lanjutkan</string>
+    <string name="action_stop">Hentikan</string>
+    <string name="action_remove">Hapus</string>
+    <string name="action_retry">Coba lagi</string>
+    <string name="action_install">Pasang</string>
+    <string name="action_uninstall">Copot</string>
+    <string name="action_continue">Lanjutkan</string>
+
+    <string name="home_search_hint">Cari aplikasi</string>
+    <string name="home_retry">Coba lagi</string>
+    <string name="home_versions_count">%1$d build</string>
+    <string name="home_latest">Terbaru</string>
+    <string name="home_source">Sumber: %1$s</string>
+    <string name="home_error_title">Tidak bisa memuat katalog</string>
+    <string name="home_no_results">Tidak ada aplikasi yang cocok dengan \"%1$s\"</string>
+    <string name="home_refreshing">Memuat ulang…</string>
+
+    <string name="sheet_missing_title">Build tidak ditemukan</string>
+    <string name="sheet_missing_body">Katalog dimuat ulang saat lembar ini terbuka.</string>
+    <string name="sheet_builds">Build</string>
+    <string name="sheet_version_label">Versi tersedia</string>
+    <string name="sheet_information">Informasi</string>
+    <string name="sheet_arch">Arsitektur</string>
+    <string name="sheet_hash">Hash MD5</string>
+    <string name="sheet_arch_unknown">Tidak diketahui</string>
+    <string name="sheet_arch_universal">Universal</string>
+    <string name="sheet_arch_reading">Membaca APK…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">Changelog</string>
+    <string name="sheet_link_checking">Memeriksa tautan…</string>
+    <string name="sheet_link_ready">Siap diunduh</string>
+    <string name="sheet_link_idle">Menunggu tautan</string>
+    <string name="sheet_link_failed">Tautan tidak tersedia</string>
+    <string name="sheet_file_name">Berkas</string>
+    <string name="sheet_file_size">Ukuran</string>
+    <string name="sheet_file_unknown">Tidak diketahui</string>
+    <string name="sheet_resume">Lanjutkan</string>
+    <string name="sheet_resume_yes">Didukung</string>
+    <string name="sheet_resume_no">Tidak didukung</string>
+    <string name="sheet_browser_body">Tautan ini membuka halaman, bukan berkas. Gunakan peramban untuk melanjutkan.</string>
+    <string name="sheet_open_browser">Buka di peramban</string>
+    <string name="sheet_download_soon">Unduh</string>
+    <string name="sheet_tag_latest">Terbaru</string>
+    <string name="sheet_tag_recent">Baru-baru ini</string>
+    <string name="sheet_tag_older">Lebih lama</string>
+    <string name="status_urls_rejected">Hanya tautan katalog https yang berakhiran .json yang diterima</string>
+    <string name="settings_close">Tutup</string>
+    <string name="update_dialog_title">Pembaruan baru tersedia</string>
+    <string name="update_dialog_installed">Anda memakai versi %1$s.</string>
+    <string name="update_dialog_download">Unduh sekarang</string>
+    <string name="update_dialog_later">Nanti</string>
+    <string name="home_fetching">Memuat katalog…</string>
+    <string name="update_dialog_update">Perbarui</string>
+</resources>

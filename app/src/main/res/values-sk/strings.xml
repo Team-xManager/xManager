@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>Sloboda pre všetkých</item>
+        <item>Zase sme tu!</item>
+        <item>Opäť v akcii</item>
+        <item>Tvoj Spotify, tvoje pravidlá.</item>
+        <item>Bez reklám, nové funkcie a sloboda</item>
+        <item>Záplatované s láskou</item>
+        <item>Bez reklám, bez starostí</item>
+        <item>Hudba bez hraníc</item>
+        <item>Čerstvý build, čerstvé pesničky</item>
+        <item>Rovnaká aplikácia, nové kosti</item>
+        <item>Nikdy neodchádzame</item>
+        <item>Nerobte nás znova populárnymi.</item>
+        <item>Vždy nájdeme spôsob</item>
+        <item>Vrátili sme sa silnejší</item>
+    </string-array>
+
+    <string name="nav_home">Domov</string>
+    <string name="nav_downloads">Stiahnuté</string>
+    <string name="nav_settings">Nastavenia</string>
+
+    <string name="home_subtitle">Bez reklám, nové funkcie a sloboda</string>
+    <string name="home_empty_title">Zatiaľ žiadny katalóg</string>
+    <string name="home_empty_body">Zoznam verzií sa tu objaví, hneď ako sa pripojí backend.</string>
+    <string name="home_installed_title">Nainštalované</string>
+    <string name="home_installed_none">Spotify nie je v tomto zariadení nainštalovaný.</string>
+
+    <string name="downloads_title">Stiahnuté</string>
+    <string name="downloads_empty_title">Nič sa nesťahuje</string>
+    <string name="downloads_empty_body">Buildy, ktoré stiahneš, sa tu objavia s priebehom, rýchlosťou a pokračovaním.</string>
+    <string name="downloads_active">Teraz</string>
+    <string name="downloads_history">História</string>
+    <string name="downloads_clear">Vymazať</string>
+    <string name="downloads_clear_title">Vymazať stiahnuté súbory?</string>
+    <string name="downloads_clear_body">Tým sa odstráni celá história sťahovania a vymaže každý stiahnutý súbor z tvojho zariadenia.</string>
+    <string name="downloads_clear_continue">Pokračovať</string>
+    <string name="download_started">Sťahovanie začalo</string>
+    <string name="download_paused">Pozastavené</string>
+    <string name="download_queued">Čaká sa na spustenie…</string>
+    <string name="download_of">%1$s z %2$s</string>
+    <string name="download_eta">zostáva %1$s</string>
+    <string name="download_failed">Sťahovanie zlyhalo</string>
+    <string name="download_cancelled">Zrušené</string>
+    <string name="download_ready">%1$s · pripravené na inštaláciu</string>
+    <string name="install_done">Nainštalované</string>
+    <string name="install_checking">Kontrola buildu…</string>
+    <string name="install_installing">Inštalovanie…</string>
+    <string name="install_permission_body">Povoľ xManageru inštalovať aplikácie a potom to skús znova.</string>
+    <string name="install_permission_action">Povoliť inštalácie</string>
+
+    <string name="settings_title">Nastavenia</string>
+    <string name="settings_back">Späť</string>
+    <string name="settings_save">Uložiť</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">Všeobecné</string>
+    <string name="settings_general_subtitle">Téma a nastavenia zoznamov</string>
+    <string name="settings_updates_title">Aktualizácie</string>
+    <string name="settings_updates_subtitle">Nastavenia aktualizácií a zoznam zmien</string>
+    <string name="settings_advance_title">Pokročilé</string>
+    <string name="settings_advance_subtitle">Ďalšie nástroje, pripojenie a možnosti napájania</string>
+    <string name="settings_about_title">O aplikácii</string>
+    <string name="settings_about_subtitle">Informácie o aplikácii a podpora</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">Vzhľad</string>
+    <string name="settings_theme">Téma</string>
+    <string name="settings_theme_system">Systémová</string>
+    <string name="settings_theme_light">Svetlá</string>
+    <string name="settings_theme_dark">Tmavá</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">Systémová téma sleduje tvoj telefón. AMOLED používa skutočne čiernu, aby šetril batériu.</string>
+    <string name="app_icon_section_title">Ikona aplikácie</string>
+    <string name="app_icon_section_summary">Vyber, ktorú ikonu spúšťača xManager používa.</string>
+    <string name="app_icon_default_title">Predvolená</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">Dynamické farby</string>
+    <string name="dynamic_color_summary">Používať farby tvojho zariadenia</string>
+    <string name="dynamic_color_needs_default">Dostupné len s predvoleným akcentom Emerald</string>
+    <string name="accent_title">Akcentová farba</string>
+    <string name="accent_summary">Vyber akcentovú farbu aplikácie. Dynamické farby zostávajú dostupné len s Emerald.</string>
+    <string name="pure_black_title">Čisto čierna téma</string>
+    <string name="pure_black_summary">Používať čisto čierne pozadie v tmavej téme</string>
+    <string name="language_title">Jazyk</string>
+    <string name="language_summary">Vyber jazyk rozhrania aplikácie</string>
+    <string name="language_system">Predvolené zo systému</string>
+    <string name="download_via_title">Sťahovať cez</string>
+    <string name="download_via_summary">Vyber iba Wi-Fi alebo povoľ aj mobilné dáta</string>
+    <string name="download_via_wifi">Iba Wi-Fi</string>
+    <string name="download_via_any">Wi-Fi alebo mobilné dáta</string>
+    <string name="settings_section_lists">Zoznamy</string>
+    <string name="home_sort_title">Triedenie domovskej obrazovky</string>
+    <string name="home_sort_summary">Vyber, ako sú aplikácie zoradené na domovskej obrazovke</string>
+    <string name="download_sort_title">Triedenie stiahnutých</string>
+    <string name="download_sort_summary">Vyber, ako sú zoradené stiahnuté súbory</string>
+    <string name="version_sort_title">Triedenie verzií</string>
+    <string name="version_sort_summary">Vyber, ako sú zoradené verzie</string>
+    <string name="sort_newest">Najnovšie najprv</string>
+    <string name="sort_oldest">Najstaršie najprv</string>
+    <string name="sort_name">Názov (od A po Z)</string>
+    <string name="sort_size">Veľkosť (najväčšie najprv)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">Kontrolovať aktualizácie pri spustení</string>
+    <string name="updates_launch_check_summary">Automaticky skontrolovať najnovšie vydanie pri každom otvorení xManagera.</string>
+    <string name="updates_launch_message_title">Zobraziť správu o aktualizácii pri spustení</string>
+    <string name="updates_launch_message_summary">Zobraziť správu v aplikácii, keď sa objaví nové vydanie.</string>
+    <string name="updates_check_now">Skontrolovať aktualizácie</string>
+    <string name="updates_download_update">Stiahnuť aktualizáciu</string>
+    <string name="update_notifications_title">Upozornenia na aktualizácie</string>
+    <string name="update_notifications_summary">Dostávať upozornenia, keď sa v aplikácii objavia nové zmeny</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">Backend</string>
+    <string name="backend_summary">Zmeniť odkaz na zdroj katalógu aplikácií</string>
+    <string name="settings_backend_body">Ďalšie URL adresy katalógov sa skúšajú pred vstavanou.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">Podporiť reklamami</string>
+    <string name="ads_support_summary">Ponechanie reklám pomáha vývoju, opravám a priebežnej údržbe.</string>
+    <string name="ads_banner_title">Bannerové reklamy</string>
+    <string name="ads_banner_summary">Pásik zobrazený nad lištou kariet.</string>
+    <string name="ads_interstitial_title">Intersticiálne reklamy</string>
+    <string name="ads_interstitial_summary">Reklamy na celú obrazovku pri pohybe a návrate do aplikácie.</string>
+    <string name="ads_rewarded_title">Reklamy s odmenou</string>
+    <string name="ads_rewarded_summary">Video zobrazené pred začiatkom sťahovania.</string>
+    <string name="battery_optimization_title">Optimalizácia batérie</string>
+    <string name="battery_optimization_summary">Voliteľné. Vypnutie optimalizácie môže pomôcť, aby kontroly na pozadí bežali spoľahlivejšie.</string>
+    <string name="debug_section_title">Nástroje</string>
+    <string name="backend_health_title">Stav aplikácie</string>
+    <string name="backend_health_summary">Skontroluj, či zdroj katalógu odpovedá a koľko aplikácií obsahuje.</string>
+    <string name="settings_backup_export_title">Exportovať zálohu nastavení</string>
+    <string name="settings_backup_export_summary">Uložiť predvoľby a vlastné backendy do súboru</string>
+    <string name="settings_backup_import_title">Importovať zálohu nastavení</string>
+    <string name="settings_backup_import_summary">Obnoviť predchádzajúci súbor zálohy xManagera</string>
+    <string name="settings_clear_downloads">Vymazať stiahnuté súbory</string>
+    <string name="settings_clear_downloads_body">Vymazať každý stiahnutý build a jeho riadok v histórii.</string>
+    <string name="status_checking">Kontrola…</string>
+    <string name="status_backup_saved">Záloha uložená</string>
+    <string name="status_backup_restored">Záloha obnovená</string>
+    <string name="status_backup_failed">Tento súbor zálohy sa nepodarilo prečítať</string>
+    <string name="status_cleared">Stiahnuté súbory vymazané</string>
+
+    <!-- About -->
+    <string name="device_info_title">O zariadení</string>
+    <string name="about_tagline">Sloboda pre všetkých</string>
+    <string name="about_description_title">O xManagere</string>
+    <string name="settings_about_body">xManager 6.0 · prepísané v Kotlin a Jetpack Compose</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">Nahlásiť problém</string>
+    <string name="about_issue_summary">Pošli chyby, nedokonalosti alebo nápady, ktoré by mohli xManager vylepšiť.</string>
+    <string name="about_contributors_title">Ľudia za xManagerom</string>
+    <string name="about_contributors_summary">Zoznám sa s prispievateľmi projektu na GitHube.</string>
+    <string name="about_supporters_title">Podporovatelia xManager</string>
+    <string name="about_supporters_summary">Všetci, ktorí prispeli na Ko-fi.</string>
+    <string name="about_supporters_open">Otvoriť na Ko-fi</string>
+    <string name="about_supporters_loading">Načítavanie podporovateľov…</string>
+    <string name="about_supporters_failed">Podporovateľov sa nepodarilo načítať z Ko-fi.</string>
+    <string name="about_supporters_loaded">Ďakujeme všetkým %1$d podporovateľom.</string>
+    <string name="about_licenses_title">Knižnice a zásluhy</string>
+    <string name="about_licenses_summary">Prezri si open source nástroje a komponenty, ktoré poháňajú xManager.</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">Posledná kontrola: %1$s</string>
+    <string name="updates_last_seen">Posledné videné vydanie: %1$s</string>
+    <string name="updates_last_notified">Posledné vydanie s upozornením: %1$s</string>
+    <string name="updates_never">Nikdy</string>
+    <string name="updates_notifications_on">Upozornenia: zapnuté</string>
+    <string name="updates_notifications_off">Upozornenia: vypnuté</string>
+    <string name="updates_view_changelog">Zobraziť zoznam zmien</string>
+    <string name="updates_checking">Kontrola…</string>
+    <string name="updates_up_to_date">Nenašlo sa nové vydanie.</string>
+    <string name="updates_check_failed">Nepodarilo sa spojiť s GitHubom.</string>
+    <string name="updates_new_release">Je dostupné nové vydanie.</string>
+    <string name="updates_latest_release">Najnovšie vydanie: %1$s</string>
+    <string name="updates_changelog_loading">Načítavanie poznámok k vydaniu…</string>
+    <string name="updates_open_on_github">Otvoriť na GitHube</string>
+    <string name="updates_no_notes">Toto vydanie nemá poznámky.</string>
+    <string name="about_contributors_failed">Nepodarilo sa načítať prispievateľov z GitHubu.</string>
+    <string name="about_contributors_loading">Načítavanie prispievateľov.</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">Predvolené</string>
+    <string name="settings_value_custom">Vlastné</string>
+    <string name="battery_optimization_value_optimized">Optimalizované</string>
+    <string name="battery_optimization_value_unrestricted">Bez obmedzení</string>
+    <string name="backend_what_title">Na čo je to</string>
+    <string name="backend_what_body">Toto určuje, odkiaľ sa načítavajú dáta o aplikáciách, verzie a aktualizácie backendu. Nechaj pole prázdne, ak chceš naďalej používať vstavaný predvolený backend.\n\nVlož priamy odkaz na JSON katalóg, ktorý končí na .json a používa https. Jeho odkazy na stiahnutie musia viesť priamo na súbory APK, inak sa sťahovanie v aplikácii nemôže spustiť. Pridaj iba zdroj, ktorému dôveruješ.</string>
+    <string name="app_status_title">Stav aplikácie</string>
+    <string name="app_status_summary">Zobraziť stav backendu, vyrovnávacej pamäte, upozornení a aktualizácií</string>
+    <string name="export_report_title">Exportovať správu o aplikácii</string>
+    <string name="export_report_summary">Uložiť textovú správu o stave aplikácie do súboru</string>
+    <string name="status_report_saved">Správa uložená</string>
+    <string name="status_urls_rejected">Prijímajú sa iba https odkazy na JSON katalóg končiace na .json</string>
+    <string name="settings_close">Zavrieť</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">Dostupná nová aktualizácia</string>
+    <string name="update_dialog_installed">Máš verziu %1$s.</string>
+    <string name="update_dialog_download">Stiahnuť teraz</string>
+    <string name="update_dialog_update">Aktualizovať</string>
+    <string name="update_dialog_later">Neskôr</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">O %1$s</string>
+    <string name="about_section_body">Prehliadaj všetky upravené vydania a spravuj podpísané sťahovania.</string>
+    <string name="about_quick_links">Rýchle odkazy</string>
+    <string name="about_link_website">Webová stránka</string>
+    <string name="about_link_website_summary">Oficiálna stránka a novinky projektu</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">Chat komunity a oznámenia</string>
+    <string name="about_link_donate">Prispieť</string>
+    <string name="about_link_donate_summary">Podporiť priebežnú údržbu aplikácie</string>
+    <string name="about_link_github_summary">Zdrojový kód, commity a história problémov</string>
+    <string name="about_contributors_loaded">Načítaných %1$d prispievateľov z GitHubu.</string>
+    <string name="about_contributors_thanks">Ďakujeme, že pomáhaš posúvať %1$s vpred.</string>
+    <string name="about_contributors_open">Otvoriť na GitHube</string>
+    <string name="device_line_version">Verzia: %1$s (%2$d)</string>
+    <string name="device_line_build">Typ buildu: %1$s</string>
+    <string name="device_line_model">Model: %1$s</string>
+    <string name="device_line_android">Verzia Androidu: %1$s (%2$d)</string>
+    <string name="device_line_arch">Podporované architektúry: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">Načítava sa reklama…</string>
+
+    <string name="action_refresh">Obnoviť</string>
+    <string name="action_open">Otvoriť</string>
+    <string name="action_cancel">Zrušiť</string>
+    <string name="action_close">Zavrieť</string>
+    <string name="action_pause">Pozastaviť</string>
+    <string name="action_resume">Pokračovať</string>
+    <string name="action_stop">Zastaviť</string>
+    <string name="action_remove">Odstrániť</string>
+    <string name="action_retry">Skúsiť znova</string>
+    <string name="action_install">Inštalovať</string>
+    <string name="action_uninstall">Odinštalovať</string>
+    <string name="action_continue">Pokračovať</string>
+
+    <string name="home_search_hint">Hľadať aplikácie</string>
+    <string name="home_retry">Skúsiť znova</string>
+    <string name="home_versions_count">%1$d buildov</string>
+    <string name="home_latest">Najnovšie</string>
+    <string name="home_source">Zdroj: %1$s</string>
+    <string name="home_error_title">Katalóg sa nepodarilo načítať</string>
+    <string name="home_no_results">Žiadne aplikácie nezodpovedajú \"%1$s\"</string>
+    <string name="home_refreshing">Obnovuje sa…</string>
+    <string name="home_fetching">Načítavajú sa katalógy…</string>
+
+    <string name="sheet_missing_title">Build sa nenašiel</string>
+    <string name="sheet_missing_body">Katalóg sa obnovil, kým bola táto obrazovka otvorená.</string>
+    <string name="sheet_builds">Buildy</string>
+    <string name="sheet_version_label">Dostupná verzia</string>
+    <string name="sheet_information">Informácie</string>
+    <string name="sheet_arch">Architektúry</string>
+    <string name="sheet_hash">MD5 hash</string>
+    <string name="sheet_arch_unknown">Neznáme</string>
+    <string name="sheet_arch_universal">Univerzálna</string>
+    <string name="sheet_arch_reading">Čítanie APK…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">Zoznam zmien</string>
+    <string name="sheet_link_checking">Kontrola odkazu…</string>
+    <string name="sheet_link_ready">Pripravené na stiahnutie</string>
+    <string name="sheet_link_idle">Čaká sa na odkaz</string>
+    <string name="sheet_link_failed">Odkaz nie je dostupný</string>
+    <string name="sheet_file_name">Súbor</string>
+    <string name="sheet_file_size">Veľkosť</string>
+    <string name="sheet_file_unknown">Neznáme</string>
+    <string name="sheet_resume">Pokračovanie</string>
+    <string name="sheet_resume_yes">Podporované</string>
+    <string name="sheet_resume_no">Nepodporované</string>
+    <string name="sheet_browser_body">Tento odkaz otvára stránku, nie súbor. Na pokračovanie použi prehliadač.</string>
+    <string name="sheet_open_browser">Otvoriť v prehliadači</string>
+    <string name="sheet_download_soon">Stiahnuť</string>
+    <string name="sheet_tag_latest">Najnovšie</string>
+    <string name="sheet_tag_recent">Nedávne</string>
+    <string name="sheet_tag_older">Staršie</string>
+</resources>

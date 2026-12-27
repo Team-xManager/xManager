@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>Tự do cho mọi người</item>
+        <item>Chúng tôi đã trở lại!</item>
+        <item>Lại trở lại rồi</item>
+        <item>Spotify của bạn, luật của bạn.</item>
+        <item>Không quảng cáo, tính năng mới và tự do</item>
+        <item>Vá bằng cả trái tim</item>
+        <item>Không quảng cáo, không lo lắng</item>
+        <item>Âm nhạc không giới hạn</item>
+        <item>Bản mới, nhạc mới</item>
+        <item>Cùng ứng dụng, xương sống mới</item>
+        <item>Chúng tôi không bao giờ rời đi</item>
+        <item>Đừng làm chúng tôi nổi tiếng lần nữa.</item>
+        <item>Chúng tôi luôn có cách</item>
+        <item>Trở lại mạnh mẽ hơn</item>
+    </string-array>
+
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_downloads">Tải xuống</string>
+    <string name="nav_settings">Cài đặt</string>
+
+    <string name="home_subtitle">Không quảng cáo, tính năng mới và tự do</string>
+    <string name="home_empty_title">Chưa có danh mục</string>
+    <string name="home_empty_body">Danh sách phiên bản sẽ xuất hiện ở đây khi backend được kết nối.</string>
+    <string name="home_installed_title">Đã cài đặt</string>
+    <string name="home_installed_none">Spotify chưa được cài trên thiết bị này.</string>
+
+    <string name="downloads_title">Tải xuống</string>
+    <string name="downloads_empty_title">Không có gì đang tải</string>
+    <string name="downloads_empty_body">Các bản bạn tải sẽ xuất hiện ở đây kèm tiến độ, tốc độ và tiếp tục.</string>
+    <string name="downloads_active">Đang chạy</string>
+    <string name="downloads_history">Lịch sử</string>
+    <string name="downloads_clear">Xóa</string>
+    <string name="downloads_clear_title">Xóa các bản tải xuống?</string>
+    <string name="downloads_clear_body">Việc này xóa toàn bộ lịch sử tải xuống và xóa mọi tệp đã tải khỏi thiết bị của bạn.</string>
+    <string name="downloads_clear_continue">Tiếp tục</string>
+    <string name="download_started">Đã bắt đầu tải</string>
+    <string name="download_paused">Đã tạm dừng</string>
+    <string name="download_queued">Đang chờ bắt đầu…</string>
+    <string name="download_of">%1$s trên %2$s</string>
+    <string name="download_eta">còn %1$s</string>
+    <string name="download_failed">Tải xuống thất bại</string>
+    <string name="download_cancelled">Đã hủy</string>
+    <string name="download_ready">%1$s · sẵn sàng cài đặt</string>
+    <string name="install_done">Đã cài đặt</string>
+    <string name="install_checking">Đang kiểm tra bản…</string>
+    <string name="install_installing">Đang cài đặt…</string>
+    <string name="install_permission_body">Cho phép xManager cài ứng dụng, rồi thử lại.</string>
+    <string name="install_permission_action">Cho phép cài đặt</string>
+
+    <string name="settings_title">Cài đặt</string>
+    <string name="settings_back">Quay lại</string>
+    <string name="settings_save">Lưu</string>
+
+    <string name="settings_general_title">Chung</string>
+    <string name="settings_general_subtitle">Giao diện và tùy chọn danh sách</string>
+    <string name="settings_updates_title">Cập nhật</string>
+    <string name="settings_updates_subtitle">Cài đặt cập nhật và changelog</string>
+    <string name="settings_advance_title">Nâng cao</string>
+    <string name="settings_advance_subtitle">Công cụ thêm, kết nối và tùy chọn năng lượng</string>
+    <string name="settings_about_title">Giới thiệu</string>
+    <string name="settings_about_subtitle">Thông tin ứng dụng và hỗ trợ</string>
+
+    <string name="settings_section_appearance">Giao diện</string>
+    <string name="settings_theme">Chủ đề</string>
+    <string name="settings_theme_system">Hệ thống</string>
+    <string name="settings_theme_light">Sáng</string>
+    <string name="settings_theme_dark">Tối</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">Hệ thống theo điện thoại của bạn. AMOLED dùng màu đen tuyệt đối để tiết kiệm pin.</string>
+    <string name="app_icon_section_title">Biểu tượng ứng dụng</string>
+    <string name="app_icon_section_summary">Chọn biểu tượng xManager dùng trên màn hình chính.</string>
+    <string name="app_icon_default_title">Mặc định</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">Màu động</string>
+    <string name="dynamic_color_summary">Dùng màu do thiết bị của bạn cung cấp</string>
+    <string name="dynamic_color_needs_default">Chỉ có với màu nhấn Emerald mặc định</string>
+    <string name="accent_title">Màu nhấn</string>
+    <string name="accent_summary">Chọn màu nhấn của ứng dụng. Emerald giữ màu động luôn khả dụng.</string>
+    <string name="pure_black_title">Chủ đề đen tuyệt đối</string>
+    <string name="pure_black_summary">Dùng nền đen tuyệt đối cho chủ đề tối</string>
+    <string name="language_title">Ngôn ngữ</string>
+    <string name="language_summary">Chọn ngôn ngữ hiển thị của ứng dụng</string>
+    <string name="language_system">Mặc định của hệ thống</string>
+    <string name="download_via_title">Tải qua</string>
+    <string name="download_via_summary">Chọn chỉ Wi-Fi hoặc cho phép dữ liệu di động</string>
+    <string name="download_via_wifi">Chỉ Wi-Fi</string>
+    <string name="download_via_any">Wi-Fi hoặc dữ liệu di động</string>
+    <string name="settings_section_lists">Danh sách</string>
+    <string name="home_sort_title">Sắp xếp Trang chủ</string>
+    <string name="home_sort_summary">Chọn cách sắp xếp ứng dụng ở Trang chủ</string>
+    <string name="download_sort_title">Sắp xếp tải xuống</string>
+    <string name="download_sort_summary">Chọn cách sắp xếp các bản tải xuống</string>
+    <string name="version_sort_title">Sắp xếp phiên bản</string>
+    <string name="version_sort_summary">Chọn cách sắp xếp các phiên bản</string>
+    <string name="sort_newest">Mới nhất trước</string>
+    <string name="sort_oldest">Cũ nhất trước</string>
+    <string name="sort_name">Tên (A đến Z)</string>
+    <string name="sort_size">Dung lượng (lớn nhất trước)</string>
+
+    <string name="updates_launch_check_title">Kiểm tra cập nhật khi mở</string>
+    <string name="updates_launch_check_summary">Tự động kiểm tra bản mới nhất mỗi lần bạn mở xManager.</string>
+    <string name="updates_launch_message_title">Hiện thông báo cập nhật khi mở</string>
+    <string name="updates_launch_message_summary">Hiển thị thông báo trong ứng dụng khi bản mới nhất thay đổi.</string>
+    <string name="updates_check_now">Kiểm tra cập nhật</string>
+    <string name="updates_download_update">Tải bản cập nhật</string>
+    <string name="update_notifications_title">Thông báo cập nhật</string>
+    <string name="update_notifications_summary">Nhận thông báo khi có thay đổi mới trong ứng dụng</string>
+
+    <string name="backend_title">Backend</string>
+    <string name="backend_summary">Đổi liên kết nguồn danh mục ứng dụng</string>
+    <string name="settings_backend_body">Các URL danh mục thêm được thử trước cái tích hợp sẵn.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">Ủng hộ bằng quảng cáo</string>
+    <string name="ads_support_summary">Giữ quảng cáo giúp phát triển, sửa lỗi và duy trì liên tục.</string>
+    <string name="ads_rewarded_summary">Video hiển thị trước khi bắt đầu tải xuống.</string>
+    <string name="ads_rewarded_title">Quảng cáo có thưởng</string>
+    <string name="ads_interstitial_summary">Quảng cáo toàn màn hình khi chuyển và quay lại ứng dụng.</string>
+    <string name="ads_interstitial_title">Quảng cáo xen kẽ</string>
+    <string name="ads_banner_summary">Dải hiển thị phía trên thanh tab.</string>
+    <string name="ads_banner_title">Quảng cáo biểu ngữ</string>
+    <string name="battery_optimization_title">Tối ưu pin</string>
+    <string name="battery_optimization_summary">Tùy chọn. Tắt nó giúp các kiểm tra nền chạy đáng tin cậy hơn.</string>
+    <string name="debug_section_title">Công cụ</string>
+    <string name="backend_health_title">Trạng thái ứng dụng</string>
+    <string name="backend_health_summary">Kiểm tra nguồn danh mục có phản hồi và liệt kê bao nhiêu ứng dụng.</string>
+    <string name="settings_backup_export_title">Xuất bản sao cài đặt</string>
+    <string name="settings_backup_export_summary">Lưu tùy chọn và backend riêng vào tệp</string>
+    <string name="settings_backup_import_title">Nhập bản sao cài đặt</string>
+    <string name="settings_backup_import_summary">Khôi phục tệp sao lưu xManager trước đó</string>
+    <string name="settings_clear_downloads">Xóa các bản tải xuống</string>
+    <string name="settings_clear_downloads_body">Xóa mọi bản đã tải và dòng lịch sử của nó.</string>
+    <string name="status_checking">Đang kiểm tra…</string>
+    <string name="status_backup_saved">Đã lưu bản sao</string>
+    <string name="status_backup_restored">Đã khôi phục bản sao</string>
+    <string name="status_backup_failed">Không đọc được tệp sao lưu đó</string>
+    <string name="status_cleared">Đã xóa các bản tải xuống</string>
+
+    <string name="device_info_title">Giới thiệu thiết bị</string>
+    <string name="about_tagline">Tự do cho mọi người</string>
+    <string name="about_description_title">Giới thiệu xManager</string>
+    <string name="settings_about_body">xManager 6.0 · viết lại bằng Kotlin và Jetpack Compose</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">Báo lỗi</string>
+    <string name="about_issue_summary">Gửi lỗi, chi tiết chưa mượt, hoặc ý tưởng giúp xManager tốt hơn.</string>
+    <string name="about_contributors_title">Những người đứng sau xManager</string>
+    <string name="about_contributors_summary">Gặp gỡ những người đóng góp GitHub của dự án.</string>
+    <string name="about_supporters_title">Những người ủng hộ xManager</string>
+    <string name="about_supporters_summary">Tất cả những ai đã đóng góp trên Ko-fi.</string>
+    <string name="about_supporters_open">Mở trên Ko-fi</string>
+    <string name="about_supporters_loading">Đang tải danh sách ủng hộ…</string>
+    <string name="about_supporters_failed">Không tải được danh sách ủng hộ từ Ko-fi.</string>
+    <string name="about_supporters_loaded">Cảm ơn tất cả %1$d người ủng hộ.</string>
+    <string name="about_licenses_title">Thư viện và ghi công</string>
+    <string name="about_licenses_summary">Xem các công cụ và thành phần mã nguồn mở làm nên xManager.</string>
+
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">Kiểm tra lần cuối: %1$s</string>
+    <string name="updates_last_seen">Bản phát hành thấy gần nhất: %1$s</string>
+    <string name="updates_last_notified">Bản phát hành được báo gần nhất: %1$s</string>
+    <string name="updates_never">Chưa bao giờ</string>
+    <string name="updates_notifications_on">Thông báo: Bật</string>
+    <string name="updates_notifications_off">Thông báo: Tắt</string>
+    <string name="updates_view_changelog">Xem changelog</string>
+    <string name="updates_checking">Đang kiểm tra…</string>
+    <string name="updates_up_to_date">Không có bản phát hành mới.</string>
+    <string name="updates_check_failed">Không kết nối được GitHub.</string>
+    <string name="updates_new_release">Đã có bản phát hành mới.</string>
+    <string name="updates_latest_release">Bản phát hành mới nhất: %1$s</string>
+    <string name="updates_changelog_loading">Đang tải ghi chú phát hành…</string>
+    <string name="updates_open_on_github">Mở trên GitHub</string>
+    <string name="updates_no_notes">Bản phát hành này không có ghi chú.</string>
+    <string name="about_contributors_failed">Không tải được người đóng góp từ GitHub.</string>
+    <string name="about_contributors_loading">Đang tải người đóng góp.</string>
+
+    <string name="settings_value_default">Mặc định</string>
+    <string name="settings_value_custom">Tùy chỉnh</string>
+    <string name="battery_optimization_value_optimized">Đã tối ưu</string>
+    <string name="battery_optimization_value_unrestricted">Không giới hạn</string>
+    <string name="backend_what_title">Mục đích</string>
+    <string name="backend_what_body">Mục này quyết định nơi tải dữ liệu ứng dụng, phiên bản và cập nhật backend. Để trống để dùng backend mặc định tích hợp.\n\nDán liên kết trực tiếp tới một JSON danh mục kết thúc bằng .json và phải dùng https. Các liên kết tải xuống bên trong phải trỏ thẳng tới tệp APK, nếu không tính năng tải xuống trong ứng dụng không thể bắt đầu. Chỉ thêm nguồn bạn tin cậy.</string>
+    <string name="app_status_title">Trạng thái ứng dụng</string>
+    <string name="app_status_summary">Xem trạng thái backend, bộ nhớ đệm, thông báo và cập nhật</string>
+    <string name="export_report_title">Xuất báo cáo ứng dụng</string>
+    <string name="export_report_summary">Lưu báo cáo dạng văn bản về trạng thái ứng dụng vào tệp</string>
+    <string name="status_report_saved">Đã lưu báo cáo</string>
+
+    <string name="about_section_title">Giới thiệu %1$s</string>
+    <string name="about_section_body">Duyệt mọi bản phát hành đã sửa và quản lý các bản tải có chữ ký.</string>
+    <string name="about_quick_links">Liên kết nhanh</string>
+    <string name="about_link_website">Trang web</string>
+    <string name="about_link_website_summary">Trang chính thức và tin dự án</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">Trò chuyện và thông báo cộng đồng</string>
+    <string name="about_link_donate">Ủng hộ</string>
+    <string name="about_link_donate_summary">Hỗ trợ việc duy trì ứng dụng</string>
+    <string name="about_link_github_summary">Mã nguồn, commit và lịch sử lỗi</string>
+    <string name="about_contributors_loaded">Đã tải %1$d người đóng góp từ GitHub.</string>
+    <string name="about_contributors_thanks">Cảm ơn bạn đã giúp %1$s tiến lên.</string>
+    <string name="about_contributors_open">Mở trên GitHub</string>
+    <string name="device_line_version">Phiên bản: %1$s (%2$d)</string>
+    <string name="device_line_build">Loại bản: %1$s</string>
+    <string name="device_line_model">Mẫu máy: %1$s</string>
+    <string name="device_line_android">Phiên bản Android: %1$s (%2$d)</string>
+    <string name="device_line_arch">Arch hỗ trợ: %1$s</string>
+
+    <string name="ad_loading">Đang tải quảng cáo…</string>
+
+    <string name="action_refresh">Làm mới</string>
+    <string name="action_open">Mở</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_close">Đóng</string>
+    <string name="action_pause">Tạm dừng</string>
+    <string name="action_resume">Tiếp tục</string>
+    <string name="action_stop">Dừng</string>
+    <string name="action_remove">Gỡ</string>
+    <string name="action_retry">Thử lại</string>
+    <string name="action_install">Cài đặt</string>
+    <string name="action_uninstall">Gỡ cài đặt</string>
+    <string name="action_continue">Tiếp tục</string>
+
+    <string name="home_search_hint">Tìm ứng dụng</string>
+    <string name="home_retry">Thử lại</string>
+    <string name="home_versions_count">%1$d bản</string>
+    <string name="home_latest">Mới nhất</string>
+    <string name="home_source">Nguồn: %1$s</string>
+    <string name="home_error_title">Không tải được danh mục</string>
+    <string name="home_no_results">Không có ứng dụng nào khớp \"%1$s\"</string>
+    <string name="home_refreshing">Đang làm mới…</string>
+
+    <string name="sheet_missing_title">Không tìm thấy bản</string>
+    <string name="sheet_missing_body">Danh mục đã được làm mới khi bảng này đang mở.</string>
+    <string name="sheet_builds">Các bản</string>
+    <string name="sheet_version_label">Phiên bản khả dụng</string>
+    <string name="sheet_information">Thông tin</string>
+    <string name="sheet_arch">Kiến trúc</string>
+    <string name="sheet_hash">Hash MD5</string>
+    <string name="sheet_arch_unknown">Không rõ</string>
+    <string name="sheet_arch_universal">Đa nền tảng</string>
+    <string name="sheet_arch_reading">Đang đọc APK…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">Changelog</string>
+    <string name="sheet_link_checking">Đang kiểm tra liên kết…</string>
+    <string name="sheet_link_ready">Sẵn sàng tải</string>
+    <string name="sheet_link_idle">Đang chờ liên kết</string>
+    <string name="sheet_link_failed">Liên kết không khả dụng</string>
+    <string name="sheet_file_name">Tệp</string>
+    <string name="sheet_file_size">Dung lượng</string>
+    <string name="sheet_file_unknown">Không rõ</string>
+    <string name="sheet_resume">Tiếp tục</string>
+    <string name="sheet_resume_yes">Được hỗ trợ</string>
+    <string name="sheet_resume_no">Không hỗ trợ</string>
+    <string name="sheet_browser_body">Liên kết này mở một trang, không phải tệp. Hãy dùng trình duyệt để tiếp tục.</string>
+    <string name="sheet_open_browser">Mở trong trình duyệt</string>
+    <string name="sheet_download_soon">Tải xuống</string>
+    <string name="sheet_tag_latest">Mới nhất</string>
+    <string name="sheet_tag_recent">Gần đây</string>
+    <string name="sheet_tag_older">Cũ hơn</string>
+    <string name="status_urls_rejected">Chỉ chấp nhận liên kết https của danh mục kết thúc bằng .json</string>
+    <string name="settings_close">Đóng</string>
+    <string name="update_dialog_title">Đã có bản cập nhật mới</string>
+    <string name="update_dialog_installed">Bạn đang dùng phiên bản %1$s.</string>
+    <string name="update_dialog_download">Tải xuống ngay</string>
+    <string name="update_dialog_later">Để sau</string>
+    <string name="home_fetching">Đang tải danh mục…</string>
+    <string name="update_dialog_update">Cập nhật</string>
+</resources>

@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>Ελευθερία για όλους</item>
+        <item>Επιστρέψαμε δυναμικά!</item>
+        <item>Πάλι στο παιχνίδι</item>
+        <item>Το Spotify σου, οι κανόνες σου.</item>
+        <item>Χωρίς διαφημίσεις, νέες λειτουργίες και ελευθερία</item>
+        <item>Μπαλωμένο με αγάπη</item>
+        <item>Χωρίς διαφημίσεις, χωρίς έννοιες</item>
+        <item>Μουσική χωρίς όρια</item>
+        <item>Φρέσκο build, φρέσκα τραγούδια</item>
+        <item>Ίδια εφαρμογή, νέα θεμέλια</item>
+        <item>Δεν φεύγουμε ποτέ</item>
+        <item>Μη μας κάνετε ξανά διάσημους.</item>
+        <item>Πάντα βρίσκουμε τον τρόπο</item>
+        <item>Επιστρέψαμε πιο δυνατοί</item>
+    </string-array>
+
+    <string name="nav_home">Αρχική</string>
+    <string name="nav_downloads">Λήψεις</string>
+    <string name="nav_settings">Ρυθμίσεις</string>
+
+    <string name="home_subtitle">Χωρίς διαφημίσεις, νέες λειτουργίες και ελευθερία</string>
+    <string name="home_empty_title">Δεν υπάρχει κατάλογος ακόμα</string>
+    <string name="home_empty_body">Η λίστα εκδόσεων θα εμφανιστεί εδώ μόλις συνδεθεί το backend.</string>
+    <string name="home_installed_title">Εγκατεστημένο</string>
+    <string name="home_installed_none">Το Spotify δεν είναι εγκατεστημένο σε αυτή τη συσκευή.</string>
+
+    <string name="downloads_title">Λήψεις</string>
+    <string name="downloads_empty_title">Καμία λήψη σε εξέλιξη</string>
+    <string name="downloads_empty_body">Τα builds που κατεβάζετε θα εμφανίζονται εδώ με πρόοδο, ταχύτητα και συνέχιση.</string>
+    <string name="downloads_active">Τώρα</string>
+    <string name="downloads_history">Ιστορικό</string>
+    <string name="downloads_clear">Εκκαθάριση</string>
+    <string name="downloads_clear_title">Εκκαθάριση λήψεων;</string>
+    <string name="downloads_clear_body">Αυτό αφαιρεί όλο το ιστορικό λήψεων και διαγράφει κάθε ληφθέν αρχείο από τη συσκευή σας.</string>
+    <string name="downloads_clear_continue">Συνέχεια</string>
+    <string name="download_started">Η λήψη ξεκίνησε</string>
+    <string name="download_paused">Σε παύση</string>
+    <string name="download_queued">Αναμονή για έναρξη…</string>
+    <string name="download_of">%1$s από %2$s</string>
+    <string name="download_eta">απομένουν %1$s</string>
+    <string name="download_failed">Η λήψη απέτυχε</string>
+    <string name="download_cancelled">Ακυρώθηκε</string>
+    <string name="download_ready">%1$s · έτοιμο για εγκατάσταση</string>
+    <string name="install_done">Εγκαταστάθηκε</string>
+    <string name="install_checking">Έλεγχος του build…</string>
+    <string name="install_installing">Γίνεται εγκατάσταση…</string>
+    <string name="install_permission_body">Επιτρέψτε στο xManager να εγκαθιστά εφαρμογές και δοκιμάστε ξανά.</string>
+    <string name="install_permission_action">Να επιτρέπονται οι εγκαταστάσεις</string>
+
+    <string name="settings_title">Ρυθμίσεις</string>
+    <string name="settings_back">Πίσω</string>
+    <string name="settings_save">Αποθήκευση</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">Γενικά</string>
+    <string name="settings_general_subtitle">Προτιμήσεις θέματος και λιστών</string>
+    <string name="settings_updates_title">Ενημερώσεις</string>
+    <string name="settings_updates_subtitle">Ρυθμίσεις ενημερώσεων και ιστορικό αλλαγών</string>
+    <string name="settings_advance_title">Για προχωρημένους</string>
+    <string name="settings_advance_subtitle">Πρόσθετα εργαλεία, σύνδεση και επιλογές ενέργειας</string>
+    <string name="settings_about_title">Σχετικά</string>
+    <string name="settings_about_subtitle">Πληροφορίες εφαρμογής και στοιχεία υποστήριξης</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">Εμφάνιση</string>
+    <string name="settings_theme">Θέμα</string>
+    <string name="settings_theme_system">Σύστημα</string>
+    <string name="settings_theme_light">Φωτεινό</string>
+    <string name="settings_theme_dark">Σκοτεινό</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">Το σύστημα ακολουθεί το τηλέφωνό σας. Το AMOLED χρησιμοποιεί αληθινό μαύρο για εξοικονόμηση μπαταρίας.</string>
+    <string name="app_icon_section_title">Εικονίδιο εφαρμογής</string>
+    <string name="app_icon_section_summary">Επιλέξτε ποιο εικονίδιο εκκίνησης χρησιμοποιεί το xManager.</string>
+    <string name="app_icon_default_title">Προεπιλογή</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">Δυναμικά χρώματα</string>
+    <string name="dynamic_color_summary">Χρήση των χρωμάτων που παρέχει η συσκευή σας</string>
+    <string name="dynamic_color_needs_default">Διαθέσιμο μόνο με την προεπιλεγμένη πράσινη τονισμένη απόχρωση</string>
+    <string name="accent_title">Χρώμα τονισμού</string>
+    <string name="accent_summary">Επιλέξτε το χρώμα τονισμού της εφαρμογής. Το σμαραγδί διατηρεί διαθέσιμα τα δυναμικά χρώματα.</string>
+    <string name="pure_black_title">Θέμα απόλυτου μαύρου</string>
+    <string name="pure_black_summary">Χρήση φόντου απόλυτου μαύρου στο σκοτεινό θέμα</string>
+    <string name="language_title">Γλώσσα</string>
+    <string name="language_summary">Επιλέξτε τη γλώσσα εμφάνισης της εφαρμογής</string>
+    <string name="language_system">Προεπιλογή συστήματος</string>
+    <string name="download_via_title">Λήψη μέσω</string>
+    <string name="download_via_summary">Επιλέξτε μόνο Wi-Fi ή να επιτρέπεται και η χρήση δεδομένων κινητής</string>
+    <string name="download_via_wifi">Μόνο Wi-Fi</string>
+    <string name="download_via_any">Wi-Fi ή δεδομένα κινητής</string>
+    <string name="settings_section_lists">Λίστες</string>
+    <string name="home_sort_title">Ταξινόμηση αρχικής</string>
+    <string name="home_sort_summary">Επιλέξτε πώς ταξινομούνται οι εφαρμογές στην αρχική</string>
+    <string name="download_sort_title">Ταξινόμηση λήψεων</string>
+    <string name="download_sort_summary">Επιλέξτε πώς ταξινομούνται οι λήψεις</string>
+    <string name="version_sort_title">Ταξινόμηση εκδόσεων</string>
+    <string name="version_sort_summary">Επιλέξτε πώς ταξινομούνται οι εκδόσεις</string>
+    <string name="sort_newest">Νεότερα πρώτα</string>
+    <string name="sort_oldest">Παλαιότερα πρώτα</string>
+    <string name="sort_name">Όνομα (A έως Z)</string>
+    <string name="sort_size">Μέγεθος (μεγαλύτερα πρώτα)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">Έλεγχος ενημερώσεων στην εκκίνηση</string>
+    <string name="updates_launch_check_summary">Αυτόματος έλεγχος της τελευταίας έκδοσης κάθε φορά που ανοίγετε το xManager.</string>
+    <string name="updates_launch_message_title">Εμφάνιση μηνύματος ενημέρωσης στην εκκίνηση</string>
+    <string name="updates_launch_message_summary">Εμφάνιση μηνύματος μέσα στην εφαρμογή όταν αλλάζει η τελευταία έκδοση.</string>
+    <string name="updates_check_now">Έλεγχος για ενημερώσεις</string>
+    <string name="updates_download_update">Λήψη ενημέρωσης</string>
+    <string name="update_notifications_title">Ειδοποιήσεις ενημερώσεων</string>
+    <string name="update_notifications_summary">Ειδοποίηση όταν εμφανίζονται νέες αλλαγές στην εφαρμογή</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">Backend</string>
+    <string name="backend_summary">Αλλαγή του συνδέσμου πηγής του καταλόγου εφαρμογών</string>
+    <string name="settings_backend_body">Πρόσθετα URL καταλόγου δοκιμάζονται πριν από το ενσωματωμένο.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">Υποστήριξη διαφημίσεων</string>
+    <string name="ads_support_summary">Η διατήρηση των διαφημίσεων βοηθά στην υποστήριξη της ανάπτυξης, των διορθώσεων και της συνεχούς συντήρησης.</string>
+    <string name="ads_banner_title">Διαφημίσεις banner</string>
+    <string name="ads_banner_summary">Η λωρίδα που εμφανίζεται πάνω από τη γραμμή καρτελών.</string>
+    <string name="ads_interstitial_title">Διαφημίσεις παρεμβολής</string>
+    <string name="ads_interstitial_summary">Διαφημίσεις πλήρους οθόνης όταν μετακινείστε και επιστρέφετε στην εφαρμογή.</string>
+    <string name="ads_rewarded_title">Διαφημίσεις με ανταμοιβή</string>
+    <string name="ads_rewarded_summary">Το βίντεο που εμφανίζεται πριν ξεκινήσει η λήψη.</string>
+    <string name="battery_optimization_title">Βελτιστοποίηση μπαταρίας</string>
+    <string name="battery_optimization_summary">Προαιρετικό. Η απενεργοποίηση της βελτιστοποίησης μπορεί να βοηθήσει τους ελέγχους στο παρασκήνιο να λειτουργούν πιο αξιόπιστα.</string>
+    <string name="debug_section_title">Εργαλεία</string>
+    <string name="backend_health_title">Κατάσταση εφαρμογής</string>
+    <string name="backend_health_summary">Ελέγξτε ότι η πηγή του καταλόγου αποκρίνεται και πόσες εφαρμογές περιλαμβάνει.</string>
+    <string name="settings_backup_export_title">Εξαγωγή αντιγράφου ασφαλείας ρυθμίσεων</string>
+    <string name="settings_backup_export_summary">Αποθήκευση προτιμήσεων και προσαρμοσμένων backend σε αρχείο</string>
+    <string name="settings_backup_import_title">Εισαγωγή αντιγράφου ασφαλείας ρυθμίσεων</string>
+    <string name="settings_backup_import_summary">Επαναφορά ενός προηγούμενου αντιγράφου ασφαλείας του xManager</string>
+    <string name="settings_clear_downloads">Εκκαθάριση λήψεων</string>
+    <string name="settings_clear_downloads_body">Διαγραφή κάθε ληφθέντος build και της γραμμής ιστορικού του.</string>
+    <string name="status_checking">Έλεγχος…</string>
+    <string name="status_backup_saved">Το αντίγραφο ασφαλείας αποθηκεύτηκε</string>
+    <string name="status_backup_restored">Το αντίγραφο ασφαλείας επαναφέρθηκε</string>
+    <string name="status_backup_failed">Δεν ήταν δυνατή η ανάγνωση αυτού του αντιγράφου ασφαλείας</string>
+    <string name="status_cleared">Οι λήψεις εκκαθαρίστηκαν</string>
+
+    <!-- About -->
+    <string name="device_info_title">Σχετικά με τη συσκευή</string>
+    <string name="about_tagline">Ελευθερία για όλους</string>
+    <string name="about_description_title">Σχετικά με το xManager</string>
+    <string name="settings_about_body">xManager 6.0 · γραμμένο από την αρχή σε Kotlin και Jetpack Compose</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">Αναφορά προβλήματος</string>
+    <string name="about_issue_summary">Στείλτε σφάλματα, ατέλειες ή ιδέες που θα μπορούσαν να κάνουν το xManager καλύτερο.</string>
+    <string name="about_contributors_title">Οι άνθρωποι πίσω από το xManager</string>
+    <string name="about_contributors_summary">Γνωρίστε τους συντελεστές του GitHub πίσω από το έργο.</string>
+    <string name="about_supporters_title">Υποστηρικτές του xManager</string>
+    <string name="about_supporters_summary">Όλοι όσοι συνέβαλαν στο Ko-fi.</string>
+    <string name="about_supporters_open">Άνοιγμα στο Ko-fi</string>
+    <string name="about_supporters_loading">Φόρτωση υποστηρικτών…</string>
+    <string name="about_supporters_failed">Δεν ήταν δυνατή η φόρτωση υποστηρικτών από το Ko-fi.</string>
+    <string name="about_supporters_loaded">Ευχαριστούμε και τους %1$d υποστηρικτές.</string>
+    <string name="about_licenses_title">Βιβλιοθήκες και αναγνωρίσεις</string>
+    <string name="about_licenses_summary">Δείτε τα εργαλεία ανοικτού κώδικα και τα στοιχεία που κινούν το xManager.</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">Τελευταίος έλεγχος: %1$s</string>
+    <string name="updates_last_seen">Τελευταία έκδοση που εμφανίστηκε: %1$s</string>
+    <string name="updates_last_notified">Τελευταία έκδοση για την οποία ειδοποιηθήκατε: %1$s</string>
+    <string name="updates_never">Ποτέ</string>
+    <string name="updates_notifications_on">Ειδοποιήσεις: Ενεργές</string>
+    <string name="updates_notifications_off">Ειδοποιήσεις: Ανενεργές</string>
+    <string name="updates_view_changelog">Προβολή ιστορικού αλλαγών</string>
+    <string name="updates_checking">Έλεγχος…</string>
+    <string name="updates_up_to_date">Δεν βρέθηκε νέα έκδοση.</string>
+    <string name="updates_check_failed">Δεν ήταν δυνατή η πρόσβαση στο GitHub.</string>
+    <string name="updates_new_release">Μια νέα έκδοση είναι διαθέσιμη.</string>
+    <string name="updates_latest_release">Τελευταία έκδοση: %1$s</string>
+    <string name="updates_changelog_loading">Φόρτωση σημειώσεων έκδοσης…</string>
+    <string name="updates_open_on_github">Άνοιγμα στο GitHub</string>
+    <string name="updates_no_notes">Αυτή η έκδοση δεν έχει σημειώσεις.</string>
+    <string name="about_contributors_failed">Δεν ήταν δυνατή η φόρτωση των συντελεστών από το GitHub.</string>
+    <string name="about_contributors_loading">Φόρτωση συντελεστών.</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">Προεπιλογή</string>
+    <string name="settings_value_custom">Προσαρμοσμένο</string>
+    <string name="battery_optimization_value_optimized">Βελτιστοποιημένη</string>
+    <string name="battery_optimization_value_unrestricted">Χωρίς περιορισμούς</string>
+    <string name="backend_what_title">Σε τι χρησιμεύει</string>
+    <string name="backend_what_body">Αυτό ελέγχει από πού φορτώνονται τα δεδομένα εφαρμογών, οι εκδόσεις και οι ενημερώσεις του backend. Αφήστε το κενό για να συνεχίσετε να χρησιμοποιείτε το ενσωματωμένο προεπιλεγμένο backend.\n\nΕπικολλήστε έναν απευθείας σύνδεσμο προς ένα JSON καταλόγου που τελειώνει σε .json και πρέπει να χρησιμοποιεί https. Οι σύνδεσμοι λήψης του πρέπει να δείχνουν απευθείας στα αρχεία APK, αλλιώς η λήψη μέσα στην εφαρμογή δεν μπορεί να ξεκινήσει. Προσθέστε μόνο μια πηγή που εμπιστεύεστε.</string>
+    <string name="app_status_title">Κατάσταση εφαρμογής</string>
+    <string name="app_status_summary">Προβολή κατάστασης backend, προσωρινής μνήμης, ειδοποιήσεων και ενημερώσεων</string>
+    <string name="export_report_title">Εξαγωγή αναφοράς εφαρμογής</string>
+    <string name="export_report_summary">Αποθήκευση γραπτής αναφοράς της κατάστασης της εφαρμογής σε αρχείο</string>
+    <string name="status_report_saved">Η αναφορά αποθηκεύτηκε</string>
+    <string name="status_urls_rejected">Γίνονται δεκτοί μόνο σύνδεσμοι JSON καταλόγου με https που τελειώνουν σε .json</string>
+    <string name="settings_close">Κλείσιμο</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">Διαθέσιμη νέα ενημέρωση</string>
+    <string name="update_dialog_installed">Χρησιμοποιείτε την έκδοση %1$s.</string>
+    <string name="update_dialog_download">Λήψη τώρα</string>
+    <string name="update_dialog_update">Ενημέρωση</string>
+    <string name="update_dialog_later">Αργότερα</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">Σχετικά με το %1$s</string>
+    <string name="about_section_body">Περιηγηθείτε σε όλες τις τροποποιημένες εκδόσεις και διαχειριστείτε τις υπογεγραμμένες λήψεις.</string>
+    <string name="about_quick_links">Γρήγοροι σύνδεσμοι</string>
+    <string name="about_link_website">Ιστότοπος</string>
+    <string name="about_link_website_summary">Επίσημος ιστότοπος και ενημερώσεις του έργου</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">Συνομιλία κοινότητας και ανακοινώσεις</string>
+    <string name="about_link_donate">Δωρεά</string>
+    <string name="about_link_donate_summary">Υποστηρίξτε τη συνεχή συντήρηση της εφαρμογής</string>
+    <string name="about_link_github_summary">Πηγαίος κώδικας, commits και ιστορικό προβλημάτων</string>
+    <string name="about_contributors_loaded">Φορτώθηκαν %1$d συντελεστές από το GitHub.</string>
+    <string name="about_contributors_thanks">Ευχαριστούμε που βοηθάτε το %1$s να προχωρά μπροστά.</string>
+    <string name="about_contributors_open">Άνοιγμα στο GitHub</string>
+    <string name="device_line_version">Έκδοση: %1$s (%2$d)</string>
+    <string name="device_line_build">Τύπος build: %1$s</string>
+    <string name="device_line_model">Μοντέλο: %1$s</string>
+    <string name="device_line_android">Έκδοση Android: %1$s (%2$d)</string>
+    <string name="device_line_arch">Υποστηριζόμενες αρχιτεκτονικές: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">Φόρτωση διαφήμισης…</string>
+
+    <string name="action_refresh">Ανανέωση</string>
+    <string name="action_open">Άνοιγμα</string>
+    <string name="action_cancel">Άκυρο</string>
+    <string name="action_close">Κλείσιμο</string>
+    <string name="action_pause">Παύση</string>
+    <string name="action_resume">Συνέχιση</string>
+    <string name="action_stop">Διακοπή</string>
+    <string name="action_remove">Αφαίρεση</string>
+    <string name="action_retry">Δοκιμάστε ξανά</string>
+    <string name="action_install">Εγκατάσταση</string>
+    <string name="action_uninstall">Απεγκατάσταση</string>
+    <string name="action_continue">Συνέχεια</string>
+
+    <string name="home_search_hint">Αναζήτηση εφαρμογών</string>
+    <string name="home_retry">Δοκιμάστε ξανά</string>
+    <string name="home_versions_count">%1$d builds</string>
+    <string name="home_latest">Τελευταία</string>
+    <string name="home_source">Πηγή: %1$s</string>
+    <string name="home_error_title">Δεν ήταν δυνατή η φόρτωση του καταλόγου</string>
+    <string name="home_no_results">Καμία εφαρμογή δεν ταιριάζει με \"%1$s\"</string>
+    <string name="home_refreshing">Ανανέωση…</string>
+    <string name="home_fetching">Λήψη καταλόγων…</string>
+
+    <string name="sheet_missing_title">Το build δεν βρέθηκε</string>
+    <string name="sheet_missing_body">Ο κατάλογος ανανεώθηκε όσο αυτό το φύλλο ήταν ανοιχτό.</string>
+    <string name="sheet_builds">Builds</string>
+    <string name="sheet_version_label">Διαθέσιμη έκδοση</string>
+    <string name="sheet_information">Πληροφορίες</string>
+    <string name="sheet_arch">Αρχιτεκτονικές</string>
+    <string name="sheet_hash">Κατακερματισμός MD5</string>
+    <string name="sheet_arch_unknown">Άγνωστο</string>
+    <string name="sheet_arch_universal">Γενικό</string>
+    <string name="sheet_arch_reading">Ανάγνωση του APK…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">Ιστορικό αλλαγών</string>
+    <string name="sheet_link_checking">Έλεγχος του συνδέσμου…</string>
+    <string name="sheet_link_ready">Έτοιμο για λήψη</string>
+    <string name="sheet_link_idle">Αναμονή για τον σύνδεσμο</string>
+    <string name="sheet_link_failed">Ο σύνδεσμος δεν είναι διαθέσιμος</string>
+    <string name="sheet_file_name">Αρχείο</string>
+    <string name="sheet_file_size">Μέγεθος</string>
+    <string name="sheet_file_unknown">Άγνωστο</string>
+    <string name="sheet_resume">Συνέχιση λήψης</string>
+    <string name="sheet_resume_yes">Υποστηρίζεται</string>
+    <string name="sheet_resume_no">Δεν υποστηρίζεται</string>
+    <string name="sheet_browser_body">Αυτός ο σύνδεσμος ανοίγει σελίδα, όχι αρχείο. Χρησιμοποιήστε το πρόγραμμα περιήγησης για να συνεχίσετε.</string>
+    <string name="sheet_open_browser">Άνοιγμα στο πρόγραμμα περιήγησης</string>
+    <string name="sheet_download_soon">Λήψη</string>
+    <string name="sheet_tag_latest">Τελευταία</string>
+    <string name="sheet_tag_recent">Πρόσφατη</string>
+    <string name="sheet_tag_older">Παλαιότερη</string>
+</resources>

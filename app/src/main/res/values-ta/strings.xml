@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>அனைவருக்கும் சுதந்திரம்</item>
+        <item>நாங்கள் மீண்டும் வந்துவிட்டோம்!</item>
+        <item>மீண்டும் தொடங்கியது</item>
+        <item>உங்கள் Spotify, உங்கள் விதிகள்.</item>
+        <item>விளம்பரம் இல்லை, புதிய அம்சங்கள் &amp; சுதந்திரம்</item>
+        <item>அன்புடன் பேட்ச் செய்யப்பட்டது</item>
+        <item>விளம்பரம் இல்லை, கவலை இல்லை</item>
+        <item>எல்லை இல்லாத இசை</item>
+        <item>புதிய பில்ட், புதிய இசை</item>
+        <item>அதே ஆப், புதிய எலும்புக்கூடு</item>
+        <item>நாங்கள் ஒருபோதும் விலகுவதில்லை</item>
+        <item>எங்களை மீண்டும் பிரபலமாக்காதீர்கள்.</item>
+        <item>நாங்கள் எப்போதும் வழி கண்டுபிடிப்போம்</item>
+        <item>மேலும் வலுவாக திரும்பி வந்தோம்</item>
+    </string-array>
+
+    <string name="nav_home">முகப்பு</string>
+    <string name="nav_downloads">பதிவிறக்கங்கள்</string>
+    <string name="nav_settings">அமைப்புகள்</string>
+
+    <string name="home_subtitle">விளம்பரம் இல்லை, புதிய அம்சங்கள் &amp; சுதந்திரம்</string>
+    <string name="home_empty_title">இன்னும் பட்டியல் இல்லை</string>
+    <string name="home_empty_body">பின்தளம் இணைக்கப்பட்டதும் பதிப்புகளின் பட்டியல் இங்கே தோன்றும்.</string>
+    <string name="home_installed_title">நிறுவப்பட்டது</string>
+    <string name="home_installed_none">இந்தச் சாதனத்தில் Spotify நிறுவப்படவில்லை.</string>
+
+    <string name="downloads_title">பதிவிறக்கங்கள்</string>
+    <string name="downloads_empty_title">எதுவும் பதிவிறக்கப்படவில்லை</string>
+    <string name="downloads_empty_body">நீங்கள் பதிவிறக்கும் பில்ட்கள் முன்னேற்றம், வேகம் மற்றும் தொடர்ச்சியுடன் இங்கே தோன்றும்.</string>
+    <string name="downloads_active">இப்போது</string>
+    <string name="downloads_history">வரலாறு</string>
+    <string name="downloads_clear">அழி</string>
+    <string name="downloads_clear_title">பதிவிறக்கங்களை அழிக்கவா?</string>
+    <string name="downloads_clear_body">இது அனைத்து பதிவிறக்க வரலாற்றையும் நீக்கி, உங்கள் சாதனத்திலிருந்து பதிவிறக்கிய அனைத்து கோப்புகளையும் அழிக்கும்.</string>
+    <string name="downloads_clear_continue">தொடர்க</string>
+    <string name="download_started">பதிவிறக்கம் தொடங்கியது</string>
+    <string name="download_paused">இடைநிறுத்தப்பட்டது</string>
+    <string name="download_queued">தொடங்கக் காத்திருக்கிறது…</string>
+    <string name="download_of">%2$s இல் %1$s</string>
+    <string name="download_eta">%1$s மீதம்</string>
+    <string name="download_failed">பதிவிறக்கம் தோல்வியடைந்தது</string>
+    <string name="download_cancelled">ரத்து செய்யப்பட்டது</string>
+    <string name="download_ready">%1$s · நிறுவத் தயார்</string>
+    <string name="install_done">நிறுவப்பட்டது</string>
+    <string name="install_checking">பில்ட் சரிபார்க்கப்படுகிறது…</string>
+    <string name="install_installing">நிறுவப்படுகிறது…</string>
+    <string name="install_permission_body">xManager ஆப்களை நிறுவ அனுமதி கொடுத்து, பிறகு மீண்டும் முயலவும்.</string>
+    <string name="install_permission_action">நிறுவ அனுமதிக்க</string>
+
+    <string name="settings_title">அமைப்புகள்</string>
+    <string name="settings_back">பின்செல்</string>
+    <string name="settings_save">சேமி</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">பொது</string>
+    <string name="settings_general_subtitle">தீம் மற்றும் பட்டியல் விருப்பங்கள்</string>
+    <string name="settings_updates_title">புதுப்பிப்புகள்</string>
+    <string name="settings_updates_subtitle">புதுப்பிப்பு அமைப்புகள் மற்றும் மாற்றப் பட்டியல்</string>
+    <string name="settings_advance_title">மேம்பட்டது</string>
+    <string name="settings_advance_subtitle">கூடுதல் கருவிகள், இணைப்பு மற்றும் சக்தி விருப்பங்கள்</string>
+    <string name="settings_about_title">பற்றி</string>
+    <string name="settings_about_subtitle">ஆப் தகவல் மற்றும் ஆதரவு விவரங்கள்</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">தோற்றம்</string>
+    <string name="settings_theme">தீம்</string>
+    <string name="settings_theme_system">கணினி</string>
+    <string name="settings_theme_light">வெளிர்</string>
+    <string name="settings_theme_dark">இருள்</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">கணினி என்பது உங்கள் போனைப் பின்பற்றும். AMOLED மின்கலத்தைச் சேமிக்க உண்மையான கருப்பைப் பயன்படுத்தும்.</string>
+    <string name="app_icon_section_title">ஆப் ஐகான்</string>
+    <string name="app_icon_section_summary">xManager எந்த லாஞ்சர் ஐகானைப் பயன்படுத்த வேண்டும் என்பதைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="app_icon_default_title">இயல்பு</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">மாறும் நிறம்</string>
+    <string name="dynamic_color_summary">உங்கள் சாதனம் தரும் நிறங்களைப் பயன்படுத்தவும்</string>
+    <string name="dynamic_color_needs_default">இயல்பு Emerald அழுத்த நிறத்துடன் மட்டுமே கிடைக்கும்</string>
+    <string name="accent_title">அழுத்த நிறம்</string>
+    <string name="accent_summary">ஆப்பின் அழுத்த நிறத்தைத் தேர்வு செய்யவும். Emerald வைத்தால் மாறும் நிறம் கிடைக்கும்.</string>
+    <string name="pure_black_title">முழு கருப்பு தீம்</string>
+    <string name="pure_black_summary">இருள் தீமிற்கு முழு கருப்பு பின்னணியைப் பயன்படுத்தவும்</string>
+    <string name="language_title">மொழி</string>
+    <string name="language_summary">ஆப்பின் காட்சி மொழியைத் தேர்வு செய்யவும்</string>
+    <string name="language_system">கணினி இயல்பு</string>
+    <string name="download_via_title">இதன் வழியே பதிவிறக்கு</string>
+    <string name="download_via_summary">Wi-Fi மட்டும் அல்லது மொபைல் தரவு அனுமதி என்பதைத் தேர்வு செய்யவும்</string>
+    <string name="download_via_wifi">Wi-Fi மட்டும்</string>
+    <string name="download_via_any">Wi-Fi அல்லது மொபைல் தரவு</string>
+    <string name="settings_section_lists">பட்டியல்கள்</string>
+    <string name="home_sort_title">முகப்பு வரிசை</string>
+    <string name="home_sort_summary">முகப்பில் ஆப்கள் எந்த வரிசையில் வர வேண்டும் என்பதைத் தேர்வு செய்யவும்</string>
+    <string name="download_sort_title">பதிவிறக்க வரிசை</string>
+    <string name="download_sort_summary">பதிவிறக்கங்கள் எந்த வரிசையில் வர வேண்டும் என்பதைத் தேர்வு செய்யவும்</string>
+    <string name="version_sort_title">பதிப்பு வரிசை</string>
+    <string name="version_sort_summary">பதிப்புகள் எந்த வரிசையில் வர வேண்டும் என்பதைத் தேர்வு செய்யவும்</string>
+    <string name="sort_newest">புதியது முதலில்</string>
+    <string name="sort_oldest">பழையது முதலில்</string>
+    <string name="sort_name">பெயர் (A முதல் Z வரை)</string>
+    <string name="sort_size">அளவு (பெரியது முதலில்)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">திறக்கும்போது புதுப்பிப்புகளைச் சரிபார்</string>
+    <string name="updates_launch_check_summary">நீங்கள் xManager திறக்கும் ஒவ்வொரு முறையும் சமீபத்திய வெளியீடு தானாகச் சரிபார்க்கப்படும்.</string>
+    <string name="updates_launch_message_title">திறக்கும்போது புதுப்பிப்பு செய்தியைக் காட்டு</string>
+    <string name="updates_launch_message_summary">சமீபத்திய வெளியீடு மாறும்போது ஆப்பிற்குள் செய்தியைக் காட்டவும்.</string>
+    <string name="updates_check_now">புதுப்பிப்புகளைச் சரிபார்</string>
+    <string name="updates_download_update">புதுப்பிப்பைப் பதிவிறக்கு</string>
+    <string name="update_notifications_title">புதுப்பிப்பு அறிவிப்புகள்</string>
+    <string name="update_notifications_summary">ஆப்பில் புதிய மாற்றங்கள் வரும்போது அறிவிப்பு பெறவும்</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">பின்தளம்</string>
+    <string name="backend_summary">ஆப் பட்டியல் மூல இணைப்பை மாற்றவும்</string>
+    <string name="settings_backend_body">கூடுதல் பட்டியல் URL கள் உள்ளமைந்த URL க்கு முன் முயற்சிக்கப்படும்.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">விளம்பரங்களை ஆதரிக்க</string>
+    <string name="ads_support_summary">விளம்பரங்களை இயக்கத்தில் வைத்திருப்பது மேம்பாடு, சரிசெய்தல் மற்றும் தொடர்ச்சியான பராமரிப்புக்கு உதவும்.</string>
+    <string name="ads_banner_title">பேனர் விளம்பரங்கள்</string>
+    <string name="ads_banner_summary">தாவல் பட்டிக்கு மேலே காட்டப்படும் பட்டை.</string>
+    <string name="ads_interstitial_title">இடைநிலை விளம்பரங்கள்</string>
+    <string name="ads_interstitial_summary">ஆப்பில் நகர்ந்து செல்லும்போதும் திரும்பி வரும்போதும் முழுத்திரை விளம்பரங்கள்.</string>
+    <string name="ads_rewarded_title">பரிசு விளம்பரங்கள்</string>
+    <string name="ads_rewarded_summary">பதிவிறக்கம் தொடங்கும் முன் காட்டப்படும் காணொளி.</string>
+    <string name="battery_optimization_title">மின்கல மேம்படுத்தல்</string>
+    <string name="battery_optimization_summary">விருப்பத்திற்குரியது. மேம்படுத்தலை முடக்கினால் பின்னணிச் சரிபார்ப்புகள் மேலும் நம்பகமாக இயங்கும்.</string>
+    <string name="debug_section_title">கருவிகள்</string>
+    <string name="backend_health_title">ஆப் நிலை</string>
+    <string name="backend_health_summary">பட்டியல் மூலம் பதிலளிக்கிறதா மற்றும் அதில் எத்தனை ஆப்கள் உள்ளன என்பதைச் சரிபார்க்கவும்.</string>
+    <string name="settings_backup_export_title">அமைப்பு காப்புப்பிரதியை ஏற்றுமதி செய்</string>
+    <string name="settings_backup_export_summary">விருப்பங்களையும் தனிப்பயன் பின்தளங்களையும் ஒரு கோப்பில் சேமிக்கவும்</string>
+    <string name="settings_backup_import_title">அமைப்பு காப்புப்பிரதியை இறக்குமதி செய்</string>
+    <string name="settings_backup_import_summary">முந்தைய xManager காப்புப்பிரதி கோப்பை மீட்டெடுக்கவும்</string>
+    <string name="settings_clear_downloads">பதிவிறக்கங்களை அழி</string>
+    <string name="settings_clear_downloads_body">பதிவிறக்கிய ஒவ்வொரு பில்ட்டையும் அதன் வரலாற்று வரிசையையும் நீக்கவும்.</string>
+    <string name="status_checking">சரிபார்க்கிறது…</string>
+    <string name="status_backup_saved">காப்புப்பிரதி சேமிக்கப்பட்டது</string>
+    <string name="status_backup_restored">காப்புப்பிரதி மீட்டெடுக்கப்பட்டது</string>
+    <string name="status_backup_failed">அந்தக் காப்புப்பிரதி கோப்பைப் படிக்க முடியவில்லை</string>
+    <string name="status_cleared">பதிவிறக்கங்கள் அழிக்கப்பட்டன</string>
+
+    <!-- About -->
+    <string name="device_info_title">சாதனத்தைப் பற்றி</string>
+    <string name="about_tagline">அனைவருக்கும் சுதந்திரம்</string>
+    <string name="about_description_title">xManager பற்றி</string>
+    <string name="settings_about_body">xManager 6.0 · Kotlin மற்றும் Jetpack Compose இல் மீண்டும் எழுதப்பட்டது</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">சிக்கலைத் தெரிவிக்கவும்</string>
+    <string name="about_issue_summary">பிழைகள், குறைகள் அல்லது xManager ஐ மேம்படுத்தக்கூடிய யோசனைகளை அனுப்பவும்.</string>
+    <string name="about_contributors_title">xManager பின்னால் உள்ளவர்கள்</string>
+    <string name="about_contributors_summary">திட்டத்தின் பின்னால் உள்ள GitHub பங்களிப்பாளர்களைச் சந்திக்கவும்.</string>
+    <string name="about_supporters_title">xManager ஆதரவாளர்கள்</string>
+    <string name="about_supporters_summary">Ko-fi-இல் பங்களித்த அனைவரும்.</string>
+    <string name="about_supporters_open">Ko-fi-இல் திறக்கவும்</string>
+    <string name="about_supporters_loading">ஆதரவாளர்கள் ஏற்றப்படுகிறார்கள்…</string>
+    <string name="about_supporters_failed">Ko-fi-இல் இருந்து ஆதரவாளர்களை ஏற்ற முடியவில்லை.</string>
+    <string name="about_supporters_loaded">அனைத்து %1$d ஆதரவாளர்களுக்கும் நன்றி.</string>
+    <string name="about_licenses_title">நூலகங்கள் மற்றும் நன்றிகள்</string>
+    <string name="about_licenses_summary">xManager ஐ இயக்கும் திறந்த மூல கருவிகளையும் கூறுகளையும் பார்க்கவும்.</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">கடைசியாகச் சரிபார்த்தது: %1$s</string>
+    <string name="updates_last_seen">கடைசியாகப் பார்த்த வெளியீடு: %1$s</string>
+    <string name="updates_last_notified">கடைசியாக அறிவித்த வெளியீடு: %1$s</string>
+    <string name="updates_never">ஒருபோதும் இல்லை</string>
+    <string name="updates_notifications_on">அறிவிப்புகள்: இயக்கத்தில்</string>
+    <string name="updates_notifications_off">அறிவிப்புகள்: முடக்கத்தில்</string>
+    <string name="updates_view_changelog">மாற்றப் பட்டியலைப் பார்</string>
+    <string name="updates_checking">சரிபார்க்கிறது…</string>
+    <string name="updates_up_to_date">புதிய வெளியீடு எதுவும் இல்லை.</string>
+    <string name="updates_check_failed">GitHub ஐ அணுக முடியவில்லை.</string>
+    <string name="updates_new_release">புதிய வெளியீடு கிடைக்கிறது.</string>
+    <string name="updates_latest_release">சமீபத்திய வெளியீடு: %1$s</string>
+    <string name="updates_changelog_loading">வெளியீட்டுக் குறிப்புகள் ஏற்றப்படுகின்றன…</string>
+    <string name="updates_open_on_github">GitHub இல் திற</string>
+    <string name="updates_no_notes">இந்த வெளியீட்டில் குறிப்புகள் இல்லை.</string>
+    <string name="about_contributors_failed">GitHub இலிருந்து பங்களிப்பாளர்களை ஏற்ற முடியவில்லை.</string>
+    <string name="about_contributors_loading">பங்களிப்பாளர்கள் ஏற்றப்படுகின்றனர்.</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">இயல்பு</string>
+    <string name="settings_value_custom">தனிப்பயன்</string>
+    <string name="battery_optimization_value_optimized">மேம்படுத்தப்பட்டது</string>
+    <string name="battery_optimization_value_unrestricted">கட்டுப்பாடற்றது</string>
+    <string name="backend_what_title">இது எதற்கானது</string>
+    <string name="backend_what_body">ஆப் தரவு, பதிப்புகள் மற்றும் பின்தள புதுப்பிப்புகள் எங்கிருந்து ஏற்றப்படும் என்பதை இது கட்டுப்படுத்துகிறது. உள்ளமைந்த இயல்புநிலை பின்தளத்தைத் தொடர்ந்து பயன்படுத்த இதை காலியாக விடவும்.\n\n.json இல் முடியும் பட்டியல் JSON க்கான நேரடி இணைப்பை ஒட்டவும், அதில் https இருக்க வேண்டும். அதன் பதிவிறக்க இணைப்புகள் நேரடியாக APK கோப்புகளைச் சுட்ட வேண்டும், இல்லையேல் ஆப்பிற்குள் பதிவிறக்கம் தொடங்காது. நம்பகமான மூலத்தை மட்டுமே சேர்க்கவும்.</string>
+    <string name="app_status_title">ஆப் நிலை</string>
+    <string name="app_status_summary">பின்தளம், தற்காலிக சேமிப்பு, அறிவிப்பு மற்றும் புதுப்பிப்பு நிலையைப் பார்</string>
+    <string name="export_report_title">ஆப் அறிக்கையை ஏற்றுமதி செய்</string>
+    <string name="export_report_summary">ஆப் நிலையின் உரை அறிக்கையை ஒரு கோப்பில் சேமிக்கவும்</string>
+    <string name="status_report_saved">அறிக்கை சேமிக்கப்பட்டது</string>
+    <string name="status_urls_rejected">.json இல் முடியும் https பட்டியல் JSON இணைப்புகள் மட்டுமே ஏற்கப்படும்</string>
+    <string name="settings_close">மூடு</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">புதிய புதுப்பிப்பு கிடைக்கிறது</string>
+    <string name="update_dialog_installed">நீங்கள் பதிப்பு %1$s இல் உள்ளீர்கள்.</string>
+    <string name="update_dialog_download">இப்போது பதிவிறக்கு</string>
+    <string name="update_dialog_update">புதுப்பி</string>
+    <string name="update_dialog_later">பின்னர்</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">%1$s பற்றி</string>
+    <string name="about_section_body">மாற்றியமைக்கப்பட்ட அனைத்து வெளியீடுகளையும் உலாவி, கையொப்பமிட்ட பதிவிறக்கங்களை நிர்வகிக்கவும்.</string>
+    <string name="about_quick_links">விரைவு இணைப்புகள்</string>
+    <string name="about_link_website">இணையதளம்</string>
+    <string name="about_link_website_summary">அதிகாரப்பூர்வ தளம் மற்றும் திட்டப் புதுப்பிப்புகள்</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">சமூக அரட்டை மற்றும் அறிவிப்புகள்</string>
+    <string name="about_link_donate">நன்கொடை அளிக்க</string>
+    <string name="about_link_donate_summary">ஆப்பின் தொடர்ச்சியான பராமரிப்புக்கு ஆதரவு அளிக்கவும்</string>
+    <string name="about_link_github_summary">மூலம், கமிட்கள் மற்றும் சிக்கல் வரலாறு</string>
+    <string name="about_contributors_loaded">GitHub இலிருந்து %1$d பங்களிப்பாளர்கள் ஏற்றப்பட்டனர்.</string>
+    <string name="about_contributors_thanks">%1$s ஐ முன்னேற்ற உதவியதற்கு நன்றி.</string>
+    <string name="about_contributors_open">GitHub இல் திற</string>
+    <string name="device_line_version">பதிப்பு: %1$s (%2$d)</string>
+    <string name="device_line_build">பில்ட் வகை: %1$s</string>
+    <string name="device_line_model">மாதிரி: %1$s</string>
+    <string name="device_line_android">Android பதிப்பு: %1$s (%2$d)</string>
+    <string name="device_line_arch">ஆதரிக்கப்படும் கட்டமைப்புகள்: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">விளம்பரம் ஏற்றப்படுகிறது…</string>
+
+    <string name="action_refresh">புதுப்பி</string>
+    <string name="action_open">திற</string>
+    <string name="action_cancel">ரத்து செய்</string>
+    <string name="action_close">மூடு</string>
+    <string name="action_pause">இடைநிறுத்து</string>
+    <string name="action_resume">தொடர்</string>
+    <string name="action_stop">நிறுத்து</string>
+    <string name="action_remove">நீக்கு</string>
+    <string name="action_retry">மீண்டும் முயலவும்</string>
+    <string name="action_install">நிறுவு</string>
+    <string name="action_uninstall">நிறுவலை நீக்கு</string>
+    <string name="action_continue">தொடர்க</string>
+
+    <string name="home_search_hint">ஆப்களைத் தேடு</string>
+    <string name="home_retry">மீண்டும் முயலவும்</string>
+    <string name="home_versions_count">%1$d பில்ட்கள்</string>
+    <string name="home_latest">சமீபத்தியது</string>
+    <string name="home_source">மூலம்: %1$s</string>
+    <string name="home_error_title">பட்டியலை ஏற்ற முடியவில்லை</string>
+    <string name="home_no_results">\"%1$s\" உடன் பொருந்தும் ஆப்கள் இல்லை</string>
+    <string name="home_refreshing">புதுப்பிக்கிறது…</string>
+    <string name="home_fetching">பட்டியல்கள் பெறப்படுகின்றன…</string>
+
+    <string name="sheet_missing_title">பில்ட் கிடைக்கவில்லை</string>
+    <string name="sheet_missing_body">இந்தத் தாள் திறந்திருக்கும்போது பட்டியல் புதுப்பிக்கப்பட்டது.</string>
+    <string name="sheet_builds">பில்ட்கள்</string>
+    <string name="sheet_version_label">கிடைக்கும் பதிப்பு</string>
+    <string name="sheet_information">தகவல்</string>
+    <string name="sheet_arch">கட்டமைப்புகள்</string>
+    <string name="sheet_hash">MD5 ஹாஷ்</string>
+    <string name="sheet_arch_unknown">தெரியவில்லை</string>
+    <string name="sheet_arch_universal">உலகளாவியது</string>
+    <string name="sheet_arch_reading">APK படிக்கப்படுகிறது…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">மாற்றப் பட்டியல்</string>
+    <string name="sheet_link_checking">இணைப்பு சரிபார்க்கப்படுகிறது…</string>
+    <string name="sheet_link_ready">பதிவிறக்கத் தயார்</string>
+    <string name="sheet_link_idle">இணைப்பிற்காகக் காத்திருக்கிறது</string>
+    <string name="sheet_link_failed">இணைப்பு கிடைக்கவில்லை</string>
+    <string name="sheet_file_name">கோப்பு</string>
+    <string name="sheet_file_size">அளவு</string>
+    <string name="sheet_file_unknown">தெரியவில்லை</string>
+    <string name="sheet_resume">தொடர்ச்சி</string>
+    <string name="sheet_resume_yes">ஆதரிக்கப்படுகிறது</string>
+    <string name="sheet_resume_no">ஆதரிக்கப்படவில்லை</string>
+    <string name="sheet_browser_body">இந்த இணைப்பு கோப்பை அல்ல, ஒரு பக்கத்தைத் திறக்கும். தொடர உலாவியைப் பயன்படுத்தவும்.</string>
+    <string name="sheet_open_browser">உலாவியில் திற</string>
+    <string name="sheet_download_soon">பதிவிறக்கு</string>
+    <string name="sheet_tag_latest">சமீபத்தியது</string>
+    <string name="sheet_tag_recent">அண்மையது</string>
+    <string name="sheet_tag_older">பழையது</string>
+</resources>

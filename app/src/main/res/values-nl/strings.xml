@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>Vrijheid voor iedereen</item>
+        <item>We zijn er weer!</item>
+        <item>Weer terug aan zet</item>
+        <item>Jouw Spotify, jouw regels.</item>
+        <item>Advertentievrij, nieuwe functies &amp; vrijheid</item>
+        <item>Met liefde gepatcht</item>
+        <item>Geen advertenties, geen zorgen</item>
+        <item>Muziek zonder grenzen</item>
+        <item>Nieuwe build, nieuwe muziek</item>
+        <item>Dezelfde app, nieuwe botten</item>
+        <item>Wij gaan nooit weg</item>
+        <item>Maak ons niet weer populair.</item>
+        <item>Wij vinden altijd een weg</item>
+        <item>Sterker teruggekomen</item>
+    </string-array>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_settings">Instellingen</string>
+
+    <string name="home_subtitle">Advertentievrij, nieuwe functies &amp; vrijheid</string>
+    <string name="home_empty_title">Nog geen catalogus</string>
+    <string name="home_empty_body">De versielijst verschijnt hier zodra de backend is verbonden.</string>
+    <string name="home_installed_title">Geïnstalleerd</string>
+    <string name="home_installed_none">Spotify is niet geïnstalleerd op dit apparaat.</string>
+
+    <string name="downloads_title">Downloads</string>
+    <string name="downloads_empty_title">Niets aan het downloaden</string>
+    <string name="downloads_empty_body">Builds die je downloadt, verschijnen hier met voortgang, snelheid en hervatten.</string>
+    <string name="downloads_active">Nu</string>
+    <string name="downloads_history">Geschiedenis</string>
+    <string name="downloads_clear">Wissen</string>
+    <string name="downloads_clear_title">Downloads wissen?</string>
+    <string name="downloads_clear_body">Hiermee verwijder je alle downloadgeschiedenis en worden alle gedownloade bestanden van je apparaat verwijderd.</string>
+    <string name="downloads_clear_continue">Doorgaan</string>
+    <string name="download_started">Download gestart</string>
+    <string name="download_paused">Gepauzeerd</string>
+    <string name="download_queued">Wachten om te starten…</string>
+    <string name="download_of">%1$s van %2$s</string>
+    <string name="download_eta">nog %1$s</string>
+    <string name="download_failed">De download is mislukt</string>
+    <string name="download_cancelled">Geannuleerd</string>
+    <string name="download_ready">%1$s · klaar om te installeren</string>
+    <string name="install_done">Geïnstalleerd</string>
+    <string name="install_checking">Build wordt gecontroleerd…</string>
+    <string name="install_installing">Installeren…</string>
+    <string name="install_permission_body">Sta xManager toe apps te installeren en probeer het opnieuw.</string>
+    <string name="install_permission_action">Installaties toestaan</string>
+
+    <string name="settings_title">Instellingen</string>
+    <string name="settings_back">Terug</string>
+    <string name="settings_save">Opslaan</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">Algemeen</string>
+    <string name="settings_general_subtitle">Thema en lijstvoorkeuren</string>
+    <string name="settings_updates_title">Updates</string>
+    <string name="settings_updates_subtitle">Update-instellingen en changelog</string>
+    <string name="settings_advance_title">Geavanceerd</string>
+    <string name="settings_advance_subtitle">Extra hulpmiddelen, verbinding en energieopties</string>
+    <string name="settings_about_title">Over</string>
+    <string name="settings_about_subtitle">App-info en supportgegevens</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">Weergave</string>
+    <string name="settings_theme">Thema</string>
+    <string name="settings_theme_system">Systeem</string>
+    <string name="settings_theme_light">Licht</string>
+    <string name="settings_theme_dark">Donker</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">Systeem volgt je telefoon. AMOLED gebruikt echt zwart om de batterij te sparen.</string>
+    <string name="app_icon_section_title">App-pictogram</string>
+    <string name="app_icon_section_summary">Kies welk launcher-pictogram xManager gebruikt.</string>
+    <string name="app_icon_default_title">Standaard</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">Dynamische kleuren</string>
+    <string name="dynamic_color_summary">Gebruik kleuren van je apparaat</string>
+    <string name="dynamic_color_needs_default">Alleen beschikbaar met de standaard smaragdgroene accentkleur</string>
+    <string name="accent_title">Accentkleur</string>
+    <string name="accent_summary">Kies de accentkleur van de app. Alleen smaragdgroen houdt dynamische kleuren beschikbaar.</string>
+    <string name="pure_black_title">Puur zwart thema</string>
+    <string name="pure_black_summary">Gebruik puur zwarte achtergronden in het donkere thema</string>
+    <string name="language_title">Taal</string>
+    <string name="language_summary">Kies de weergavetaal van de app</string>
+    <string name="language_system">Systeemstandaard</string>
+    <string name="download_via_title">Downloaden via</string>
+    <string name="download_via_summary">Kies alleen Wi-Fi of sta mobiele data toe</string>
+    <string name="download_via_wifi">Alleen Wi-Fi</string>
+    <string name="download_via_any">Wi-Fi of mobiele data</string>
+    <string name="settings_section_lists">Lijsten</string>
+    <string name="home_sort_title">Sortering Start</string>
+    <string name="home_sort_summary">Kies hoe apps op Start worden gesorteerd</string>
+    <string name="download_sort_title">Sortering downloads</string>
+    <string name="download_sort_summary">Kies hoe downloads worden gesorteerd</string>
+    <string name="version_sort_title">Sortering versies</string>
+    <string name="version_sort_summary">Kies hoe versies worden gesorteerd</string>
+    <string name="sort_newest">Nieuwste eerst</string>
+    <string name="sort_oldest">Oudste eerst</string>
+    <string name="sort_name">Naam (A tot Z)</string>
+    <string name="sort_size">Grootte (grootste eerst)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">Bij opstarten controleren op updates</string>
+    <string name="updates_launch_check_summary">Controleer automatisch de nieuwste release wanneer je xManager opent.</string>
+    <string name="updates_launch_message_title">Updatemelding bij opstarten tonen</string>
+    <string name="updates_launch_message_summary">Toon een melding in de app wanneer de nieuwste release verandert.</string>
+    <string name="updates_check_now">Controleren op updates</string>
+    <string name="updates_download_update">Update downloaden</string>
+    <string name="update_notifications_title">Updatemeldingen</string>
+    <string name="update_notifications_summary">Ontvang een melding wanneer er nieuwe wijzigingen in de app verschijnen</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">Backend</string>
+    <string name="backend_summary">Wijzig de bronlink van de app-catalogus</string>
+    <string name="settings_backend_body">Extra catalogus-URL\'s worden geprobeerd vóór de ingebouwde.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">Advertenties steunen</string>
+    <string name="ads_support_summary">Advertenties aan laten staan helpt ontwikkeling, oplossingen en doorlopend onderhoud.</string>
+    <string name="ads_banner_title">Banneradvertenties</string>
+    <string name="ads_banner_summary">De strook die boven de tabbalk wordt getoond.</string>
+    <string name="ads_interstitial_title">Interstitial-advertenties</string>
+    <string name="ads_interstitial_summary">Schermvullende advertenties bij het wisselen en terugkeren naar de app.</string>
+    <string name="ads_rewarded_title">Rewarded-advertenties</string>
+    <string name="ads_rewarded_summary">De video die verschijnt voordat een download start.</string>
+    <string name="battery_optimization_title">Batterijoptimalisatie</string>
+    <string name="battery_optimization_summary">Optioneel. Uitschakelen kan achtergrondcontroles betrouwbaarder laten werken.</string>
+    <string name="debug_section_title">Hulpmiddelen</string>
+    <string name="backend_health_title">App-status</string>
+    <string name="backend_health_summary">Controleer of de catalogusbron antwoordt en hoeveel apps deze vermeldt.</string>
+    <string name="settings_backup_export_title">Back-up van instellingen exporteren</string>
+    <string name="settings_backup_export_summary">Sla voorkeuren en eigen backends op in een bestand</string>
+    <string name="settings_backup_import_title">Back-up van instellingen importeren</string>
+    <string name="settings_backup_import_summary">Herstel een eerder xManager-back-upbestand</string>
+    <string name="settings_clear_downloads">Downloads wissen</string>
+    <string name="settings_clear_downloads_body">Verwijder elke gedownloade build en de bijbehorende geschiedenisregel.</string>
+    <string name="status_checking">Controleren…</string>
+    <string name="status_backup_saved">Back-up opgeslagen</string>
+    <string name="status_backup_restored">Back-up hersteld</string>
+    <string name="status_backup_failed">Dat back-upbestand kon niet worden gelezen</string>
+    <string name="status_cleared">Downloads gewist</string>
+
+    <!-- About -->
+    <string name="device_info_title">Over apparaat</string>
+    <string name="about_tagline">Vrijheid voor iedereen</string>
+    <string name="about_description_title">Over xManager</string>
+    <string name="settings_about_body">xManager 6.0 · herschreven in Kotlin en Jetpack Compose</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">Probleem melden</string>
+    <string name="about_issue_summary">Stuur bugs, ruwe randjes of ideeën die xManager beter maken.</string>
+    <string name="about_contributors_title">Mensen achter xManager</string>
+    <string name="about_contributors_summary">Ontmoet de GitHub-bijdragers achter het project.</string>
+    <string name="about_supporters_title">Steuners van xManager</string>
+    <string name="about_supporters_summary">Iedereen die heeft bijgedragen op Ko-fi.</string>
+    <string name="about_supporters_open">Openen op Ko-fi</string>
+    <string name="about_supporters_loading">Steuners laden…</string>
+    <string name="about_supporters_failed">Steuners konden niet van Ko-fi worden geladen.</string>
+    <string name="about_supporters_loaded">Bedankt aan alle %1$d steuners.</string>
+    <string name="about_licenses_title">Bibliotheken en credits</string>
+    <string name="about_licenses_summary">Blader door de opensourcehulpmiddelen en -componenten achter xManager.</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">Laatst gecontroleerd: %1$s</string>
+    <string name="updates_last_seen">Laatst geziene release: %1$s</string>
+    <string name="updates_last_notified">Laatst gemelde release: %1$s</string>
+    <string name="updates_never">Nooit</string>
+    <string name="updates_notifications_on">Meldingen: ingeschakeld</string>
+    <string name="updates_notifications_off">Meldingen: uitgeschakeld</string>
+    <string name="updates_view_changelog">Changelog bekijken</string>
+    <string name="updates_checking">Controleren…</string>
+    <string name="updates_up_to_date">Geen nieuwe release gevonden.</string>
+    <string name="updates_check_failed">Kon GitHub niet bereiken.</string>
+    <string name="updates_new_release">Er is een nieuwe release beschikbaar.</string>
+    <string name="updates_latest_release">Nieuwste release: %1$s</string>
+    <string name="updates_changelog_loading">Release-opmerkingen laden…</string>
+    <string name="updates_open_on_github">Openen op GitHub</string>
+    <string name="updates_no_notes">Deze release heeft geen opmerkingen.</string>
+    <string name="about_contributors_failed">Kon bijdragers niet van GitHub laden.</string>
+    <string name="about_contributors_loading">Bijdragers laden.</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">Standaard</string>
+    <string name="settings_value_custom">Aangepast</string>
+    <string name="battery_optimization_value_optimized">Geoptimaliseerd</string>
+    <string name="battery_optimization_value_unrestricted">Onbeperkt</string>
+    <string name="backend_what_title">Waar dit voor dient</string>
+    <string name="backend_what_body">Dit bepaalt van waar appgegevens, versies en backend-updates worden geladen. Laat het leeg om de ingebouwde standaardbackend te blijven gebruiken.\n\nPlak een directe link naar een catalogus-JSON die eindigt op .json en https gebruikt. De downloadlinks moeten rechtstreeks naar de APK-bestanden wijzen, anders kan downloaden in de app niet starten. Voeg alleen een bron toe die je vertrouwt.</string>
+    <string name="app_status_title">App-status</string>
+    <string name="app_status_summary">Bekijk backend-, cache-, meldings- en updatestatus</string>
+    <string name="export_report_title">App-rapport exporteren</string>
+    <string name="export_report_summary">Sla een tekstrapport van de appstatus op in een bestand</string>
+    <string name="status_report_saved">Rapport opgeslagen</string>
+    <string name="status_urls_rejected">Alleen https-cataloguslinks die eindigen op .json worden geaccepteerd</string>
+    <string name="settings_close">Sluiten</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">Nieuwe update beschikbaar</string>
+    <string name="update_dialog_installed">Je hebt versie %1$s.</string>
+    <string name="update_dialog_download">Nu downloaden</string>
+    <string name="update_dialog_update">Bijwerken</string>
+    <string name="update_dialog_later">Later</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">Over %1$s</string>
+    <string name="about_section_body">Blader door alle aangepaste releases en beheer ondertekende downloads.</string>
+    <string name="about_quick_links">Snelkoppelingen</string>
+    <string name="about_link_website">Website</string>
+    <string name="about_link_website_summary">Officiële site en projectupdates</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">Communitychat en aankondigingen</string>
+    <string name="about_link_donate">Doneren</string>
+    <string name="about_link_donate_summary">Steun het doorlopende onderhoud van de app</string>
+    <string name="about_link_github_summary">Broncode, commits en probleemgeschiedenis</string>
+    <string name="about_contributors_loaded">%1$d bijdragers geladen van GitHub.</string>
+    <string name="about_contributors_thanks">Bedankt dat je %1$s vooruit helpt.</string>
+    <string name="about_contributors_open">Openen op GitHub</string>
+    <string name="device_line_version">Versie: %1$s (%2$d)</string>
+    <string name="device_line_build">Buildtype: %1$s</string>
+    <string name="device_line_model">Model: %1$s</string>
+    <string name="device_line_android">Android-versie: %1$s (%2$d)</string>
+    <string name="device_line_arch">Ondersteunde archs: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">Advertentie laden…</string>
+
+    <string name="action_refresh">Vernieuwen</string>
+    <string name="action_open">Openen</string>
+    <string name="action_cancel">Annuleren</string>
+    <string name="action_close">Sluiten</string>
+    <string name="action_pause">Pauzeren</string>
+    <string name="action_resume">Hervatten</string>
+    <string name="action_stop">Stoppen</string>
+    <string name="action_remove">Verwijderen</string>
+    <string name="action_retry">Opnieuw proberen</string>
+    <string name="action_install">Installeren</string>
+    <string name="action_uninstall">Deïnstalleren</string>
+    <string name="action_continue">Doorgaan</string>
+
+    <string name="home_search_hint">Apps zoeken</string>
+    <string name="home_retry">Opnieuw proberen</string>
+    <string name="home_versions_count">%1$d builds</string>
+    <string name="home_latest">Nieuwste</string>
+    <string name="home_source">Bron: %1$s</string>
+    <string name="home_error_title">Kon de catalogus niet laden</string>
+    <string name="home_no_results">Geen apps gevonden voor \"%1$s\"</string>
+    <string name="home_refreshing">Vernieuwen…</string>
+    <string name="home_fetching">Catalogussen ophalen…</string>
+
+    <string name="sheet_missing_title">Build niet gevonden</string>
+    <string name="sheet_missing_body">De catalogus is vernieuwd terwijl dit blad open was.</string>
+    <string name="sheet_builds">Builds</string>
+    <string name="sheet_version_label">Beschikbare versie</string>
+    <string name="sheet_information">Informatie</string>
+    <string name="sheet_arch">Architecturen</string>
+    <string name="sheet_hash">MD5-hash</string>
+    <string name="sheet_arch_unknown">Onbekend</string>
+    <string name="sheet_arch_universal">Universeel</string>
+    <string name="sheet_arch_reading">APK wordt gelezen…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">Changelog</string>
+    <string name="sheet_link_checking">Link wordt gecontroleerd…</string>
+    <string name="sheet_link_ready">Klaar om te downloaden</string>
+    <string name="sheet_link_idle">Wachten op de link</string>
+    <string name="sheet_link_failed">Link niet beschikbaar</string>
+    <string name="sheet_file_name">Bestand</string>
+    <string name="sheet_file_size">Grootte</string>
+    <string name="sheet_file_unknown">Onbekend</string>
+    <string name="sheet_resume">Hervatten</string>
+    <string name="sheet_resume_yes">Ondersteund</string>
+    <string name="sheet_resume_no">Niet ondersteund</string>
+    <string name="sheet_browser_body">Deze link opent een pagina en geen bestand. Gebruik de browser om verder te gaan.</string>
+    <string name="sheet_open_browser">Openen in browser</string>
+    <string name="sheet_download_soon">Downloaden</string>
+    <string name="sheet_tag_latest">Nieuwste</string>
+    <string name="sheet_tag_recent">Recent</string>
+    <string name="sheet_tag_older">Ouder</string>
+</resources>

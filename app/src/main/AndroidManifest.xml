@@ -1,55 +1,64 @@
-<manifest
-	xmlns:android="http://schemas.android.com/apk/res/android"
-	package="com.xc3fff0e.xmanager">
-	<uses-permission android:name="android.permission.INTERNET" />
-	<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-	<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
-	<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
-	<uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
-	<uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
-	<uses-permission android:name="android.permission.DOWNLOAD_WITHOUT_NOTIFICATION" />
-	<uses-permission android:name="android:name=com.google.android.gms.permission.AD_ID" />
-	<application
-		android:allowBackup="true"
-		android:icon="@mipmap/xmanager"
-		android:roundIcon="@mipmap/xmanager_round"
-		android:label="@string/app_name"
-		android:name=".xManager"
-		android:requestLegacyExternalStorage="true"
-		android:usesCleartextTraffic="true"
-		android:theme="@style/Theme_Origins">
-		<activity
-			android:name=".MainActivity"
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- In-app installer: xManager commits the APK itself, no other app opens it. -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+
+    <!-- Android 11+ hides other installed apps unless asked for. The installer
+         must see the app already on the phone to compare its signature and
+         version before committing an update. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
+
+    <!-- allowBackup is off on purpose: the backup would carry the download
+         history and the custom catalogue URLs, so a restored or crafted backup
+         could decide where xManager fetches APKs from on another device.
+         usesCleartextTraffic is off too: every endpoint is https and a URL the
+         user typed should not silently fall back to plain http. -->
+    <application
+        android:name=".XManagerApp"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.XManager"
+        android:usesCleartextTraffic="false">
+
+        <!-- AdMob app id (publisher 3319548483346434). -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="@string/admob_app_id" />
+
+        <!-- No launcher filter here: the two aliases below own it, so Settings
+             can switch the icon without reinstalling the app. The activity is
+             not exported either: the launcher reaches it through the aliases,
+             so nothing outside can start it directly. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:theme="@style/Theme.XManager.Starting" />
+
+        <activity-alias
+            android:name=".LauncherDefault"
+            android:enabled="true"
             android:exported="true"
-			android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
-			android:hardwareAccelerated="true"
-			android:supportsPictureInPicture="true"
-			android:windowSoftInputMode="stateHidden" />
-		<activity
-			android:name=".SplashActivity"
-			android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
-			android:hardwareAccelerated="true"
-			android:supportsPictureInPicture="true"
-			android:windowSoftInputMode="stateHidden">
-			<intent-filter>
-				<action android:name="android.intent.action.MAIN" />
-				<category android:name="android.intent.category.LAUNCHER" />
-			</intent-filter>
-		</activity>
-		<activity
-			android:name=".DebugActivity"
-            android:exported="true"
-			android:screenOrientation="portrait" />
-		<activity
-			android:name="com.google.android.gms.ads.AdActivity"
-            android:exported="true"
-			android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
-			android:theme="@android:style/Theme.Translucent" />
-		<meta-data
-			android:name="com.google.android.gms.version"
-			android:value="@integer/google_play_services_version" />
-		<uses-library
-			android:name="org.apache.http.legacy"
-			android:required="false" />
-	</application>
+            android:icon="@mipmap/ic_launcher"
+            android:label="@string/app_name"
+            android:roundIcon="@mipmap/ic_launcher"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+    </application>
+
 </manifest>

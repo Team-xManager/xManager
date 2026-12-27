@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>อิสรภาพสำหรับทุกคน</item>
+        <item>เรากลับมาแล้ว!</item>
+        <item>กลับมาอีกครั้ง</item>
+        <item>Spotify ของคุณ กฎของคุณ</item>
+        <item>ไร้โฆษณา ฟีเจอร์ใหม่ และอิสรภาพ</item>
+        <item>แพตช์ด้วยความรัก</item>
+        <item>ไม่มีโฆษณา ไม่มีกังวล</item>
+        <item>ดนตรีไร้ขีดจำกัด</item>
+        <item>บิลด์ใหม่ เพลงใหม่</item>
+        <item>แอปเดิม โครงสร้างใหม่</item>
+        <item>เราไม่เคยจากไป</item>
+        <item>อย่าทำให้เรากลายเป็นที่นิยมอีกเลย</item>
+        <item>เราหาทางออกได้เสมอ</item>
+        <item>กลับมาแข็งแกร่งกว่าเดิม</item>
+    </string-array>
+
+    <string name="nav_home">หน้าแรก</string>
+    <string name="nav_downloads">ดาวน์โหลด</string>
+    <string name="nav_settings">การตั้งค่า</string>
+
+    <string name="home_subtitle">ไร้โฆษณา ฟีเจอร์ใหม่ และอิสรภาพ</string>
+    <string name="home_empty_title">ยังไม่มีแคตตาล็อก</string>
+    <string name="home_empty_body">รายการเวอร์ชันจะแสดงที่นี่เมื่อเชื่อมต่อแบ็กเอนด์แล้ว</string>
+    <string name="home_installed_title">ติดตั้งแล้ว</string>
+    <string name="home_installed_none">อุปกรณ์นี้ยังไม่ได้ติดตั้ง Spotify</string>
+
+    <string name="downloads_title">ดาวน์โหลด</string>
+    <string name="downloads_empty_title">ไม่มีการดาวน์โหลด</string>
+    <string name="downloads_empty_body">บิลด์ที่คุณดาวน์โหลดจะแสดงที่นี่พร้อมความคืบหน้า ความเร็ว และการดาวน์โหลดต่อ</string>
+    <string name="downloads_active">ตอนนี้</string>
+    <string name="downloads_history">ประวัติ</string>
+    <string name="downloads_clear">ล้าง</string>
+    <string name="downloads_clear_title">ล้างรายการดาวน์โหลด?</string>
+    <string name="downloads_clear_body">การทำเช่นนี้จะลบประวัติการดาวน์โหลดทั้งหมดและลบไฟล์ที่ดาวน์โหลดไว้ทุกไฟล์ออกจากอุปกรณ์ของคุณ</string>
+    <string name="downloads_clear_continue">ดำเนินการต่อ</string>
+    <string name="download_started">เริ่มดาวน์โหลดแล้ว</string>
+    <string name="download_paused">หยุดชั่วคราว</string>
+    <string name="download_queued">กำลังรอเริ่ม…</string>
+    <string name="download_of">%1$s จาก %2$s</string>
+    <string name="download_eta">เหลือ %1$s</string>
+    <string name="download_failed">ดาวน์โหลดล้มเหลว</string>
+    <string name="download_cancelled">ยกเลิกแล้ว</string>
+    <string name="download_ready">%1$s · พร้อมติดตั้ง</string>
+    <string name="install_done">ติดตั้งแล้ว</string>
+    <string name="install_checking">กำลังตรวจสอบบิลด์…</string>
+    <string name="install_installing">กำลังติดตั้ง…</string>
+    <string name="install_permission_body">อนุญาตให้ xManager ติดตั้งแอปได้ แล้วลองอีกครั้ง</string>
+    <string name="install_permission_action">อนุญาตการติดตั้ง</string>
+
+    <string name="settings_title">การตั้งค่า</string>
+    <string name="settings_back">ย้อนกลับ</string>
+    <string name="settings_save">บันทึก</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">ทั่วไป</string>
+    <string name="settings_general_subtitle">ธีมและการตั้งค่ารายการ</string>
+    <string name="settings_updates_title">การอัปเดต</string>
+    <string name="settings_updates_subtitle">การตั้งค่าการอัปเดตและบันทึกการเปลี่ยนแปลง</string>
+    <string name="settings_advance_title">ขั้นสูง</string>
+    <string name="settings_advance_subtitle">เครื่องมือเพิ่มเติม การเชื่อมต่อ และตัวเลือกการใช้พลังงาน</string>
+    <string name="settings_about_title">เกี่ยวกับ</string>
+    <string name="settings_about_subtitle">ข้อมูลแอปและรายละเอียดการช่วยเหลือ</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">รูปลักษณ์</string>
+    <string name="settings_theme">ธีม</string>
+    <string name="settings_theme_system">ระบบ</string>
+    <string name="settings_theme_light">สว่าง</string>
+    <string name="settings_theme_dark">มืด</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">ระบบจะทำตามโทรศัพท์ของคุณ ส่วน AMOLED ใช้สีดำสนิทเพื่อประหยัดแบตเตอรี่</string>
+    <string name="app_icon_section_title">ไอคอนแอป</string>
+    <string name="app_icon_section_summary">เลือกไอคอนตัวเรียกใช้งานที่ xManager ใช้</string>
+    <string name="app_icon_default_title">ค่าเริ่มต้น</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">สีแบบไดนามิก</string>
+    <string name="dynamic_color_summary">ใช้สีที่อุปกรณ์ของคุณกำหนดให้</string>
+    <string name="dynamic_color_needs_default">ใช้ได้เฉพาะกับสีเน้น Emerald ค่าเริ่มต้นเท่านั้น</string>
+    <string name="accent_title">สีเน้น</string>
+    <string name="accent_summary">เลือกสีเน้นของแอป การใช้ Emerald จะยังใช้สีแบบไดนามิกได้</string>
+    <string name="pure_black_title">ธีมดำสนิท</string>
+    <string name="pure_black_summary">ใช้พื้นหลังสีดำสนิทสำหรับธีมมืด</string>
+    <string name="language_title">ภาษา</string>
+    <string name="language_summary">เลือกภาษาที่ใช้แสดงผลในแอป</string>
+    <string name="language_system">ค่าเริ่มต้นของระบบ</string>
+    <string name="download_via_title">ดาวน์โหลดผ่าน</string>
+    <string name="download_via_summary">เลือกใช้เฉพาะ Wi-Fi หรืออนุญาตข้อมูลเคลื่อนที่</string>
+    <string name="download_via_wifi">เฉพาะ Wi-Fi</string>
+    <string name="download_via_any">Wi-Fi หรือข้อมูลเคลื่อนที่</string>
+    <string name="settings_section_lists">รายการ</string>
+    <string name="home_sort_title">การเรียงลำดับหน้าแรก</string>
+    <string name="home_sort_summary">เลือกวิธีเรียงแอปในหน้าแรก</string>
+    <string name="download_sort_title">การเรียงลำดับการดาวน์โหลด</string>
+    <string name="download_sort_summary">เลือกวิธีเรียงรายการดาวน์โหลด</string>
+    <string name="version_sort_title">การเรียงลำดับเวอร์ชัน</string>
+    <string name="version_sort_summary">เลือกวิธีเรียงเวอร์ชัน</string>
+    <string name="sort_newest">ใหม่สุดก่อน</string>
+    <string name="sort_oldest">เก่าสุดก่อน</string>
+    <string name="sort_name">ชื่อ (A ถึง Z)</string>
+    <string name="sort_size">ขนาด (ใหญ่สุดก่อน)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">ตรวจหาการอัปเดตเมื่อเปิดแอป</string>
+    <string name="updates_launch_check_summary">ตรวจหารีลีสล่าสุดอัตโนมัติทุกครั้งที่คุณเปิด xManager</string>
+    <string name="updates_launch_message_title">แสดงข้อความอัปเดตเมื่อเปิดแอป</string>
+    <string name="updates_launch_message_summary">แสดงข้อความในแอปเมื่อรีลีสล่าสุดมีการเปลี่ยนแปลง</string>
+    <string name="updates_check_now">ตรวจหาการอัปเดต</string>
+    <string name="updates_download_update">ดาวน์โหลดการอัปเดต</string>
+    <string name="update_notifications_title">การแจ้งเตือนการอัปเดต</string>
+    <string name="update_notifications_summary">รับการแจ้งเตือนเมื่อมีการเปลี่ยนแปลงใหม่ในแอป</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">แบ็กเอนด์</string>
+    <string name="backend_summary">เปลี่ยนลิงก์แหล่งแคตตาล็อกของแอป</string>
+    <string name="settings_backend_body">URL แคตตาล็อกเพิ่มเติมจะถูกทดลองก่อน URL ที่มาพร้อมแอป</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">สนับสนุนโฆษณา</string>
+    <string name="ads_support_summary">การเปิดโฆษณาไว้ช่วยสนับสนุนการพัฒนา การแก้ไข และการดูแลอย่างต่อเนื่อง</string>
+    <string name="ads_banner_title">โฆษณาแบบแบนเนอร์</string>
+    <string name="ads_banner_summary">แถบที่แสดงเหนือแถบแท็บ</string>
+    <string name="ads_interstitial_title">โฆษณาแบบคั่นหน้า</string>
+    <string name="ads_interstitial_summary">โฆษณาเต็มจอเมื่อเปลี่ยนหน้าหรือกลับเข้าสู่แอป</string>
+    <string name="ads_rewarded_title">โฆษณาแบบรับรางวัล</string>
+    <string name="ads_rewarded_summary">วิดีโอที่แสดงก่อนเริ่มดาวน์โหลด</string>
+    <string name="battery_optimization_title">การปรับแต่งแบตเตอรี่</string>
+    <string name="battery_optimization_summary">ไม่บังคับ การปิดการปรับแต่งอาจช่วยให้การตรวจสอบเบื้องหลังทำงานได้เสถียรขึ้น</string>
+    <string name="debug_section_title">เครื่องมือ</string>
+    <string name="backend_health_title">สถานะแอป</string>
+    <string name="backend_health_summary">ตรวจสอบว่าแหล่งแคตตาล็อกตอบสนองหรือไม่ และมีแอปกี่รายการ</string>
+    <string name="settings_backup_export_title">ส่งออกสำรองการตั้งค่า</string>
+    <string name="settings_backup_export_summary">บันทึกการตั้งค่าและแบ็กเอนด์ที่กำหนดเองลงในไฟล์</string>
+    <string name="settings_backup_import_title">นำเข้าสำรองการตั้งค่า</string>
+    <string name="settings_backup_import_summary">กู้คืนไฟล์สำรองของ xManager จากครั้งก่อน</string>
+    <string name="settings_clear_downloads">ล้างรายการดาวน์โหลด</string>
+    <string name="settings_clear_downloads_body">ลบบิลด์ที่ดาวน์โหลดไว้ทุกบิลด์และประวัติของบิลด์นั้น</string>
+    <string name="status_checking">กำลังตรวจสอบ…</string>
+    <string name="status_backup_saved">บันทึกสำรองแล้ว</string>
+    <string name="status_backup_restored">กู้คืนสำรองแล้ว</string>
+    <string name="status_backup_failed">อ่านไฟล์สำรองนั้นไม่ได้</string>
+    <string name="status_cleared">ล้างรายการดาวน์โหลดแล้ว</string>
+
+    <!-- About -->
+    <string name="device_info_title">เกี่ยวกับอุปกรณ์</string>
+    <string name="about_tagline">อิสรภาพสำหรับทุกคน</string>
+    <string name="about_description_title">เกี่ยวกับ xManager</string>
+    <string name="settings_about_body">xManager 6.0 · เขียนใหม่ด้วย Kotlin และ Jetpack Compose</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">รายงานปัญหา</string>
+    <string name="about_issue_summary">ส่งบั๊ก ข้อบกพร่อง หรือไอเดียที่จะทำให้ xManager ดีขึ้น</string>
+    <string name="about_contributors_title">ผู้อยู่เบื้องหลัง xManager</string>
+    <string name="about_contributors_summary">ทำความรู้จักผู้มีส่วนร่วมบน GitHub ที่อยู่เบื้องหลังโปรเจกต์นี้</string>
+    <string name="about_supporters_title">ผู้สนับสนุน xManager</string>
+    <string name="about_supporters_summary">ทุกคนที่สนับสนุนผ่าน Ko-fi</string>
+    <string name="about_supporters_open">เปิดใน Ko-fi</string>
+    <string name="about_supporters_loading">กำลังโหลดรายชื่อผู้สนับสนุน…</string>
+    <string name="about_supporters_failed">ไม่สามารถโหลดรายชื่อผู้สนับสนุนจาก Ko-fi ได้</string>
+    <string name="about_supporters_loaded">ขอบคุณผู้สนับสนุนทั้ง %1$d คน</string>
+    <string name="about_licenses_title">ไลบรารีและเครดิต</string>
+    <string name="about_licenses_summary">ดูเครื่องมือและคอมโพเนนต์โอเพนซอร์สที่ขับเคลื่อน xManager</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">ตรวจสอบล่าสุด: %1$s</string>
+    <string name="updates_last_seen">รีลีสที่เห็นล่าสุด: %1$s</string>
+    <string name="updates_last_notified">รีลีสที่แจ้งเตือนล่าสุด: %1$s</string>
+    <string name="updates_never">ไม่เคย</string>
+    <string name="updates_notifications_on">การแจ้งเตือน: เปิด</string>
+    <string name="updates_notifications_off">การแจ้งเตือน: ปิด</string>
+    <string name="updates_view_changelog">ดูบันทึกการเปลี่ยนแปลง</string>
+    <string name="updates_checking">กำลังตรวจสอบ…</string>
+    <string name="updates_up_to_date">ไม่พบรีลีสใหม่</string>
+    <string name="updates_check_failed">เชื่อมต่อ GitHub ไม่ได้</string>
+    <string name="updates_new_release">มีรีลีสใหม่ให้อัปเดต</string>
+    <string name="updates_latest_release">รีลีสล่าสุด: %1$s</string>
+    <string name="updates_changelog_loading">กำลังโหลดบันทึกรีลีส…</string>
+    <string name="updates_open_on_github">เปิดบน GitHub</string>
+    <string name="updates_no_notes">รีลีสนี้ไม่มีบันทึก</string>
+    <string name="about_contributors_failed">โหลดผู้มีส่วนร่วมจาก GitHub ไม่ได้</string>
+    <string name="about_contributors_loading">กำลังโหลดผู้มีส่วนร่วม</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">ค่าเริ่มต้น</string>
+    <string name="settings_value_custom">กำหนดเอง</string>
+    <string name="battery_optimization_value_optimized">ปรับแต่งแล้ว</string>
+    <string name="battery_optimization_value_unrestricted">ไม่จำกัด</string>
+    <string name="backend_what_title">ส่วนนี้ใช้ทำอะไร</string>
+    <string name="backend_what_body">ส่วนนี้ควบคุมว่าจะโหลดข้อมูลแอป เวอร์ชัน และการอัปเดตแบ็กเอนด์จากที่ใด เว้นว่างไว้เพื่อใช้แบ็กเอนด์ค่าเริ่มต้นที่มาพร้อมแอปต่อไป\n\nวางลิงก์ตรงไปยังแคตตาล็อก JSON ที่ลงท้ายด้วย .json และต้องใช้ https ลิงก์ดาวน์โหลดในนั้นต้องชี้ตรงไปยังไฟล์ APK ไม่เช่นนั้นการดาวน์โหลดในแอปจะเริ่มไม่ได้ เพิ่มเฉพาะแหล่งที่คุณเชื่อถือเท่านั้น</string>
+    <string name="app_status_title">สถานะแอป</string>
+    <string name="app_status_summary">ดูสถานะแบ็กเอนด์ แคช การแจ้งเตือน และการอัปเดต</string>
+    <string name="export_report_title">ส่งออกรายงานแอป</string>
+    <string name="export_report_summary">บันทึกรายงานข้อความเกี่ยวกับสถานะแอปลงในไฟล์</string>
+    <string name="status_report_saved">บันทึกรายงานแล้ว</string>
+    <string name="status_urls_rejected">รับเฉพาะลิงก์แคตตาล็อก JSON แบบ https ที่ลงท้ายด้วย .json เท่านั้น</string>
+    <string name="settings_close">ปิด</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">มีการอัปเดตใหม่</string>
+    <string name="update_dialog_installed">คุณใช้เวอร์ชัน %1$s อยู่</string>
+    <string name="update_dialog_download">ดาวน์โหลดเลย</string>
+    <string name="update_dialog_update">อัปเดต</string>
+    <string name="update_dialog_later">ไว้ทีหลัง</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">เกี่ยวกับ %1$s</string>
+    <string name="about_section_body">เรียกดูรีลีสที่ดัดแปลงทั้งหมดและจัดการการดาวน์โหลดที่ลงนามแล้ว</string>
+    <string name="about_quick_links">ลิงก์ด่วน</string>
+    <string name="about_link_website">เว็บไซต์</string>
+    <string name="about_link_website_summary">เว็บไซต์ทางการและความเคลื่อนไหวของโปรเจกต์</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">แชตชุมชนและประกาศ</string>
+    <string name="about_link_donate">บริจาค</string>
+    <string name="about_link_donate_summary">สนับสนุนการดูแลแอปอย่างต่อเนื่อง</string>
+    <string name="about_link_github_summary">ซอร์สโค้ด คอมมิต และประวัติปัญหา</string>
+    <string name="about_contributors_loaded">โหลดผู้มีส่วนร่วม %1$d คนจาก GitHub แล้ว</string>
+    <string name="about_contributors_thanks">ขอบคุณที่ช่วยให้ %1$s ก้าวต่อไป</string>
+    <string name="about_contributors_open">เปิดบน GitHub</string>
+    <string name="device_line_version">เวอร์ชัน: %1$s (%2$d)</string>
+    <string name="device_line_build">ประเภทบิลด์: %1$s</string>
+    <string name="device_line_model">รุ่น: %1$s</string>
+    <string name="device_line_android">เวอร์ชัน Android: %1$s (%2$d)</string>
+    <string name="device_line_arch">สถาปัตยกรรมที่รองรับ: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">กำลังโหลดโฆษณา…</string>
+
+    <string name="action_refresh">รีเฟรช</string>
+    <string name="action_open">เปิด</string>
+    <string name="action_cancel">ยกเลิก</string>
+    <string name="action_close">ปิด</string>
+    <string name="action_pause">หยุดชั่วคราว</string>
+    <string name="action_resume">ทำต่อ</string>
+    <string name="action_stop">หยุด</string>
+    <string name="action_remove">ลบออก</string>
+    <string name="action_retry">ลองอีกครั้ง</string>
+    <string name="action_install">ติดตั้ง</string>
+    <string name="action_uninstall">ถอนการติดตั้ง</string>
+    <string name="action_continue">ดำเนินการต่อ</string>
+
+    <string name="home_search_hint">ค้นหาแอป</string>
+    <string name="home_retry">ลองอีกครั้ง</string>
+    <string name="home_versions_count">%1$d บิลด์</string>
+    <string name="home_latest">ล่าสุด</string>
+    <string name="home_source">แหล่งที่มา: %1$s</string>
+    <string name="home_error_title">โหลดแคตตาล็อกไม่ได้</string>
+    <string name="home_no_results">ไม่มีแอปที่ตรงกับ \"%1$s\"</string>
+    <string name="home_refreshing">กำลังรีเฟรช…</string>
+    <string name="home_fetching">กำลังดึงแคตตาล็อก…</string>
+
+    <string name="sheet_missing_title">ไม่พบบิลด์</string>
+    <string name="sheet_missing_body">แคตตาล็อกถูกรีเฟรชระหว่างที่แผงนี้เปิดอยู่</string>
+    <string name="sheet_builds">บิลด์</string>
+    <string name="sheet_version_label">เวอร์ชันที่ใช้ได้</string>
+    <string name="sheet_information">ข้อมูล</string>
+    <string name="sheet_arch">สถาปัตยกรรม</string>
+    <string name="sheet_hash">แฮช MD5</string>
+    <string name="sheet_arch_unknown">ไม่ทราบ</string>
+    <string name="sheet_arch_universal">ยูนิเวอร์แซล</string>
+    <string name="sheet_arch_reading">กำลังอ่าน APK…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">บันทึกการเปลี่ยนแปลง</string>
+    <string name="sheet_link_checking">กำลังตรวจสอบลิงก์…</string>
+    <string name="sheet_link_ready">พร้อมดาวน์โหลด</string>
+    <string name="sheet_link_idle">กำลังรอลิงก์</string>
+    <string name="sheet_link_failed">ลิงก์ใช้ไม่ได้</string>
+    <string name="sheet_file_name">ไฟล์</string>
+    <string name="sheet_file_size">ขนาด</string>
+    <string name="sheet_file_unknown">ไม่ทราบ</string>
+    <string name="sheet_resume">ดาวน์โหลดต่อ</string>
+    <string name="sheet_resume_yes">รองรับ</string>
+    <string name="sheet_resume_no">ไม่รองรับ</string>
+    <string name="sheet_browser_body">ลิงก์นี้เปิดหน้าเว็บ ไม่ใช่ไฟล์ ใช้เบราว์เซอร์เพื่อดำเนินการต่อ</string>
+    <string name="sheet_open_browser">เปิดในเบราว์เซอร์</string>
+    <string name="sheet_download_soon">ดาวน์โหลด</string>
+    <string name="sheet_tag_latest">ล่าสุด</string>
+    <string name="sheet_tag_recent">เร็วๆ นี้</string>
+    <string name="sheet_tag_older">เก่ากว่า</string>
+</resources>

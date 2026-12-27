@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>Хүн бүрд эрх чөлөө</item>
+        <item>Бид эргэн ирлээ!</item>
+        <item>Дахин ажилдаа орлоо</item>
+        <item>Таны Spotify, таны дүрэм.</item>
+        <item>Сурталчилгаагүй, шинэ боломжууд &amp; эрх чөлөө</item>
+        <item>Хайраар засагдсан</item>
+        <item>Сурталчилгаагүй, санаа зоволтгүй</item>
+        <item>Хязгааргүй хөгжим</item>
+        <item>Шинэ хувилбар, шинэ аялгуу</item>
+        <item>Нэг апп, шинэ суурь</item>
+        <item>Бид хэзээ ч явахгүй</item>
+        <item>Биднийг дахин алдаршуулах хэрэггүй.</item>
+        <item>Бид арга замаа үргэлж олдог</item>
+        <item>Илүү хүчтэйгээр эргэн ирлээ</item>
+    </string-array>
+
+    <string name="nav_home">Нүүр</string>
+    <string name="nav_downloads">Татаж авах</string>
+    <string name="nav_settings">Тохиргоо</string>
+
+    <string name="home_subtitle">Сурталчилгаагүй, шинэ боломжууд &amp; эрх чөлөө</string>
+    <string name="home_empty_title">Каталог хараахан алга</string>
+    <string name="home_empty_body">Backend холбогдсон үед хувилбарын жагсаалт энд гарч ирнэ.</string>
+    <string name="home_installed_title">Суулгасан</string>
+    <string name="home_installed_none">Энэ төхөөрөмжид Spotify суулгаагүй байна.</string>
+
+    <string name="downloads_title">Татаж авах</string>
+    <string name="downloads_empty_title">Одоогоор татаж байгаа зүйл алга</string>
+    <string name="downloads_empty_body">Таны татсан хувилбарууд явц, хурд болон үргэлжлүүлэх товчтойгоор энд гарч ирнэ.</string>
+    <string name="downloads_active">Одоо</string>
+    <string name="downloads_history">Түүх</string>
+    <string name="downloads_clear">Цэвэрлэх</string>
+    <string name="downloads_clear_title">Таталтыг цэвэрлэх үү?</string>
+    <string name="downloads_clear_body">Энэ нь бүх таталтын түүхийг устгаж, татаж авсан бүх файлыг төхөөрөмжөөс чинь устгана.</string>
+    <string name="downloads_clear_continue">Үргэлжлүүлэх</string>
+    <string name="download_started">Таталт эхэллээ</string>
+    <string name="download_paused">Түр зогссон</string>
+    <string name="download_queued">Эхлэхийг хүлээж байна…</string>
+    <string name="download_of">%1$s / %2$s</string>
+    <string name="download_eta">%1$s үлдсэн</string>
+    <string name="download_failed">Таталт амжилтгүй боллоо</string>
+    <string name="download_cancelled">Цуцлагдсан</string>
+    <string name="download_ready">%1$s · суулгахад бэлэн</string>
+    <string name="install_done">Суулгасан</string>
+    <string name="install_checking">Хувилбарыг шалгаж байна…</string>
+    <string name="install_installing">Суулгаж байна…</string>
+    <string name="install_permission_body">xManager-т апп суулгахыг зөвшөөрөөд дахин оролдоно уу.</string>
+    <string name="install_permission_action">Суулгалтыг зөвшөөрөх</string>
+
+    <string name="settings_title">Тохиргоо</string>
+    <string name="settings_back">Буцах</string>
+    <string name="settings_save">Хадгалах</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">Ерөнхий</string>
+    <string name="settings_general_subtitle">Загвар болон жагсаалтын тохиргоо</string>
+    <string name="settings_updates_title">Шинэчлэлт</string>
+    <string name="settings_updates_subtitle">Шинэчлэлтийн тохиргоо ба өөрчлөлтийн түүх</string>
+    <string name="settings_advance_title">Нэмэлт</string>
+    <string name="settings_advance_subtitle">Нэмэлт хэрэгсэл, холболт болон эрчим хүчний сонголтууд</string>
+    <string name="settings_about_title">Тухай</string>
+    <string name="settings_about_subtitle">Аппын мэдээлэл ба дэмжлэгийн дэлгэрэнгүй</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">Харагдах байдал</string>
+    <string name="settings_theme">Загвар</string>
+    <string name="settings_theme_system">Систем</string>
+    <string name="settings_theme_light">Гэрэлт</string>
+    <string name="settings_theme_dark">Харанхуй</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">Систем нь утсаа дагана. AMOLED нь батарей хэмнэхийн тулд жинхэнэ хар өнгийг ашиглана.</string>
+    <string name="app_icon_section_title">Аппын дүрс</string>
+    <string name="app_icon_section_summary">xManager-ийн ашиглах дүрсийг сонгоно уу.</string>
+    <string name="app_icon_default_title">Анхдагч</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">Динамик өнгө</string>
+    <string name="dynamic_color_summary">Төхөөрөмжийн өгсөн өнгөнүүдийг ашиглах</string>
+    <string name="dynamic_color_needs_default">Зөвхөн анхдагч Emerald онцлох өнгөтэй үед боломжтой</string>
+    <string name="accent_title">Онцлох өнгө</string>
+    <string name="accent_summary">Аппын онцлох өнгийг сонгоно уу. Emerald нь динамик өнгийг боломжтой хэвээр үлдээнэ.</string>
+    <string name="pure_black_title">Цэвэр хар загвар</string>
+    <string name="pure_black_summary">Харанхуй загварт цэвэр хар дэвсгэр ашиглах</string>
+    <string name="language_title">Хэл</string>
+    <string name="language_summary">Аппын харуулах хэлийг сонгоно уу</string>
+    <string name="language_system">Системийн анхдагч</string>
+    <string name="download_via_title">Татах арга</string>
+    <string name="download_via_summary">Зөвхөн Wi-Fi эсвэл мобайл өгөгдөл ашиглахыг сонгоно уу</string>
+    <string name="download_via_wifi">Зөвхөн Wi-Fi</string>
+    <string name="download_via_any">Wi-Fi эсвэл мобайл өгөгдөл</string>
+    <string name="settings_section_lists">Жагсаалт</string>
+    <string name="home_sort_title">Нүүрийн эрэмбэ</string>
+    <string name="home_sort_summary">Нүүр хуудаст аппуудын эрэмбийг сонгоно уу</string>
+    <string name="download_sort_title">Таталтын эрэмбэ</string>
+    <string name="download_sort_summary">Таталтуудын эрэмбийг сонгоно уу</string>
+    <string name="version_sort_title">Хувилбарын эрэмбэ</string>
+    <string name="version_sort_summary">Хувилбаруудын эрэмбийг сонгоно уу</string>
+    <string name="sort_newest">Шинэ нь эхэнд</string>
+    <string name="sort_oldest">Хуучин нь эхэнд</string>
+    <string name="sort_name">Нэр (A-аас Z)</string>
+    <string name="sort_size">Хэмжээ (том нь эхэнд)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">Нээхэд шинэчлэлт шалгах</string>
+    <string name="updates_launch_check_summary">xManager-ийг нээх бүрд хамгийн сүүлийн хувилбарыг автоматаар шалгана.</string>
+    <string name="updates_launch_message_title">Нээхэд шинэчлэлтийн мэдэгдэл харуулах</string>
+    <string name="updates_launch_message_summary">Хамгийн сүүлийн хувилбар өөрчлөгдөхөд апп дотор мэдэгдэл харуулна.</string>
+    <string name="updates_check_now">Шинэчлэлт шалгах</string>
+    <string name="updates_download_update">Шинэчлэлт татах</string>
+    <string name="update_notifications_title">Шинэчлэлтийн мэдэгдэл</string>
+    <string name="update_notifications_summary">Аппад шинэ өөрчлөлт гарч ирэхэд мэдэгдэл авах</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">Backend</string>
+    <string name="backend_summary">Аппын каталогийн эх сурвалжийн холбоосыг өөрчлөх</string>
+    <string name="settings_backend_body">Нэмэлт каталогийн URL-уудыг суурилагдсан хаягаас өмнө туршина.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">Сурталчилгааг дэмжих</string>
+    <string name="ads_support_summary">Сурталчилгааг асаалттай байлгах нь хөгжүүлэлт, засвар болон байнгын арчилгааг дэмжинэ.</string>
+    <string name="ads_banner_title">Banner сурталчилгаа</string>
+    <string name="ads_banner_summary">Табуудын мөрний дээр харагдах тууз.</string>
+    <string name="ads_interstitial_title">Interstitial сурталчилгаа</string>
+    <string name="ads_interstitial_summary">Апп дотор шилжих болон буцаж ороход гарах бүтэн дэлгэцийн сурталчилгаа.</string>
+    <string name="ads_rewarded_title">Шагналтай сурталчилгаа</string>
+    <string name="ads_rewarded_summary">Таталт эхлэхээс өмнө харагдах видео.</string>
+    <string name="battery_optimization_title">Батарейн оновчлолт</string>
+    <string name="battery_optimization_summary">Нэмэлт. Оновчлолтыг унтраавал арын шалгалтууд илүү найдвартай ажиллахад тусална.</string>
+    <string name="debug_section_title">Хэрэгслүүд</string>
+    <string name="backend_health_title">Аппын төлөв</string>
+    <string name="backend_health_summary">Каталогийн эх сурвалж хариу өгч байгаа эсэх, хэдэн апп жагсааж буйг шалгана.</string>
+    <string name="settings_backup_export_title">Тохиргооны нөөц хуулбарыг гаргах</string>
+    <string name="settings_backup_export_summary">Тохиргоо болон өөрийн backend-үүдийг файлд хадгалах</string>
+    <string name="settings_backup_import_title">Тохиргооны нөөц хуулбарыг оруулах</string>
+    <string name="settings_backup_import_summary">Өмнөх xManager нөөц файлыг сэргээх</string>
+    <string name="settings_clear_downloads">Таталтыг цэвэрлэх</string>
+    <string name="settings_clear_downloads_body">Татаж авсан бүх хувилбар болон түүхийн мөрийг устгана.</string>
+    <string name="status_checking">Шалгаж байна…</string>
+    <string name="status_backup_saved">Нөөц хадгалагдлаа</string>
+    <string name="status_backup_restored">Нөөц сэргээгдлээ</string>
+    <string name="status_backup_failed">Тэр нөөц файлыг уншиж чадсангүй</string>
+    <string name="status_cleared">Таталт цэвэрлэгдлээ</string>
+
+    <!-- About -->
+    <string name="device_info_title">Төхөөрөмжийн тухай</string>
+    <string name="about_tagline">Хүн бүрд эрх чөлөө</string>
+    <string name="about_description_title">xManager-ийн тухай</string>
+    <string name="settings_about_body">xManager 6.0 · Kotlin болон Jetpack Compose-оор дахин бичигдсэн</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">Асуудал мэдээлэх</string>
+    <string name="about_issue_summary">Алдаа, дутагдал эсвэл xManager-ийг сайжруулах санаагаа илгээнэ үү.</string>
+    <string name="about_contributors_title">xManager-ийн ард байгаа хүмүүс</string>
+    <string name="about_contributors_summary">Төслийн ард байгаа GitHub хувь нэмэр оруулагчидтай танилцана уу.</string>
+    <string name="about_supporters_title">xManager-ийг дэмжигчид</string>
+    <string name="about_supporters_summary">Ko-fi-д хувь нэмрээ оруулсан бүх хүмүүс.</string>
+    <string name="about_supporters_open">Ko-fi-д нээх</string>
+    <string name="about_supporters_loading">Дэмжигчдийг ачаалж байна…</string>
+    <string name="about_supporters_failed">Ko-fi-аас дэмжигчдийг ачаалж чадсангүй.</string>
+    <string name="about_supporters_loaded">Бүх %1$d дэмжигчдэд баярлалаа.</string>
+    <string name="about_licenses_title">Номын сан ба талархал</string>
+    <string name="about_licenses_summary">xManager-ийг ажиллуулж буй нээлттэй эхийн хэрэгсэл, бүрэлдэхүүн хэсгүүдийг үзнэ үү.</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">Хамгийн сүүлд шалгасан: %1$s</string>
+    <string name="updates_last_seen">Хамгийн сүүлд харсан хувилбар: %1$s</string>
+    <string name="updates_last_notified">Хамгийн сүүлд мэдэгдсэн хувилбар: %1$s</string>
+    <string name="updates_never">Хэзээ ч үгүй</string>
+    <string name="updates_notifications_on">Мэдэгдэл: Идэвхтэй</string>
+    <string name="updates_notifications_off">Мэдэгдэл: Идэвхгүй</string>
+    <string name="updates_view_changelog">Өөрчлөлтийн түүх үзэх</string>
+    <string name="updates_checking">Шалгаж байна…</string>
+    <string name="updates_up_to_date">Шинэ хувилбар олдсонгүй.</string>
+    <string name="updates_check_failed">GitHub-т хүрч чадсангүй.</string>
+    <string name="updates_new_release">Шинэ хувилбар гарсан байна.</string>
+    <string name="updates_latest_release">Хамгийн сүүлийн хувилбар: %1$s</string>
+    <string name="updates_changelog_loading">Хувилбарын тэмдэглэл ачаалж байна…</string>
+    <string name="updates_open_on_github">GitHub дээр нээх</string>
+    <string name="updates_no_notes">Энэ хувилбарт тэмдэглэл байхгүй.</string>
+    <string name="about_contributors_failed">GitHub-оос хувь нэмэр оруулагчдыг ачаалж чадсангүй.</string>
+    <string name="about_contributors_loading">Хувь нэмэр оруулагчдыг ачаалж байна.</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">Анхдагч</string>
+    <string name="settings_value_custom">Өөрийн</string>
+    <string name="battery_optimization_value_optimized">Оновчлогдсон</string>
+    <string name="battery_optimization_value_unrestricted">Хязгааргүй</string>
+    <string name="backend_what_title">Энэ юунд зориулагдсан бэ</string>
+    <string name="backend_what_body">Энэ нь аппын өгөгдөл, хувилбар болон backend шинэчлэлтийг хаанаас ачаалахыг удирдана. Суурилагдсан анхдагч backend-ийг үргэлжлүүлэн ашиглахын тулд хоосон орхино уу.\n\n.json-оор төгсдөг, заавал https ашигласан каталогийн JSON руу шууд холбоосыг буулгана уу. Түүний татах холбоосууд APK файл руу шууд заах ёстой, эс тэгвээс апп доторх таталт эхэлж чадахгүй. Зөвхөн итгэдэг эх сурвалжаа нэмнэ үү.</string>
+    <string name="app_status_title">Аппын төлөв</string>
+    <string name="app_status_summary">Backend, кэш, мэдэгдэл болон шинэчлэлтийн төлөвийг харах</string>
+    <string name="export_report_title">Аппын тайлан гаргах</string>
+    <string name="export_report_summary">Аппын төлөв байдлын текст тайланг файлд хадгалах</string>
+    <string name="status_report_saved">Тайлан хадгалагдлаа</string>
+    <string name="status_urls_rejected">Зөвхөн .json-оор төгсдөг https каталогийн JSON холбоосыг хүлээн авна</string>
+    <string name="settings_close">Хаах</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">Шинэ шинэчлэлт гарлаа</string>
+    <string name="update_dialog_installed">Та %1$s хувилбар дээр байна.</string>
+    <string name="update_dialog_download">Одоо татах</string>
+    <string name="update_dialog_update">Шинэчлэх</string>
+    <string name="update_dialog_later">Дараа</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">%1$s-ийн тухай</string>
+    <string name="about_section_body">Бүх өөрчлөгдсөн хувилбаруудыг үзэж, гарын үсэгтэй таталтыг удирдана уу.</string>
+    <string name="about_quick_links">Хурдан холбоос</string>
+    <string name="about_link_website">Вэб сайт</string>
+    <string name="about_link_website_summary">Албан ёсны сайт болон төслийн шинэчлэлт</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">Нийгэмлэгийн чат болон зарлал</string>
+    <string name="about_link_donate">Хандивлах</string>
+    <string name="about_link_donate_summary">Аппын байнгын арчилгааг дэмжих</string>
+    <string name="about_link_github_summary">Эх код, commit болон асуудлын түүх</string>
+    <string name="about_contributors_loaded">GitHub-оос %1$d хувь нэмэр оруулагч ачаалагдлаа.</string>
+    <string name="about_contributors_thanks">%1$s-ийг урагшлуулахад тусалсанд баярлалаа.</string>
+    <string name="about_contributors_open">GitHub дээр нээх</string>
+    <string name="device_line_version">Хувилбар: %1$s (%2$d)</string>
+    <string name="device_line_build">Build төрөл: %1$s</string>
+    <string name="device_line_model">Загвар: %1$s</string>
+    <string name="device_line_android">Android хувилбар: %1$s (%2$d)</string>
+    <string name="device_line_arch">Дэмжигдсэн архитектур: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">Сурталчилгаа ачаалж байна…</string>
+
+    <string name="action_refresh">Сэргээх</string>
+    <string name="action_open">Нээх</string>
+    <string name="action_cancel">Цуцлах</string>
+    <string name="action_close">Хаах</string>
+    <string name="action_pause">Түр зогсоох</string>
+    <string name="action_resume">Үргэлжлүүлэх</string>
+    <string name="action_stop">Зогсоох</string>
+    <string name="action_remove">Хасах</string>
+    <string name="action_retry">Дахин оролдох</string>
+    <string name="action_install">Суулгах</string>
+    <string name="action_uninstall">Устгах</string>
+    <string name="action_continue">Үргэлжлүүлэх</string>
+
+    <string name="home_search_hint">Апп хайх</string>
+    <string name="home_retry">Дахин оролдох</string>
+    <string name="home_versions_count">%1$d хувилбар</string>
+    <string name="home_latest">Хамгийн сүүлийн</string>
+    <string name="home_source">Эх сурвалж: %1$s</string>
+    <string name="home_error_title">Каталогийг ачаалж чадсангүй</string>
+    <string name="home_no_results">\"%1$s\"-д тохирох апп олдсонгүй</string>
+    <string name="home_refreshing">Сэргээж байна…</string>
+    <string name="home_fetching">Каталогуудыг авчирч байна…</string>
+
+    <string name="sheet_missing_title">Хувилбар олдсонгүй</string>
+    <string name="sheet_missing_body">Энэ хуудас нээлттэй байх хооронд каталог сэргээгдсэн байна.</string>
+    <string name="sheet_builds">Хувилбарууд</string>
+    <string name="sheet_version_label">Боломжтой хувилбар</string>
+    <string name="sheet_information">Мэдээлэл</string>
+    <string name="sheet_arch">Архитектур</string>
+    <string name="sheet_hash">MD5 хэш</string>
+    <string name="sheet_arch_unknown">Тодорхойгүй</string>
+    <string name="sheet_arch_universal">Бүх нийтийн</string>
+    <string name="sheet_arch_reading">APK-г уншиж байна…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">Өөрчлөлтийн түүх</string>
+    <string name="sheet_link_checking">Холбоосыг шалгаж байна…</string>
+    <string name="sheet_link_ready">Татахад бэлэн</string>
+    <string name="sheet_link_idle">Холбоосыг хүлээж байна</string>
+    <string name="sheet_link_failed">Холбоос боломжгүй</string>
+    <string name="sheet_file_name">Файл</string>
+    <string name="sheet_file_size">Хэмжээ</string>
+    <string name="sheet_file_unknown">Тодорхойгүй</string>
+    <string name="sheet_resume">Үргэлжлүүлэх</string>
+    <string name="sheet_resume_yes">Дэмжигдэнэ</string>
+    <string name="sheet_resume_no">Дэмжигдэхгүй</string>
+    <string name="sheet_browser_body">Энэ холбоос файл биш, хуудас нээнэ. Үргэлжлүүлэхийн тулд браузерыг ашиглана уу.</string>
+    <string name="sheet_open_browser">Браузераар нээх</string>
+    <string name="sheet_download_soon">Татах</string>
+    <string name="sheet_tag_latest">Хамгийн сүүлийн</string>
+    <string name="sheet_tag_recent">Саяхны</string>
+    <string name="sheet_tag_older">Хуучны</string>
+</resources>

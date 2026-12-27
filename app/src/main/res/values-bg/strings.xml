@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>Свобода за всички</item>
+        <item>Отново сме тук!</item>
+        <item>Пак на работа</item>
+        <item>Твоят Spotify, твоите правила.</item>
+        <item>Без реклами, нови функции и свобода</item>
+        <item>Пропатчено с любов</item>
+        <item>Без реклами, без грижи</item>
+        <item>Музика без граници</item>
+        <item>Нов билд, нови песни</item>
+        <item>Същото приложение, нови кости</item>
+        <item>Никога не си тръгваме</item>
+        <item>Не ни правете отново популярни.</item>
+        <item>Винаги намираме начин</item>
+        <item>Върнахме се по-силни</item>
+    </string-array>
+
+    <string name="nav_home">Начало</string>
+    <string name="nav_downloads">Изтегляния</string>
+    <string name="nav_settings">Настройки</string>
+
+    <string name="home_subtitle">Без реклами, нови функции и свобода</string>
+    <string name="home_empty_title">Още няма каталог</string>
+    <string name="home_empty_body">Списъкът с версии ще се появи тук, след като бекендът се свърже.</string>
+    <string name="home_installed_title">Инсталирано</string>
+    <string name="home_installed_none">Spotify не е инсталиран на това устройство.</string>
+
+    <string name="downloads_title">Изтегляния</string>
+    <string name="downloads_empty_title">Няма активни изтегляния</string>
+    <string name="downloads_empty_body">Изтеглените билдове ще се появят тук с напредък, скорост и продължаване.</string>
+    <string name="downloads_active">Сега</string>
+    <string name="downloads_history">История</string>
+    <string name="downloads_clear">Изчисти</string>
+    <string name="downloads_clear_title">Изчистване на изтеглянията?</string>
+    <string name="downloads_clear_body">Това премахва цялата история на изтеглянията и изтрива всеки изтеглен файл от устройството ти.</string>
+    <string name="downloads_clear_continue">Продължи</string>
+    <string name="download_started">Изтеглянето започна</string>
+    <string name="download_paused">На пауза</string>
+    <string name="download_queued">Изчакване на старт…</string>
+    <string name="download_of">%1$s от %2$s</string>
+    <string name="download_eta">остават %1$s</string>
+    <string name="download_failed">Изтеглянето не успя</string>
+    <string name="download_cancelled">Отказано</string>
+    <string name="download_ready">%1$s · готово за инсталиране</string>
+    <string name="install_done">Инсталирано</string>
+    <string name="install_checking">Проверка на билда…</string>
+    <string name="install_installing">Инсталиране…</string>
+    <string name="install_permission_body">Разреши на xManager да инсталира приложения, после опитай отново.</string>
+    <string name="install_permission_action">Разреши инсталации</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="settings_back">Назад</string>
+    <string name="settings_save">Запази</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">Общи</string>
+    <string name="settings_general_subtitle">Тема и настройки на списъците</string>
+    <string name="settings_updates_title">Актуализации</string>
+    <string name="settings_updates_subtitle">Настройки за актуализации и списък с промени</string>
+    <string name="settings_advance_title">Разширени</string>
+    <string name="settings_advance_subtitle">Допълнителни инструменти, връзка и захранване</string>
+    <string name="settings_about_title">Относно</string>
+    <string name="settings_about_subtitle">Информация за приложението и поддръжка</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">Изглед</string>
+    <string name="settings_theme">Тема</string>
+    <string name="settings_theme_system">Системна</string>
+    <string name="settings_theme_light">Светла</string>
+    <string name="settings_theme_dark">Тъмна</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">Системната тема следва телефона ти. AMOLED използва истински черно, за да пести батерията.</string>
+    <string name="app_icon_section_title">Икона на приложението</string>
+    <string name="app_icon_section_summary">Избери коя икона на лаунчера да използва xManager.</string>
+    <string name="app_icon_default_title">По подразбиране</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">Динамични цветове</string>
+    <string name="dynamic_color_summary">Използване на цветовете на твоето устройство</string>
+    <string name="dynamic_color_needs_default">Налично само със стандартния акцент Emerald</string>
+    <string name="accent_title">Акцентен цвят</string>
+    <string name="accent_summary">Избери акцентния цвят на приложението. Динамичните цветове остават налични само с Emerald.</string>
+    <string name="pure_black_title">Чисто черна тема</string>
+    <string name="pure_black_summary">Използване на чисто черен фон в тъмната тема</string>
+    <string name="language_title">Език</string>
+    <string name="language_summary">Избери езика на интерфейса на приложението</string>
+    <string name="language_system">Системна настройка</string>
+    <string name="download_via_title">Изтегляне през</string>
+    <string name="download_via_summary">Избери: само Wi-Fi или мобилни данни също</string>
+    <string name="download_via_wifi">Само Wi-Fi</string>
+    <string name="download_via_any">Wi-Fi или мобилни данни</string>
+    <string name="settings_section_lists">Списъци</string>
+    <string name="home_sort_title">Подреждане на началния екран</string>
+    <string name="home_sort_summary">Избери как се подреждат приложенията на началния екран</string>
+    <string name="download_sort_title">Подреждане на изтеглянията</string>
+    <string name="download_sort_summary">Избери как се подреждат изтеглянията</string>
+    <string name="version_sort_title">Подреждане на версиите</string>
+    <string name="version_sort_summary">Избери как се подреждат версиите</string>
+    <string name="sort_newest">Най-новите първи</string>
+    <string name="sort_oldest">Най-старите първи</string>
+    <string name="sort_name">Име (от А до Я)</string>
+    <string name="sort_size">Размер (най-големите първи)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">Проверявай за актуализации при стартиране</string>
+    <string name="updates_launch_check_summary">Автоматично проверявай най-новия release всеки път, когато отвориш xManager.</string>
+    <string name="updates_launch_message_title">Показвай съобщение за актуализация при стартиране</string>
+    <string name="updates_launch_message_summary">Показвай съобщение в приложението, когато се появи нов release.</string>
+    <string name="updates_check_now">Провери за актуализации</string>
+    <string name="updates_download_update">Изтегли актуализацията</string>
+    <string name="update_notifications_title">Известия за актуализации</string>
+    <string name="update_notifications_summary">Получавай известия при нови промени в приложението</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">Бекенд</string>
+    <string name="backend_summary">Промени връзката към източника на каталога с приложения</string>
+    <string name="settings_backend_body">Допълнителните URL адреси на каталози се пробват преди вградения.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">Подкрепа чрез реклами</string>
+    <string name="ads_support_summary">Оставянето на рекламите помага за разработката, поправките и текущата поддръжка.</string>
+    <string name="ads_banner_title">Банерни реклами</string>
+    <string name="ads_banner_summary">Лентата, показана над лентата с раздели.</string>
+    <string name="ads_interstitial_title">Междинни реклами</string>
+    <string name="ads_interstitial_summary">Реклами на цял екран при навигация и връщане в приложението.</string>
+    <string name="ads_rewarded_title">Реклами с награда</string>
+    <string name="ads_rewarded_summary">Видеото, показано преди да започне изтегляне.</string>
+    <string name="battery_optimization_title">Оптимизация на батерията</string>
+    <string name="battery_optimization_summary">По избор. Изключването на оптимизацията може да помогне проверките във фонов режим да работят по-надеждно.</string>
+    <string name="debug_section_title">Инструменти</string>
+    <string name="backend_health_title">Състояние на приложението</string>
+    <string name="backend_health_summary">Провери дали източникът на каталога отговаря и колко приложения съдържа.</string>
+    <string name="settings_backup_export_title">Експортирай резервно копие на настройките</string>
+    <string name="settings_backup_export_summary">Запази предпочитанията и собствените бекенди във файл</string>
+    <string name="settings_backup_import_title">Импортирай резервно копие на настройките</string>
+    <string name="settings_backup_import_summary">Възстанови предишен файл с резервно копие на xManager</string>
+    <string name="settings_clear_downloads">Изчисти изтеглянията</string>
+    <string name="settings_clear_downloads_body">Изтрий всеки изтеглен билд и реда му в историята.</string>
+    <string name="status_checking">Проверка…</string>
+    <string name="status_backup_saved">Копието е запазено</string>
+    <string name="status_backup_restored">Копието е възстановено</string>
+    <string name="status_backup_failed">Файлът с резервното копие не можа да бъде прочетен</string>
+    <string name="status_cleared">Изтеглянията са изчистени</string>
+
+    <!-- About -->
+    <string name="device_info_title">Относно устройството</string>
+    <string name="about_tagline">Свобода за всички</string>
+    <string name="about_description_title">Относно xManager</string>
+    <string name="settings_about_body">xManager 6.0 · пренаписан на Kotlin и Jetpack Compose</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">Докладвай проблем</string>
+    <string name="about_issue_summary">Изпращай бъгове, груби ръбове или идеи, които биха направили xManager по-добър.</string>
+    <string name="about_contributors_title">Хората зад xManager</string>
+    <string name="about_contributors_summary">Запознай се с участниците в проекта в GitHub.</string>
+    <string name="about_supporters_title">Поддръжници на xManager</string>
+    <string name="about_supporters_summary">Всеки, който е дал своя принос в Ko-fi.</string>
+    <string name="about_supporters_open">Отвори в Ko-fi</string>
+    <string name="about_supporters_loading">Зареждане на поддръжниците…</string>
+    <string name="about_supporters_failed">Поддръжниците не можаха да се заредят от Ko-fi.</string>
+    <string name="about_supporters_loaded">Благодарим на всички %1$d поддръжници.</string>
+    <string name="about_licenses_title">Библиотеки и благодарности</string>
+    <string name="about_licenses_summary">Разгледай инструментите и компонентите с отворен код, които задвижват xManager.</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">Последна проверка: %1$s</string>
+    <string name="updates_last_seen">Последен видян release: %1$s</string>
+    <string name="updates_last_notified">Последен release с известие: %1$s</string>
+    <string name="updates_never">Никога</string>
+    <string name="updates_notifications_on">Известия: включени</string>
+    <string name="updates_notifications_off">Известия: изключени</string>
+    <string name="updates_view_changelog">Виж списъка с промени</string>
+    <string name="updates_checking">Проверка…</string>
+    <string name="updates_up_to_date">Не е намерен нов release.</string>
+    <string name="updates_check_failed">GitHub не можа да бъде достигнат.</string>
+    <string name="updates_new_release">Наличен е нов release.</string>
+    <string name="updates_latest_release">Последен release: %1$s</string>
+    <string name="updates_changelog_loading">Зареждане на бележките към release…</string>
+    <string name="updates_open_on_github">Отвори в GitHub</string>
+    <string name="updates_no_notes">Този release няма бележки.</string>
+    <string name="about_contributors_failed">Участниците не можаха да се заредят от GitHub.</string>
+    <string name="about_contributors_loading">Зареждане на участниците.</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">По подразбиране</string>
+    <string name="settings_value_custom">Собствено</string>
+    <string name="battery_optimization_value_optimized">Оптимизирано</string>
+    <string name="battery_optimization_value_unrestricted">Без ограничения</string>
+    <string name="backend_what_title">За какво служи това</string>
+    <string name="backend_what_body">Това определя откъде се зареждат данните за приложенията, версиите и актуализациите на бекенда. Остави полето празно, за да продължиш да ползваш вградения бекенд по подразбиране.\n\nПостави пряка връзка към JSON каталог, която завършва на .json и използва https. Връзките за изтегляне в него трябва да сочат директно към APK файловете, иначе изтеглянето в приложението не може да започне. Добавяй само източник, на който имаш доверие.</string>
+    <string name="app_status_title">Състояние на приложението</string>
+    <string name="app_status_summary">Виж състоянието на бекенда, кеша, известията и актуализациите</string>
+    <string name="export_report_title">Експортирай отчет за приложението</string>
+    <string name="export_report_summary">Запази текстов отчет за състоянието на приложението във файл</string>
+    <string name="status_report_saved">Отчетът е запазен</string>
+    <string name="status_urls_rejected">Приемат се само https връзки към JSON каталог, завършващи на .json</string>
+    <string name="settings_close">Затвори</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">Налична е нова актуализация</string>
+    <string name="update_dialog_installed">Използваш версия %1$s.</string>
+    <string name="update_dialog_download">Изтегли сега</string>
+    <string name="update_dialog_update">Актуализирай</string>
+    <string name="update_dialog_later">По-късно</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">Относно %1$s</string>
+    <string name="about_section_body">Разглеждай всички променени release-и и управлявай подписани изтегляния.</string>
+    <string name="about_quick_links">Бързи връзки</string>
+    <string name="about_link_website">Уебсайт</string>
+    <string name="about_link_website_summary">Официален сайт и новини за проекта</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">Чат на общността и съобщения</string>
+    <string name="about_link_donate">Дари</string>
+    <string name="about_link_donate_summary">Подкрепи текущата поддръжка на приложението</string>
+    <string name="about_link_github_summary">Код, комити и история на проблемите</string>
+    <string name="about_contributors_loaded">Заредени %1$d участници от GitHub.</string>
+    <string name="about_contributors_thanks">Благодарим ти, че помагаш на %1$s да върви напред.</string>
+    <string name="about_contributors_open">Отвори в GitHub</string>
+    <string name="device_line_version">Версия: %1$s (%2$d)</string>
+    <string name="device_line_build">Тип билд: %1$s</string>
+    <string name="device_line_model">Модел: %1$s</string>
+    <string name="device_line_android">Версия на Android: %1$s (%2$d)</string>
+    <string name="device_line_arch">Поддържани архитектури: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">Зареждане на реклама…</string>
+
+    <string name="action_refresh">Опресни</string>
+    <string name="action_open">Отвори</string>
+    <string name="action_cancel">Отказ</string>
+    <string name="action_close">Затвори</string>
+    <string name="action_pause">Пауза</string>
+    <string name="action_resume">Продължи</string>
+    <string name="action_stop">Спри</string>
+    <string name="action_remove">Премахни</string>
+    <string name="action_retry">Опитай отново</string>
+    <string name="action_install">Инсталирай</string>
+    <string name="action_uninstall">Деинсталирай</string>
+    <string name="action_continue">Продължи</string>
+
+    <string name="home_search_hint">Търси приложения</string>
+    <string name="home_retry">Опитай отново</string>
+    <string name="home_versions_count">%1$d билда</string>
+    <string name="home_latest">Последна</string>
+    <string name="home_source">Източник: %1$s</string>
+    <string name="home_error_title">Каталогът не можа да се зареди</string>
+    <string name="home_no_results">Няма приложения за \"%1$s\"</string>
+    <string name="home_refreshing">Опресняване…</string>
+    <string name="home_fetching">Зареждане на каталози…</string>
+
+    <string name="sheet_missing_title">Билдът не е намерен</string>
+    <string name="sheet_missing_body">Каталогът се опресни, докато този екран беше отворен.</string>
+    <string name="sheet_builds">Билдове</string>
+    <string name="sheet_version_label">Налична версия</string>
+    <string name="sheet_information">Информация</string>
+    <string name="sheet_arch">Архитектури</string>
+    <string name="sheet_hash">MD5 хеш</string>
+    <string name="sheet_arch_unknown">Неизвестно</string>
+    <string name="sheet_arch_universal">Универсална</string>
+    <string name="sheet_arch_reading">Четене на APK…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">Списък с промени</string>
+    <string name="sheet_link_checking">Проверка на връзката…</string>
+    <string name="sheet_link_ready">Готово за изтегляне</string>
+    <string name="sheet_link_idle">Изчакване на връзката</string>
+    <string name="sheet_link_failed">Връзката не е налична</string>
+    <string name="sheet_file_name">Файл</string>
+    <string name="sheet_file_size">Размер</string>
+    <string name="sheet_file_unknown">Неизвестно</string>
+    <string name="sheet_resume">Продължаване</string>
+    <string name="sheet_resume_yes">Поддържа се</string>
+    <string name="sheet_resume_no">Не се поддържа</string>
+    <string name="sheet_browser_body">Тази връзка отваря страница, а не файл. Използвай браузъра, за да продължиш.</string>
+    <string name="sheet_open_browser">Отвори в браузър</string>
+    <string name="sheet_download_soon">Изтегли</string>
+    <string name="sheet_tag_latest">Последна</string>
+    <string name="sheet_tag_recent">Скорошна</string>
+    <string name="sheet_tag_older">По-стара</string>
+</resources>

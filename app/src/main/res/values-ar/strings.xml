@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>الحرية للجميع</item>
+        <item>لقد عدنا بقوة!</item>
+        <item>عُدنا من جديد</item>
+        <item>Spotify الخاص بك، وقواعدك أنت.</item>
+        <item>بدون إعلانات، ميزات جديدة، وحرية</item>
+        <item>مُعدَّل بحب</item>
+        <item>لا إعلانات، لا قلق</item>
+        <item>موسيقى بلا حدود</item>
+        <item>إصدار جديد، موسيقى جديدة</item>
+        <item>التطبيق نفسه، هيكل جديد</item>
+        <item>لن نرحل أبداً</item>
+        <item>لا تجعلنا مشهورين مرة أخرى.</item>
+        <item>نجد الحلول دائماً</item>
+        <item>عدنا أقوى</item>
+    </string-array>
+
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_downloads">التنزيلات</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="home_subtitle">بدون إعلانات، ميزات جديدة، وحرية</string>
+    <string name="home_empty_title">لا يوجد كتالوج بعد</string>
+    <string name="home_empty_body">ستظهر قائمة الإصدارات هنا بمجرد الاتصال بالخادم الخلفي.</string>
+    <string name="home_installed_title">مثبّت</string>
+    <string name="home_installed_none">تطبيق Spotify غير مثبّت على هذا الجهاز.</string>
+
+    <string name="downloads_title">التنزيلات</string>
+    <string name="downloads_empty_title">لا يوجد تنزيل جارٍ</string>
+    <string name="downloads_empty_body">ستظهر الإصدارات التي تنزّلها هنا مع التقدّم والسرعة وإمكانية الاستئناف.</string>
+    <string name="downloads_active">الآن</string>
+    <string name="downloads_history">السجل</string>
+    <string name="downloads_clear">مسح</string>
+    <string name="downloads_clear_title">مسح التنزيلات؟</string>
+    <string name="downloads_clear_body">سيؤدي هذا إلى إزالة كل سجل التنزيلات وحذف كل ملف تم تنزيله من جهازك.</string>
+    <string name="downloads_clear_continue">متابعة</string>
+    <string name="download_started">بدأ التنزيل</string>
+    <string name="download_paused">متوقف مؤقتاً</string>
+    <string name="download_queued">في انتظار البدء…</string>
+    <string name="download_of">%1$s من %2$s</string>
+    <string name="download_eta">المتبقي %1$s</string>
+    <string name="download_failed">فشل التنزيل</string>
+    <string name="download_cancelled">ملغى</string>
+    <string name="download_ready">%1$s · جاهز للتثبيت</string>
+    <string name="install_done">تم التثبيت</string>
+    <string name="install_checking">جارٍ فحص الإصدار…</string>
+    <string name="install_installing">جارٍ التثبيت…</string>
+    <string name="install_permission_body">اسمح لـ xManager بتثبيت التطبيقات، ثم حاول مرة أخرى.</string>
+    <string name="install_permission_action">السماح بالتثبيت</string>
+
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_back">رجوع</string>
+    <string name="settings_save">حفظ</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">عام</string>
+    <string name="settings_general_subtitle">تفضيلات السمة والقوائم</string>
+    <string name="settings_updates_title">التحديثات</string>
+    <string name="settings_updates_subtitle">إعدادات التحديث وسجل التغييرات</string>
+    <string name="settings_advance_title">متقدم</string>
+    <string name="settings_advance_subtitle">أدوات إضافية، والاتصال، وخيارات الطاقة</string>
+    <string name="settings_about_title">حول</string>
+    <string name="settings_about_subtitle">معلومات التطبيق وتفاصيل الدعم</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">المظهر</string>
+    <string name="settings_theme">السمة</string>
+    <string name="settings_theme_system">النظام</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_dark">داكن</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">يتبع النظام إعدادات هاتفك. تستخدم AMOLED الأسود الحقيقي لتوفير البطارية.</string>
+    <string name="app_icon_section_title">أيقونة التطبيق</string>
+    <string name="app_icon_section_summary">اختر أيقونة المشغّل التي يستخدمها xManager.</string>
+    <string name="app_icon_default_title">الافتراضي</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">الألوان الديناميكية</string>
+    <string name="dynamic_color_summary">استخدام الألوان التي يوفّرها جهازك</string>
+    <string name="dynamic_color_needs_default">متاح فقط مع لون الزمرد الافتراضي</string>
+    <string name="accent_title">لون التمييز</string>
+    <string name="accent_summary">اختر لون تمييز التطبيق. يحافظ الزمرد على توفر الألوان الديناميكية.</string>
+    <string name="pure_black_title">سمة الأسود النقي</string>
+    <string name="pure_black_summary">استخدام خلفيات سوداء نقية للسمة الداكنة</string>
+    <string name="language_title">اللغة</string>
+    <string name="language_summary">اختر لغة عرض التطبيق</string>
+    <string name="language_system">افتراضي النظام</string>
+    <string name="download_via_title">التنزيل عبر</string>
+    <string name="download_via_summary">اختر Wi-Fi فقط أو السماح ببيانات الجوال</string>
+    <string name="download_via_wifi">Wi-Fi فقط</string>
+    <string name="download_via_any">Wi-Fi أو بيانات الجوال</string>
+    <string name="settings_section_lists">القوائم</string>
+    <string name="home_sort_title">ترتيب الرئيسية</string>
+    <string name="home_sort_summary">اختر كيفية ترتيب التطبيقات في الرئيسية</string>
+    <string name="download_sort_title">ترتيب التنزيلات</string>
+    <string name="download_sort_summary">اختر كيفية ترتيب التنزيلات</string>
+    <string name="version_sort_title">ترتيب الإصدارات</string>
+    <string name="version_sort_summary">اختر كيفية ترتيب الإصدارات</string>
+    <string name="sort_newest">الأحدث أولاً</string>
+    <string name="sort_oldest">الأقدم أولاً</string>
+    <string name="sort_name">الاسم (من A إلى Z)</string>
+    <string name="sort_size">الحجم (الأكبر أولاً)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">التحقق من التحديثات عند التشغيل</string>
+    <string name="updates_launch_check_summary">التحقق تلقائياً من أحدث إصدار عند فتح xManager.</string>
+    <string name="updates_launch_message_title">إظهار رسالة التحديث عند التشغيل</string>
+    <string name="updates_launch_message_summary">عرض رسالة داخل التطبيق عند تغيّر أحدث إصدار.</string>
+    <string name="updates_check_now">التحقق من التحديثات</string>
+    <string name="updates_download_update">تنزيل التحديث</string>
+    <string name="update_notifications_title">إشعارات التحديث</string>
+    <string name="update_notifications_summary">احصل على إشعار عند ظهور تغييرات جديدة في التطبيق</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">الخادم الخلفي</string>
+    <string name="backend_summary">تغيير رابط مصدر كتالوج التطبيقات</string>
+    <string name="settings_backend_body">تتم تجربة عناوين URL الإضافية للكتالوج قبل العنوان المدمج.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">دعم الإعلانات</string>
+    <string name="ads_support_summary">الإبقاء على الإعلانات مفعّلة يساعد في دعم التطوير والإصلاحات والصيانة المستمرة.</string>
+    <string name="ads_banner_title">إعلانات البانر</string>
+    <string name="ads_banner_summary">الشريط المعروض أعلى شريط التبويبات.</string>
+    <string name="ads_interstitial_title">الإعلانات البينية</string>
+    <string name="ads_interstitial_summary">إعلانات بملء الشاشة عند التنقّل والعودة إلى التطبيق.</string>
+    <string name="ads_rewarded_title">الإعلانات المكافئة</string>
+    <string name="ads_rewarded_summary">الفيديو المعروض قبل بدء التنزيل.</string>
+    <string name="battery_optimization_title">تحسين البطارية</string>
+    <string name="battery_optimization_summary">اختياري. يمكن أن يساعد تعطيل التحسين على تشغيل الفحوصات في الخلفية بشكل أكثر موثوقية.</string>
+    <string name="debug_section_title">الأدوات</string>
+    <string name="backend_health_title">حالة التطبيق</string>
+    <string name="backend_health_summary">تحقّق من استجابة مصدر الكتالوج وعدد التطبيقات التي يسردها.</string>
+    <string name="settings_backup_export_title">تصدير نسخة احتياطية للإعدادات</string>
+    <string name="settings_backup_export_summary">حفظ التفضيلات والخوادم الخلفية المخصصة في ملف</string>
+    <string name="settings_backup_import_title">استيراد نسخة احتياطية للإعدادات</string>
+    <string name="settings_backup_import_summary">استعادة ملف نسخة احتياطية سابق من xManager</string>
+    <string name="settings_clear_downloads">مسح التنزيلات</string>
+    <string name="settings_clear_downloads_body">حذف كل إصدار تم تنزيله وسطر سجله.</string>
+    <string name="status_checking">جارٍ الفحص…</string>
+    <string name="status_backup_saved">تم حفظ النسخة الاحتياطية</string>
+    <string name="status_backup_restored">تمت استعادة النسخة الاحتياطية</string>
+    <string name="status_backup_failed">تعذّرت قراءة ملف النسخة الاحتياطية</string>
+    <string name="status_cleared">تم مسح التنزيلات</string>
+
+    <!-- About -->
+    <string name="device_info_title">حول الجهاز</string>
+    <string name="about_tagline">الحرية للجميع</string>
+    <string name="about_description_title">حول xManager</string>
+    <string name="settings_about_body">xManager 6.0 · أُعيدت كتابته بلغة Kotlin و Jetpack Compose</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">الإبلاغ عن مشكلة</string>
+    <string name="about_issue_summary">أرسل الأخطاء أو المشكلات أو الأفكار التي قد تجعل xManager أفضل.</string>
+    <string name="about_contributors_title">الأشخاص وراء xManager</string>
+    <string name="about_contributors_summary">تعرّف على المساهمين في المشروع على GitHub.</string>
+    <string name="about_supporters_title">داعمو xManager</string>
+    <string name="about_supporters_summary">كل من ساهم عبر Ko-fi.</string>
+    <string name="about_supporters_open">افتح على Ko-fi</string>
+    <string name="about_supporters_loading">جارٍ تحميل الداعمين…</string>
+    <string name="about_supporters_failed">تعذّر تحميل الداعمين من Ko-fi.</string>
+    <string name="about_supporters_loaded">شكراً لكم جميعاً، %1$d داعماً.</string>
+    <string name="about_licenses_title">المكتبات والشكر</string>
+    <string name="about_licenses_summary">استعرض الأدوات والمكوّنات مفتوحة المصدر التي تشغّل xManager.</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">آخر تحقق: %1$s</string>
+    <string name="updates_last_seen">آخر إصدار ظاهر: %1$s</string>
+    <string name="updates_last_notified">آخر إصدار تم الإشعار به: %1$s</string>
+    <string name="updates_never">أبداً</string>
+    <string name="updates_notifications_on">الإشعارات: مفعّلة</string>
+    <string name="updates_notifications_off">الإشعارات: معطّلة</string>
+    <string name="updates_view_changelog">عرض سجل التغييرات</string>
+    <string name="updates_checking">جارٍ الفحص…</string>
+    <string name="updates_up_to_date">لم يتم العثور على إصدار جديد.</string>
+    <string name="updates_check_failed">تعذّر الوصول إلى GitHub.</string>
+    <string name="updates_new_release">إصدار جديد متاح.</string>
+    <string name="updates_latest_release">أحدث إصدار: %1$s</string>
+    <string name="updates_changelog_loading">جارٍ تحميل ملاحظات الإصدار…</string>
+    <string name="updates_open_on_github">فتح على GitHub</string>
+    <string name="updates_no_notes">لا توجد ملاحظات لهذا الإصدار.</string>
+    <string name="about_contributors_failed">تعذّر تحميل المساهمين من GitHub.</string>
+    <string name="about_contributors_loading">جارٍ تحميل المساهمين.</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">الافتراضي</string>
+    <string name="settings_value_custom">مخصص</string>
+    <string name="battery_optimization_value_optimized">محسّن</string>
+    <string name="battery_optimization_value_unrestricted">غير مقيّد</string>
+    <string name="backend_what_title">الغرض من هذا</string>
+    <string name="backend_what_body">يتحكم هذا في المصدر الذي تُحمَّل منه بيانات التطبيقات والإصدارات وتحديثات الخادم الخلفي. اتركه فارغاً لمواصلة استخدام الخادم الخلفي الافتراضي المدمج.\n\nالصق رابطاً مباشراً لملف JSON للكتالوج ينتهي بالنهاية .json ويجب أن يستخدم https. يجب أن تشير روابط التنزيل فيه مباشرة إلى ملفات APK، وإلا فلن يبدأ التنزيل داخل التطبيق. أضف فقط مصدراً تثق به.</string>
+    <string name="app_status_title">حالة التطبيق</string>
+    <string name="app_status_summary">عرض حالة الخادم الخلفي والذاكرة المؤقتة والإشعارات والتحديثات</string>
+    <string name="export_report_title">تصدير تقرير التطبيق</string>
+    <string name="export_report_summary">حفظ تقرير نصي عن حالة التطبيق في ملف</string>
+    <string name="status_report_saved">تم حفظ التقرير</string>
+    <string name="status_urls_rejected">لا يُقبل إلا روابط JSON للكتالوج التي تستخدم https وتنتهي بالنهاية .json</string>
+    <string name="settings_close">إغلاق</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">تحديث جديد متاح</string>
+    <string name="update_dialog_installed">أنت تستخدم الإصدار %1$s.</string>
+    <string name="update_dialog_download">تنزيل الآن</string>
+    <string name="update_dialog_update">تحديث</string>
+    <string name="update_dialog_later">لاحقاً</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">حول %1$s</string>
+    <string name="about_section_body">تصفّح جميع الإصدارات المعدّلة وأدر التنزيلات الموقّعة.</string>
+    <string name="about_quick_links">روابط سريعة</string>
+    <string name="about_link_website">الموقع</string>
+    <string name="about_link_website_summary">الموقع الرسمي وتحديثات المشروع</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">محادثة المجتمع والإعلانات</string>
+    <string name="about_link_donate">التبرع</string>
+    <string name="about_link_donate_summary">ادعم صيانة التطبيق المستمرة</string>
+    <string name="about_link_github_summary">الشيفرة المصدرية والالتزامات وسجل المشكلات</string>
+    <string name="about_contributors_loaded">تم تحميل %1$d مساهماً من GitHub.</string>
+    <string name="about_contributors_thanks">شكراً لمساعدتك في دفع %1$s إلى الأمام.</string>
+    <string name="about_contributors_open">فتح على GitHub</string>
+    <string name="device_line_version">الإصدار: %1$s (%2$d)</string>
+    <string name="device_line_build">نوع البناء: %1$s</string>
+    <string name="device_line_model">الطراز: %1$s</string>
+    <string name="device_line_android">إصدار Android: %1$s (%2$d)</string>
+    <string name="device_line_arch">المعماريات المدعومة: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">جارٍ تحميل الإعلان…</string>
+
+    <string name="action_refresh">تحديث</string>
+    <string name="action_open">فتح</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_pause">إيقاف مؤقت</string>
+    <string name="action_resume">استئناف</string>
+    <string name="action_stop">إيقاف</string>
+    <string name="action_remove">إزالة</string>
+    <string name="action_retry">حاول مرة أخرى</string>
+    <string name="action_install">تثبيت</string>
+    <string name="action_uninstall">إلغاء التثبيت</string>
+    <string name="action_continue">متابعة</string>
+
+    <string name="home_search_hint">البحث عن التطبيقات</string>
+    <string name="home_retry">حاول مرة أخرى</string>
+    <string name="home_versions_count">%1$d إصدار</string>
+    <string name="home_latest">الأحدث</string>
+    <string name="home_source">المصدر: %1$s</string>
+    <string name="home_error_title">تعذّر تحميل الكتالوج</string>
+    <string name="home_no_results">لا توجد تطبيقات تطابق «%1$s»</string>
+    <string name="home_refreshing">جارٍ التحديث…</string>
+    <string name="home_fetching">جارٍ جلب الكتالوجات…</string>
+
+    <string name="sheet_missing_title">الإصدار غير موجود</string>
+    <string name="sheet_missing_body">تم تحديث الكتالوج أثناء فتح هذه اللوحة.</string>
+    <string name="sheet_builds">الإصدارات</string>
+    <string name="sheet_version_label">الإصدار المتاح</string>
+    <string name="sheet_information">المعلومات</string>
+    <string name="sheet_arch">المعماريات</string>
+    <string name="sheet_hash">تجزئة MD5</string>
+    <string name="sheet_arch_unknown">غير معروف</string>
+    <string name="sheet_arch_universal">شامل</string>
+    <string name="sheet_arch_reading">جارٍ قراءة APK…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">سجل التغييرات</string>
+    <string name="sheet_link_checking">جارٍ التحقق من الرابط…</string>
+    <string name="sheet_link_ready">جاهز للتنزيل</string>
+    <string name="sheet_link_idle">في انتظار الرابط</string>
+    <string name="sheet_link_failed">الرابط غير متاح</string>
+    <string name="sheet_file_name">الملف</string>
+    <string name="sheet_file_size">الحجم</string>
+    <string name="sheet_file_unknown">غير معروف</string>
+    <string name="sheet_resume">الاستئناف</string>
+    <string name="sheet_resume_yes">مدعوم</string>
+    <string name="sheet_resume_no">غير مدعوم</string>
+    <string name="sheet_browser_body">هذا الرابط يفتح صفحة وليس ملفاً. استخدم المتصفح للمتابعة.</string>
+    <string name="sheet_open_browser">فتح في المتصفح</string>
+    <string name="sheet_download_soon">تنزيل</string>
+    <string name="sheet_tag_latest">الأحدث</string>
+    <string name="sheet_tag_recent">حديث</string>
+    <string name="sheet_tag_older">أقدم</string>
+</resources>

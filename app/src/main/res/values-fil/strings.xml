@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>Kalayaan Para Sa Lahat</item>
+        <item>Nandito na ulit kami!</item>
+        <item>Balik na naman kami</item>
+        <item>Ang Spotify mo, ang rules mo.</item>
+        <item>Walang Ads, Bagong Features at Kalayaan</item>
+        <item>Ginawa nang may pagmamahal</item>
+        <item>Walang ads, walang alala</item>
+        <item>Musika na walang hangganan</item>
+        <item>Bagong build, bagong tugtog</item>
+        <item>Parehong app, bagong buto</item>
+        <item>Hindi kami umaalis</item>
+        <item>Huwag mo na kaming gawing sikat, ulit.</item>
+        <item>Lagi kaming may paraan</item>
+        <item>Bumalik na mas malakas</item>
+    </string-array>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_downloads">Mga Download</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="home_subtitle">Walang Ads, Bagong Features at Kalayaan</string>
+    <string name="home_empty_title">Wala pang catalogue</string>
+    <string name="home_empty_body">Lalabas dito ang listahan ng version kapag nakakonekta na ang backend.</string>
+    <string name="home_installed_title">Naka-install</string>
+    <string name="home_installed_none">Hindi naka-install ang Spotify sa device na ito.</string>
+
+    <string name="downloads_title">Mga Download</string>
+    <string name="downloads_empty_title">Walang dina-download</string>
+    <string name="downloads_empty_body">Dito lalabas ang mga build na idina-download mo, kasama ang progress, bilis at resume.</string>
+    <string name="downloads_active">Ngayon</string>
+    <string name="downloads_history">History</string>
+    <string name="downloads_clear">Clear</string>
+    <string name="downloads_clear_title">I-clear ang mga download?</string>
+    <string name="downloads_clear_body">Aalisin nito ang lahat ng download history at ide-delete ang lahat ng na-download na file sa device mo.</string>
+    <string name="downloads_clear_continue">Ituloy</string>
+    <string name="download_started">Nagsimula na ang download</string>
+    <string name="download_paused">Naka-pause</string>
+    <string name="download_queued">Naghihintay magsimula…</string>
+    <string name="download_of">%1$s ng %2$s</string>
+    <string name="download_eta">%1$s pa</string>
+    <string name="download_failed">Nabigo ang download</string>
+    <string name="download_cancelled">Kinansela</string>
+    <string name="download_ready">%1$s · ready i-install</string>
+    <string name="install_done">Naka-install</string>
+    <string name="install_checking">Sinusuri ang build…</string>
+    <string name="install_installing">Ini-install…</string>
+    <string name="install_permission_body">Payagan ang xManager na mag-install ng apps, tapos subukan ulit.</string>
+    <string name="install_permission_action">Payagan ang install</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_back">Bumalik</string>
+    <string name="settings_save">I-save</string>
+
+    <string name="settings_general_title">General</string>
+    <string name="settings_general_subtitle">Tema at mga preference sa listahan</string>
+    <string name="settings_updates_title">Mga Update</string>
+    <string name="settings_updates_subtitle">Settings ng update at changelog</string>
+    <string name="settings_advance_title">Advanced</string>
+    <string name="settings_advance_subtitle">Karagdagang tools, koneksyon, at power options</string>
+    <string name="settings_about_title">Tungkol</string>
+    <string name="settings_about_subtitle">Impormasyon ng app at support</string>
+
+    <string name="settings_section_appearance">Itsura</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Maliwanag</string>
+    <string name="settings_theme_dark">Madilim</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">Sinusundan ng System ang phone mo. Itim na itim ang AMOLED para makatipid sa battery.</string>
+    <string name="app_icon_section_title">Icon ng app</string>
+    <string name="app_icon_section_summary">Piliin kung aling launcher icon ang gamit ng xManager.</string>
+    <string name="app_icon_default_title">Default</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">Dynamic na kulay</string>
+    <string name="dynamic_color_summary">Gamitin ang kulay na ibinibigay ng device mo</string>
+    <string name="dynamic_color_needs_default">Available lang sa default na Emerald accent</string>
+    <string name="accent_title">Accent na kulay</string>
+    <string name="accent_summary">Piliin ang accent color ng app. Ang Emerald lang ang may dynamic color.</string>
+    <string name="pure_black_title">Purong itim na tema</string>
+    <string name="pure_black_summary">Gamitin ang purong itim na background sa dark theme</string>
+    <string name="language_title">Wika</string>
+    <string name="language_summary">Piliin ang wikang gamit ng app</string>
+    <string name="language_system">Default ng system</string>
+    <string name="download_via_title">Mag-download gamit</string>
+    <string name="download_via_summary">Piliin kung Wi-Fi lang o payagan ang mobile data</string>
+    <string name="download_via_wifi">Wi-Fi lang</string>
+    <string name="download_via_any">Wi-Fi o mobile data</string>
+    <string name="settings_section_lists">Listahan</string>
+    <string name="home_sort_title">Ayos sa Home</string>
+    <string name="home_sort_summary">Piliin kung paano ayusin ang apps sa Home</string>
+    <string name="download_sort_title">Ayos ng download</string>
+    <string name="download_sort_summary">Piliin kung paano ayusin ang mga download</string>
+    <string name="version_sort_title">Ayos ng version</string>
+    <string name="version_sort_summary">Piliin kung paano ayusin ang mga version</string>
+    <string name="sort_newest">Pinakabago muna</string>
+    <string name="sort_oldest">Pinakaluma muna</string>
+    <string name="sort_name">Pangalan (A hanggang Z)</string>
+    <string name="sort_size">Laki (pinakamalaki muna)</string>
+
+    <string name="updates_launch_check_title">Mag-check ng update sa pagbubukas</string>
+    <string name="updates_launch_check_summary">Awtomatikong tingnan ang pinakabagong release tuwing bubuksan mo ang xManager.</string>
+    <string name="updates_launch_message_title">Ipakita ang update message sa pagbubukas</string>
+    <string name="updates_launch_message_summary">Magpakita ng mensahe sa app kapag may bagong release.</string>
+    <string name="updates_check_now">Mag-check ng update</string>
+    <string name="updates_download_update">I-download ang update</string>
+    <string name="update_notifications_title">Notification ng update</string>
+    <string name="update_notifications_summary">Bigyan ka ng abiso kapag may bagong pagbabago sa app</string>
+
+    <string name="backend_title">Backend</string>
+    <string name="backend_summary">Palitan ang source link ng catalogue ng app</string>
+    <string name="settings_backend_body">Sinusubukan muna ang karagdagang catalogue URL bago ang built-in.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">Suportahan ang ads</string>
+    <string name="ads_support_summary">Ang pagpapanatili ng ads ay tumutulong sa development, ayos, at patuloy na pagpapanatili.</string>
+    <string name="ads_rewarded_summary">Ang video na lumalabas bago magsimula ang download.</string>
+    <string name="ads_rewarded_title">Mga Rewarded Ad</string>
+    <string name="ads_interstitial_summary">Full-screen na ads kapag naglilipat at bumabalik sa app.</string>
+    <string name="ads_interstitial_title">Mga Interstitial Ad</string>
+    <string name="ads_banner_summary">Ang strip na nakikita sa itaas ng tab bar.</string>
+    <string name="ads_banner_title">Mga Banner Ad</string>
+    <string name="battery_optimization_title">Battery optimization</string>
+    <string name="battery_optimization_summary">Opsyonal. Ang pag-off nito ay tumutulong sa background checks na tumakbo nang maayos.</string>
+    <string name="debug_section_title">Mga Tool</string>
+    <string name="backend_health_title">Status ng app</string>
+    <string name="backend_health_summary">Tingnan kung sumasagot ang catalogue source at kung ilang app ang nakalista.</string>
+    <string name="settings_backup_export_title">I-export ang backup ng settings</string>
+    <string name="settings_backup_export_summary">I-save ang mga preference at custom backend sa file</string>
+    <string name="settings_backup_import_title">I-import ang backup ng settings</string>
+    <string name="settings_backup_import_summary">Ibalik ang dating backup file ng xManager</string>
+    <string name="settings_clear_downloads">I-clear ang mga download</string>
+    <string name="settings_clear_downloads_body">Burahin ang lahat ng na-download na build at ang history nito.</string>
+    <string name="status_checking">Sinusuri…</string>
+    <string name="status_backup_saved">Na-save ang backup</string>
+    <string name="status_backup_restored">Naibalik ang backup</string>
+    <string name="status_backup_failed">Hindi mabasa ang backup file na iyon</string>
+    <string name="status_cleared">Na-clear ang mga download</string>
+
+    <string name="device_info_title">Tungkol sa device</string>
+    <string name="about_tagline">Kalayaan Para Sa Lahat</string>
+    <string name="about_description_title">Tungkol sa xManager</string>
+    <string name="settings_about_body">xManager 6.0 · muling isinulat sa Kotlin at Jetpack Compose</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">Mag-report ng problema</string>
+    <string name="about_issue_summary">Ipadala ang bugs, hindi pantay na detalye, o ideya para mapabuti ang xManager.</string>
+    <string name="about_contributors_title">Mga tao sa likod ng xManager</string>
+    <string name="about_contributors_summary">Kilalanin ang mga contributor sa GitHub ng proyekto.</string>
+    <string name="about_supporters_title">Mga tagasuporta ng xManager</string>
+    <string name="about_supporters_summary">Lahat ng tumulong sa Ko-fi.</string>
+    <string name="about_supporters_open">Buksan sa Ko-fi</string>
+    <string name="about_supporters_loading">Naglo-load ng mga tagasuporta…</string>
+    <string name="about_supporters_failed">Hindi ma-load ang mga tagasuporta mula sa Ko-fi.</string>
+    <string name="about_supporters_loaded">Salamat sa lahat ng %1$d tagasuporta.</string>
+    <string name="about_licenses_title">Mga library at credits</string>
+    <string name="about_licenses_summary">Tingnan ang mga open source tool at component na bumubuhay sa xManager.</string>
+
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">Huling check: %1$s</string>
+    <string name="updates_last_seen">Huling nakitang release: %1$s</string>
+    <string name="updates_last_notified">Huling naabisuhan na release: %1$s</string>
+    <string name="updates_never">Wala pa</string>
+    <string name="updates_notifications_on">Notification: Naka-on</string>
+    <string name="updates_notifications_off">Notification: Naka-off</string>
+    <string name="updates_view_changelog">Tingnan ang changelog</string>
+    <string name="updates_checking">Sinusuri…</string>
+    <string name="updates_up_to_date">Walang bagong release.</string>
+    <string name="updates_check_failed">Hindi maabot ang GitHub.</string>
+    <string name="updates_new_release">May bagong release na available.</string>
+    <string name="updates_latest_release">Pinakabagong release: %1$s</string>
+    <string name="updates_changelog_loading">Nilo-load ang release notes…</string>
+    <string name="updates_open_on_github">Buksan sa GitHub</string>
+    <string name="updates_no_notes">Walang notes ang release na ito.</string>
+    <string name="about_contributors_failed">Hindi ma-load ang mga contributor mula sa GitHub.</string>
+    <string name="about_contributors_loading">Nilo-load ang mga contributor.</string>
+
+    <string name="settings_value_default">Default</string>
+    <string name="settings_value_custom">Custom</string>
+    <string name="battery_optimization_value_optimized">Optimized</string>
+    <string name="battery_optimization_value_unrestricted">Walang limitasyon</string>
+    <string name="backend_what_title">Para saan ito</string>
+    <string name="backend_what_body">Kinokontrol nito kung saan kinukuha ang app data, mga bersyon, at backend updates. Iwanang walang laman para gamitin ang built-in na default backend.\n\nMaglagay ng direktang link sa isang catalogue JSON na nagtatapos sa .json at dapat https. Ang mga download link nito ay dapat direktang tumutukoy sa mga APK file, kung hindi hindi magsisimula ang in-app na pag-download. Magdagdag lang ng source na pinagkakatiwalaan mo.</string>
+    <string name="app_status_title">Status ng app</string>
+    <string name="app_status_summary">Tingnan ang backend, cache, notification, at status ng update</string>
+    <string name="export_report_title">I-export ang report ng app</string>
+    <string name="export_report_summary">I-save sa file ang text report ng estado ng app</string>
+    <string name="status_report_saved">Na-save ang report</string>
+
+    <string name="about_section_title">Tungkol sa %1$s</string>
+    <string name="about_section_body">Tingnan ang lahat ng binagong release at pamahalaan ang mga naka-sign na download.</string>
+    <string name="about_quick_links">Mabilis na link</string>
+    <string name="about_link_website">Website</string>
+    <string name="about_link_website_summary">Opisyal na site at mga update ng proyekto</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">Usapan at mga anunsyo ng komunidad</string>
+    <string name="about_link_donate">Mag-donate</string>
+    <string name="about_link_donate_summary">Suportahan ang pagpapanatili ng app</string>
+    <string name="about_link_github_summary">Source, commits, at kasaysayan ng isyu</string>
+    <string name="about_contributors_loaded">%1$d contributor ang na-load mula sa GitHub.</string>
+    <string name="about_contributors_thanks">Salamat sa pagtulong para tumuloy ang %1$s.</string>
+    <string name="about_contributors_open">Buksan sa GitHub</string>
+    <string name="device_line_version">Version: %1$s (%2$d)</string>
+    <string name="device_line_build">Uri ng build: %1$s</string>
+    <string name="device_line_model">Model: %1$s</string>
+    <string name="device_line_android">Bersyon ng Android: %1$s (%2$d)</string>
+    <string name="device_line_arch">Mga suportadong Arch: %1$s</string>
+
+    <string name="ad_loading">Nilo-load ang ad…</string>
+
+    <string name="action_refresh">I-refresh</string>
+    <string name="action_open">Buksan</string>
+    <string name="action_cancel">Kanselahin</string>
+    <string name="action_close">Isara</string>
+    <string name="action_pause">I-pause</string>
+    <string name="action_resume">Ituloy</string>
+    <string name="action_stop">Ihinto</string>
+    <string name="action_remove">Alisin</string>
+    <string name="action_retry">Subukan ulit</string>
+    <string name="action_install">I-install</string>
+    <string name="action_uninstall">I-uninstall</string>
+    <string name="action_continue">Ituloy</string>
+
+    <string name="home_search_hint">Maghanap ng app</string>
+    <string name="home_retry">Subukan ulit</string>
+    <string name="home_versions_count">%1$d build</string>
+    <string name="home_latest">Pinakabago</string>
+    <string name="home_source">Source: %1$s</string>
+    <string name="home_error_title">Hindi ma-load ang catalogue</string>
+    <string name="home_no_results">Walang app na tumugma sa \"%1$s\"</string>
+    <string name="home_refreshing">Nagre-refresh…</string>
+
+    <string name="sheet_missing_title">Hindi makita ang build</string>
+    <string name="sheet_missing_body">Nag-refresh ang catalogue habang bukas ang sheet na ito.</string>
+    <string name="sheet_builds">Mga build</string>
+    <string name="sheet_version_label">Available na version</string>
+    <string name="sheet_information">Impormasyon</string>
+    <string name="sheet_arch">Arkitektura</string>
+    <string name="sheet_hash">MD5 hash</string>
+    <string name="sheet_arch_unknown">Hindi alam</string>
+    <string name="sheet_arch_universal">Universal</string>
+    <string name="sheet_arch_reading">Binabasa ang APK…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">Changelog</string>
+    <string name="sheet_link_checking">Sinusuri ang link…</string>
+    <string name="sheet_link_ready">Ready i-download</string>
+    <string name="sheet_link_idle">Naghihintay sa link</string>
+    <string name="sheet_link_failed">Hindi available ang link</string>
+    <string name="sheet_file_name">File</string>
+    <string name="sheet_file_size">Laki</string>
+    <string name="sheet_file_unknown">Hindi alam</string>
+    <string name="sheet_resume">Resume</string>
+    <string name="sheet_resume_yes">Suportado</string>
+    <string name="sheet_resume_no">Hindi suportado</string>
+    <string name="sheet_browser_body">Naglulunsad ang link na ito ng page, hindi file. Gamitin ang browser para magpatuloy.</string>
+    <string name="sheet_open_browser">Buksan sa browser</string>
+    <string name="sheet_download_soon">I-download</string>
+    <string name="sheet_tag_latest">Pinakabago</string>
+    <string name="sheet_tag_recent">Kamakailan</string>
+    <string name="sheet_tag_older">Mas luma</string>
+    <string name="status_urls_rejected">Mga https na link ng katalogo na nagtatapos sa .json lang ang tinatanggap</string>
+    <string name="settings_close">Isara</string>
+    <string name="update_dialog_title">May bagong update</string>
+    <string name="update_dialog_installed">Nasa bersyon %1$s ka.</string>
+    <string name="update_dialog_download">I-download ngayon</string>
+    <string name="update_dialog_later">Mamaya</string>
+    <string name="home_fetching">Kinukuha ang mga katalogo…</string>
+    <string name="update_dialog_update">I-update</string>
+</resources>

@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>Vapaus kaikille</item>
+        <item>Olemme taas täällä!</item>
+        <item>Taas vauhdissa</item>
+        <item>Sinun Spotifysi, sinun sääntösi.</item>
+        <item>Mainokseton, uudet ominaisuudet &amp; vapaus</item>
+        <item>Rakkaudella paikattu</item>
+        <item>Ei mainoksia, ei huolia</item>
+        <item>Musiikkia ilman rajoja</item>
+        <item>Tuore build, tuoreet sävelet</item>
+        <item>Sama sovellus, uudet luut</item>
+        <item>Emme koskaan lähde</item>
+        <item>Älä tee meistä taas suosittuja.</item>
+        <item>Löydämme aina keinon</item>
+        <item>Palasimme vahvempina</item>
+    </string-array>
+
+    <string name="nav_home">Koti</string>
+    <string name="nav_downloads">Lataukset</string>
+    <string name="nav_settings">Asetukset</string>
+
+    <string name="home_subtitle">Mainokseton, uudet ominaisuudet &amp; vapaus</string>
+    <string name="home_empty_title">Ei vielä luetteloa</string>
+    <string name="home_empty_body">Versiolista ilmestyy tähän, kun taustapalvelu on yhdistetty.</string>
+    <string name="home_installed_title">Asennettu</string>
+    <string name="home_installed_none">Spotifyä ei ole asennettu tälle laitteelle.</string>
+
+    <string name="downloads_title">Lataukset</string>
+    <string name="downloads_empty_title">Mitään ei lataudu</string>
+    <string name="downloads_empty_body">Lataamasi buildit näkyvät täällä edistymisen, nopeuden ja jatkamisen kera.</string>
+    <string name="downloads_active">Nyt</string>
+    <string name="downloads_history">Historia</string>
+    <string name="downloads_clear">Tyhjennä</string>
+    <string name="downloads_clear_title">Tyhjennetäänkö lataukset?</string>
+    <string name="downloads_clear_body">Tämä poistaa koko lataushistorian ja poistaa jokaisen ladatun tiedoston laitteeltasi.</string>
+    <string name="downloads_clear_continue">Jatka</string>
+    <string name="download_started">Lataus aloitettu</string>
+    <string name="download_paused">Keskeytetty</string>
+    <string name="download_queued">Odottaa aloitusta…</string>
+    <string name="download_of">%1$s / %2$s</string>
+    <string name="download_eta">%1$s jäljellä</string>
+    <string name="download_failed">Lataus epäonnistui</string>
+    <string name="download_cancelled">Peruutettu</string>
+    <string name="download_ready">%1$s · valmis asennettavaksi</string>
+    <string name="install_done">Asennettu</string>
+    <string name="install_checking">Tarkistetaan buildia…</string>
+    <string name="install_installing">Asennetaan…</string>
+    <string name="install_permission_body">Salli xManagerin asentaa sovelluksia ja yritä uudelleen.</string>
+    <string name="install_permission_action">Salli asennukset</string>
+
+    <string name="settings_title">Asetukset</string>
+    <string name="settings_back">Takaisin</string>
+    <string name="settings_save">Tallenna</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">Yleiset</string>
+    <string name="settings_general_subtitle">Teema ja listojen asetukset</string>
+    <string name="settings_updates_title">Päivitykset</string>
+    <string name="settings_updates_subtitle">Päivitysasetukset ja muutosloki</string>
+    <string name="settings_advance_title">Lisäasetukset</string>
+    <string name="settings_advance_subtitle">Lisätyökalut, yhteys ja virta-asetukset</string>
+    <string name="settings_about_title">Tietoja</string>
+    <string name="settings_about_subtitle">Sovellustiedot ja tuki</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">Ulkoasu</string>
+    <string name="settings_theme">Teema</string>
+    <string name="settings_theme_system">Järjestelmä</string>
+    <string name="settings_theme_light">Vaalea</string>
+    <string name="settings_theme_dark">Tumma</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">Järjestelmä seuraa puhelintasi. AMOLED käyttää aitoa mustaa säästääkseen akkua.</string>
+    <string name="app_icon_section_title">Sovelluskuvake</string>
+    <string name="app_icon_section_summary">Valitse, mitä käynnistyskuvaketta xManager käyttää.</string>
+    <string name="app_icon_default_title">Oletus</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">Dynaamiset värit</string>
+    <string name="dynamic_color_summary">Käytä laitteen tarjoamia värejä</string>
+    <string name="dynamic_color_needs_default">Vain oletuskorostusvärin, smaragdin, kanssa</string>
+    <string name="accent_title">Korostusväri</string>
+    <string name="accent_summary">Valitse sovelluksen korostusväri. Smaragdi pitää dynaamiset värit käytettävissä.</string>
+    <string name="pure_black_title">Täysin musta teema</string>
+    <string name="pure_black_summary">Käytä täysin mustia taustoja tummassa teemassa</string>
+    <string name="language_title">Kieli</string>
+    <string name="language_summary">Valitse sovelluksen näyttökieli</string>
+    <string name="language_system">Järjestelmän oletus</string>
+    <string name="download_via_title">Lataustapa</string>
+    <string name="download_via_summary">Valitse vain Wi-Fi tai salli mobiilidata</string>
+    <string name="download_via_wifi">Vain Wi-Fi</string>
+    <string name="download_via_any">Wi-Fi tai mobiilidata</string>
+    <string name="settings_section_lists">Listat</string>
+    <string name="home_sort_title">Kotisivun järjestys</string>
+    <string name="home_sort_summary">Valitse, miten sovellukset järjestetään kotisivulla</string>
+    <string name="download_sort_title">Latausten järjestys</string>
+    <string name="download_sort_summary">Valitse, miten lataukset järjestetään</string>
+    <string name="version_sort_title">Versioiden järjestys</string>
+    <string name="version_sort_summary">Valitse, miten versiot järjestetään</string>
+    <string name="sort_newest">Uusin ensin</string>
+    <string name="sort_oldest">Vanhin ensin</string>
+    <string name="sort_name">Nimi (A–Ö)</string>
+    <string name="sort_size">Koko (suurin ensin)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">Tarkista päivitykset käynnistyksessä</string>
+    <string name="updates_launch_check_summary">Tarkista uusin julkaisu automaattisesti aina, kun avaat xManagerin.</string>
+    <string name="updates_launch_message_title">Näytä päivitysilmoitus käynnistyksessä</string>
+    <string name="updates_launch_message_summary">Näytä ilmoitus sovelluksessa, kun uusin julkaisu vaihtuu.</string>
+    <string name="updates_check_now">Tarkista päivitykset</string>
+    <string name="updates_download_update">Lataa päivitys</string>
+    <string name="update_notifications_title">Päivitysilmoitukset</string>
+    <string name="update_notifications_summary">Saat ilmoituksen, kun sovellukseen tulee uusia muutoksia</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">Taustapalvelu</string>
+    <string name="backend_summary">Muuta sovellusluettelon lähdelinkkiä</string>
+    <string name="settings_backend_body">Ylimääräisiä luettelo-URL\'eja kokeillaan ennen sisäänrakennettua.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">Tue mainoksia</string>
+    <string name="ads_support_summary">Mainosten pitäminen päällä tukee kehitystä, korjauksia ja jatkuvaa ylläpitoa.</string>
+    <string name="ads_banner_title">Bannerimainokset</string>
+    <string name="ads_banner_summary">Välilehtipalkin yläpuolella näkyvä kaista.</string>
+    <string name="ads_interstitial_title">Välisivumainokset</string>
+    <string name="ads_interstitial_summary">Koko näytön mainokset liikkuessa ja palatessa sovellukseen.</string>
+    <string name="ads_rewarded_title">Palkintomainokset</string>
+    <string name="ads_rewarded_summary">Video, joka näytetään ennen latauksen alkua.</string>
+    <string name="battery_optimization_title">Akun optimointi</string>
+    <string name="battery_optimization_summary">Valinnainen. Optimoinnin poistaminen käytöstä voi auttaa taustatarkistuksia toimimaan luotettavammin.</string>
+    <string name="debug_section_title">Työkalut</string>
+    <string name="backend_health_title">Sovelluksen tila</string>
+    <string name="backend_health_summary">Tarkista, vastaako luettelolähde ja montako sovellusta se luettelee.</string>
+    <string name="settings_backup_export_title">Vie asetusten varmuuskopio</string>
+    <string name="settings_backup_export_summary">Tallenna asetukset ja mukautetut taustapalvelut tiedostoon</string>
+    <string name="settings_backup_import_title">Tuo asetusten varmuuskopio</string>
+    <string name="settings_backup_import_summary">Palauta aiempi xManagerin varmuuskopiotiedosto</string>
+    <string name="settings_clear_downloads">Tyhjennä lataukset</string>
+    <string name="settings_clear_downloads_body">Poista jokainen ladattu build ja sen historiarivi.</string>
+    <string name="status_checking">Tarkistetaan…</string>
+    <string name="status_backup_saved">Varmuuskopio tallennettu</string>
+    <string name="status_backup_restored">Varmuuskopio palautettu</string>
+    <string name="status_backup_failed">Varmuuskopiotiedostoa ei voitu lukea</string>
+    <string name="status_cleared">Lataukset tyhjennetty</string>
+
+    <!-- About -->
+    <string name="device_info_title">Tietoja laitteesta</string>
+    <string name="about_tagline">Vapaus kaikille</string>
+    <string name="about_description_title">Tietoja xManagerista</string>
+    <string name="settings_about_body">xManager 6.0 · kirjoitettu uudelleen Kotlinilla ja Jetpack Composella</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">Ilmoita ongelmasta</string>
+    <string name="about_issue_summary">Lähetä bugeja, karkeita kohtia tai ideoita, jotka voisivat parantaa xManageria.</string>
+    <string name="about_contributors_title">xManagerin takana olevat ihmiset</string>
+    <string name="about_contributors_summary">Tutustu projektin takana oleviin GitHub-avustajiin.</string>
+    <string name="about_supporters_title">xManagerin tukijat</string>
+    <string name="about_supporters_summary">Kaikki, jotka ovat tukeneet Ko-fissa.</string>
+    <string name="about_supporters_open">Avaa Ko-fissa</string>
+    <string name="about_supporters_loading">Ladataan tukijoita…</string>
+    <string name="about_supporters_failed">Tukijoita ei voitu ladata Ko-fista.</string>
+    <string name="about_supporters_loaded">Kiitos kaikille %1$d tukijalle.</string>
+    <string name="about_licenses_title">Kirjastot ja kiitokset</string>
+    <string name="about_licenses_summary">Selaa avoimen lähdekoodin työkaluja ja komponentteja, jotka pyörittävät xManageria.</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">Viimeksi tarkistettu: %1$s</string>
+    <string name="updates_last_seen">Viimeksi nähty julkaisu: %1$s</string>
+    <string name="updates_last_notified">Viimeksi ilmoitettu julkaisu: %1$s</string>
+    <string name="updates_never">Ei koskaan</string>
+    <string name="updates_notifications_on">Ilmoitukset: käytössä</string>
+    <string name="updates_notifications_off">Ilmoitukset: pois käytöstä</string>
+    <string name="updates_view_changelog">Näytä muutosloki</string>
+    <string name="updates_checking">Tarkistetaan…</string>
+    <string name="updates_up_to_date">Uutta julkaisua ei löytynyt.</string>
+    <string name="updates_check_failed">GitHubiin ei saatu yhteyttä.</string>
+    <string name="updates_new_release">Uusi julkaisu on saatavilla.</string>
+    <string name="updates_latest_release">Uusin julkaisu: %1$s</string>
+    <string name="updates_changelog_loading">Ladataan julkaisutietoja…</string>
+    <string name="updates_open_on_github">Avaa GitHubissa</string>
+    <string name="updates_no_notes">Tässä julkaisussa ei ole muistiinpanoja.</string>
+    <string name="about_contributors_failed">Avustajia ei voitu ladata GitHubista.</string>
+    <string name="about_contributors_loading">Ladataan avustajia.</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">Oletus</string>
+    <string name="settings_value_custom">Mukautettu</string>
+    <string name="battery_optimization_value_optimized">Optimoitu</string>
+    <string name="battery_optimization_value_unrestricted">Rajoittamaton</string>
+    <string name="backend_what_title">Mihin tämä on tarkoitettu</string>
+    <string name="backend_what_body">Tämä määrittää, mistä sovellustiedot, versiot ja taustapalvelun päivitykset ladataan. Jätä tyhjäksi, niin sisäänrakennettu oletustaustapalvelu pysyy käytössä.\n\nLiitä suora linkki luettelo-JSONiin, joka päättyy .json ja käyttää https-yhteyttä. Sen latauslinkkien on osoitettava suoraan APK-tiedostoihin, muuten lataus sovelluksessa ei voi alkaa. Lisää vain lähde, johon luotat.</string>
+    <string name="app_status_title">Sovelluksen tila</string>
+    <string name="app_status_summary">Näytä taustapalvelun, välimuistin, ilmoitusten ja päivitysten tila</string>
+    <string name="export_report_title">Vie sovellusraportti</string>
+    <string name="export_report_summary">Tallenna tekstimuotoinen raportti sovelluksen tilasta tiedostoon</string>
+    <string name="status_report_saved">Raportti tallennettu</string>
+    <string name="status_urls_rejected">Vain https-luettelolinkit, jotka päättyvät .json, hyväksytään</string>
+    <string name="settings_close">Sulje</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">Uusi päivitys saatavilla</string>
+    <string name="update_dialog_installed">Käytössäsi on versio %1$s.</string>
+    <string name="update_dialog_download">Lataa nyt</string>
+    <string name="update_dialog_update">Päivitä</string>
+    <string name="update_dialog_later">Myöhemmin</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">Tietoja: %1$s</string>
+    <string name="about_section_body">Selaa kaikkia muokattuja julkaisuja ja hallitse allekirjoitettuja latauksia.</string>
+    <string name="about_quick_links">Pikalinkit</string>
+    <string name="about_link_website">Verkkosivusto</string>
+    <string name="about_link_website_summary">Virallinen sivusto ja projektin päivitykset</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">Yhteisökeskustelu ja ilmoitukset</string>
+    <string name="about_link_donate">Lahjoita</string>
+    <string name="about_link_donate_summary">Tue sovelluksen jatkuvaa ylläpitoa</string>
+    <string name="about_link_github_summary">Lähdekoodi, commitit ja ongelmahistoria</string>
+    <string name="about_contributors_loaded">%1$d avustajaa ladattu GitHubista.</string>
+    <string name="about_contributors_thanks">Kiitos, että autat viemään %1$s eteenpäin.</string>
+    <string name="about_contributors_open">Avaa GitHubissa</string>
+    <string name="device_line_version">Versio: %1$s (%2$d)</string>
+    <string name="device_line_build">Buildin tyyppi: %1$s</string>
+    <string name="device_line_model">Malli: %1$s</string>
+    <string name="device_line_android">Android-versio: %1$s (%2$d)</string>
+    <string name="device_line_arch">Tuetut arkkitehtuurit: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">Ladataan mainosta…</string>
+
+    <string name="action_refresh">Päivitä</string>
+    <string name="action_open">Avaa</string>
+    <string name="action_cancel">Peruuta</string>
+    <string name="action_close">Sulje</string>
+    <string name="action_pause">Keskeytä</string>
+    <string name="action_resume">Jatka</string>
+    <string name="action_stop">Pysäytä</string>
+    <string name="action_remove">Poista</string>
+    <string name="action_retry">Yritä uudelleen</string>
+    <string name="action_install">Asenna</string>
+    <string name="action_uninstall">Poista asennus</string>
+    <string name="action_continue">Jatka</string>
+
+    <string name="home_search_hint">Hae sovelluksia</string>
+    <string name="home_retry">Yritä uudelleen</string>
+    <string name="home_versions_count">%1$d buildia</string>
+    <string name="home_latest">Uusin</string>
+    <string name="home_source">Lähde: %1$s</string>
+    <string name="home_error_title">Luetteloa ei voitu ladata</string>
+    <string name="home_no_results">Ei sovelluksia hakusanalla \"%1$s\"</string>
+    <string name="home_refreshing">Päivitetään…</string>
+    <string name="home_fetching">Noudetaan luetteloita…</string>
+
+    <string name="sheet_missing_title">Buildia ei löytynyt</string>
+    <string name="sheet_missing_body">Luettelo päivitettiin, kun tämä paneeli oli auki.</string>
+    <string name="sheet_builds">Buildit</string>
+    <string name="sheet_version_label">Saatavilla oleva versio</string>
+    <string name="sheet_information">Tiedot</string>
+    <string name="sheet_arch">Arkkitehtuurit</string>
+    <string name="sheet_hash">MD5-tiiviste</string>
+    <string name="sheet_arch_unknown">Tuntematon</string>
+    <string name="sheet_arch_universal">Yleinen</string>
+    <string name="sheet_arch_reading">Luetaan APK:ta…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">Muutosloki</string>
+    <string name="sheet_link_checking">Tarkistetaan linkkiä…</string>
+    <string name="sheet_link_ready">Valmis ladattavaksi</string>
+    <string name="sheet_link_idle">Odotetaan linkkiä</string>
+    <string name="sheet_link_failed">Linkki ei ole saatavilla</string>
+    <string name="sheet_file_name">Tiedosto</string>
+    <string name="sheet_file_size">Koko</string>
+    <string name="sheet_file_unknown">Tuntematon</string>
+    <string name="sheet_resume">Jatkaminen</string>
+    <string name="sheet_resume_yes">Tuettu</string>
+    <string name="sheet_resume_no">Ei tuettu</string>
+    <string name="sheet_browser_body">Tämä linkki avaa sivun, ei tiedostoa. Jatka selaimessa.</string>
+    <string name="sheet_open_browser">Avaa selaimessa</string>
+    <string name="sheet_download_soon">Lataa</string>
+    <string name="sheet_tag_latest">Uusin</string>
+    <string name="sheet_tag_recent">Tuoreet</string>
+    <string name="sheet_tag_older">Vanhemmat</string>
+</resources>

@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>La liberté pour tous</item>
+        <item>Nous revoilà !</item>
+        <item>De retour encore une fois</item>
+        <item>Ton Spotify, tes règles.</item>
+        <item>Sans pubs, nouvelles fonctions et liberté</item>
+        <item>Patché avec amour</item>
+        <item>Pas de pubs, pas de soucis</item>
+        <item>De la musique sans limites</item>
+        <item>Nouveau build, nouvelle musique</item>
+        <item>Même appli, nouveaux os</item>
+        <item>On ne part jamais</item>
+        <item>Ne nous rends pas populaires, encore.</item>
+        <item>On trouve toujours un moyen</item>
+        <item>Revenus plus forts</item>
+    </string-array>
+
+    <string name="nav_home">Accueil</string>
+    <string name="nav_downloads">Téléchargements</string>
+    <string name="nav_settings">Paramètres</string>
+
+    <string name="home_subtitle">Sans pubs, nouvelles fonctions et liberté</string>
+    <string name="home_empty_title">Aucun catalogue pour l\'instant</string>
+    <string name="home_empty_body">La liste des versions apparaîtra ici une fois le backend connecté.</string>
+    <string name="home_installed_title">Installé</string>
+    <string name="home_installed_none">Spotify n\'est pas installé sur cet appareil.</string>
+
+    <string name="downloads_title">Téléchargements</string>
+    <string name="downloads_empty_title">Rien en téléchargement</string>
+    <string name="downloads_empty_body">Les builds téléchargés apparaîtront ici avec la progression, la vitesse et la reprise.</string>
+    <string name="downloads_active">En cours</string>
+    <string name="downloads_history">Historique</string>
+    <string name="downloads_clear">Vider</string>
+    <string name="downloads_clear_title">Vider les téléchargements ?</string>
+    <string name="downloads_clear_body">Cela supprime tout l\'historique des téléchargements et efface chaque fichier téléchargé de ton appareil.</string>
+    <string name="downloads_clear_continue">Continuer</string>
+    <string name="download_started">Téléchargement lancé</string>
+    <string name="download_paused">En pause</string>
+    <string name="download_queued">En attente de démarrage…</string>
+    <string name="download_of">%1$s sur %2$s</string>
+    <string name="download_eta">%1$s restant</string>
+    <string name="download_failed">Le téléchargement a échoué</string>
+    <string name="download_cancelled">Annulé</string>
+    <string name="download_ready">%1$s · prêt à installer</string>
+    <string name="install_done">Installé</string>
+    <string name="install_checking">Vérification du build…</string>
+    <string name="install_installing">Installation…</string>
+    <string name="install_permission_body">Autorise xManager à installer des applis, puis réessaie.</string>
+    <string name="install_permission_action">Autoriser les installations</string>
+
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_back">Retour</string>
+    <string name="settings_save">Enregistrer</string>
+
+    <string name="settings_general_title">Général</string>
+    <string name="settings_general_subtitle">Thème et préférences des listes</string>
+    <string name="settings_updates_title">Mises à jour</string>
+    <string name="settings_updates_subtitle">Réglages des mises à jour et changelog</string>
+    <string name="settings_advance_title">Avancé</string>
+    <string name="settings_advance_subtitle">Outils en plus, connexion et options d\'énergie</string>
+    <string name="settings_about_title">À propos</string>
+    <string name="settings_about_subtitle">Infos sur l\'appli et support</string>
+
+    <string name="settings_section_appearance">Apparence</string>
+    <string name="settings_theme">Thème</string>
+    <string name="settings_theme_system">Système</string>
+    <string name="settings_theme_light">Clair</string>
+    <string name="settings_theme_dark">Sombre</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">Système suit ton téléphone. AMOLED utilise le noir pur pour économiser la batterie.</string>
+    <string name="app_icon_section_title">Icône de l\'appli</string>
+    <string name="app_icon_section_summary">Choisis l\'icône que xManager utilise sur le lanceur.</string>
+    <string name="app_icon_default_title">Par défaut</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">Couleurs dynamiques</string>
+    <string name="dynamic_color_summary">Utiliser les couleurs fournies par ton appareil</string>
+    <string name="dynamic_color_needs_default">Disponible uniquement avec l\'accent Émeraude par défaut</string>
+    <string name="accent_title">Couleur d\'accent</string>
+    <string name="accent_summary">Choisis la couleur d\'accent de l\'appli. Émeraude garde les couleurs dynamiques disponibles.</string>
+    <string name="pure_black_title">Thème noir pur</string>
+    <string name="pure_black_summary">Utiliser des fonds noirs purs dans le thème sombre</string>
+    <string name="language_title">Langue</string>
+    <string name="language_summary">Choisis la langue de l\'appli</string>
+    <string name="language_system">Par défaut du système</string>
+    <string name="download_via_title">Télécharger via</string>
+    <string name="download_via_summary">Choisis Wi-Fi uniquement ou autoriser les données mobiles</string>
+    <string name="download_via_wifi">Wi-Fi uniquement</string>
+    <string name="download_via_any">Wi-Fi ou données mobiles</string>
+    <string name="settings_section_lists">Listes</string>
+    <string name="home_sort_title">Tri de l\'accueil</string>
+    <string name="home_sort_summary">Choisis l\'ordre des applis sur l\'accueil</string>
+    <string name="download_sort_title">Tri des téléchargements</string>
+    <string name="download_sort_summary">Choisis l\'ordre des téléchargements</string>
+    <string name="version_sort_title">Tri des versions</string>
+    <string name="version_sort_summary">Choisis l\'ordre des versions</string>
+    <string name="sort_newest">Plus récentes d\'abord</string>
+    <string name="sort_oldest">Plus anciennes d\'abord</string>
+    <string name="sort_name">Nom (A à Z)</string>
+    <string name="sort_size">Taille (la plus grande d\'abord)</string>
+
+    <string name="updates_launch_check_title">Chercher les mises à jour au lancement</string>
+    <string name="updates_launch_check_summary">Vérifier automatiquement la dernière version à chaque ouverture de xManager.</string>
+    <string name="updates_launch_message_title">Afficher un message de mise à jour au lancement</string>
+    <string name="updates_launch_message_summary">Afficher un message dans l\'appli quand la dernière version change.</string>
+    <string name="updates_check_now">Chercher les mises à jour</string>
+    <string name="updates_download_update">Télécharger la mise à jour</string>
+    <string name="update_notifications_title">Notifications de mise à jour</string>
+    <string name="update_notifications_summary">Être averti quand de nouveaux changements apparaissent dans l\'appli</string>
+
+    <string name="backend_title">Backend</string>
+    <string name="backend_summary">Changer le lien source du catalogue</string>
+    <string name="settings_backend_body">Les URL de catalogue supplémentaires sont essayées avant celle intégrée.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">Soutenir avec les pubs</string>
+    <string name="ads_support_summary">Garder les pubs aide au développement, aux corrections et à la maintenance continue.</string>
+    <string name="ads_rewarded_summary">La vidéo affichée avant un téléchargement.</string>
+    <string name="ads_rewarded_title">Annonces avec récompense</string>
+    <string name="ads_interstitial_summary">Annonces plein écran lors de la navigation et du retour dans l’app.</string>
+    <string name="ads_interstitial_title">Annonces interstitielles</string>
+    <string name="ads_banner_summary">La bande affichée au-dessus de la barre d’onglets.</string>
+    <string name="ads_banner_title">Annonces bannière</string>
+    <string name="battery_optimization_title">Optimisation de la batterie</string>
+    <string name="battery_optimization_summary">Optionnel. La désactiver aide les vérifications en arrière-plan à mieux fonctionner.</string>
+    <string name="debug_section_title">Outils</string>
+    <string name="backend_health_title">État de l\'appli</string>
+    <string name="backend_health_summary">Vérifier que la source du catalogue répond et combien d\'applis elle liste.</string>
+    <string name="settings_backup_export_title">Exporter la sauvegarde des réglages</string>
+    <string name="settings_backup_export_summary">Enregistrer les préférences et backends personnalisés dans un fichier</string>
+    <string name="settings_backup_import_title">Importer une sauvegarde des réglages</string>
+    <string name="settings_backup_import_summary">Restaurer un fichier de sauvegarde précédent de xManager</string>
+    <string name="settings_clear_downloads">Vider les téléchargements</string>
+    <string name="settings_clear_downloads_body">Supprimer chaque build téléchargé et sa ligne d\'historique.</string>
+    <string name="status_checking">Vérification…</string>
+    <string name="status_backup_saved">Sauvegarde enregistrée</string>
+    <string name="status_backup_restored">Sauvegarde restaurée</string>
+    <string name="status_backup_failed">Impossible de lire ce fichier de sauvegarde</string>
+    <string name="status_cleared">Téléchargements vidés</string>
+
+    <string name="device_info_title">À propos de l\'appareil</string>
+    <string name="about_tagline">La liberté pour tous</string>
+    <string name="about_description_title">À propos de xManager</string>
+    <string name="settings_about_body">xManager 6.0 · réécrit en Kotlin et Jetpack Compose</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">Signaler un problème</string>
+    <string name="about_issue_summary">Envoie des bugs, des détails rugueux ou des idées pour améliorer xManager.</string>
+    <string name="about_contributors_title">Les personnes derrière xManager</string>
+    <string name="about_contributors_summary">Rencontre les contributeurs GitHub du projet.</string>
+    <string name="about_supporters_title">Soutiens de xManager</string>
+    <string name="about_supporters_summary">Toutes les personnes ayant contribué sur Ko-fi.</string>
+    <string name="about_supporters_open">Ouvrir sur Ko-fi</string>
+    <string name="about_supporters_loading">Chargement des soutiens…</string>
+    <string name="about_supporters_failed">Impossible de charger les soutiens depuis Ko-fi.</string>
+    <string name="about_supporters_loaded">Merci aux %1$d soutiens.</string>
+    <string name="about_licenses_title">Bibliothèques et crédits</string>
+    <string name="about_licenses_summary">Parcours les outils et composants open source qui font vivre xManager.</string>
+
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">Dernière vérification : %1$s</string>
+    <string name="updates_last_seen">Dernière version vue : %1$s</string>
+    <string name="updates_last_notified">Dernière version notifiée : %1$s</string>
+    <string name="updates_never">Jamais</string>
+    <string name="updates_notifications_on">Notifications : activées</string>
+    <string name="updates_notifications_off">Notifications : désactivées</string>
+    <string name="updates_view_changelog">Voir le changelog</string>
+    <string name="updates_checking">Vérification…</string>
+    <string name="updates_up_to_date">Aucune nouvelle version trouvée.</string>
+    <string name="updates_check_failed">Impossible de joindre GitHub.</string>
+    <string name="updates_new_release">Une nouvelle version est disponible.</string>
+    <string name="updates_latest_release">Dernière version : %1$s</string>
+    <string name="updates_changelog_loading">Chargement des notes de version…</string>
+    <string name="updates_open_on_github">Ouvrir sur GitHub</string>
+    <string name="updates_no_notes">Cette version n\'a pas de notes.</string>
+    <string name="about_contributors_failed">Impossible de charger les contributeurs depuis GitHub.</string>
+    <string name="about_contributors_loading">Chargement des contributeurs.</string>
+
+    <string name="settings_value_default">Par défaut</string>
+    <string name="settings_value_custom">Personnalisé</string>
+    <string name="battery_optimization_value_optimized">Optimisée</string>
+    <string name="battery_optimization_value_unrestricted">Sans restriction</string>
+    <string name="backend_what_title">À quoi cela sert</string>
+    <string name="backend_what_body">Cela détermine d\'où sont chargés les données de l\'app, les versions et les mises à jour du backend. Laissez vide pour garder le backend par défaut intégré.\n\nCollez un lien direct vers un JSON de catalogue se terminant par .json et utilisant https. Ses liens de téléchargement doivent pointer directement vers les fichiers APK, sinon le téléchargement dans l\'app ne peut pas démarrer. N\'ajoutez qu\'une source de confiance.</string>
+    <string name="app_status_title">État de l\'appli</string>
+    <string name="app_status_summary">Voir l\'état du backend, du cache, des notifications et des mises à jour</string>
+    <string name="export_report_title">Exporter le rapport de l\'appli</string>
+    <string name="export_report_summary">Enregistrer un rapport texte de l\'état de l\'appli dans un fichier</string>
+    <string name="status_report_saved">Rapport enregistré</string>
+
+    <string name="about_section_title">À propos de %1$s</string>
+    <string name="about_section_body">Parcours toutes les versions modifiées et gère les téléchargements signés.</string>
+    <string name="about_quick_links">Liens rapides</string>
+    <string name="about_link_website">Site web</string>
+    <string name="about_link_website_summary">Site officiel et actualités du projet</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">Chat et annonces de la communauté</string>
+    <string name="about_link_donate">Faire un don</string>
+    <string name="about_link_donate_summary">Soutenir l\'entretien de l\'appli</string>
+    <string name="about_link_github_summary">Code source, commits et historique des problèmes</string>
+    <string name="about_contributors_loaded">%1$d contributeurs chargés depuis GitHub.</string>
+    <string name="about_contributors_thanks">Merci de faire avancer %1$s.</string>
+    <string name="about_contributors_open">Ouvrir sur GitHub</string>
+    <string name="device_line_version">Version : %1$s (%2$d)</string>
+    <string name="device_line_build">Type de build : %1$s</string>
+    <string name="device_line_model">Modèle : %1$s</string>
+    <string name="device_line_android">Version Android : %1$s (%2$d)</string>
+    <string name="device_line_arch">Archs prises en charge : %1$s</string>
+
+    <string name="ad_loading">Chargement de la pub…</string>
+
+    <string name="action_refresh">Actualiser</string>
+    <string name="action_open">Ouvrir</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_close">Fermer</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Reprendre</string>
+    <string name="action_stop">Arrêter</string>
+    <string name="action_remove">Retirer</string>
+    <string name="action_retry">Réessayer</string>
+    <string name="action_install">Installer</string>
+    <string name="action_uninstall">Désinstaller</string>
+    <string name="action_continue">Continuer</string>
+
+    <string name="home_search_hint">Rechercher des applis</string>
+    <string name="home_retry">Réessayer</string>
+    <string name="home_versions_count">%1$d builds</string>
+    <string name="home_latest">Dernière</string>
+    <string name="home_source">Source : %1$s</string>
+    <string name="home_error_title">Impossible de charger le catalogue</string>
+    <string name="home_no_results">Aucune appli ne correspond à \"%1$s\"</string>
+    <string name="home_refreshing">Actualisation…</string>
+
+    <string name="sheet_missing_title">Build introuvable</string>
+    <string name="sheet_missing_body">Le catalogue a été actualisé pendant que cette feuille était ouverte.</string>
+    <string name="sheet_builds">Builds</string>
+    <string name="sheet_version_label">Version disponible</string>
+    <string name="sheet_information">Informations</string>
+    <string name="sheet_arch">Architectures</string>
+    <string name="sheet_hash">Hash MD5</string>
+    <string name="sheet_arch_unknown">Inconnu</string>
+    <string name="sheet_arch_universal">Universel</string>
+    <string name="sheet_arch_reading">Lecture de l\'APK…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">Changelog</string>
+    <string name="sheet_link_checking">Vérification du lien…</string>
+    <string name="sheet_link_ready">Prêt à télécharger</string>
+    <string name="sheet_link_idle">En attente du lien</string>
+    <string name="sheet_link_failed">Lien indisponible</string>
+    <string name="sheet_file_name">Fichier</string>
+    <string name="sheet_file_size">Taille</string>
+    <string name="sheet_file_unknown">Inconnu</string>
+    <string name="sheet_resume">Reprendre</string>
+    <string name="sheet_resume_yes">Pris en charge</string>
+    <string name="sheet_resume_no">Non pris en charge</string>
+    <string name="sheet_browser_body">Ce lien ouvre une page, pas un fichier. Utilise le navigateur pour continuer.</string>
+    <string name="sheet_open_browser">Ouvrir dans le navigateur</string>
+    <string name="sheet_download_soon">Télécharger</string>
+    <string name="sheet_tag_latest">Dernière</string>
+    <string name="sheet_tag_recent">Récente</string>
+    <string name="sheet_tag_older">Ancienne</string>
+    <string name="status_urls_rejected">Seuls les liens https de catalogue se terminant par .json sont acceptés</string>
+    <string name="settings_close">Fermer</string>
+    <string name="update_dialog_title">Nouvelle mise à jour disponible</string>
+    <string name="update_dialog_installed">Vous êtes sur la version %1$s.</string>
+    <string name="update_dialog_download">Télécharger maintenant</string>
+    <string name="update_dialog_later">Plus tard</string>
+    <string name="home_fetching">Chargement des catalogues…</string>
+    <string name="update_dialog_update">Mettre à jour</string>
+</resources>

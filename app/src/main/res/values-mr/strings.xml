@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>सर्वांसाठी स्वातंत्र्य</item>
+        <item>आम्ही परत आलो आहोत!</item>
+        <item>पुन्हा सुरू</item>
+        <item>तुमचे Spotify, तुमचे नियम.</item>
+        <item>जाहिरातमुक्त, नवीन वैशिष्ट्ये आणि स्वातंत्र्य</item>
+        <item>प्रेमाने पॅच केलेले</item>
+        <item>जाहिराती नाहीत, काळजी नाही</item>
+        <item>मर्यादांशिवाय संगीत</item>
+        <item>नवीन बिल्ड, नवीन सुर</item>
+        <item>तेच अ‍ॅप, नवीन सांगाडा</item>
+        <item>आम्ही कधीही सोडत नाही</item>
+        <item>आम्हाला पुन्हा लोकप्रिय करू नका.</item>
+        <item>आम्ही नेहमी मार्ग काढतो</item>
+        <item>अधिक बळकट होऊन परत आलो</item>
+    </string-array>
+
+    <string name="nav_home">होम</string>
+    <string name="nav_downloads">डाउनलोड</string>
+    <string name="nav_settings">सेटिंग्ज</string>
+
+    <string name="home_subtitle">जाहिरातमुक्त, नवीन वैशिष्ट्ये आणि स्वातंत्र्य</string>
+    <string name="home_empty_title">अजून कॅटलॉग नाही</string>
+    <string name="home_empty_body">बॅकएंड जोडले जाताच आवृत्त्यांची यादी येथे दिसेल.</string>
+    <string name="home_installed_title">इन्स्टॉल केलेले</string>
+    <string name="home_installed_none">या डिव्हाइसवर Spotify इन्स्टॉल नाही.</string>
+
+    <string name="downloads_title">डाउनलोड</string>
+    <string name="downloads_empty_title">काहीही डाउनलोड होत नाही</string>
+    <string name="downloads_empty_body">तुम्ही डाउनलोड केलेली बिल्ड्स प्रगती, वेग आणि रिझ्यूमसह येथे दिसतील.</string>
+    <string name="downloads_active">आता</string>
+    <string name="downloads_history">इतिहास</string>
+    <string name="downloads_clear">साफ करा</string>
+    <string name="downloads_clear_title">डाउनलोड साफ करायचे?</string>
+    <string name="downloads_clear_body">यामुळे डाउनलोडचा संपूर्ण इतिहास काढला जाईल आणि तुमच्या डिव्हाइसवरील प्रत्येक डाउनलोड केलेली फाइल हटवली जाईल.</string>
+    <string name="downloads_clear_continue">सुरू ठेवा</string>
+    <string name="download_started">डाउनलोड सुरू झाले</string>
+    <string name="download_paused">थांबवले</string>
+    <string name="download_queued">सुरू होण्याच्या प्रतीक्षेत…</string>
+    <string name="download_of">%2$s पैकी %1$s</string>
+    <string name="download_eta">%1$s शिल्लक</string>
+    <string name="download_failed">डाउनलोड अयशस्वी झाले</string>
+    <string name="download_cancelled">रद्द केले</string>
+    <string name="download_ready">%1$s · इन्स्टॉल करण्यास तयार</string>
+    <string name="install_done">इन्स्टॉल झाले</string>
+    <string name="install_checking">बिल्ड तपासले जात आहे…</string>
+    <string name="install_installing">इन्स्टॉल होत आहे…</string>
+    <string name="install_permission_body">xManager ला अ‍ॅप इन्स्टॉल करण्याची परवानगी द्या, मग पुन्हा प्रयत्न करा.</string>
+    <string name="install_permission_action">इन्स्टॉलला परवानगी द्या</string>
+
+    <string name="settings_title">सेटिंग्ज</string>
+    <string name="settings_back">मागे</string>
+    <string name="settings_save">सेव्ह करा</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">सामान्य</string>
+    <string name="settings_general_subtitle">थीम आणि यादीची प्राधान्ये</string>
+    <string name="settings_updates_title">अपडेट</string>
+    <string name="settings_updates_subtitle">अपडेट सेटिंग्ज आणि चेंजलॉग</string>
+    <string name="settings_advance_title">प्रगत</string>
+    <string name="settings_advance_subtitle">अतिरिक्त साधने, कनेक्शन आणि पॉवर पर्याय</string>
+    <string name="settings_about_title">माहिती</string>
+    <string name="settings_about_subtitle">अ‍ॅप माहिती आणि सहाय्य तपशील</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">दिसणे</string>
+    <string name="settings_theme">थीम</string>
+    <string name="settings_theme_system">सिस्टम</string>
+    <string name="settings_theme_light">फिकट</string>
+    <string name="settings_theme_dark">गडद</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">सिस्टम तुमच्या फोनचे अनुसरण करते. AMOLED बॅटरी वाचवण्यासाठी खरा काळा रंग वापरते.</string>
+    <string name="app_icon_section_title">अ‍ॅप आयकॉन</string>
+    <string name="app_icon_section_summary">xManager कोणता लाँचर आयकॉन वापरेल ते निवडा.</string>
+    <string name="app_icon_default_title">डीफॉल्ट</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">डायनॅमिक रंग</string>
+    <string name="dynamic_color_summary">तुमच्या डिव्हाइसने दिलेले रंग वापरा</string>
+    <string name="dynamic_color_needs_default">फक्त डीफॉल्ट Emerald अ‍ॅक्सेंटसह उपलब्ध</string>
+    <string name="accent_title">अ‍ॅक्सेंट रंग</string>
+    <string name="accent_summary">अ‍ॅपचा अ‍ॅक्सेंट रंग निवडा. Emerald ठेवल्यास डायनॅमिक रंग उपलब्ध राहतो.</string>
+    <string name="pure_black_title">शुद्ध काळी थीम</string>
+    <string name="pure_black_summary">गडद थीमसाठी शुद्ध काळी पार्श्वभूमी वापरा</string>
+    <string name="language_title">भाषा</string>
+    <string name="language_summary">अ‍ॅपची प्रदर्शन भाषा निवडा</string>
+    <string name="language_system">सिस्टम डीफॉल्ट</string>
+    <string name="download_via_title">याद्वारे डाउनलोड</string>
+    <string name="download_via_summary">फक्त Wi-Fi निवडा किंवा मोबाइल डेटाला परवानगी द्या</string>
+    <string name="download_via_wifi">फक्त Wi-Fi</string>
+    <string name="download_via_any">Wi-Fi किंवा मोबाइल डेटा</string>
+    <string name="settings_section_lists">याद्या</string>
+    <string name="home_sort_title">होम क्रम</string>
+    <string name="home_sort_summary">होमवर अ‍ॅप्स कोणत्या क्रमाने दिसतील ते निवडा</string>
+    <string name="download_sort_title">डाउनलोड क्रम</string>
+    <string name="download_sort_summary">डाउनलोड कोणत्या क्रमाने दिसतील ते निवडा</string>
+    <string name="version_sort_title">आवृत्ती क्रम</string>
+    <string name="version_sort_summary">आवृत्त्या कोणत्या क्रमाने दिसतील ते निवडा</string>
+    <string name="sort_newest">नवीनतम आधी</string>
+    <string name="sort_oldest">जुने आधी</string>
+    <string name="sort_name">नाव (A ते Z)</string>
+    <string name="sort_size">आकार (सर्वात मोठा आधी)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">सुरू करताना अपडेट तपासा</string>
+    <string name="updates_launch_check_summary">तुम्ही xManager उघडता तेव्हा नवीनतम रिलीज स्वयंचलितपणे तपासली जाईल.</string>
+    <string name="updates_launch_message_title">सुरू करताना अपडेट संदेश दाखवा</string>
+    <string name="updates_launch_message_summary">नवीनतम रिलीज बदलल्यावर अ‍ॅपमध्ये संदेश दाखवा.</string>
+    <string name="updates_check_now">अपडेट तपासा</string>
+    <string name="updates_download_update">अपडेट डाउनलोड करा</string>
+    <string name="update_notifications_title">अपडेट सूचना</string>
+    <string name="update_notifications_summary">अ‍ॅपमध्ये नवीन बदल आल्यावर सूचना मिळवा</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">बॅकएंड</string>
+    <string name="backend_summary">अ‍ॅप कॅटलॉग स्रोताची लिंक बदला</string>
+    <string name="settings_backend_body">अतिरिक्त कॅटलॉग URL बिल्ट-इन URL च्या आधी वापरून पाहिले जातात.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">जाहिरातींना पाठिंबा द्या</string>
+    <string name="ads_support_summary">जाहिराती सुरू ठेवल्याने विकास, दुरुस्त्या आणि सतत देखभालीस मदत होते.</string>
+    <string name="ads_banner_title">बॅनर जाहिराती</string>
+    <string name="ads_banner_summary">टॅब बारच्या वर दिसणारी पट्टी.</string>
+    <string name="ads_interstitial_title">इंटरस्टिशियल जाहिराती</string>
+    <string name="ads_interstitial_summary">अ‍ॅपमध्ये फिरताना आणि परत येताना दिसणाऱ्या पूर्ण-स्क्रीन जाहिराती.</string>
+    <string name="ads_rewarded_title">रिवॉर्डेड जाहिराती</string>
+    <string name="ads_rewarded_summary">डाउनलोड सुरू होण्यापूर्वी दाखवला जाणारा व्हिडिओ.</string>
+    <string name="battery_optimization_title">बॅटरी ऑप्टिमायझेशन</string>
+    <string name="battery_optimization_summary">ऐच्छिक. ऑप्टिमायझेशन बंद केल्याने पार्श्वभूमी तपासणी अधिक विश्वासार्हपणे चालू शकते.</string>
+    <string name="debug_section_title">साधने</string>
+    <string name="backend_health_title">अ‍ॅप स्थिती</string>
+    <string name="backend_health_summary">कॅटलॉग स्रोत प्रतिसाद देतो का आणि त्यात किती अ‍ॅप्स आहेत ते तपासा.</string>
+    <string name="settings_backup_export_title">सेटिंग्ज बॅकअप एक्सपोर्ट करा</string>
+    <string name="settings_backup_export_summary">प्राधान्ये आणि सानुकूल बॅकएंड एका फाइलमध्ये सेव्ह करा</string>
+    <string name="settings_backup_import_title">सेटिंग्ज बॅकअप इम्पोर्ट करा</string>
+    <string name="settings_backup_import_summary">आधीची xManager बॅकअप फाइल पुनर्संचयित करा</string>
+    <string name="settings_clear_downloads">डाउनलोड साफ करा</string>
+    <string name="settings_clear_downloads_body">प्रत्येक डाउनलोड केलेली बिल्ड आणि तिची इतिहास ओळ हटवा.</string>
+    <string name="status_checking">तपासत आहे…</string>
+    <string name="status_backup_saved">बॅकअप सेव्ह झाला</string>
+    <string name="status_backup_restored">बॅकअप पुनर्संचयित झाला</string>
+    <string name="status_backup_failed">ती बॅकअप फाइल वाचता आली नाही</string>
+    <string name="status_cleared">डाउनलोड साफ झाले</string>
+
+    <!-- About -->
+    <string name="device_info_title">डिव्हाइसबद्दल</string>
+    <string name="about_tagline">सर्वांसाठी स्वातंत्र्य</string>
+    <string name="about_description_title">xManager बद्दल</string>
+    <string name="settings_about_body">xManager 6.0 · Kotlin आणि Jetpack Compose मध्ये पुन्हा लिहिलेले</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">समस्या नोंदवा</string>
+    <string name="about_issue_summary">बग, त्रुटी किंवा xManager अधिक चांगले करू शकतील अशा कल्पना पाठवा.</string>
+    <string name="about_contributors_title">xManager मागील माणसे</string>
+    <string name="about_contributors_summary">प्रकल्पामागील GitHub योगदानकर्त्यांना भेटा.</string>
+    <string name="about_supporters_title">xManager चे समर्थक</string>
+    <string name="about_supporters_summary">Ko-fi वर मदत केलेले सर्व.</string>
+    <string name="about_supporters_open">Ko-fi वर उघडा</string>
+    <string name="about_supporters_loading">समर्थक लोड होत आहेत…</string>
+    <string name="about_supporters_failed">Ko-fi वरून समर्थक लोड होऊ शकले नाहीत.</string>
+    <string name="about_supporters_loaded">सर्व %1$d समर्थकांचे आभार.</string>
+    <string name="about_licenses_title">लायब्ररी आणि श्रेय</string>
+    <string name="about_licenses_summary">xManager चालवणारी ओपन सोर्स साधने आणि घटक पहा.</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">शेवटची तपासणी: %1$s</string>
+    <string name="updates_last_seen">शेवटी दिसलेली रिलीज: %1$s</string>
+    <string name="updates_last_notified">शेवटी कळवलेली रिलीज: %1$s</string>
+    <string name="updates_never">कधीही नाही</string>
+    <string name="updates_notifications_on">सूचना: सुरू</string>
+    <string name="updates_notifications_off">सूचना: बंद</string>
+    <string name="updates_view_changelog">चेंजलॉग पहा</string>
+    <string name="updates_checking">तपासत आहे…</string>
+    <string name="updates_up_to_date">नवीन रिलीज सापडली नाही.</string>
+    <string name="updates_check_failed">GitHub पर्यंत पोहोचता आले नाही.</string>
+    <string name="updates_new_release">नवीन रिलीज उपलब्ध आहे.</string>
+    <string name="updates_latest_release">नवीनतम रिलीज: %1$s</string>
+    <string name="updates_changelog_loading">रिलीज नोट्स लोड होत आहेत…</string>
+    <string name="updates_open_on_github">GitHub वर उघडा</string>
+    <string name="updates_no_notes">या रिलीजमध्ये नोट्स नाहीत.</string>
+    <string name="about_contributors_failed">GitHub वरून योगदानकर्ते लोड करता आले नाहीत.</string>
+    <string name="about_contributors_loading">योगदानकर्ते लोड होत आहेत.</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">डीफॉल्ट</string>
+    <string name="settings_value_custom">सानुकूल</string>
+    <string name="battery_optimization_value_optimized">ऑप्टिमाइज्ड</string>
+    <string name="battery_optimization_value_unrestricted">अप्रतिबंधित</string>
+    <string name="backend_what_title">हे कशासाठी आहे</string>
+    <string name="backend_what_body">हे नियंत्रित करते की अ‍ॅप डेटा, आवृत्त्या आणि बॅकएंड अपडेट कुठून लोड होतील. बिल्ट-इन डीफॉल्ट बॅकएंड वापरत राहण्यासाठी हे रिकामे ठेवा.\n\n.json ने संपणाऱ्या कॅटलॉग JSON ची थेट लिंक पेस्ट करा आणि त्यात https असणे आवश्यक आहे. त्याच्या डाउनलोड लिंक थेट APK फाइलींकडे निर्देश करणे आवश्यक आहे, नाहीतर अ‍ॅपमधील डाउनलोड सुरू होऊ शकणार नाही. फक्त विश्वासार्ह स्रोतच जोडा.</string>
+    <string name="app_status_title">अ‍ॅप स्थिती</string>
+    <string name="app_status_summary">बॅकएंड, कॅशे, सूचना आणि अपडेट स्थिती पहा</string>
+    <string name="export_report_title">अ‍ॅप अहवाल एक्सपोर्ट करा</string>
+    <string name="export_report_summary">अ‍ॅप स्थितीचा मजकूर अहवाल एका फाइलमध्ये सेव्ह करा</string>
+    <string name="status_report_saved">अहवाल सेव्ह झाला</string>
+    <string name="status_urls_rejected">फक्त .json ने संपणाऱ्या https कॅटलॉग JSON लिंक स्वीकारल्या जातात</string>
+    <string name="settings_close">बंद करा</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">नवीन अपडेट उपलब्ध</string>
+    <string name="update_dialog_installed">तुम्ही आवृत्ती %1$s वर आहात.</string>
+    <string name="update_dialog_download">आता डाउनलोड करा</string>
+    <string name="update_dialog_update">अपडेट करा</string>
+    <string name="update_dialog_later">नंतर</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">%1$s बद्दल</string>
+    <string name="about_section_body">सर्व सुधारित रिलीज पहा आणि स्वाक्षरी केलेले डाउनलोड व्यवस्थापित करा.</string>
+    <string name="about_quick_links">जलद लिंक</string>
+    <string name="about_link_website">वेबसाइट</string>
+    <string name="about_link_website_summary">अधिकृत साइट आणि प्रकल्प अपडेट</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">कम्युनिटी चॅट आणि घोषणा</string>
+    <string name="about_link_donate">दान करा</string>
+    <string name="about_link_donate_summary">अ‍ॅपच्या सतत देखभालीस मदत करा</string>
+    <string name="about_link_github_summary">स्रोत, कमिट आणि इश्यू इतिहास</string>
+    <string name="about_contributors_loaded">GitHub वरून %1$d योगदानकर्ते लोड झाले.</string>
+    <string name="about_contributors_thanks">%1$s ला पुढे नेण्यास मदत केल्याबद्दल धन्यवाद.</string>
+    <string name="about_contributors_open">GitHub वर उघडा</string>
+    <string name="device_line_version">आवृत्ती: %1$s (%2$d)</string>
+    <string name="device_line_build">बिल्ड प्रकार: %1$s</string>
+    <string name="device_line_model">मॉडेल: %1$s</string>
+    <string name="device_line_android">Android आवृत्ती: %1$s (%2$d)</string>
+    <string name="device_line_arch">समर्थित आर्किटेक्चर: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">जाहिरात लोड होत आहे…</string>
+
+    <string name="action_refresh">रिफ्रेश करा</string>
+    <string name="action_open">उघडा</string>
+    <string name="action_cancel">रद्द करा</string>
+    <string name="action_close">बंद करा</string>
+    <string name="action_pause">विराम द्या</string>
+    <string name="action_resume">पुन्हा सुरू करा</string>
+    <string name="action_stop">थांबवा</string>
+    <string name="action_remove">काढा</string>
+    <string name="action_retry">पुन्हा प्रयत्न करा</string>
+    <string name="action_install">इन्स्टॉल करा</string>
+    <string name="action_uninstall">अनइन्स्टॉल करा</string>
+    <string name="action_continue">सुरू ठेवा</string>
+
+    <string name="home_search_hint">अ‍ॅप शोधा</string>
+    <string name="home_retry">पुन्हा प्रयत्न करा</string>
+    <string name="home_versions_count">%1$d बिल्ड्स</string>
+    <string name="home_latest">नवीनतम</string>
+    <string name="home_source">स्रोत: %1$s</string>
+    <string name="home_error_title">कॅटलॉग लोड करता आला नाही</string>
+    <string name="home_no_results">\"%1$s\" शी जुळणारे अ‍ॅप्स नाहीत</string>
+    <string name="home_refreshing">रिफ्रेश होत आहे…</string>
+    <string name="home_fetching">कॅटलॉग आणले जात आहेत…</string>
+
+    <string name="sheet_missing_title">बिल्ड सापडले नाही</string>
+    <string name="sheet_missing_body">हे शीट उघडे असताना कॅटलॉग रिफ्रेश झाले.</string>
+    <string name="sheet_builds">बिल्ड्स</string>
+    <string name="sheet_version_label">उपलब्ध आवृत्ती</string>
+    <string name="sheet_information">माहिती</string>
+    <string name="sheet_arch">आर्किटेक्चर</string>
+    <string name="sheet_hash">MD5 हॅश</string>
+    <string name="sheet_arch_unknown">अज्ञात</string>
+    <string name="sheet_arch_universal">युनिव्हर्सल</string>
+    <string name="sheet_arch_reading">APK वाचले जात आहे…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">चेंजलॉग</string>
+    <string name="sheet_link_checking">लिंक तपासली जात आहे…</string>
+    <string name="sheet_link_ready">डाउनलोडसाठी तयार</string>
+    <string name="sheet_link_idle">लिंकची प्रतीक्षा</string>
+    <string name="sheet_link_failed">लिंक उपलब्ध नाही</string>
+    <string name="sheet_file_name">फाइल</string>
+    <string name="sheet_file_size">आकार</string>
+    <string name="sheet_file_unknown">अज्ञात</string>
+    <string name="sheet_resume">रिझ्यूम</string>
+    <string name="sheet_resume_yes">समर्थित</string>
+    <string name="sheet_resume_no">समर्थित नाही</string>
+    <string name="sheet_browser_body">ही लिंक फाइल नाही तर एक पृष्ठ उघडते. सुरू ठेवण्यासाठी ब्राउझर वापरा.</string>
+    <string name="sheet_open_browser">ब्राउझरमध्ये उघडा</string>
+    <string name="sheet_download_soon">डाउनलोड करा</string>
+    <string name="sheet_tag_latest">नवीनतम</string>
+    <string name="sheet_tag_recent">अलीकडील</string>
+    <string name="sheet_tag_older">जुने</string>
+</resources>

@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>חופש לכולם</item>
+        <item>חזרנו בענק!</item>
+        <item>שוב על הכוונת</item>
+        <item>הספוטיפיי שלך, הכללים שלך.</item>
+        <item>בלי פרסומות, עם פיצ\'רים חדשים וחופש</item>
+        <item>מתוקן באהבה</item>
+        <item>בלי פרסומות, בלי דאגות</item>
+        <item>מוזיקה בלי גבולות</item>
+        <item>בילד טרי, מוזיקה טרייה</item>
+        <item>אותה אפליקציה, עצמות חדשות</item>
+        <item>אנחנו לא הולכים לשום מקום</item>
+        <item>אל תעשו אותנו פופולריים שוב.</item>
+        <item>אנחנו תמיד מוצאים דרך</item>
+        <item>חזרנו חזקים יותר</item>
+    </string-array>
+
+    <string name="nav_home">בית</string>
+    <string name="nav_downloads">הורדות</string>
+    <string name="nav_settings">הגדרות</string>
+
+    <string name="home_subtitle">בלי פרסומות, עם פיצ\'רים חדשים וחופש</string>
+    <string name="home_empty_title">עדיין אין קטלוג</string>
+    <string name="home_empty_body">רשימת הגרסאות תופיע כאן ברגע שהשרת יתחבר.</string>
+    <string name="home_installed_title">מותקן</string>
+    <string name="home_installed_none">הספוטיפיי לא מותקן במכשיר הזה.</string>
+
+    <string name="downloads_title">הורדות</string>
+    <string name="downloads_empty_title">אין הורדות כרגע</string>
+    <string name="downloads_empty_body">הבילדים שתורידו יופיעו כאן עם התקדמות, מהירות ואפשרות המשך.</string>
+    <string name="downloads_active">עכשיו</string>
+    <string name="downloads_history">היסטוריה</string>
+    <string name="downloads_clear">נקה</string>
+    <string name="downloads_clear_title">לנקות את ההורדות?</string>
+    <string name="downloads_clear_body">פעולה זו תסיר את כל היסטוריית ההורדות ותמחק כל קובץ שהורד מהמכשיר שלך.</string>
+    <string name="downloads_clear_continue">המשך</string>
+    <string name="download_started">ההורדה החלה</string>
+    <string name="download_paused">מושהה</string>
+    <string name="download_queued">ממתין להתחלה…</string>
+    <string name="download_of">%1$s מתוך %2$s</string>
+    <string name="download_eta">נשארו %1$s</string>
+    <string name="download_failed">ההורדה נכשלה</string>
+    <string name="download_cancelled">בוטל</string>
+    <string name="download_ready">%1$s · מוכן להתקנה</string>
+    <string name="install_done">מותקן</string>
+    <string name="install_checking">בודק את הבילד…</string>
+    <string name="install_installing">מתקין…</string>
+    <string name="install_permission_body">אפשרו ל-xManager להתקין אפליקציות, ואז נסו שוב.</string>
+    <string name="install_permission_action">אפשר התקנות</string>
+
+    <string name="settings_title">הגדרות</string>
+    <string name="settings_back">חזרה</string>
+    <string name="settings_save">שמור</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">כללי</string>
+    <string name="settings_general_subtitle">העדפות ערכת נושא ורשימות</string>
+    <string name="settings_updates_title">עדכונים</string>
+    <string name="settings_updates_subtitle">הגדרות עדכון ויומן שינויים</string>
+    <string name="settings_advance_title">מתקדם</string>
+    <string name="settings_advance_subtitle">כלים נוספים, חיבור ואפשרויות סוללה</string>
+    <string name="settings_about_title">אודות</string>
+    <string name="settings_about_subtitle">מידע על האפליקציה ופרטי תמיכה</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">מראה</string>
+    <string name="settings_theme">ערכת נושא</string>
+    <string name="settings_theme_system">מערכת</string>
+    <string name="settings_theme_light">בהיר</string>
+    <string name="settings_theme_dark">כהה</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">מערכת עוקבת אחרי הטלפון שלך. AMOLED משתמש בשחור אמיתי כדי לחסוך בסוללה.</string>
+    <string name="app_icon_section_title">סמל האפליקציה</string>
+    <string name="app_icon_section_summary">בחרו איזה סמל משגר xManager ישתמש.</string>
+    <string name="app_icon_default_title">ברירת מחדל</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">צבעים דינמיים</string>
+    <string name="dynamic_color_summary">השתמשו בצבעים שהמכשיר מספק</string>
+    <string name="dynamic_color_needs_default">זמין רק עם צבע ההדגשה הברירת-מחדל אזמרגד</string>
+    <string name="accent_title">צבע הדגשה</string>
+    <string name="accent_summary">בחרו את צבע ההדגשה של האפליקציה. אזמרגד משאיר את הצבעים הדינמיים זמינים.</string>
+    <string name="pure_black_title">ערכת נושא שחור מוחלט</string>
+    <string name="pure_black_summary">השתמשו ברקע שחור מוחלט בערכת הנושא הכהה</string>
+    <string name="language_title">שפה</string>
+    <string name="language_summary">בחרו את שפת התצוגה של האפליקציה</string>
+    <string name="language_system">ברירת מחדל של המערכת</string>
+    <string name="download_via_title">הורדה דרך</string>
+    <string name="download_via_summary">בחרו Wi-Fi בלבד או לאפשר נתונים סלולריים</string>
+    <string name="download_via_wifi">Wi-Fi בלבד</string>
+    <string name="download_via_any">Wi-Fi או נתונים סלולריים</string>
+    <string name="settings_section_lists">רשימות</string>
+    <string name="home_sort_title">מיון במסך הבית</string>
+    <string name="home_sort_summary">בחרו איך האפליקציות ימוינו במסך הבית</string>
+    <string name="download_sort_title">מיון ההורדות</string>
+    <string name="download_sort_summary">בחרו איך ההורדות ימוינו</string>
+    <string name="version_sort_title">מיון הגרסאות</string>
+    <string name="version_sort_summary">בחרו איך הגרסאות ימוינו</string>
+    <string name="sort_newest">החדש ביותר קודם</string>
+    <string name="sort_oldest">הישן ביותר קודם</string>
+    <string name="sort_name">שם (A עד Z)</string>
+    <string name="sort_size">גודל (הגדול ביותר קודם)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">בדוק עדכונים בהפעלה</string>
+    <string name="updates_launch_check_summary">בדקו אוטומטית את הגרסה האחרונה בכל פעם שאתם פותחים את xManager.</string>
+    <string name="updates_launch_message_title">הצג הודעת עדכון בהפעלה</string>
+    <string name="updates_launch_message_summary">הצג הודעה בתוך האפליקציה כשהגרסה האחרונה משתנה.</string>
+    <string name="updates_check_now">בדוק עדכונים</string>
+    <string name="updates_download_update">הורד עדכון</string>
+    <string name="update_notifications_title">התראות עדכון</string>
+    <string name="update_notifications_summary">קבלו התראה כשמופיעים שינויים חדשים באפליקציה</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">שרת</string>
+    <string name="backend_summary">שנו את קישור המקור של קטלוג האפליקציות</string>
+    <string name="settings_backend_body">כתובות URL נוספות של קטלוג נבדקות לפני הכתובת המובנית.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">תמכו בפרסומות</string>
+    <string name="ads_support_summary">השארת הפרסומות מפעילה עוזרת לתמוך בפיתוח, בתיקונים ובתחזוקה השוטפת.</string>
+    <string name="ads_banner_title">פרסומות באנר</string>
+    <string name="ads_banner_summary">הרצועה שמוצגת מעל לשורת הלשוניות.</string>
+    <string name="ads_interstitial_title">פרסומות ביניים</string>
+    <string name="ads_interstitial_summary">פרסומות במסך מלא כשעוברים בין מסכים וחוזרים לאפליקציה.</string>
+    <string name="ads_rewarded_title">פרסומות עם תגמול</string>
+    <string name="ads_rewarded_summary">הסרטון שמוצג לפני שההורדה מתחילה.</string>
+    <string name="battery_optimization_title">אופטימיזציית סוללה</string>
+    <string name="battery_optimization_summary">אופציונלי. השבתת האופטימיזציה יכולה לעזור לבדיקות הרקע לפעול באמינות רבה יותר.</string>
+    <string name="debug_section_title">כלים</string>
+    <string name="backend_health_title">מצב האפליקציה</string>
+    <string name="backend_health_summary">בדקו אם מקור הקטלוג עונה וכמה אפליקציות הוא מפרט.</string>
+    <string name="settings_backup_export_title">ייצוא גיבוי הגדרות</string>
+    <string name="settings_backup_export_summary">שמרו העדפות ושרתים מותאמים לקובץ</string>
+    <string name="settings_backup_import_title">ייבוא גיבוי הגדרות</string>
+    <string name="settings_backup_import_summary">שחזרו קובץ גיבוי קודם של xManager</string>
+    <string name="settings_clear_downloads">נקה הורדות</string>
+    <string name="settings_clear_downloads_body">מחקו כל בילד שהורד ואת שורת ההיסטוריה שלו.</string>
+    <string name="status_checking">בודק…</string>
+    <string name="status_backup_saved">הגיבוי נשמר</string>
+    <string name="status_backup_restored">הגיבוי שוחזר</string>
+    <string name="status_backup_failed">לא ניתן היה לקרוא את קובץ הגיבוי</string>
+    <string name="status_cleared">ההורדות נוקו</string>
+
+    <!-- About -->
+    <string name="device_info_title">אודות המכשיר</string>
+    <string name="about_tagline">חופש לכולם</string>
+    <string name="about_description_title">אודות xManager</string>
+    <string name="settings_about_body">xManager 6.0 · נכתב מחדש ב-Kotlin וב-Jetpack Compose</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">דיווח על בעיה</string>
+    <string name="about_issue_summary">שלחו באגים, חוסרים או רעיונות שיכולים לשפר את xManager.</string>
+    <string name="about_contributors_title">האנשים מאחורי xManager</string>
+    <string name="about_contributors_summary">הכירו את התורמים לפרויקט ב-GitHub.</string>
+    <string name="about_supporters_title">התומכים של xManager</string>
+    <string name="about_supporters_summary">כל מי שתרם ב-Ko-fi.</string>
+    <string name="about_supporters_open">פתח ב-Ko-fi</string>
+    <string name="about_supporters_loading">טוען תומכים…</string>
+    <string name="about_supporters_failed">לא ניתן היה לטעון תומכים מ-Ko-fi.</string>
+    <string name="about_supporters_loaded">תודה לכל %1$d התומכים.</string>
+    <string name="about_licenses_title">ספריות וקרדיטים</string>
+    <string name="about_licenses_summary">עיינו בכלים וברכיבים בקוד הפתוח שמפעילים את xManager.</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">נבדק לאחרונה: %1$s</string>
+    <string name="updates_last_seen">הגרסה האחרונה שנראתה: %1$s</string>
+    <string name="updates_last_notified">הגרסה האחרונה שעליה הודענו: %1$s</string>
+    <string name="updates_never">מעולם לא</string>
+    <string name="updates_notifications_on">התראות: מופעלות</string>
+    <string name="updates_notifications_off">התראות: מושבתות</string>
+    <string name="updates_view_changelog">הצג יומן שינויים</string>
+    <string name="updates_checking">בודק…</string>
+    <string name="updates_up_to_date">לא נמצאה גרסה חדשה.</string>
+    <string name="updates_check_failed">לא ניתן להגיע אל GitHub.</string>
+    <string name="updates_new_release">גרסה חדשה זמינה.</string>
+    <string name="updates_latest_release">הגרסה האחרונה: %1$s</string>
+    <string name="updates_changelog_loading">טוען הערות גרסה…</string>
+    <string name="updates_open_on_github">פתח ב-GitHub</string>
+    <string name="updates_no_notes">לגרסה הזו אין הערות.</string>
+    <string name="about_contributors_failed">לא ניתן היה לטעון תורמים מ-GitHub.</string>
+    <string name="about_contributors_loading">טוען תורמים.</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">ברירת מחדל</string>
+    <string name="settings_value_custom">מותאם אישית</string>
+    <string name="battery_optimization_value_optimized">אופטימלי</string>
+    <string name="battery_optimization_value_unrestricted">ללא הגבלה</string>
+    <string name="backend_what_title">למה זה משמש</string>
+    <string name="backend_what_body">זה קובע מאיפה נטענים נתוני האפליקציות, הגרסאות והעדכונים של השרת. השאירו ריק כדי להמשיך להשתמש בשרת ברירת המחדל המובנה.\n\nהדביקו קישור ישיר לקובץ JSON של קטלוג שמסתיים ב-.json וחייב להשתמש ב-https. קישורי ההורדה בו חייבים להצביע ישירות על קובצי ה-APK, אחרת ההורדה בתוך האפליקציה לא תתחיל. הוסיפו רק מקור שאתם סומכים עליו.</string>
+    <string name="app_status_title">מצב האפליקציה</string>
+    <string name="app_status_summary">הצג את מצב השרת, המטמון, ההתראות והעדכונים</string>
+    <string name="export_report_title">ייצוא דוח אפליקציה</string>
+    <string name="export_report_summary">שמרו דוח טקסט על מצב האפליקציה לקובץ</string>
+    <string name="status_report_saved">הדוח נשמר</string>
+    <string name="status_urls_rejected">מתקבלים רק קישורי JSON של קטלוג ב-https שמסתיימים ב-.json</string>
+    <string name="settings_close">סגור</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">עדכון חדש זמין</string>
+    <string name="update_dialog_installed">אתם על גרסה %1$s.</string>
+    <string name="update_dialog_download">הורד עכשיו</string>
+    <string name="update_dialog_update">עדכן</string>
+    <string name="update_dialog_later">מאוחר יותר</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">אודות %1$s</string>
+    <string name="about_section_body">עיינו בכל הגרסאות ששונו ונהלו הורדות חתומות.</string>
+    <string name="about_quick_links">קישורים מהירים</string>
+    <string name="about_link_website">אתר</string>
+    <string name="about_link_website_summary">האתר הרשמי ועדכוני הפרויקט</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">צ\'אט קהילה והודעות</string>
+    <string name="about_link_donate">תרומה</string>
+    <string name="about_link_donate_summary">תמכו בתחזוקה השוטפת של האפליקציה</string>
+    <string name="about_link_github_summary">קוד המקור, הקומיטים והיסטוריית הבעיות</string>
+    <string name="about_contributors_loaded">%1$d תורמים נטענו מ-GitHub.</string>
+    <string name="about_contributors_thanks">תודה שעזרתם להמשיך את %1$s קדימה.</string>
+    <string name="about_contributors_open">פתח ב-GitHub</string>
+    <string name="device_line_version">גרסה: %1$s (%2$d)</string>
+    <string name="device_line_build">סוג בילד: %1$s</string>
+    <string name="device_line_model">דגם: %1$s</string>
+    <string name="device_line_android">גרסת Android: %1$s (%2$d)</string>
+    <string name="device_line_arch">ארכיטקטורות נתמכות: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">טוען פרסומת…</string>
+
+    <string name="action_refresh">רענן</string>
+    <string name="action_open">פתח</string>
+    <string name="action_cancel">ביטול</string>
+    <string name="action_close">סגור</string>
+    <string name="action_pause">השהה</string>
+    <string name="action_resume">המשך</string>
+    <string name="action_stop">עצור</string>
+    <string name="action_remove">הסר</string>
+    <string name="action_retry">נסו שוב</string>
+    <string name="action_install">התקן</string>
+    <string name="action_uninstall">הסר התקנה</string>
+    <string name="action_continue">המשך</string>
+
+    <string name="home_search_hint">חיפוש אפליקציות</string>
+    <string name="home_retry">נסו שוב</string>
+    <string name="home_versions_count">%1$d בילדים</string>
+    <string name="home_latest">האחרונה</string>
+    <string name="home_source">מקור: %1$s</string>
+    <string name="home_error_title">לא ניתן היה לטעון את הקטלוג</string>
+    <string name="home_no_results">אין אפליקציות שתואמות את \"%1$s\"</string>
+    <string name="home_refreshing">מרענן…</string>
+    <string name="home_fetching">מביא קטלוגים…</string>
+
+    <string name="sheet_missing_title">הבילד לא נמצא</string>
+    <string name="sheet_missing_body">הקטלוג רוענן בזמן שהחלון הזה היה פתוח.</string>
+    <string name="sheet_builds">בילדים</string>
+    <string name="sheet_version_label">גרסה זמינה</string>
+    <string name="sheet_information">מידע</string>
+    <string name="sheet_arch">ארכיטקטורות</string>
+    <string name="sheet_hash">גיבוב MD5</string>
+    <string name="sheet_arch_unknown">לא ידוע</string>
+    <string name="sheet_arch_universal">אוניברסלי</string>
+    <string name="sheet_arch_reading">קורא את ה-APK…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">יומן שינויים</string>
+    <string name="sheet_link_checking">בודק את הקישור…</string>
+    <string name="sheet_link_ready">מוכן להורדה</string>
+    <string name="sheet_link_idle">ממתין לקישור</string>
+    <string name="sheet_link_failed">הקישור לא זמין</string>
+    <string name="sheet_file_name">קובץ</string>
+    <string name="sheet_file_size">גודל</string>
+    <string name="sheet_file_unknown">לא ידוע</string>
+    <string name="sheet_resume">המשך הורדה</string>
+    <string name="sheet_resume_yes">נתמך</string>
+    <string name="sheet_resume_no">לא נתמך</string>
+    <string name="sheet_browser_body">הקישור הזה פותח דף ולא קובץ. השתמשו בדפדפן כדי להמשיך.</string>
+    <string name="sheet_open_browser">פתח בדפדפן</string>
+    <string name="sheet_download_soon">הורד</string>
+    <string name="sheet_tag_latest">האחרונה</string>
+    <string name="sheet_tag_recent">עדכני</string>
+    <string name="sheet_tag_older">ישן</string>
+</resources>

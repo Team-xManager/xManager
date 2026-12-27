@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>آزادی برای همه</item>
+        <item>ما قوی‌تر برگشتیم!</item>
+        <item>باز هم شروع کردیم</item>
+        <item>Spotify شما، قوانین شما.</item>
+        <item>بدون تبلیغ، امکانات تازه و آزادی</item>
+        <item>با عشق پچ شده</item>
+        <item>بی‌تبلیغ، بی‌دغدغه</item>
+        <item>موسیقی بی‌محدودیت</item>
+        <item>بیلد تازه، آهنگ تازه</item>
+        <item>همان اپ، با استخوان‌بندی تازه</item>
+        <item>ما هرگز نمی‌رویم</item>
+        <item>دوباره ما را معروف نکنید.</item>
+        <item>همیشه راهی پیدا می‌کنیم</item>
+        <item>قوی‌تر برگشتیم</item>
+    </string-array>
+
+    <string name="nav_home">خانه</string>
+    <string name="nav_downloads">دانلودها</string>
+    <string name="nav_settings">تنظیمات</string>
+
+    <string name="home_subtitle">بدون تبلیغ، امکانات تازه و آزادی</string>
+    <string name="home_empty_title">هنوز کاتالوگی نیست</string>
+    <string name="home_empty_body">فهرست نسخه‌ها پس از اتصال به بک‌اند اینجا نمایش داده می‌شود.</string>
+    <string name="home_installed_title">نصب‌شده</string>
+    <string name="home_installed_none">Spotify روی این دستگاه نصب نیست.</string>
+
+    <string name="downloads_title">دانلودها</string>
+    <string name="downloads_empty_title">چیزی در حال دانلود نیست</string>
+    <string name="downloads_empty_body">بیلدهایی که دانلود می‌کنید همراه با پیشرفت، سرعت و ادامهٔ دانلود اینجا نمایش داده می‌شوند.</string>
+    <string name="downloads_active">اکنون</string>
+    <string name="downloads_history">تاریخچه</string>
+    <string name="downloads_clear">پاک کردن</string>
+    <string name="downloads_clear_title">دانلودها پاک شوند؟</string>
+    <string name="downloads_clear_body">این کار همهٔ تاریخچهٔ دانلود را حذف می‌کند و تمام فایل‌های دانلودشده را از دستگاه شما پاک می‌کند.</string>
+    <string name="downloads_clear_continue">ادامه</string>
+    <string name="download_started">دانلود آغاز شد</string>
+    <string name="download_paused">متوقف شد</string>
+    <string name="download_queued">در انتظار شروع…</string>
+    <string name="download_of">%1$s از %2$s</string>
+    <string name="download_eta">%1$s باقی مانده</string>
+    <string name="download_failed">دانلود ناموفق بود</string>
+    <string name="download_cancelled">لغو شد</string>
+    <string name="download_ready">%1$s · آمادهٔ نصب</string>
+    <string name="install_done">نصب شد</string>
+    <string name="install_checking">در حال بررسی بیلد…</string>
+    <string name="install_installing">در حال نصب…</string>
+    <string name="install_permission_body">به xManager اجازهٔ نصب اپ‌ها را بدهید، سپس دوباره تلاش کنید.</string>
+    <string name="install_permission_action">اجازهٔ نصب</string>
+
+    <string name="settings_title">تنظیمات</string>
+    <string name="settings_back">بازگشت</string>
+    <string name="settings_save">ذخیره</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">عمومی</string>
+    <string name="settings_general_subtitle">ترجیحات پوسته و فهرست‌ها</string>
+    <string name="settings_updates_title">به‌روزرسانی‌ها</string>
+    <string name="settings_updates_subtitle">تنظیمات به‌روزرسانی و تاریخچهٔ تغییرات</string>
+    <string name="settings_advance_title">پیشرفته</string>
+    <string name="settings_advance_subtitle">ابزارهای اضافی، اتصال و گزینه‌های باتری</string>
+    <string name="settings_about_title">درباره</string>
+    <string name="settings_about_subtitle">اطلاعات اپ و جزئیات پشتیبانی</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">ظاهر</string>
+    <string name="settings_theme">پوسته</string>
+    <string name="settings_theme_system">سیستم</string>
+    <string name="settings_theme_light">روشن</string>
+    <string name="settings_theme_dark">تیره</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">سیستم از گوشی شما پیروی می‌کند. AMOLED از سیاه واقعی برای صرفه‌جویی در باتری استفاده می‌کند.</string>
+    <string name="app_icon_section_title">نماد اپ</string>
+    <string name="app_icon_section_summary">انتخاب کنید xManager از کدام نماد لانچر استفاده کند.</string>
+    <string name="app_icon_default_title">پیش‌فرض</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">رنگ پویا</string>
+    <string name="dynamic_color_summary">استفاده از رنگ‌های ارائه‌شده توسط دستگاه شما</string>
+    <string name="dynamic_color_needs_default">فقط با رنگ تأکید پیش‌فرض زمردی در دسترس است</string>
+    <string name="accent_title">رنگ تأکید</string>
+    <string name="accent_summary">رنگ تأکید اپ را انتخاب کنید. زمردی، رنگ پویا را در دسترس نگه می‌دارد.</string>
+    <string name="pure_black_title">پوستهٔ سیاه مطلق</string>
+    <string name="pure_black_summary">استفاده از پس‌زمینهٔ سیاه مطلق برای پوستهٔ تیره</string>
+    <string name="language_title">زبان</string>
+    <string name="language_summary">زبان نمایش اپ را انتخاب کنید</string>
+    <string name="language_system">پیش‌فرض سیستم</string>
+    <string name="download_via_title">دانلود از طریق</string>
+    <string name="download_via_summary">فقط Wi-Fi یا اجازهٔ دادهٔ همراه را انتخاب کنید</string>
+    <string name="download_via_wifi">فقط Wi-Fi</string>
+    <string name="download_via_any">Wi-Fi یا دادهٔ همراه</string>
+    <string name="settings_section_lists">فهرست‌ها</string>
+    <string name="home_sort_title">ترتیب خانه</string>
+    <string name="home_sort_summary">انتخاب کنید اپ‌ها در خانه چگونه مرتب شوند</string>
+    <string name="download_sort_title">ترتیب دانلودها</string>
+    <string name="download_sort_summary">انتخاب کنید دانلودها چگونه مرتب شوند</string>
+    <string name="version_sort_title">ترتیب نسخه‌ها</string>
+    <string name="version_sort_summary">انتخاب کنید نسخه‌ها چگونه مرتب شوند</string>
+    <string name="sort_newest">جدیدترین اول</string>
+    <string name="sort_oldest">قدیمی‌ترین اول</string>
+    <string name="sort_name">نام (A تا Z)</string>
+    <string name="sort_size">حجم (بزرگ‌ترین اول)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">بررسی به‌روزرسانی هنگام اجرا</string>
+    <string name="updates_launch_check_summary">هر بار که xManager را باز می‌کنید، آخرین انتشار به‌طور خودکار بررسی شود.</string>
+    <string name="updates_launch_message_title">نمایش پیام به‌روزرسانی هنگام اجرا</string>
+    <string name="updates_launch_message_summary">وقتی آخرین انتشار تغییر کرد، پیامی درون اپ نمایش داده شود.</string>
+    <string name="updates_check_now">بررسی به‌روزرسانی‌ها</string>
+    <string name="updates_download_update">دانلود به‌روزرسانی</string>
+    <string name="update_notifications_title">اعلان‌های به‌روزرسانی</string>
+    <string name="update_notifications_summary">وقتی تغییرات تازه در اپ ظاهر شد، مطلع شوید</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">بک‌اند</string>
+    <string name="backend_summary">تغییر پیوند منبع کاتالوگ اپ</string>
+    <string name="settings_backend_body">نشانی‌های URL اضافی کاتالوگ پیش از نشانی داخلی آزمایش می‌شوند.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">حمایت از تبلیغات</string>
+    <string name="ads_support_summary">فعال نگه داشتن تبلیغات به پشتیبانی از توسعه، رفع اشکال و نگهداری مستمر کمک می‌کند.</string>
+    <string name="ads_banner_title">تبلیغات بنری</string>
+    <string name="ads_banner_summary">نوار نمایش‌داده‌شده بالای نوار زبانه‌ها.</string>
+    <string name="ads_interstitial_title">تبلیغات میان‌صفحه‌ای</string>
+    <string name="ads_interstitial_summary">تبلیغات تمام‌صفحه هنگام جابه‌جایی و بازگشت به اپ.</string>
+    <string name="ads_rewarded_title">تبلیغات جایزه‌دار</string>
+    <string name="ads_rewarded_summary">ویدیویی که پیش از شروع دانلود نمایش داده می‌شود.</string>
+    <string name="battery_optimization_title">بهینه‌سازی باتری</string>
+    <string name="battery_optimization_summary">اختیاری. غیرفعال کردن بهینه‌سازی می‌تواند به اجرای مطمئن‌تر بررسی‌های پس‌زمینه کمک کند.</string>
+    <string name="debug_section_title">ابزارها</string>
+    <string name="backend_health_title">وضعیت اپ</string>
+    <string name="backend_health_summary">بررسی کنید که منبع کاتالوگ پاسخ می‌دهد و چند اپ فهرست می‌کند.</string>
+    <string name="settings_backup_export_title">خروجی پشتیبان تنظیمات</string>
+    <string name="settings_backup_export_summary">ذخیرهٔ ترجیحات و بک‌اندهای سفارشی در یک فایل</string>
+    <string name="settings_backup_import_title">ورود پشتیبان تنظیمات</string>
+    <string name="settings_backup_import_summary">بازیابی یک فایل پشتیبان پیشین xManager</string>
+    <string name="settings_clear_downloads">پاک کردن دانلودها</string>
+    <string name="settings_clear_downloads_body">حذف هر بیلد دانلودشده و ردیف تاریخچهٔ آن.</string>
+    <string name="status_checking">در حال بررسی…</string>
+    <string name="status_backup_saved">پشتیبان ذخیره شد</string>
+    <string name="status_backup_restored">پشتیبان بازیابی شد</string>
+    <string name="status_backup_failed">خواندن آن فایل پشتیبان ممکن نشد</string>
+    <string name="status_cleared">دانلودها پاک شد</string>
+
+    <!-- About -->
+    <string name="device_info_title">دربارهٔ دستگاه</string>
+    <string name="about_tagline">آزادی برای همه</string>
+    <string name="about_description_title">دربارهٔ xManager</string>
+    <string name="settings_about_body">xManager 6.0 · بازنویسی‌شده با Kotlin و Jetpack Compose</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">گزارش مشکل</string>
+    <string name="about_issue_summary">اشکالات، ناهمواری‌ها یا ایده‌هایی که xManager را بهتر می‌کند بفرستید.</string>
+    <string name="about_contributors_title">افراد پشت xManager</string>
+    <string name="about_contributors_summary">با مشارکت‌کنندگان GitHub در این پروژه آشنا شوید.</string>
+    <string name="about_supporters_title">حامیان xManager</string>
+    <string name="about_supporters_summary">همه کسانی که در Ko-fi کمک کرده‌اند.</string>
+    <string name="about_supporters_open">باز کردن در Ko-fi</string>
+    <string name="about_supporters_loading">در حال بارگذاری حامیان…</string>
+    <string name="about_supporters_failed">حامیان از Ko-fi بارگذاری نشد.</string>
+    <string name="about_supporters_loaded">سپاس از همه %1$d حامی.</string>
+    <string name="about_licenses_title">کتابخانه‌ها و تقدیرها</string>
+    <string name="about_licenses_summary">ابزارها و مؤلفه‌های متن‌بازی را که xManager را به کار می‌اندازند مرور کنید.</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">آخرین بررسی: %1$s</string>
+    <string name="updates_last_seen">آخرین نسخهٔ مشاهده‌شده: %1$s</string>
+    <string name="updates_last_notified">آخرین نسخه‌ای که اطلاع داده شد: %1$s</string>
+    <string name="updates_never">هرگز</string>
+    <string name="updates_notifications_on">اعلان‌ها: فعال</string>
+    <string name="updates_notifications_off">اعلان‌ها: غیرفعال</string>
+    <string name="updates_view_changelog">مشاهدهٔ تاریخچهٔ تغییرات</string>
+    <string name="updates_checking">در حال بررسی…</string>
+    <string name="updates_up_to_date">نسخهٔ جدیدی پیدا نشد.</string>
+    <string name="updates_check_failed">دسترسی به GitHub ممکن نشد.</string>
+    <string name="updates_new_release">نسخهٔ جدیدی در دسترس است.</string>
+    <string name="updates_latest_release">آخرین انتشار: %1$s</string>
+    <string name="updates_changelog_loading">در حال بارگذاری یادداشت‌های انتشار…</string>
+    <string name="updates_open_on_github">باز کردن در GitHub</string>
+    <string name="updates_no_notes">این انتشار یادداشتی ندارد.</string>
+    <string name="about_contributors_failed">بارگذاری مشارکت‌کنندگان از GitHub ممکن نشد.</string>
+    <string name="about_contributors_loading">در حال بارگذاری مشارکت‌کنندگان.</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">پیش‌فرض</string>
+    <string name="settings_value_custom">سفارشی</string>
+    <string name="battery_optimization_value_optimized">بهینه‌شده</string>
+    <string name="battery_optimization_value_unrestricted">بدون محدودیت</string>
+    <string name="backend_what_title">این برای چیست</string>
+    <string name="backend_what_body">این گزینه تعیین می‌کند داده‌های اپ، نسخه‌ها و به‌روزرسانی‌های بک‌اند از کجا بارگذاری شوند. خالی بگذارید تا بک‌اند پیش‌فرض داخلی استفاده شود.\n\nپیوند مستقیم به یک فایل JSON کاتالوگ را که به .json ختم می‌شود بچسبانید؛ این پیوند باید از https استفاده کند. پیوندهای دانلود آن باید مستقیماً به فایل‌های APK اشاره کنند، وگرنه دانلود درون اپ آغاز نمی‌شود. فقط منبعی را اضافه کنید که به آن اعتماد دارید.</string>
+    <string name="app_status_title">وضعیت اپ</string>
+    <string name="app_status_summary">مشاهدهٔ وضعیت بک‌اند، حافظهٔ پنهان، اعلان‌ها و به‌روزرسانی‌ها</string>
+    <string name="export_report_title">خروجی گزارش اپ</string>
+    <string name="export_report_summary">ذخیرهٔ گزارش متنی از وضعیت اپ در یک فایل</string>
+    <string name="status_report_saved">گزارش ذخیره شد</string>
+    <string name="status_urls_rejected">فقط پیوندهای JSON کاتالوگ با https که به .json ختم می‌شوند پذیرفته می‌شوند</string>
+    <string name="settings_close">بستن</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">به‌روزرسانی جدید در دسترس است</string>
+    <string name="update_dialog_installed">شما روی نسخهٔ %1$s هستید.</string>
+    <string name="update_dialog_download">الان دانلود کنید</string>
+    <string name="update_dialog_update">به‌روزرسانی</string>
+    <string name="update_dialog_later">بعداً</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">دربارهٔ %1$s</string>
+    <string name="about_section_body">همهٔ نسخه‌های تغییریافته را مرور کنید و دانلودهای امضاشده را مدیریت کنید.</string>
+    <string name="about_quick_links">پیوندهای سریع</string>
+    <string name="about_link_website">وب‌سایت</string>
+    <string name="about_link_website_summary">سایت رسمی و به‌روزرسانی‌های پروژه</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">گفت‌وگوی انجمن و اطلاعیه‌ها</string>
+    <string name="about_link_donate">حمایت مالی</string>
+    <string name="about_link_donate_summary">از نگهداری مستمر اپ پشتیبانی کنید</string>
+    <string name="about_link_github_summary">کد منبع، کامیت‌ها و تاریخچهٔ مسائل</string>
+    <string name="about_contributors_loaded">%1$d مشارکت‌کننده از GitHub بارگذاری شد.</string>
+    <string name="about_contributors_thanks">سپاس که به پیش بردن %1$s کمک می‌کنید.</string>
+    <string name="about_contributors_open">باز کردن در GitHub</string>
+    <string name="device_line_version">نسخه: %1$s (%2$d)</string>
+    <string name="device_line_build">نوع بیلد: %1$s</string>
+    <string name="device_line_model">مدل: %1$s</string>
+    <string name="device_line_android">نسخهٔ Android: %1$s (%2$d)</string>
+    <string name="device_line_arch">معماری‌های پشتیبانی‌شده: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">در حال بارگذاری تبلیغ…</string>
+
+    <string name="action_refresh">بازخوانی</string>
+    <string name="action_open">باز کردن</string>
+    <string name="action_cancel">لغو</string>
+    <string name="action_close">بستن</string>
+    <string name="action_pause">توقف</string>
+    <string name="action_resume">ادامه</string>
+    <string name="action_stop">توقف کامل</string>
+    <string name="action_remove">حذف</string>
+    <string name="action_retry">تلاش دوباره</string>
+    <string name="action_install">نصب</string>
+    <string name="action_uninstall">حذف نصب</string>
+    <string name="action_continue">ادامه</string>
+
+    <string name="home_search_hint">جستجوی اپ‌ها</string>
+    <string name="home_retry">تلاش دوباره</string>
+    <string name="home_versions_count">%1$d بیلد</string>
+    <string name="home_latest">جدیدترین</string>
+    <string name="home_source">منبع: %1$s</string>
+    <string name="home_error_title">بارگذاری کاتالوگ ممکن نشد</string>
+    <string name="home_no_results">هیچ اپی با \"%1$s\" مطابقت ندارد</string>
+    <string name="home_refreshing">در حال بازخوانی…</string>
+    <string name="home_fetching">در حال دریافت کاتالوگ‌ها…</string>
+
+    <string name="sheet_missing_title">بیلد پیدا نشد</string>
+    <string name="sheet_missing_body">کاتالوگ در حالی که این برگه باز بود بازخوانی شد.</string>
+    <string name="sheet_builds">بیلدها</string>
+    <string name="sheet_version_label">نسخهٔ موجود</string>
+    <string name="sheet_information">اطلاعات</string>
+    <string name="sheet_arch">معماری‌ها</string>
+    <string name="sheet_hash">هش MD5</string>
+    <string name="sheet_arch_unknown">نامشخص</string>
+    <string name="sheet_arch_universal">جهانی</string>
+    <string name="sheet_arch_reading">در حال خواندن APK…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">تاریخچهٔ تغییرات</string>
+    <string name="sheet_link_checking">در حال بررسی پیوند…</string>
+    <string name="sheet_link_ready">آمادهٔ دانلود</string>
+    <string name="sheet_link_idle">در انتظار پیوند</string>
+    <string name="sheet_link_failed">پیوند در دسترس نیست</string>
+    <string name="sheet_file_name">فایل</string>
+    <string name="sheet_file_size">حجم</string>
+    <string name="sheet_file_unknown">نامشخص</string>
+    <string name="sheet_resume">ادامهٔ دانلود</string>
+    <string name="sheet_resume_yes">پشتیبانی می‌شود</string>
+    <string name="sheet_resume_no">پشتیبانی نمی‌شود</string>
+    <string name="sheet_browser_body">این پیوند یک صفحه را باز می‌کند، نه یک فایل. برای ادامه از مرورگر استفاده کنید.</string>
+    <string name="sheet_open_browser">باز کردن در مرورگر</string>
+    <string name="sheet_download_soon">دانلود</string>
+    <string name="sheet_tag_latest">جدیدترین</string>
+    <string name="sheet_tag_recent">اخیر</string>
+    <string name="sheet_tag_older">قدیمی‌تر</string>
+</resources>

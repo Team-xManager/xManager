@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>모두의 자유를 위해</item>
+        <item>우리가 돌아왔습니다!</item>
+        <item>다시 한 번 시작합니다</item>
+        <item>당신의 Spotify, 당신의 규칙.</item>
+        <item>광고 없이, 새로운 기능과 자유까지</item>
+        <item>사랑으로 패치했습니다</item>
+        <item>광고도 걱정도 없이</item>
+        <item>한계 없는 음악</item>
+        <item>새 빌드, 새 음악</item>
+        <item>같은 앱, 새로운 뼈대</item>
+        <item>우리는 떠나지 않습니다</item>
+        <item>다시 유명해지게 하지 마세요.</item>
+        <item>우리는 언제나 방법을 찾습니다</item>
+        <item>더 강해져서 돌아왔습니다</item>
+    </string-array>
+
+    <string name="nav_home">홈</string>
+    <string name="nav_downloads">다운로드</string>
+    <string name="nav_settings">설정</string>
+
+    <string name="home_subtitle">광고 없이, 새로운 기능과 자유까지</string>
+    <string name="home_empty_title">아직 카탈로그가 없습니다</string>
+    <string name="home_empty_body">백엔드에 연결되면 여기에 버전 목록이 표시됩니다.</string>
+    <string name="home_installed_title">설치됨</string>
+    <string name="home_installed_none">이 기기에 Spotify가 설치되어 있지 않습니다.</string>
+
+    <string name="downloads_title">다운로드</string>
+    <string name="downloads_empty_title">다운로드 중인 항목이 없습니다</string>
+    <string name="downloads_empty_body">다운로드한 빌드는 진행률, 속도, 이어받기 기능과 함께 여기에 표시됩니다.</string>
+    <string name="downloads_active">현재</string>
+    <string name="downloads_history">기록</string>
+    <string name="downloads_clear">지우기</string>
+    <string name="downloads_clear_title">다운로드를 지울까요?</string>
+    <string name="downloads_clear_body">모든 다운로드 기록이 제거되고, 다운로드한 파일이 기기에서 모두 삭제됩니다.</string>
+    <string name="downloads_clear_continue">계속</string>
+    <string name="download_started">다운로드를 시작했습니다</string>
+    <string name="download_paused">일시중지됨</string>
+    <string name="download_queued">시작을 기다리는 중…</string>
+    <string name="download_of">%1$s / %2$s</string>
+    <string name="download_eta">%1$s 남음</string>
+    <string name="download_failed">다운로드에 실패했습니다</string>
+    <string name="download_cancelled">취소됨</string>
+    <string name="download_ready">%1$s · 설치 준비 완료</string>
+    <string name="install_done">설치됨</string>
+    <string name="install_checking">빌드 확인 중…</string>
+    <string name="install_installing">설치 중…</string>
+    <string name="install_permission_body">xManager가 앱을 설치하도록 허용한 다음 다시 시도하세요.</string>
+    <string name="install_permission_action">설치 허용</string>
+
+    <string name="settings_title">설정</string>
+    <string name="settings_back">뒤로</string>
+    <string name="settings_save">저장</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">일반</string>
+    <string name="settings_general_subtitle">테마 및 목록 환경설정</string>
+    <string name="settings_updates_title">업데이트</string>
+    <string name="settings_updates_subtitle">업데이트 설정 및 변경 로그</string>
+    <string name="settings_advance_title">고급</string>
+    <string name="settings_advance_subtitle">추가 도구, 연결 및 전원 옵션</string>
+    <string name="settings_about_title">정보</string>
+    <string name="settings_about_subtitle">앱 정보 및 지원 안내</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">화면 모양</string>
+    <string name="settings_theme">테마</string>
+    <string name="settings_theme_system">시스템</string>
+    <string name="settings_theme_light">라이트</string>
+    <string name="settings_theme_dark">다크</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">시스템은 휴대전화 설정을 따릅니다. AMOLED는 배터리를 절약하기 위해 완전한 검은색을 사용합니다.</string>
+    <string name="app_icon_section_title">앱 아이콘</string>
+    <string name="app_icon_section_summary">xManager가 사용할 런처 아이콘을 선택하세요.</string>
+    <string name="app_icon_default_title">기본</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">동적 색상</string>
+    <string name="dynamic_color_summary">기기에서 제공하는 색상 사용</string>
+    <string name="dynamic_color_needs_default">기본 Emerald 강조 색상에서만 사용할 수 있습니다</string>
+    <string name="accent_title">강조 색상</string>
+    <string name="accent_summary">앱의 강조 색상을 고르세요. Emerald를 선택하면 동적 색상을 사용할 수 있습니다.</string>
+    <string name="pure_black_title">순수 검정 테마</string>
+    <string name="pure_black_summary">다크 테마에서 완전히 검은 배경 사용</string>
+    <string name="language_title">언어</string>
+    <string name="language_summary">앱 표시 언어 선택</string>
+    <string name="language_system">시스템 기본값</string>
+    <string name="download_via_title">다운로드 방식</string>
+    <string name="download_via_summary">Wi-Fi만 사용할지, 모바일 데이터를 허용할지 선택</string>
+    <string name="download_via_wifi">Wi-Fi만</string>
+    <string name="download_via_any">Wi-Fi 또는 모바일 데이터</string>
+    <string name="settings_section_lists">목록</string>
+    <string name="home_sort_title">홈 정렬</string>
+    <string name="home_sort_summary">홈에서 앱이 정렬되는 방식을 선택</string>
+    <string name="download_sort_title">다운로드 정렬</string>
+    <string name="download_sort_summary">다운로드가 정렬되는 방식을 선택</string>
+    <string name="version_sort_title">버전 정렬</string>
+    <string name="version_sort_summary">버전이 정렬되는 방식을 선택</string>
+    <string name="sort_newest">최신순</string>
+    <string name="sort_oldest">오래된 순</string>
+    <string name="sort_name">이름순 (A~Z)</string>
+    <string name="sort_size">크기순 (큰 것부터)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">실행 시 업데이트 확인</string>
+    <string name="updates_launch_check_summary">xManager를 열 때마다 최신 릴리스를 자동으로 확인합니다.</string>
+    <string name="updates_launch_message_title">실행 시 업데이트 메시지 표시</string>
+    <string name="updates_launch_message_summary">최신 릴리스가 바뀌면 앱 안에 메시지를 표시합니다.</string>
+    <string name="updates_check_now">업데이트 확인</string>
+    <string name="updates_download_update">업데이트 다운로드</string>
+    <string name="update_notifications_title">업데이트 알림</string>
+    <string name="update_notifications_summary">앱에 새로운 변경 사항이 생기면 알림 받기</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">백엔드</string>
+    <string name="backend_summary">앱 카탈로그의 원본 링크 변경</string>
+    <string name="settings_backend_body">추가 카탈로그 URL은 기본 내장 URL보다 먼저 시도됩니다.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">광고 지원</string>
+    <string name="ads_support_summary">광고를 켜 두면 개발, 오류 수정, 지속적인 유지 관리를 지원할 수 있습니다.</string>
+    <string name="ads_banner_title">배너 광고</string>
+    <string name="ads_banner_summary">탭 표시줄 위에 나타나는 띠 모양 광고입니다.</string>
+    <string name="ads_interstitial_title">전면 광고</string>
+    <string name="ads_interstitial_summary">화면을 옮겨 다니거나 앱으로 돌아올 때 표시되는 전체 화면 광고입니다.</string>
+    <string name="ads_rewarded_title">보상형 광고</string>
+    <string name="ads_rewarded_summary">다운로드가 시작되기 전에 표시되는 동영상입니다.</string>
+    <string name="battery_optimization_title">배터리 최적화</string>
+    <string name="battery_optimization_summary">선택 사항입니다. 최적화를 해제하면 백그라운드 확인이 더 안정적으로 실행될 수 있습니다.</string>
+    <string name="debug_section_title">도구</string>
+    <string name="backend_health_title">앱 상태</string>
+    <string name="backend_health_summary">카탈로그 원본이 응답하는지, 그리고 앱을 몇 개나 나열하는지 확인합니다.</string>
+    <string name="settings_backup_export_title">설정 백업 내보내기</string>
+    <string name="settings_backup_export_summary">환경설정과 사용자 지정 백엔드를 파일로 저장</string>
+    <string name="settings_backup_import_title">설정 백업 가져오기</string>
+    <string name="settings_backup_import_summary">이전 xManager 백업 파일 복원</string>
+    <string name="settings_clear_downloads">다운로드 지우기</string>
+    <string name="settings_clear_downloads_body">다운로드한 모든 빌드와 해당 기록 항목을 삭제합니다.</string>
+    <string name="status_checking">확인 중…</string>
+    <string name="status_backup_saved">백업을 저장했습니다</string>
+    <string name="status_backup_restored">백업을 복원했습니다</string>
+    <string name="status_backup_failed">해당 백업 파일을 읽을 수 없습니다</string>
+    <string name="status_cleared">다운로드를 지웠습니다</string>
+
+    <!-- About -->
+    <string name="device_info_title">기기 정보</string>
+    <string name="about_tagline">모두의 자유를 위해</string>
+    <string name="about_description_title">xManager 정보</string>
+    <string name="settings_about_body">xManager 6.0 · Kotlin과 Jetpack Compose로 다시 작성됨</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">문제 신고</string>
+    <string name="about_issue_summary">버그, 아쉬운 점, xManager를 더 좋게 만들 아이디어를 보내 주세요.</string>
+    <string name="about_contributors_title">xManager를 만드는 사람들</string>
+    <string name="about_contributors_summary">프로젝트를 만드는 GitHub 기여자를 만나 보세요.</string>
+    <string name="about_supporters_title">xManager 후원자</string>
+    <string name="about_supporters_summary">Ko-fi에서 도움을 주신 분들입니다.</string>
+    <string name="about_supporters_open">Ko-fi에서 열기</string>
+    <string name="about_supporters_loading">후원자를 불러오는 중…</string>
+    <string name="about_supporters_failed">Ko-fi에서 후원자를 불러오지 못했습니다.</string>
+    <string name="about_supporters_loaded">%1$d명의 후원자에게 감사드립니다.</string>
+    <string name="about_licenses_title">라이브러리 및 크레딧</string>
+    <string name="about_licenses_summary">xManager를 뒷받침하는 오픈 소스 도구와 구성 요소를 살펴보세요.</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">마지막 확인: %1$s</string>
+    <string name="updates_last_seen">마지막으로 확인한 릴리스: %1$s</string>
+    <string name="updates_last_notified">마지막으로 알린 릴리스: %1$s</string>
+    <string name="updates_never">없음</string>
+    <string name="updates_notifications_on">알림: 사용</string>
+    <string name="updates_notifications_off">알림: 사용 안 함</string>
+    <string name="updates_view_changelog">변경 로그 보기</string>
+    <string name="updates_checking">확인 중…</string>
+    <string name="updates_up_to_date">새로운 릴리스가 없습니다.</string>
+    <string name="updates_check_failed">GitHub에 연결할 수 없습니다.</string>
+    <string name="updates_new_release">새로운 릴리스를 사용할 수 있습니다.</string>
+    <string name="updates_latest_release">최신 릴리스: %1$s</string>
+    <string name="updates_changelog_loading">릴리스 노트 불러오는 중…</string>
+    <string name="updates_open_on_github">GitHub에서 열기</string>
+    <string name="updates_no_notes">이 릴리스에는 릴리스 노트가 없습니다.</string>
+    <string name="about_contributors_failed">GitHub에서 기여자를 불러올 수 없습니다.</string>
+    <string name="about_contributors_loading">기여자를 불러오는 중입니다.</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">기본</string>
+    <string name="settings_value_custom">사용자 지정</string>
+    <string name="battery_optimization_value_optimized">최적화됨</string>
+    <string name="battery_optimization_value_unrestricted">제한 없음</string>
+    <string name="backend_what_title">이 기능의 용도</string>
+    <string name="backend_what_body">앱 데이터, 버전, 백엔드 업데이트를 어디에서 불러올지 결정합니다. 비워 두면 내장 기본 백엔드를 계속 사용합니다.\n\n.json으로 끝나고 https를 사용하는 카탈로그 JSON의 직접 링크를 붙여 넣으세요. 그 안의 다운로드 링크는 APK 파일을 바로 가리켜야 하며, 그렇지 않으면 앱 내 다운로드를 시작할 수 없습니다. 신뢰하는 원본만 추가하세요.</string>
+    <string name="app_status_title">앱 상태</string>
+    <string name="app_status_summary">백엔드, 캐시, 알림, 업데이트 상태 보기</string>
+    <string name="export_report_title">앱 보고서 내보내기</string>
+    <string name="export_report_summary">앱 상태의 텍스트 보고서를 파일로 저장</string>
+    <string name="status_report_saved">보고서를 저장했습니다</string>
+    <string name="status_urls_rejected">.json으로 끝나는 https 카탈로그 JSON 링크만 허용됩니다</string>
+    <string name="settings_close">닫기</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">새 업데이트가 있습니다</string>
+    <string name="update_dialog_installed">현재 버전은 %1$s입니다.</string>
+    <string name="update_dialog_download">지금 다운로드</string>
+    <string name="update_dialog_update">업데이트</string>
+    <string name="update_dialog_later">나중에</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">%1$s 정보</string>
+    <string name="about_section_body">수정된 모든 릴리스를 살펴보고 서명된 다운로드를 관리합니다.</string>
+    <string name="about_quick_links">바로 가기</string>
+    <string name="about_link_website">웹사이트</string>
+    <string name="about_link_website_summary">공식 사이트 및 프로젝트 소식</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">커뮤니티 채팅 및 공지</string>
+    <string name="about_link_donate">후원</string>
+    <string name="about_link_donate_summary">앱의 지속적인 유지 관리 지원</string>
+    <string name="about_link_github_summary">소스, 커밋 및 이슈 기록</string>
+    <string name="about_contributors_loaded">GitHub에서 기여자 %1$d명을 불러왔습니다.</string>
+    <string name="about_contributors_thanks">%1$s의 발전을 도와주셔서 감사합니다.</string>
+    <string name="about_contributors_open">GitHub에서 열기</string>
+    <string name="device_line_version">버전: %1$s (%2$d)</string>
+    <string name="device_line_build">빌드 유형: %1$s</string>
+    <string name="device_line_model">모델: %1$s</string>
+    <string name="device_line_android">Android 버전: %1$s (%2$d)</string>
+    <string name="device_line_arch">지원 아키텍처: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">광고를 불러오는 중…</string>
+
+    <string name="action_refresh">새로고침</string>
+    <string name="action_open">열기</string>
+    <string name="action_cancel">취소</string>
+    <string name="action_close">닫기</string>
+    <string name="action_pause">일시중지</string>
+    <string name="action_resume">재개</string>
+    <string name="action_stop">중지</string>
+    <string name="action_remove">삭제</string>
+    <string name="action_retry">다시 시도</string>
+    <string name="action_install">설치</string>
+    <string name="action_uninstall">제거</string>
+    <string name="action_continue">계속</string>
+
+    <string name="home_search_hint">앱 검색</string>
+    <string name="home_retry">다시 시도</string>
+    <string name="home_versions_count">빌드 %1$d개</string>
+    <string name="home_latest">최신</string>
+    <string name="home_source">출처: %1$s</string>
+    <string name="home_error_title">카탈로그를 불러올 수 없습니다</string>
+    <string name="home_no_results">\"%1$s\"와 일치하는 앱이 없습니다</string>
+    <string name="home_refreshing">새로고침 중…</string>
+    <string name="home_fetching">카탈로그를 가져오는 중…</string>
+
+    <string name="sheet_missing_title">빌드를 찾을 수 없습니다</string>
+    <string name="sheet_missing_body">이 시트가 열려 있는 동안 카탈로그가 새로고침되었습니다.</string>
+    <string name="sheet_builds">빌드</string>
+    <string name="sheet_version_label">사용 가능한 버전</string>
+    <string name="sheet_information">정보</string>
+    <string name="sheet_arch">아키텍처</string>
+    <string name="sheet_hash">MD5 해시</string>
+    <string name="sheet_arch_unknown">알 수 없음</string>
+    <string name="sheet_arch_universal">범용</string>
+    <string name="sheet_arch_reading">APK를 읽는 중…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">변경 로그</string>
+    <string name="sheet_link_checking">링크 확인 중…</string>
+    <string name="sheet_link_ready">다운로드 준비 완료</string>
+    <string name="sheet_link_idle">링크를 기다리는 중</string>
+    <string name="sheet_link_failed">링크를 사용할 수 없습니다</string>
+    <string name="sheet_file_name">파일</string>
+    <string name="sheet_file_size">크기</string>
+    <string name="sheet_file_unknown">알 수 없음</string>
+    <string name="sheet_resume">이어받기</string>
+    <string name="sheet_resume_yes">지원됨</string>
+    <string name="sheet_resume_no">지원되지 않음</string>
+    <string name="sheet_browser_body">이 링크는 파일이 아니라 페이지를 엽니다. 계속하려면 브라우저를 사용하세요.</string>
+    <string name="sheet_open_browser">브라우저에서 열기</string>
+    <string name="sheet_download_soon">다운로드</string>
+    <string name="sheet_tag_latest">최신</string>
+    <string name="sheet_tag_recent">최근</string>
+    <string name="sheet_tag_older">이전</string>
+</resources>

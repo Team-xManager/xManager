@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>Ազատություն բոլորի համար</item>
+        <item>Մենք նորից վերադարձանք!</item>
+        <item>Կրկին գործի մեջ</item>
+        <item>Ձեր Spotify-ն, Ձեր կանոնները։</item>
+        <item>Առանց գովազդի, նոր հնարավորություններ &amp; ազատություն</item>
+        <item>Սիրով կարկատված</item>
+        <item>Ոչ գովազդ, ոչ հոգս</item>
+        <item>Երաժշտություն առանց սահմանների</item>
+        <item>Նոր build, նոր եղանակներ</item>
+        <item>Նույն հավելվածը, նոր ոսկորներ</item>
+        <item>Մենք երբեք չենք հեռանում</item>
+        <item>Մեզ նորից հայտնի չդարձրեք։</item>
+        <item>Մենք միշտ ուղի ենք գտնում</item>
+        <item>Ավելի ուժեղ վերադարձանք</item>
+    </string-array>
+
+    <string name="nav_home">Գլխավոր</string>
+    <string name="nav_downloads">Ներբեռնումներ</string>
+    <string name="nav_settings">Կարգավորումներ</string>
+
+    <string name="home_subtitle">Առանց գովազդի, նոր հնարավորություններ &amp; ազատություն</string>
+    <string name="home_empty_title">Կատալոգ դեռ չկա</string>
+    <string name="home_empty_body">Տարբերակների ցանկը կհայտնվի այստեղ, երբ backend-ը միացվի։</string>
+    <string name="home_installed_title">Տեղադրված</string>
+    <string name="home_installed_none">Spotify-ն այս սարքում տեղադրված չէ։</string>
+
+    <string name="downloads_title">Ներբեռնումներ</string>
+    <string name="downloads_empty_title">Ոչինչ չի ներբեռնվում</string>
+    <string name="downloads_empty_body">Ձեր ներբեռնած build-երը կհայտնվեն այստեղ՝ ընթացքով, արագությամբ և շարունակելու հնարավորությամբ։</string>
+    <string name="downloads_active">Հիմա</string>
+    <string name="downloads_history">Պատմություն</string>
+    <string name="downloads_clear">Մաքրել</string>
+    <string name="downloads_clear_title">Մաքրե՞լ ներբեռնումները</string>
+    <string name="downloads_clear_body">Սա կհեռացնի ներբեռնումների ողջ պատմությունը և կջնջի բոլոր ներբեռնված ֆայլերը ձեր սարքից։</string>
+    <string name="downloads_clear_continue">Շարունակել</string>
+    <string name="download_started">Ներբեռնումը սկսվեց</string>
+    <string name="download_paused">Դադարեցված</string>
+    <string name="download_queued">Սպասում է մեկնարկին…</string>
+    <string name="download_of">%1$s / %2$s</string>
+    <string name="download_eta">Մնացել է %1$s</string>
+    <string name="download_failed">Ներբեռնումը ձախողվեց</string>
+    <string name="download_cancelled">Չեղարկվեց</string>
+    <string name="download_ready">%1$s · պատրաստ է տեղադրման</string>
+    <string name="install_done">Տեղադրված</string>
+    <string name="install_checking">Ստուգվում է build-ը…</string>
+    <string name="install_installing">Տեղադրվում է…</string>
+    <string name="install_permission_body">Թույլատրեք xManager-ին տեղադրել հավելվածներ, ապա փորձեք կրկին։</string>
+    <string name="install_permission_action">Թույլատրել տեղադրումները</string>
+
+    <string name="settings_title">Կարգավորումներ</string>
+    <string name="settings_back">Հետ</string>
+    <string name="settings_save">Պահել</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">Ընդհանուր</string>
+    <string name="settings_general_subtitle">Թեմայի և ցանկերի նախասիրություններ</string>
+    <string name="settings_updates_title">Թարմացումներ</string>
+    <string name="settings_updates_subtitle">Թարմացումների կարգավորումներ և փոփոխությունների պատմություն</string>
+    <string name="settings_advance_title">Ընդլայնված</string>
+    <string name="settings_advance_subtitle">Լրացուցիչ գործիքներ, կապ և էներգիայի ընտրանքներ</string>
+    <string name="settings_about_title">Մասին</string>
+    <string name="settings_about_subtitle">Հավելվածի տվյալներ և աջակցության մանրամասներ</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">Տեսք</string>
+    <string name="settings_theme">Թեմա</string>
+    <string name="settings_theme_system">Համակարգ</string>
+    <string name="settings_theme_light">Բաց</string>
+    <string name="settings_theme_dark">Մուգ</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">Համակարգը հետևում է ձեր հեռախոսին։ AMOLED-ը օգտագործում է իսկական սև՝ մարտկոց խնայելու համար։</string>
+    <string name="app_icon_section_title">Հավելվածի պատկերակ</string>
+    <string name="app_icon_section_summary">Ընտրեք, թե xManager-ը որ պատկերակն օգտագործի։</string>
+    <string name="app_icon_default_title">Կանխադրված</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">Դինամիկ գույն</string>
+    <string name="dynamic_color_summary">Օգտագործել սարքի տրամադրած գույները</string>
+    <string name="dynamic_color_needs_default">Հասանելի է միայն կանխադրված Emerald շեշտադրումով</string>
+    <string name="accent_title">Շեշտադրման գույն</string>
+    <string name="accent_summary">Ընտրեք հավելվածի շեշտադրման գույնը։ Emerald-ը պահպանում է դինամիկ գույնի հնարավորությունը։</string>
+    <string name="pure_black_title">Մաքուր սև թեմա</string>
+    <string name="pure_black_summary">Մուգ թեմայում օգտագործել մաքուր սև ֆոն</string>
+    <string name="language_title">Լեզու</string>
+    <string name="language_summary">Ընտրեք հավելվածի ցուցադրման լեզուն</string>
+    <string name="language_system">Համակարգի լռելյայն</string>
+    <string name="download_via_title">Ներբեռնել միջոցով</string>
+    <string name="download_via_summary">Ընտրեք՝ միայն Wi-Fi, թե թույլատրել բջջային տվյալներ</string>
+    <string name="download_via_wifi">Միայն Wi-Fi</string>
+    <string name="download_via_any">Wi-Fi կամ բջջային տվյալներ</string>
+    <string name="settings_section_lists">Ցանկեր</string>
+    <string name="home_sort_title">Գլխավորի դասավորում</string>
+    <string name="home_sort_summary">Ընտրեք, թե ինչպես են հավելվածները դասավորվում գլխավոր էջում</string>
+    <string name="download_sort_title">Ներբեռնումների դասավորում</string>
+    <string name="download_sort_summary">Ընտրեք, թե ինչպես են ներբեռնումները դասավորվում</string>
+    <string name="version_sort_title">Տարբերակների դասավորում</string>
+    <string name="version_sort_summary">Ընտրեք, թե ինչպես են տարբերակները դասավորվում</string>
+    <string name="sort_newest">Նորերը սկզբում</string>
+    <string name="sort_oldest">Հիները սկզբում</string>
+    <string name="sort_name">Անուն (A-ից Z)</string>
+    <string name="sort_size">Չափ (ամենամեծը սկզբում)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">Ստուգել թարմացումները գործարկելիս</string>
+    <string name="updates_launch_check_summary">Ամեն անգամ xManager-ը բացելիս ավտոմատ ստուգել վերջին թողարկումը։</string>
+    <string name="updates_launch_message_title">Ցույց տալ թարմացման հաղորդագրությունը գործարկելիս</string>
+    <string name="updates_launch_message_summary">Ցույց տալ հավելվածի ներսում հաղորդագրություն, երբ վերջին թողարկումը փոխվում է։</string>
+    <string name="updates_check_now">Ստուգել թարմացումները</string>
+    <string name="updates_download_update">Ներբեռնել թարմացումը</string>
+    <string name="update_notifications_title">Թարմացումների ծանուցումներ</string>
+    <string name="update_notifications_summary">Ծանուցում ստանալ, երբ հավելվածում նոր փոփոխություններ են հայտնվում</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">Backend</string>
+    <string name="backend_summary">Փոխել հավելվածի կատալոգի աղբյուրի հղումը</string>
+    <string name="settings_backend_body">Լրացուցիչ կատալոգի URL-ները փորձարկվում են ներկառուցվածից առաջ։</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">Աջակցել գովազդով</string>
+    <string name="ads_support_summary">Գովազդը միացված պահելը աջակցում է մշակմանը, վերանորոգումներին և շարունակական պահպանմանը։</string>
+    <string name="ads_banner_title">Banner գովազդ</string>
+    <string name="ads_banner_summary">Ներդիրների տողի վերևում ցուցադրվող շերտը։</string>
+    <string name="ads_interstitial_title">Interstitial գովազդ</string>
+    <string name="ads_interstitial_summary">Ամբողջ էկրանի գովազդ՝ հավելվածում տեղաշարժվելիս և վերադառնալիս։</string>
+    <string name="ads_rewarded_title">Պարգևատրող գովազդ</string>
+    <string name="ads_rewarded_summary">Ներբեռնումը սկսելուց առաջ ցուցադրվող տեսանյութը։</string>
+    <string name="battery_optimization_title">Մարտկոցի օպտիմիզացում</string>
+    <string name="battery_optimization_summary">Ընտրովի։ Օպտիմիզացումն անջատելը կօգնի ֆոնային ստուգումներն ավելի հուսալի աշխատել։</string>
+    <string name="debug_section_title">Գործիքներ</string>
+    <string name="backend_health_title">Հավելվածի կարգավիճակ</string>
+    <string name="backend_health_summary">Ստուգել՝ արդյոք պատասխանում է կատալոգի աղբյուրը և քանի հավելված է ցուցակագրում։</string>
+    <string name="settings_backup_export_title">Արտահանել կարգավորումների պահուստը</string>
+    <string name="settings_backup_export_summary">Պահպանել նախասիրությունները և սեփական backend-ները ֆայլում</string>
+    <string name="settings_backup_import_title">Ներմուծել կարգավորումների պահուստը</string>
+    <string name="settings_backup_import_summary">Վերականգնել xManager-ի նախկին պահուստային ֆայլը</string>
+    <string name="settings_clear_downloads">Մաքրել ներբեռնումները</string>
+    <string name="settings_clear_downloads_body">Ջնջել բոլոր ներբեռնված build-երը և դրանց պատմության տողը։</string>
+    <string name="status_checking">Ստուգվում է…</string>
+    <string name="status_backup_saved">Պահուստը պահվեց</string>
+    <string name="status_backup_restored">Պահուստը վերականգնվեց</string>
+    <string name="status_backup_failed">Չհաջողվեց կարդալ այդ պահուստային ֆայլը</string>
+    <string name="status_cleared">Ներբեռնումները մաքրվեցին</string>
+
+    <!-- About -->
+    <string name="device_info_title">Սարքի մասին</string>
+    <string name="about_tagline">Ազատություն բոլորի համար</string>
+    <string name="about_description_title">xManager-ի մասին</string>
+    <string name="settings_about_body">xManager 6.0 · վերաշարադրված Kotlin և Jetpack Compose-ով</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">Հաղորդել խնդրի մասին</string>
+    <string name="about_issue_summary">Ուղարկեք սխալներ, թերություններ կամ գաղափարներ, որոնք կդարձնեն xManager-ը ավելի լավը։</string>
+    <string name="about_contributors_title">Մարդիկ xManager-ի հետևում</string>
+    <string name="about_contributors_summary">Ծանոթացեք նախագծի GitHub-ի ներդրողների հետ։</string>
+    <string name="about_supporters_title">xManager-ի աջակիցները</string>
+    <string name="about_supporters_summary">Բոլորը, ովքեր նպաստել են Ko-fi-ում։</string>
+    <string name="about_supporters_open">Բացել Ko-fi-ում</string>
+    <string name="about_supporters_loading">Աջակիցները բեռնվում են…</string>
+    <string name="about_supporters_failed">Չհաջողվեց բեռնել աջակիցներին Ko-fi-ից։</string>
+    <string name="about_supporters_loaded">Շնորհակալություն բոլոր %1$d աջակիցներին։</string>
+    <string name="about_licenses_title">Գրադարաններ և շնորհակալություններ</string>
+    <string name="about_licenses_summary">Դիտեք բաց կոդով գործիքներն ու բաղադրիչները, որոնք աշխատեցնում են xManager-ը։</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">Վերջին ստուգումը՝ %1$s</string>
+    <string name="updates_last_seen">Վերջին տեսած թողարկումը՝ %1$s</string>
+    <string name="updates_last_notified">Վերջին ծանուցված թողարկումը՝ %1$s</string>
+    <string name="updates_never">Երբեք</string>
+    <string name="updates_notifications_on">Ծանուցումներ՝ Միացված</string>
+    <string name="updates_notifications_off">Ծանուցումներ՝ Անջատված</string>
+    <string name="updates_view_changelog">Դիտել փոփոխությունների պատմությունը</string>
+    <string name="updates_checking">Ստուգվում է…</string>
+    <string name="updates_up_to_date">Նոր թողարկում չի գտնվել։</string>
+    <string name="updates_check_failed">Չհաջողվեց կապվել GitHub-ի հետ։</string>
+    <string name="updates_new_release">Նոր թողարկում է հասանելի։</string>
+    <string name="updates_latest_release">Վերջին թողարկումը՝ %1$s</string>
+    <string name="updates_changelog_loading">Բեռնվում են թողարկման նշումները…</string>
+    <string name="updates_open_on_github">Բացել GitHub-ում</string>
+    <string name="updates_no_notes">Այս թողարկումը նշումներ չունի։</string>
+    <string name="about_contributors_failed">Չհաջողվեց բեռնել ներդրողներին GitHub-ից։</string>
+    <string name="about_contributors_loading">Ներդրողները բեռնվում են։</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">Կանխադրված</string>
+    <string name="settings_value_custom">Անհատական</string>
+    <string name="battery_optimization_value_optimized">Օպտիմիզացված</string>
+    <string name="battery_optimization_value_unrestricted">Առանց սահմանափակման</string>
+    <string name="backend_what_title">Ինչի համար է սա</string>
+    <string name="backend_what_body">Սա վերահսկում է, թե որտեղից են բեռնվում հավելվածի տվյալները, տարբերակները և backend-ի թարմացումները։ Թողնել դատարկ՝ ներկառուցված կանխադրված backend-ը շարունակելու համար։\n\nՏեղադրեք ուղիղ հղում դեպի կատալոգի JSON, որը վերջանում է .json-ով և պարտադիր օգտագործում է https։ Դրա ներբեռնման հղումները պետք է ուղիղ ցույց տան APK ֆայլերին, հակառակ դեպքում հավելվածում ներբեռնումը չի կարող սկսվել։ Ավելացրեք միայն այն աղբյուրը, որին վստահում եք։</string>
+    <string name="app_status_title">Հավելվածի կարգավիճակ</string>
+    <string name="app_status_summary">Դիտել backend-ի, քեշի, ծանուցումների և թարմացումների կարգավիճակը</string>
+    <string name="export_report_title">Արտահանել հավելվածի հաշվետվությունը</string>
+    <string name="export_report_summary">Պահպանել հավելվածի վիճակի տեքստային հաշվետվությունը ֆայլում</string>
+    <string name="status_report_saved">Հաշվետվությունը պահվեց</string>
+    <string name="status_urls_rejected">Ընդունվում են միայն https կատալոգի JSON հղումներ, որոնք վերջանում են .json-ով</string>
+    <string name="settings_close">Փակել</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">Նոր թարմացում է հասանելի</string>
+    <string name="update_dialog_installed">Դուք օգտագործում եք %1$s տարբերակը։</string>
+    <string name="update_dialog_download">Ներբեռնել հիմա</string>
+    <string name="update_dialog_update">Թարմացնել</string>
+    <string name="update_dialog_later">Ավելի ուշ</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">%1$s-ի մասին</string>
+    <string name="about_section_body">Դիտեք բոլոր փոփոխված թողարկումները և կառավարեք ստորագրված ներբեռնումները։</string>
+    <string name="about_quick_links">Արագ հղումներ</string>
+    <string name="about_link_website">Կայք</string>
+    <string name="about_link_website_summary">Պաշտոնական կայք և նախագծի թարմացումներ</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">Համայնքի չաթ և հայտարարություններ</string>
+    <string name="about_link_donate">Նվիրաբերել</string>
+    <string name="about_link_donate_summary">Աջակցել հավելվածի շարունակական պահպանմանը</string>
+    <string name="about_link_github_summary">Ելակետային կոդ, commit-ներ և խնդիրների պատմություն</string>
+    <string name="about_contributors_loaded">GitHub-ից բեռնվել է %1$d ներդրող։</string>
+    <string name="about_contributors_thanks">Շնորհակալություն, որ օգնում եք %1$s-ին առաջ գնալ։</string>
+    <string name="about_contributors_open">Բացել GitHub-ում</string>
+    <string name="device_line_version">Տարբերակ՝ %1$s (%2$d)</string>
+    <string name="device_line_build">Build-ի տեսակը՝ %1$s</string>
+    <string name="device_line_model">Մոդել՝ %1$s</string>
+    <string name="device_line_android">Android-ի տարբերակը՝ %1$s (%2$d)</string>
+    <string name="device_line_arch">Աջակցվող ճարտարապետություններ՝ %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">Գովազդը բեռնվում է…</string>
+
+    <string name="action_refresh">Թարմացնել</string>
+    <string name="action_open">Բացել</string>
+    <string name="action_cancel">Չեղարկել</string>
+    <string name="action_close">Փակել</string>
+    <string name="action_pause">Դադարեցնել</string>
+    <string name="action_resume">Շարունակել</string>
+    <string name="action_stop">Կանգնեցնել</string>
+    <string name="action_remove">Հեռացնել</string>
+    <string name="action_retry">Փորձել կրկին</string>
+    <string name="action_install">Տեղադրել</string>
+    <string name="action_uninstall">Ջնջել</string>
+    <string name="action_continue">Շարունակել</string>
+
+    <string name="home_search_hint">Որոնել հավելվածներ</string>
+    <string name="home_retry">Փորձել կրկին</string>
+    <string name="home_versions_count">%1$d build</string>
+    <string name="home_latest">Վերջինը</string>
+    <string name="home_source">Աղբյուրը՝ %1$s</string>
+    <string name="home_error_title">Չհաջողվեց բեռնել կատալոգը</string>
+    <string name="home_no_results">Ոչ մի հավելված չի համապատասխանում \"%1$s\"-ին</string>
+    <string name="home_refreshing">Թարմացվում է…</string>
+    <string name="home_fetching">Կատալոգները բեռնվում են…</string>
+
+    <string name="sheet_missing_title">Build-ը չի գտնվել</string>
+    <string name="sheet_missing_body">Կատալոգը թարմացվել է այս թերթիկը բաց լինելու ընթացքում։</string>
+    <string name="sheet_builds">Build-ներ</string>
+    <string name="sheet_version_label">Հասանելի տարբերակ</string>
+    <string name="sheet_information">Տեղեկատվություն</string>
+    <string name="sheet_arch">Ճարտարապետություններ</string>
+    <string name="sheet_hash">MD5 հեշ</string>
+    <string name="sheet_arch_unknown">Անհայտ</string>
+    <string name="sheet_arch_universal">Ունիվերսալ</string>
+    <string name="sheet_arch_reading">APK-ն ընթերցվում է…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">Փոփոխությունների պատմություն</string>
+    <string name="sheet_link_checking">Հղումը ստուգվում է…</string>
+    <string name="sheet_link_ready">Պատրաստ է ներբեռնման</string>
+    <string name="sheet_link_idle">Սպասում է հղմանը</string>
+    <string name="sheet_link_failed">Հղումը հասանելի չէ</string>
+    <string name="sheet_file_name">Ֆայլ</string>
+    <string name="sheet_file_size">Չափ</string>
+    <string name="sheet_file_unknown">Անհայտ</string>
+    <string name="sheet_resume">Շարունակել</string>
+    <string name="sheet_resume_yes">Աջակցվում է</string>
+    <string name="sheet_resume_no">Չի աջակցվում</string>
+    <string name="sheet_browser_body">Այս հղումը բացում է էջ, ոչ թե ֆայլ։ Շարունակելու համար օգտագործեք զննարկիչը։</string>
+    <string name="sheet_open_browser">Բացել զննարկիչում</string>
+    <string name="sheet_download_soon">Ներբեռնել</string>
+    <string name="sheet_tag_latest">Վերջինը</string>
+    <string name="sheet_tag_recent">Վերջերս</string>
+    <string name="sheet_tag_older">Ավելի հին</string>
+</resources>

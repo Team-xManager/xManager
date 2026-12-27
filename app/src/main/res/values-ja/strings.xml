@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>すべての人に自由を</item>
+        <item>帰ってきました！</item>
+        <item>また始めました</item>
+        <item>あなたの Spotify、あなたのルール。</item>
+        <item>広告なし、新機能、そして自由</item>
+        <item>愛情込めてパッチ</item>
+        <item>広告なし、心配なし</item>
+        <item>制限のない音楽</item>
+        <item>新しいビルド、新しい音楽</item>
+        <item>同じアプリ、新しい骨組み</item>
+        <item>私たちは去りません</item>
+        <item>もう人気者にしないでください。</item>
+        <item>いつでも道を見つけます</item>
+        <item>もっと強くなって帰ってきた</item>
+    </string-array>
+
+    <string name="nav_home">ホーム</string>
+    <string name="nav_downloads">ダウンロード</string>
+    <string name="nav_settings">設定</string>
+
+    <string name="home_subtitle">広告なし、新機能、そして自由</string>
+    <string name="home_empty_title">カタログはまだありません</string>
+    <string name="home_empty_body">バックエンドに接続されると、ここにバージョン一覧が表示されます。</string>
+    <string name="home_installed_title">インストール済み</string>
+    <string name="home_installed_none">この端末に Spotify はインストールされていません。</string>
+
+    <string name="downloads_title">ダウンロード</string>
+    <string name="downloads_empty_title">ダウンロード中の項目はありません</string>
+    <string name="downloads_empty_body">ダウンロードしたビルドは、進捗、速度、再開機能とともにここに表示されます。</string>
+    <string name="downloads_active">現在</string>
+    <string name="downloads_history">履歴</string>
+    <string name="downloads_clear">クリア</string>
+    <string name="downloads_clear_title">ダウンロードをクリアしますか？</string>
+    <string name="downloads_clear_body">すべてのダウンロード履歴が削除され、ダウンロードしたファイルが端末からすべて削除されます。</string>
+    <string name="downloads_clear_continue">続行</string>
+    <string name="download_started">ダウンロードを開始しました</string>
+    <string name="download_paused">一時停止中</string>
+    <string name="download_queued">開始を待っています…</string>
+    <string name="download_of">%1$s / %2$s</string>
+    <string name="download_eta">残り %1$s</string>
+    <string name="download_failed">ダウンロードに失敗しました</string>
+    <string name="download_cancelled">キャンセル済み</string>
+    <string name="download_ready">%1$s · インストールの準備完了</string>
+    <string name="install_done">インストール済み</string>
+    <string name="install_checking">ビルドを確認中…</string>
+    <string name="install_installing">インストール中…</string>
+    <string name="install_permission_body">xManager にアプリのインストールを許可してから、もう一度お試しください。</string>
+    <string name="install_permission_action">インストールを許可</string>
+
+    <string name="settings_title">設定</string>
+    <string name="settings_back">戻る</string>
+    <string name="settings_save">保存</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">一般</string>
+    <string name="settings_general_subtitle">テーマとリストの設定</string>
+    <string name="settings_updates_title">アップデート</string>
+    <string name="settings_updates_subtitle">更新設定と変更履歴</string>
+    <string name="settings_advance_title">詳細設定</string>
+    <string name="settings_advance_subtitle">追加ツール、接続、電源のオプション</string>
+    <string name="settings_about_title">アプリ情報</string>
+    <string name="settings_about_subtitle">アプリの情報とサポートの詳細</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">外観</string>
+    <string name="settings_theme">テーマ</string>
+    <string name="settings_theme_system">システム</string>
+    <string name="settings_theme_light">ライト</string>
+    <string name="settings_theme_dark">ダーク</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">「システム」は端末の設定に従います。AMOLED はバッテリーを節約するために純黒を使用します。</string>
+    <string name="app_icon_section_title">アプリアイコン</string>
+    <string name="app_icon_section_summary">xManager が使うランチャーアイコンを選択します。</string>
+    <string name="app_icon_default_title">デフォルト</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">ダイナミックカラー</string>
+    <string name="dynamic_color_summary">端末が提供する色を使用する</string>
+    <string name="dynamic_color_needs_default">デフォルトの Emerald アクセントでのみ利用できます</string>
+    <string name="accent_title">アクセントカラー</string>
+    <string name="accent_summary">アプリのアクセントカラーを選びます。Emerald を選ぶとダイナミックカラーが使えます。</string>
+    <string name="pure_black_title">純黒テーマ</string>
+    <string name="pure_black_summary">ダークテーマで純黒の背景を使用する</string>
+    <string name="language_title">言語</string>
+    <string name="language_summary">アプリの表示言語を選択</string>
+    <string name="language_system">システムデフォルト</string>
+    <string name="download_via_title">ダウンロード方法</string>
+    <string name="download_via_summary">Wi-Fi のみにするか、モバイルデータ通信を許可するかを選択</string>
+    <string name="download_via_wifi">Wi-Fi のみ</string>
+    <string name="download_via_any">Wi-Fi またはモバイルデータ通信</string>
+    <string name="settings_section_lists">リスト</string>
+    <string name="home_sort_title">ホームの並び順</string>
+    <string name="home_sort_summary">ホームでのアプリの並び順を選択</string>
+    <string name="download_sort_title">ダウンロードの並び順</string>
+    <string name="download_sort_summary">ダウンロードの並び順を選択</string>
+    <string name="version_sort_title">バージョンの並び順</string>
+    <string name="version_sort_summary">バージョンの並び順を選択</string>
+    <string name="sort_newest">新しい順</string>
+    <string name="sort_oldest">古い順</string>
+    <string name="sort_name">名前（A から Z）</string>
+    <string name="sort_size">サイズ（大きい順）</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">起動時にアップデートを確認</string>
+    <string name="updates_launch_check_summary">xManager を開くたびに最新リリースを自動で確認します。</string>
+    <string name="updates_launch_message_title">起動時に更新メッセージを表示</string>
+    <string name="updates_launch_message_summary">最新リリースが変わったときにアプリ内メッセージを表示します。</string>
+    <string name="updates_check_now">アップデートを確認</string>
+    <string name="updates_download_update">アップデートをダウンロード</string>
+    <string name="update_notifications_title">アップデート通知</string>
+    <string name="update_notifications_summary">アプリに新しい変更が現れたときに通知を受け取る</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">バックエンド</string>
+    <string name="backend_summary">アプリカタログの取得元リンクを変更</string>
+    <string name="settings_backend_body">追加のカタログ URL は組み込みの URL より先に試されます。</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">広告をサポート</string>
+    <string name="ads_support_summary">広告を表示したままにすると、開発、修正、継続的なメンテナンスを支えられます。</string>
+    <string name="ads_banner_title">バナー広告</string>
+    <string name="ads_banner_summary">タブバーの上に表示される帯です。</string>
+    <string name="ads_interstitial_title">インタースティシャル広告</string>
+    <string name="ads_interstitial_summary">画面を移動したりアプリに戻ったりするときに表示される全画面広告。</string>
+    <string name="ads_rewarded_title">リワード広告</string>
+    <string name="ads_rewarded_summary">ダウンロード開始前に表示される動画。</string>
+    <string name="battery_optimization_title">バッテリーの最適化</string>
+    <string name="battery_optimization_summary">任意。最適化を無効にすると、バックグラウンドの確認が安定して動作しやすくなります。</string>
+    <string name="debug_section_title">ツール</string>
+    <string name="backend_health_title">アプリの状態</string>
+    <string name="backend_health_summary">カタログソースが応答するか、そしてアプリをいくつ載せているかを確認します。</string>
+    <string name="settings_backup_export_title">設定のバックアップを書き出す</string>
+    <string name="settings_backup_export_summary">環境設定とカスタムバックエンドをファイルに保存</string>
+    <string name="settings_backup_import_title">設定のバックアップを読み込む</string>
+    <string name="settings_backup_import_summary">以前の xManager バックアップファイルを復元</string>
+    <string name="settings_clear_downloads">ダウンロードをクリア</string>
+    <string name="settings_clear_downloads_body">ダウンロードしたすべてのビルドとその履歴行を削除します。</string>
+    <string name="status_checking">確認中…</string>
+    <string name="status_backup_saved">バックアップを保存しました</string>
+    <string name="status_backup_restored">バックアップを復元しました</string>
+    <string name="status_backup_failed">そのバックアップファイルを読み込めませんでした</string>
+    <string name="status_cleared">ダウンロードをクリアしました</string>
+
+    <!-- About -->
+    <string name="device_info_title">端末情報</string>
+    <string name="about_tagline">すべての人に自由を</string>
+    <string name="about_description_title">xManager について</string>
+    <string name="settings_about_body">xManager 6.0 · Kotlin と Jetpack Compose で書き直されました</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">問題を報告</string>
+    <string name="about_issue_summary">バグ、気になる点、xManager をより良くするアイデアをお送りください。</string>
+    <string name="about_contributors_title">xManager を支える人たち</string>
+    <string name="about_contributors_summary">プロジェクトを支える GitHub のコントリビューターをご覧ください。</string>
+    <string name="about_supporters_title">xManager のサポーター</string>
+    <string name="about_supporters_summary">Ko-fi で支援してくださったみなさん。</string>
+    <string name="about_supporters_open">Ko-fi で開く</string>
+    <string name="about_supporters_loading">サポーターを読み込み中…</string>
+    <string name="about_supporters_failed">Ko-fi からサポーターを読み込めませんでした。</string>
+    <string name="about_supporters_loaded">%1$d 人のサポーターに感謝します。</string>
+    <string name="about_licenses_title">ライブラリと謝辞</string>
+    <string name="about_licenses_summary">xManager を支えるオープンソースのツールとコンポーネントをご覧いただけます。</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">最終確認：%1$s</string>
+    <string name="updates_last_seen">最後に確認したリリース：%1$s</string>
+    <string name="updates_last_notified">最後に通知したリリース：%1$s</string>
+    <string name="updates_never">なし</string>
+    <string name="updates_notifications_on">通知：有効</string>
+    <string name="updates_notifications_off">通知：無効</string>
+    <string name="updates_view_changelog">変更履歴を表示</string>
+    <string name="updates_checking">確認中…</string>
+    <string name="updates_up_to_date">新しいリリースは見つかりませんでした。</string>
+    <string name="updates_check_failed">GitHub に接続できませんでした。</string>
+    <string name="updates_new_release">新しいリリースが利用できます。</string>
+    <string name="updates_latest_release">最新リリース：%1$s</string>
+    <string name="updates_changelog_loading">リリースノートを読み込み中…</string>
+    <string name="updates_open_on_github">GitHub で開く</string>
+    <string name="updates_no_notes">このリリースにはリリースノートがありません。</string>
+    <string name="about_contributors_failed">GitHub からコントリビューターを読み込めませんでした。</string>
+    <string name="about_contributors_loading">コントリビューターを読み込み中。</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">デフォルト</string>
+    <string name="settings_value_custom">カスタム</string>
+    <string name="battery_optimization_value_optimized">最適化済み</string>
+    <string name="battery_optimization_value_unrestricted">制限なし</string>
+    <string name="backend_what_title">この機能について</string>
+    <string name="backend_what_body">ここでは、アプリのデータ、バージョン、バックエンドの更新をどこから読み込むかを設定します。空欄にすると組み込みのデフォルトバックエンドを使い続けます。\n\n.json で終わる、https を使ったカタログ JSON への直接リンクを貼り付けてください。そのダウンロードリンクは APK ファイルを直接指している必要があり、そうでない場合はアプリ内ダウンロードを開始できません。信頼できるソースだけを追加してください。</string>
+    <string name="app_status_title">アプリの状態</string>
+    <string name="app_status_summary">バックエンド、キャッシュ、通知、アップデートの状態を表示</string>
+    <string name="export_report_title">アプリレポートを書き出す</string>
+    <string name="export_report_summary">アプリの状態のテキストレポートをファイルに保存</string>
+    <string name="status_report_saved">レポートを保存しました</string>
+    <string name="status_urls_rejected">.json で終わる https のカタログ JSON リンクのみ受け付けます</string>
+    <string name="settings_close">閉じる</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">新しいアップデートがあります</string>
+    <string name="update_dialog_installed">現在のバージョンは %1$s です。</string>
+    <string name="update_dialog_download">今すぐダウンロード</string>
+    <string name="update_dialog_update">更新</string>
+    <string name="update_dialog_later">後で</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">%1$s について</string>
+    <string name="about_section_body">改造されたすべてのリリースを閲覧し、署名付きダウンロードを管理します。</string>
+    <string name="about_quick_links">クイックリンク</string>
+    <string name="about_link_website">ウェブサイト</string>
+    <string name="about_link_website_summary">公式サイトとプロジェクトの最新情報</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">コミュニティチャットとお知らせ</string>
+    <string name="about_link_donate">寄付</string>
+    <string name="about_link_donate_summary">アプリの継続的な維持を支援</string>
+    <string name="about_link_github_summary">ソース、コミット、issue の履歴</string>
+    <string name="about_contributors_loaded">GitHub から %1$d 人のコントリビューターを読み込みました。</string>
+    <string name="about_contributors_thanks">%1$s の前進を支えてくれてありがとうございます。</string>
+    <string name="about_contributors_open">GitHub で開く</string>
+    <string name="device_line_version">バージョン：%1$s (%2$d)</string>
+    <string name="device_line_build">ビルドタイプ：%1$s</string>
+    <string name="device_line_model">モデル：%1$s</string>
+    <string name="device_line_android">Android バージョン：%1$s (%2$d)</string>
+    <string name="device_line_arch">対応アーキテクチャ：%1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">広告を読み込み中…</string>
+
+    <string name="action_refresh">更新</string>
+    <string name="action_open">開く</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_close">閉じる</string>
+    <string name="action_pause">一時停止</string>
+    <string name="action_resume">再開</string>
+    <string name="action_stop">停止</string>
+    <string name="action_remove">削除</string>
+    <string name="action_retry">もう一度試す</string>
+    <string name="action_install">インストール</string>
+    <string name="action_uninstall">アンインストール</string>
+    <string name="action_continue">続行</string>
+
+    <string name="home_search_hint">アプリを検索</string>
+    <string name="home_retry">もう一度試す</string>
+    <string name="home_versions_count">%1$d 件のビルド</string>
+    <string name="home_latest">最新</string>
+    <string name="home_source">取得元：%1$s</string>
+    <string name="home_error_title">カタログを読み込めませんでした</string>
+    <string name="home_no_results">「%1$s」に一致するアプリはありません</string>
+    <string name="home_refreshing">更新中…</string>
+    <string name="home_fetching">カタログを取得中…</string>
+
+    <string name="sheet_missing_title">ビルドが見つかりません</string>
+    <string name="sheet_missing_body">このシートを開いている間にカタログが更新されました。</string>
+    <string name="sheet_builds">ビルド</string>
+    <string name="sheet_version_label">利用可能なバージョン</string>
+    <string name="sheet_information">情報</string>
+    <string name="sheet_arch">アーキテクチャ</string>
+    <string name="sheet_hash">MD5 ハッシュ</string>
+    <string name="sheet_arch_unknown">不明</string>
+    <string name="sheet_arch_universal">ユニバーサル</string>
+    <string name="sheet_arch_reading">APK を読み込み中…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">変更履歴</string>
+    <string name="sheet_link_checking">リンクを確認中…</string>
+    <string name="sheet_link_ready">ダウンロードの準備完了</string>
+    <string name="sheet_link_idle">リンクを待っています</string>
+    <string name="sheet_link_failed">リンクを利用できません</string>
+    <string name="sheet_file_name">ファイル</string>
+    <string name="sheet_file_size">サイズ</string>
+    <string name="sheet_file_unknown">不明</string>
+    <string name="sheet_resume">再開</string>
+    <string name="sheet_resume_yes">対応</string>
+    <string name="sheet_resume_no">非対応</string>
+    <string name="sheet_browser_body">このリンクはファイルではなくページを開きます。ブラウザで続行してください。</string>
+    <string name="sheet_open_browser">ブラウザで開く</string>
+    <string name="sheet_download_soon">ダウンロード</string>
+    <string name="sheet_tag_latest">最新</string>
+    <string name="sheet_tag_recent">新しいもの</string>
+    <string name="sheet_tag_older">古いもの</string>
+</resources>

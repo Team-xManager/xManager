@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>සැමට නිදහස</item>
+        <item>අපි ආපහු ආවා!</item>
+        <item>නැවතත් පටන් ගත්තා</item>
+        <item>ඔබේ Spotify, ඔබේ නීති.</item>
+        <item>දැන්වීම් රහිත, නව විශේෂාංග සහ නිදහස</item>
+        <item>ආදරයෙන් පැච් කළා</item>
+        <item>දැන්වීම් නැහැ, කරදරත් නැහැ</item>
+        <item>සීමා නැති සංගීතය</item>
+        <item>නව බිල්ඩ්, නව තනු</item>
+        <item>එකම යෙදුම, නව ඇට සැකිල්ල</item>
+        <item>අපි කවදාවත් යන්නේ නැහැ</item>
+        <item>අපිව නැවත ප්‍රසිද්ධ නොකරන්න.</item>
+        <item>අපි හැමවිටම මගක් හොයාගන්නවා</item>
+        <item>තවත් ශක්තිමත්ව ආපහු ආවා</item>
+    </string-array>
+
+    <string name="nav_home">මුල් පිටුව</string>
+    <string name="nav_downloads">බාගැනීම්</string>
+    <string name="nav_settings">සැකසුම්</string>
+
+    <string name="home_subtitle">දැන්වීම් රහිත, නව විශේෂාංග සහ නිදහස</string>
+    <string name="home_empty_title">තවම නාමාවලියක් නැහැ</string>
+    <string name="home_empty_body">පසුබිම සම්බන්ධ වූ පසු අනුවාද ලැයිස්තුව මෙහි දිස්වනු ඇත.</string>
+    <string name="home_installed_title">ස්ථාපනය කර ඇත</string>
+    <string name="home_installed_none">මෙම උපාංගයේ Spotify ස්ථාපනය කර නැත.</string>
+
+    <string name="downloads_title">බාගැනීම්</string>
+    <string name="downloads_empty_title">කිසිවක් බාගැනෙන්නේ නැත</string>
+    <string name="downloads_empty_body">ඔබ බාගන්නා බිල්ඩ් ප්‍රගතිය, වේගය සහ නැවත ආරම්භ කිරීම සමඟ මෙහි දිස්වනු ඇත.</string>
+    <string name="downloads_active">දැන්</string>
+    <string name="downloads_history">ඉතිහාසය</string>
+    <string name="downloads_clear">හිස් කරන්න</string>
+    <string name="downloads_clear_title">බාගැනීම් හිස් කරන්නද?</string>
+    <string name="downloads_clear_body">මෙය සියලු බාගැනීම් ඉතිහාසය ඉවත් කර ඔබේ උපාංගයෙන් බාගත් සියලු ගොනු මකා දමයි.</string>
+    <string name="downloads_clear_continue">දිගටම කරගෙන යන්න</string>
+    <string name="download_started">බාගැනීම ආරම්භ විය</string>
+    <string name="download_paused">විරාමයට ගැනුණි</string>
+    <string name="download_queued">ආරම්භ වීමට බලා සිටී…</string>
+    <string name="download_of">%2$s න් %1$s</string>
+    <string name="download_eta">%1$s ඉතිරියි</string>
+    <string name="download_failed">බාගැනීම අසාර්ථක විය</string>
+    <string name="download_cancelled">අවලංගු කරන ලදි</string>
+    <string name="download_ready">%1$s · ස්ථාපනයට සූදානම්</string>
+    <string name="install_done">ස්ථාපනය කර ඇත</string>
+    <string name="install_checking">බිල්ඩ් පරීක්ෂා කරමින්…</string>
+    <string name="install_installing">ස්ථාපනය වෙමින්…</string>
+    <string name="install_permission_body">යෙදුම් ස්ථාපනය කිරීමට xManager ට ඉඩ දී නැවත උත්සාහ කරන්න.</string>
+    <string name="install_permission_action">ස්ථාපනයට ඉඩ දෙන්න</string>
+
+    <string name="settings_title">සැකසුම්</string>
+    <string name="settings_back">ආපසු</string>
+    <string name="settings_save">සුරකින්න</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">සාමාන්‍ය</string>
+    <string name="settings_general_subtitle">තේමාව සහ ලැයිස්තු මනාප</string>
+    <string name="settings_updates_title">යාවත්කාලීන</string>
+    <string name="settings_updates_subtitle">යාවත්කාලීන සැකසුම් සහ වෙනස්කම් ලැයිස්තුව</string>
+    <string name="settings_advance_title">උසස්</string>
+    <string name="settings_advance_subtitle">අමතර මෙවලම්, සම්බන්ධතාව සහ බල විකල්ප</string>
+    <string name="settings_about_title">පිළිබඳව</string>
+    <string name="settings_about_subtitle">යෙදුම් තොරතුරු සහ සහාය විස්තර</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">පෙනුම</string>
+    <string name="settings_theme">තේමාව</string>
+    <string name="settings_theme_system">පද්ධතිය</string>
+    <string name="settings_theme_light">ආලෝකය</string>
+    <string name="settings_theme_dark">අඳුරු</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">පද්ධතිය ඔබේ දුරකථනය අනුගමනය කරයි. AMOLED බැටරි ඉතිරි කිරීමට සැබෑ කළු වර්ණය භාවිත කරයි.</string>
+    <string name="app_icon_section_title">යෙදුම් නිරූපකය</string>
+    <string name="app_icon_section_summary">xManager භාවිත කරන ලෝංචර් නිරූපකය තෝරන්න.</string>
+    <string name="app_icon_default_title">පෙරනිමිය</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">ගතික වර්ණ</string>
+    <string name="dynamic_color_summary">ඔබේ උපාංගය දෙන වර්ණ භාවිත කරන්න</string>
+    <string name="dynamic_color_needs_default">පෙරනිමි Emerald උද්දීපනය සමඟ පමණක් ලබා ගත හැක</string>
+    <string name="accent_title">උද්දීපන වර්ණය</string>
+    <string name="accent_summary">යෙදුමේ උද්දීපන වර්ණය තෝරන්න. Emerald තැබුවහොත් ගතික වර්ණය ලබා ගත හැක.</string>
+    <string name="pure_black_title">පිරිසිදු කළු තේමාව</string>
+    <string name="pure_black_summary">අඳුරු තේමාව සඳහා පිරිසිදු කළු පසුබිම් භාවිත කරන්න</string>
+    <string name="language_title">භාෂාව</string>
+    <string name="language_summary">යෙදුමේ දර්ශන භාෂාව තෝරන්න</string>
+    <string name="language_system">පද්ධති පෙරනිමිය</string>
+    <string name="download_via_title">බාගන්නේ මෙසේ</string>
+    <string name="download_via_summary">Wi-Fi පමණක් හෝ ජංගම දත්තට ඉඩ දෙන්න</string>
+    <string name="download_via_wifi">Wi-Fi පමණක්</string>
+    <string name="download_via_any">Wi-Fi හෝ ජංගම දත්ත</string>
+    <string name="settings_section_lists">ලැයිස්තු</string>
+    <string name="home_sort_title">මුල් පිටු අනුපිළිවෙල</string>
+    <string name="home_sort_summary">මුල් පිටුවේ යෙදුම් ඇණවුම් වන ආකාරය තෝරන්න</string>
+    <string name="download_sort_title">බාගැනීම් අනුපිළිවෙල</string>
+    <string name="download_sort_summary">බාගැනීම් ඇණවුම් වන ආකාරය තෝරන්න</string>
+    <string name="version_sort_title">අනුවාද අනුපිළිවෙල</string>
+    <string name="version_sort_summary">අනුවාද ඇණවුම් වන ආකාරය තෝරන්න</string>
+    <string name="sort_newest">අලුත්ම මුලින්</string>
+    <string name="sort_oldest">පැරණිතම මුලින්</string>
+    <string name="sort_name">නම (A සිට Z දක්වා)</string>
+    <string name="sort_size">ප්‍රමාණය (විශාලතම මුලින්)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">ඇරඹීමේදී යාවත්කාලීන පරීක්ෂා කරන්න</string>
+    <string name="updates_launch_check_summary">ඔබ xManager විවෘත කරන සෑම විටම නවතම නිකුතුව ස්වයංක්‍රීයව පරීක්ෂා වේ.</string>
+    <string name="updates_launch_message_title">ඇරඹීමේදී යාවත්කාලීන පණිවිඩය පෙන්වන්න</string>
+    <string name="updates_launch_message_summary">නවතම නිකුතුව වෙනස් වූ විට යෙදුම තුළ පණිවිඩයක් පෙන්වන්න.</string>
+    <string name="updates_check_now">යාවත්කාලීන පරීක්ෂා කරන්න</string>
+    <string name="updates_download_update">යාවත්කාලීනය බාගන්න</string>
+    <string name="update_notifications_title">යාවත්කාලීන දැනුම්දීම්</string>
+    <string name="update_notifications_summary">යෙදුමේ නව වෙනස්කම් ඇති වූ විට දැනුම් දෙන්න</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">පසුබිම</string>
+    <string name="backend_summary">යෙදුම් නාමාවලි මූලාශ්‍ර සබැඳිය වෙනස් කරන්න</string>
+    <string name="settings_backend_body">අමතර නාමාවලි URL ඒවා ඇතුළු කර ඇති URL එකට පෙර උත්සාහ කෙරේ.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">දැන්වීම් සඳහා සහාය දෙන්න</string>
+    <string name="ads_support_summary">දැන්වීම් සක්‍රීයව තැබීම සංවර්ධනය, නිවැරදි කිරීම් සහ නිරන්තර නඩත්තුවට උපකාරී වේ.</string>
+    <string name="ads_banner_title">බැනර් දැන්වීම්</string>
+    <string name="ads_banner_summary">ටැබ් තීරුවට ඉහළින් පෙන්වන තීරුව.</string>
+    <string name="ads_interstitial_title">අන්තර්ස්ථ දැන්වීම්</string>
+    <string name="ads_interstitial_summary">යෙදුම තුළ ගමන් කරන විට සහ ආපසු එන විට පෙන්වන පූර්ණ තිර දැන්වීම්.</string>
+    <string name="ads_rewarded_title">ත්‍යාග දැන්වීම්</string>
+    <string name="ads_rewarded_summary">බාගැනීම ආරම්භ කිරීමට පෙර පෙන්වන වීඩියෝව.</string>
+    <string name="battery_optimization_title">බැටරි ප්‍රශස්තකරණය</string>
+    <string name="battery_optimization_summary">අත්‍යවශ්‍ය නොවේ. ප්‍රශස්තකරණය අක්‍රිය කිරීමෙන් පසුබිම් පරීක්ෂා වඩාත් විශ්වාසදායකව ක්‍රියාත්මක විය හැක.</string>
+    <string name="debug_section_title">මෙවලම්</string>
+    <string name="backend_health_title">යෙදුම් තත්ත්වය</string>
+    <string name="backend_health_summary">නාමාවලි මූලාශ්‍රය ප්‍රතිචාර දක්වන්නේද සහ එහි යෙදුම් කීයක් ලැයිස්තුගත කර ඇත්ද යන්න පරීක්ෂා කරන්න.</string>
+    <string name="settings_backup_export_title">සැකසුම් උපස්ථය අපනයනය කරන්න</string>
+    <string name="settings_backup_export_summary">මනාප සහ අභිරුචි පසුබිම් ගොනුවකට සුරකින්න</string>
+    <string name="settings_backup_import_title">සැකසුම් උපස්ථය ආනයනය කරන්න</string>
+    <string name="settings_backup_import_summary">පෙර xManager උපස්ථ ගොනුව ප්‍රතිස්ථාපනය කරන්න</string>
+    <string name="settings_clear_downloads">බාගැනීම් හිස් කරන්න</string>
+    <string name="settings_clear_downloads_body">බාගත් සෑම බිල්ඩ් එකක් සහ එහි ඉතිහාස පේළිය මකා දමන්න.</string>
+    <string name="status_checking">පරීක්ෂා කරමින්…</string>
+    <string name="status_backup_saved">උපස්ථය සුරැකිණි</string>
+    <string name="status_backup_restored">උපස්ථය ප්‍රතිස්ථාපනය විය</string>
+    <string name="status_backup_failed">එම උපස්ථ ගොනුව කියවිය නොහැකි විය</string>
+    <string name="status_cleared">බාගැනීම් හිස් කරන ලදි</string>
+
+    <!-- About -->
+    <string name="device_info_title">උපාංගය පිළිබඳව</string>
+    <string name="about_tagline">සැමට නිදහස</string>
+    <string name="about_description_title">xManager පිළිබඳව</string>
+    <string name="settings_about_body">xManager 6.0 · Kotlin සහ Jetpack Compose වලින් නැවත ලියන ලදි</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">ගැටලුවක් වාර්තා කරන්න</string>
+    <string name="about_issue_summary">දෝෂ, අඩුපාඩු හෝ xManager වඩාත් හොඳ කළ හැකි අදහස් එවන්න.</string>
+    <string name="about_contributors_title">xManager පිටුපස සිටින අය</string>
+    <string name="about_contributors_summary">ව්‍යාපෘතිය පිටුපස සිටින GitHub දායකයන් හමු වන්න.</string>
+    <string name="about_supporters_title">xManager හි සහායකයින්</string>
+    <string name="about_supporters_summary">Ko-fi හි දායක වූ සැමට.</string>
+    <string name="about_supporters_open">Ko-fi හි විවෘත කරන්න</string>
+    <string name="about_supporters_loading">සහායකයින් පූරණය වෙමින්…</string>
+    <string name="about_supporters_failed">Ko-fi වෙතින් සහායකයින් පූරණය කළ නොහැක.</string>
+    <string name="about_supporters_loaded">සියලු %1$d සහායකයින්ට ස්තූතියි.</string>
+    <string name="about_licenses_title">පුස්තකාල සහ කෘතඥතා</string>
+    <string name="about_licenses_summary">xManager බලගන්වන විවෘත මූලාශ්‍ර මෙවලම් සහ අංග බලන්න.</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">අවසන් වරට පරීක්ෂා කළේ: %1$s</string>
+    <string name="updates_last_seen">අවසන් වරට දුටු නිකුතුව: %1$s</string>
+    <string name="updates_last_notified">අවසන් වරට දැනුම් දුන් නිකුතුව: %1$s</string>
+    <string name="updates_never">කවදාවත් නැහැ</string>
+    <string name="updates_notifications_on">දැනුම්දීම්: සක්‍රීය</string>
+    <string name="updates_notifications_off">දැනුම්දීම්: අක්‍රීය</string>
+    <string name="updates_view_changelog">වෙනස්කම් ලැයිස්තුව බලන්න</string>
+    <string name="updates_checking">පරීක්ෂා කරමින්…</string>
+    <string name="updates_up_to_date">නව නිකුතුවක් හමු නොවිණි.</string>
+    <string name="updates_check_failed">GitHub වෙත ළඟා විය නොහැකි විය.</string>
+    <string name="updates_new_release">නව නිකුතුවක් ලබා ගත හැක.</string>
+    <string name="updates_latest_release">නවතම නිකුතුව: %1$s</string>
+    <string name="updates_changelog_loading">නිකුත් කිරීමේ සටහන් පූරණය වෙමින්…</string>
+    <string name="updates_open_on_github">GitHub හි විවෘත කරන්න</string>
+    <string name="updates_no_notes">මෙම නිකුතුවට සටහන් නැත.</string>
+    <string name="about_contributors_failed">GitHub වෙතින් දායකයන් පූරණය කළ නොහැකි විය.</string>
+    <string name="about_contributors_loading">දායකයන් පූරණය වෙමින්.</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">පෙරනිමිය</string>
+    <string name="settings_value_custom">අභිරුචි</string>
+    <string name="battery_optimization_value_optimized">ප්‍රශස්ත කර ඇත</string>
+    <string name="battery_optimization_value_unrestricted">සීමා රහිත</string>
+    <string name="backend_what_title">මෙය කුමක් සඳහාද</string>
+    <string name="backend_what_body">යෙදුම් දත්ත, අනුවාද සහ පසුබිම් යාවත්කාලීන ලබා ගන්නා ස්ථානය මෙය පාලනය කරයි. ඇතුළු කර ඇති පෙරනිමි පසුබිම දිගටම භාවිත කිරීමට මෙය හිස්ව තබන්න.\n\n.json වලින් අවසන් වන නාමාවලි JSON එකකට සෘජු සබැඳියක් අලවන්න, එහි https තිබිය යුතුය. එහි බාගැනීම් සබැඳි සෘජුවම APK ගොනු වෙත යොමු විය යුතුය, නැත්නම් යෙදුම තුළ බාගැනීම ආරම්භ විය නොහැක. විශ්වාස කරන මූලාශ්‍රයක් පමණක් එක් කරන්න.</string>
+    <string name="app_status_title">යෙදුම් තත්ත්වය</string>
+    <string name="app_status_summary">පසුබිම, තැන්පත, දැනුම්දීම් සහ යාවත්කාලීන තත්ත්වය බලන්න</string>
+    <string name="export_report_title">යෙදුම් වාර්තාව අපනයනය කරන්න</string>
+    <string name="export_report_summary">යෙදුමේ තත්ත්වයේ පෙළ වාර්තාවක් ගොනුවකට සුරකින්න</string>
+    <string name="status_report_saved">වාර්තාව සුරැකිණි</string>
+    <string name="status_urls_rejected">.json වලින් අවසන් වන https නාමාවලි JSON සබැඳි පමණක් පිළිගැනේ</string>
+    <string name="settings_close">වසන්න</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">නව යාවත්කාලීනයක් ලබා ගත හැක</string>
+    <string name="update_dialog_installed">ඔබ සිටින්නේ අනුවාද %1$s හි ය.</string>
+    <string name="update_dialog_download">දැන් බාගන්න</string>
+    <string name="update_dialog_update">යාවත්කාලීන කරන්න</string>
+    <string name="update_dialog_later">පසුව</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">%1$s පිළිබඳව</string>
+    <string name="about_section_body">වෙනස් කරන ලද සියලු නිකුතු පිරික්සා අත්සන් කරන ලද බාගැනීම් කළමනාකරණය කරන්න.</string>
+    <string name="about_quick_links">ඉක්මන් සබැඳි</string>
+    <string name="about_link_website">වෙබ් අඩවිය</string>
+    <string name="about_link_website_summary">නිල අඩවිය සහ ව්‍යාපෘති යාවත්කාලීන</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">ප්‍රජා කතාබහ සහ නිවේදන</string>
+    <string name="about_link_donate">පරිත්‍යාග කරන්න</string>
+    <string name="about_link_donate_summary">යෙදුමේ නිරන්තර නඩත්තුවට සහාය දෙන්න</string>
+    <string name="about_link_github_summary">මූලාශ්‍රය, කමිට් සහ ගැටලු ඉතිහාසය</string>
+    <string name="about_contributors_loaded">GitHub වෙතින් දායකයන් %1$d දෙනෙක් පූරණය විය.</string>
+    <string name="about_contributors_thanks">%1$s ඉදිරියට ගෙන යාමට උදව් කළ නිසා ස්තූතියි.</string>
+    <string name="about_contributors_open">GitHub හි විවෘත කරන්න</string>
+    <string name="device_line_version">අනුවාදය: %1$s (%2$d)</string>
+    <string name="device_line_build">බිල්ඩ් වර්ගය: %1$s</string>
+    <string name="device_line_model">මාදිලිය: %1$s</string>
+    <string name="device_line_android">Android අනුවාදය: %1$s (%2$d)</string>
+    <string name="device_line_arch">සහාය දක්වන ආකෘති: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">දැන්වීම පූරණය වෙමින්…</string>
+
+    <string name="action_refresh">නැවුම් කරන්න</string>
+    <string name="action_open">විවෘත කරන්න</string>
+    <string name="action_cancel">අවලංගු කරන්න</string>
+    <string name="action_close">වසන්න</string>
+    <string name="action_pause">විරාමය</string>
+    <string name="action_resume">දිගටම</string>
+    <string name="action_stop">නවත්වන්න</string>
+    <string name="action_remove">ඉවත් කරන්න</string>
+    <string name="action_retry">නැවත උත්සාහ කරන්න</string>
+    <string name="action_install">ස්ථාපනය කරන්න</string>
+    <string name="action_uninstall">ඉවත් කරන්න</string>
+    <string name="action_continue">දිගටම කරගෙන යන්න</string>
+
+    <string name="home_search_hint">යෙදුම් සොයන්න</string>
+    <string name="home_retry">නැවත උත්සාහ කරන්න</string>
+    <string name="home_versions_count">බිල්ඩ් %1$d</string>
+    <string name="home_latest">නවතම</string>
+    <string name="home_source">මූලාශ්‍රය: %1$s</string>
+    <string name="home_error_title">නාමාවලිය පූරණය කළ නොහැකි විය</string>
+    <string name="home_no_results">\"%1$s\" ට ගැළපෙන යෙදුම් නැත</string>
+    <string name="home_refreshing">නැවුම් වෙමින්…</string>
+    <string name="home_fetching">නාමාවලි ගෙන ඒම…</string>
+
+    <string name="sheet_missing_title">බිල්ඩ් හමු නොවිණි</string>
+    <string name="sheet_missing_body">මෙම පත්‍රිකාව විවෘතව තිබියදී නාමාවලිය නැවුම් කර ඇත.</string>
+    <string name="sheet_builds">බිල්ඩ්</string>
+    <string name="sheet_version_label">ලබා ගත හැකි අනුවාදය</string>
+    <string name="sheet_information">තොරතුරු</string>
+    <string name="sheet_arch">ආකෘති</string>
+    <string name="sheet_hash">MD5 හෑෂ්</string>
+    <string name="sheet_arch_unknown">නොදනී</string>
+    <string name="sheet_arch_universal">සර්වත්‍ර</string>
+    <string name="sheet_arch_reading">APK කියවමින්…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">වෙනස්කම් ලැයිස්තුව</string>
+    <string name="sheet_link_checking">සබැඳිය පරීක්ෂා කරමින්…</string>
+    <string name="sheet_link_ready">බාගැනීමට සූදානම්</string>
+    <string name="sheet_link_idle">සබැඳිය එනතුරු බලා සිටී</string>
+    <string name="sheet_link_failed">සබැඳිය ලබා ගත නොහැක</string>
+    <string name="sheet_file_name">ගොනුව</string>
+    <string name="sheet_file_size">ප්‍රමාණය</string>
+    <string name="sheet_file_unknown">නොදනී</string>
+    <string name="sheet_resume">නැවත ආරම්භ කිරීම</string>
+    <string name="sheet_resume_yes">සහාය දක්වයි</string>
+    <string name="sheet_resume_no">සහාය නොදක්වයි</string>
+    <string name="sheet_browser_body">මෙම සබැඳිය ගොනුවක් නොව පිටුවක් විවෘත කරයි. දිගටම යාමට බ්‍රවුසරය භාවිත කරන්න.</string>
+    <string name="sheet_open_browser">බ්‍රවුසරයේ විවෘත කරන්න</string>
+    <string name="sheet_download_soon">බාගන්න</string>
+    <string name="sheet_tag_latest">නවතම</string>
+    <string name="sheet_tag_recent">මෑත</string>
+    <string name="sheet_tag_older">පැරණි</string>
+</resources>

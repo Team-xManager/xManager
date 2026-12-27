@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>Fräiheet fir jiddereen</item>
+        <item>Mir sinn zréck!</item>
+        <item>Neess am Gaang</item>
+        <item>Däi Spotify, däi Regelen.</item>
+        <item>Ouni Reklammen, nei Funktiounen &amp; Fräiheet</item>
+        <item>Mat Léift gepatcht</item>
+        <item>Keng Reklammen, keng Suergen</item>
+        <item>Musek ouni Grenzen</item>
+        <item>Frische Build, frisch Lidder</item>
+        <item>Déiselwecht App, nei Knochen</item>
+        <item>Mir gi ni fort</item>
+        <item>Maach eis net neess populär.</item>
+        <item>Mir fannen ëmmer e Wee</item>
+        <item>Stäerker zréckkomm</item>
+    </string-array>
+
+    <string name="nav_home">Startsäit</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_settings">Astellungen</string>
+
+    <string name="home_subtitle">Ouni Reklammen, nei Funktiounen &amp; Fräiheet</string>
+    <string name="home_empty_title">Nach kee Katalog</string>
+    <string name="home_empty_body">D\'Lëscht vun de Versiounen erschéngt hei, soubal d\'Backend verbonnen ass.</string>
+    <string name="home_installed_title">Installéiert</string>
+    <string name="home_installed_none">Spotify ass net op dësem Apparat installéiert.</string>
+
+    <string name="downloads_title">Downloads</string>
+    <string name="downloads_empty_title">Näischt gëtt erofgelueden</string>
+    <string name="downloads_empty_body">Builds, déi s du eroflueds, erschéngen hei mat Fortschrëtt, Vitess an Nolueden.</string>
+    <string name="downloads_active">Elo</string>
+    <string name="downloads_history">Verlaf</string>
+    <string name="downloads_clear">Läschen</string>
+    <string name="downloads_clear_title">Downloads läschen?</string>
+    <string name="downloads_clear_body">Domat gëtt de ganze Download-Verlaf ewechgeholl an all erofgeluede Fichier vun dengem Apparat geläscht.</string>
+    <string name="downloads_clear_continue">Weider</string>
+    <string name="download_started">Download gestart</string>
+    <string name="download_paused">Pauséiert</string>
+    <string name="download_queued">Waart op de Start…</string>
+    <string name="download_of">%1$s vun %2$s</string>
+    <string name="download_eta">nach %1$s</string>
+    <string name="download_failed">Den Download ass feelgeschloen</string>
+    <string name="download_cancelled">Ofbrieft</string>
+    <string name="download_ready">%1$s · prett fir z\'installéieren</string>
+    <string name="install_done">Installéiert</string>
+    <string name="install_checking">De Build gëtt gepréift…</string>
+    <string name="install_installing">Gëtt installéiert…</string>
+    <string name="install_permission_body">Erlaab xManager, Apps z\'installéieren, an da probéier nach eng Kéier.</string>
+    <string name="install_permission_action">Installatiounen erlaben</string>
+
+    <string name="settings_title">Astellungen</string>
+    <string name="settings_back">Zréck</string>
+    <string name="settings_save">Späicheren</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">Allgemeng</string>
+    <string name="settings_general_subtitle">Thema an Lëschtastellungen</string>
+    <string name="settings_updates_title">Updates</string>
+    <string name="settings_updates_subtitle">Update-Astellungen a Changelog</string>
+    <string name="settings_advance_title">Erweidert</string>
+    <string name="settings_advance_subtitle">Extra Werkzeig, Verbindung an Energieoptiounen</string>
+    <string name="settings_about_title">Iwwer</string>
+    <string name="settings_about_subtitle">App-Informatiounen an Support</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">Ausgesinn</string>
+    <string name="settings_theme">Thema</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Hell</string>
+    <string name="settings_theme_dark">Dunkel</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">System follegt dengem Telefon. AMOLED benotzt wierklech Schwaarz, fir de Batterie ze spueren.</string>
+    <string name="app_icon_section_title">App-Icon</string>
+    <string name="app_icon_section_summary">Wiel, wéi en Launcher-Icon xManager benotzt.</string>
+    <string name="app_icon_default_title">Standard</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">Dynamesch Faarwen</string>
+    <string name="dynamic_color_summary">Faarwe vun dengem Apparat benotzen</string>
+    <string name="dynamic_color_needs_default">Nëmmen mat dem Standard-Akzent Smaragd verfügbar</string>
+    <string name="accent_title">Akzentfaarf</string>
+    <string name="accent_summary">Wiel d\'Akzentfaarf vun der App. Smaragd behält dynamesch Faarwen disponibel.</string>
+    <string name="pure_black_title">Rein schwaarzt Thema</string>
+    <string name="pure_black_summary">Rein schwaarz Hannergrënn am dunkelen Thema benotzen</string>
+    <string name="language_title">Sprooch</string>
+    <string name="language_summary">Wiel d\'Uweisungssprooch vun der App</string>
+    <string name="language_system">Systemstandard</string>
+    <string name="download_via_title">Eroflueden iwwer</string>
+    <string name="download_via_summary">Wiel nëmmen Wi-Fi oder erlaab mobil Daten</string>
+    <string name="download_via_wifi">Nëmmen Wi-Fi</string>
+    <string name="download_via_any">Wi-Fi oder mobil Daten</string>
+    <string name="settings_section_lists">Lëschten</string>
+    <string name="home_sort_title">Sortéierung Startsäit</string>
+    <string name="home_sort_summary">Wiel, wéi Apps op der Startsäit geuerdnet ginn</string>
+    <string name="download_sort_title">Sortéierung Downloads</string>
+    <string name="download_sort_summary">Wiel, wéi Downloads geuerdnet ginn</string>
+    <string name="version_sort_title">Sortéierung Versiounen</string>
+    <string name="version_sort_summary">Wiel, wéi Versiounen geuerdnet ginn</string>
+    <string name="sort_newest">Neist fir d\'éischt</string>
+    <string name="sort_oldest">Eelst fir d\'éischt</string>
+    <string name="sort_name">Numm (A bis Z)</string>
+    <string name="sort_size">Gréisst (gréisst fir d\'éischt)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">No Updates sichen beim Start</string>
+    <string name="updates_launch_check_summary">Automatesch déi neist Release préifen, jidder Kéier wann s du xManager opmaachs.</string>
+    <string name="updates_launch_message_title">Update-Meldung beim Start weisen</string>
+    <string name="updates_launch_message_summary">Eng Meldung an der App weisen, wann déi neist Release ännert.</string>
+    <string name="updates_check_now">No Updates sichen</string>
+    <string name="updates_download_update">Update eroflueden</string>
+    <string name="update_notifications_title">Update-Notifikatiounen</string>
+    <string name="update_notifications_summary">Eng Notifikatioun kréien, wann nei Ännerungen an der App erschéngen</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">Backend</string>
+    <string name="backend_summary">De Quell-Link vum App-Katalog änneren</string>
+    <string name="settings_backend_body">Extra Katalog-URL\'e ginn virum agebaute probéiert.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">Reklammen ënnerstëtzen</string>
+    <string name="ads_support_summary">Reklammen un ze loossen hëlleft bei der Entwécklung, de Korrekturen an der lafender Maintenance.</string>
+    <string name="ads_banner_title">Banner-Reklammen</string>
+    <string name="ads_banner_summary">De Sträif, deen iwwer der Tab-Leescht gewise gëtt.</string>
+    <string name="ads_interstitial_title">Interstitial-Reklammen</string>
+    <string name="ads_interstitial_summary">Reklammen iwwer de ganze Bildschierm beim Navigéieren an beim Zréckkommen an d\'App.</string>
+    <string name="ads_rewarded_title">Belount Reklammen</string>
+    <string name="ads_rewarded_summary">De Video, deen gewise gëtt, éier en Download ufänkt.</string>
+    <string name="battery_optimization_title">Batterie-Optiméierung</string>
+    <string name="battery_optimization_summary">Fakultativ. D\'Optiméierung ofzeschalten kann hëllefen, datt Hannergrond-Préifungen zouverlässeg lafen.</string>
+    <string name="debug_section_title">Werkzeig</string>
+    <string name="backend_health_title">App-Status</string>
+    <string name="backend_health_summary">Préif, ob d\'Katalogquell äntwert an wéi vill Apps se oplëscht.</string>
+    <string name="settings_backup_export_title">Astellungs-Backup exportéieren</string>
+    <string name="settings_backup_export_summary">Astellungen an eegen Backends an engem Fichier späicheren</string>
+    <string name="settings_backup_import_title">Astellungs-Backup importéieren</string>
+    <string name="settings_backup_import_summary">Eng fréier xManager-Backup-Datei restauréieren</string>
+    <string name="settings_clear_downloads">Downloads läschen</string>
+    <string name="settings_clear_downloads_body">All erofgeluede Build an seng Verlaf-Zeil läschen.</string>
+    <string name="status_checking">Gëtt gepréift…</string>
+    <string name="status_backup_saved">Backup gespäichert</string>
+    <string name="status_backup_restored">Backup restauréiert</string>
+    <string name="status_backup_failed">Dës Backup-Datei konnt net gelies ginn</string>
+    <string name="status_cleared">Downloads geläscht</string>
+
+    <!-- About -->
+    <string name="device_info_title">Iwwer den Apparat</string>
+    <string name="about_tagline">Fräiheet fir jiddereen</string>
+    <string name="about_description_title">Iwwer xManager</string>
+    <string name="settings_about_body">xManager 6.0 · nei geschriwwen an Kotlin a Jetpack Compose</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">E Problem mellen</string>
+    <string name="about_issue_summary">Schéck Bugs, rau Kanten oder Iddien, déi xManager besser maache kéinten.</string>
+    <string name="about_contributors_title">D\'Leit hannert xManager</string>
+    <string name="about_contributors_summary">Léier d\'GitHub-Matwierker hannert dem Projet kennen.</string>
+    <string name="about_supporters_title">Unterstëtzer vun xManager</string>
+    <string name="about_supporters_summary">Jiddereen, deen op Ko-fi bäigedroen huet.</string>
+    <string name="about_supporters_open">Op Ko-fi opmaachen</string>
+    <string name="about_supporters_loading">Unterstëtzer ginn gelueden…</string>
+    <string name="about_supporters_failed">Unterstëtzer konnten net vun Ko-fi geluede ginn.</string>
+    <string name="about_supporters_loaded">Merci un alle %1$d Unterstëtzer.</string>
+    <string name="about_licenses_title">Bibliothéiken an Crédits</string>
+    <string name="about_licenses_summary">Duerch d\'Open-Source-Werkzeig an -Komponente bléckelen, déi xManager undreiwen.</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">Lescht gepréift: %1$s</string>
+    <string name="updates_last_seen">Lescht gesinn Release: %1$s</string>
+    <string name="updates_last_notified">Lescht gemellt Release: %1$s</string>
+    <string name="updates_never">Ni</string>
+    <string name="updates_notifications_on">Notifikatiounen: ageschalt</string>
+    <string name="updates_notifications_off">Notifikatiounen: ausgeschalt</string>
+    <string name="updates_view_changelog">Changelog kucken</string>
+    <string name="updates_checking">Gëtt gepréift…</string>
+    <string name="updates_up_to_date">Keng nei Release fonnt.</string>
+    <string name="updates_check_failed">GitHub war net erreechbar.</string>
+    <string name="updates_new_release">Eng nei Release ass verfügbar.</string>
+    <string name="updates_latest_release">Lescht Release: %1$s</string>
+    <string name="updates_changelog_loading">Release-Notizen ginn gelueden…</string>
+    <string name="updates_open_on_github">Op GitHub opmaachen</string>
+    <string name="updates_no_notes">Dës Release huet keng Notizen.</string>
+    <string name="about_contributors_failed">D\'Matwierker konnte net vu GitHub geluede ginn.</string>
+    <string name="about_contributors_loading">Matwierker ginn gelueden.</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">Standard</string>
+    <string name="settings_value_custom">Personaliséiert</string>
+    <string name="battery_optimization_value_optimized">Optiméiert</string>
+    <string name="battery_optimization_value_unrestricted">Ongëschränkt</string>
+    <string name="backend_what_title">Fir wat dat do ass</string>
+    <string name="backend_what_body">Dëst kontrolléiert, vu wou App-Daten, Versiounen an Backend-Updates geluede ginn. Looss et eidel, fir de agebaute Standard-Backend weider ze benotzen.\n\nFüg e direkte Link op e Katalog-JSON an, deen op .json ophält an https benotze muss. Seng Download-Linke mussen direkt op d\'APK-Fichiere weisen, soss kann den Download an der App net starten. Füg nëmmen eng Quell an, där s du vertraus.</string>
+    <string name="app_status_title">App-Status</string>
+    <string name="app_status_summary">Backend-, Cache-, Notifikatiouns- an Update-Status kucken</string>
+    <string name="export_report_title">App-Rapport exportéieren</string>
+    <string name="export_report_summary">En Textrapport iwwer den Zoustand vun der App an engem Fichier späicheren</string>
+    <string name="status_report_saved">Rapport gespäichert</string>
+    <string name="status_urls_rejected">Nëmmen https-Kataloglinke mat .json um Enn ginn akzeptéiert</string>
+    <string name="settings_close">Zoumaachen</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">Neit Update verfügbar</string>
+    <string name="update_dialog_installed">Du bass op der Versioun %1$s.</string>
+    <string name="update_dialog_download">Elo eroflueden</string>
+    <string name="update_dialog_update">Aktualiséieren</string>
+    <string name="update_dialog_later">Méi spéit</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">Iwwer %1$s</string>
+    <string name="about_section_body">All geännert Release duerchbléckelen an ënnerschriwwen Downloads verwalten.</string>
+    <string name="about_quick_links">Séier Linken</string>
+    <string name="about_link_website">Websäit</string>
+    <string name="about_link_website_summary">Offiziell Säit a Projet-Updates</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">Community-Chat an Ukënnegungen</string>
+    <string name="about_link_donate">Spenden</string>
+    <string name="about_link_donate_summary">D\'lafend Maintenance vun der App ënnerstëtzen</string>
+    <string name="about_link_github_summary">Quellcode, Commits an Issue-Verlaf</string>
+    <string name="about_contributors_loaded">%1$d Matwierker vu GitHub gelueden.</string>
+    <string name="about_contributors_thanks">Merci, datt s du hëllegs, %1$s virun ze bréngen.</string>
+    <string name="about_contributors_open">Op GitHub opmaachen</string>
+    <string name="device_line_version">Versioun: %1$s (%2$d)</string>
+    <string name="device_line_build">Build-Typ: %1$s</string>
+    <string name="device_line_model">Modell: %1$s</string>
+    <string name="device_line_android">Android-Versioun: %1$s (%2$d)</string>
+    <string name="device_line_arch">Ënnerstëtzt Architekturen: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">Reklamm gëtt gelueden…</string>
+
+    <string name="action_refresh">Aktualiséieren</string>
+    <string name="action_open">Opmaachen</string>
+    <string name="action_cancel">Ofbriechen</string>
+    <string name="action_close">Zoumaachen</string>
+    <string name="action_pause">Paus</string>
+    <string name="action_resume">Nolueden</string>
+    <string name="action_stop">Stoppen</string>
+    <string name="action_remove">Ewechhuelen</string>
+    <string name="action_retry">Nach eng Kéier probéieren</string>
+    <string name="action_install">Installéieren</string>
+    <string name="action_uninstall">Deinstalléieren</string>
+    <string name="action_continue">Weider</string>
+
+    <string name="home_search_hint">Apps sichen</string>
+    <string name="home_retry">Nach eng Kéier probéieren</string>
+    <string name="home_versions_count">%1$d Builds</string>
+    <string name="home_latest">Neist</string>
+    <string name="home_source">Quell: %1$s</string>
+    <string name="home_error_title">De Katalog konnt net geluede ginn</string>
+    <string name="home_no_results">Keng App passt zu \"%1$s\"</string>
+    <string name="home_refreshing">Gëtt aktualiséiert…</string>
+    <string name="home_fetching">Kataloge ginn ofgeruff…</string>
+
+    <string name="sheet_missing_title">Build net fonnt</string>
+    <string name="sheet_missing_body">De Katalog gouf aktualiséiert, während dëse Blat op war.</string>
+    <string name="sheet_builds">Builds</string>
+    <string name="sheet_version_label">Verfügbar Versioun</string>
+    <string name="sheet_information">Informatiounen</string>
+    <string name="sheet_arch">Architekturen</string>
+    <string name="sheet_hash">MD5-Hash</string>
+    <string name="sheet_arch_unknown">Onbekannt</string>
+    <string name="sheet_arch_universal">Universell</string>
+    <string name="sheet_arch_reading">D\'APK gëtt gelies…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">Changelog</string>
+    <string name="sheet_link_checking">De Link gëtt gepréift…</string>
+    <string name="sheet_link_ready">Prett fir erofzelueden</string>
+    <string name="sheet_link_idle">Waart op de Link</string>
+    <string name="sheet_link_failed">Link net verfügbar</string>
+    <string name="sheet_file_name">Fichier</string>
+    <string name="sheet_file_size">Gréisst</string>
+    <string name="sheet_file_unknown">Onbekannt</string>
+    <string name="sheet_resume">Nolueden</string>
+    <string name="sheet_resume_yes">Ënnerstëtzt</string>
+    <string name="sheet_resume_no">Net ënnerstëtzt</string>
+    <string name="sheet_browser_body">Dëse Link mécht eng Säit op, net e Fichier. Benotz de Browser, fir weiderzemaachen.</string>
+    <string name="sheet_open_browser">Am Browser opmaachen</string>
+    <string name="sheet_download_soon">Eroflueden</string>
+    <string name="sheet_tag_latest">Neist</string>
+    <string name="sheet_tag_recent">Rezent</string>
+    <string name="sheet_tag_older">Méi al</string>
+</resources>

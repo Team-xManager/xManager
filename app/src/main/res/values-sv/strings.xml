@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>Frihet för alla</item>
+        <item>Vi är tillbaka!</item>
+        <item>Igång igen</item>
+        <item>Din Spotify, dina regler.</item>
+        <item>Reklamfritt, nya funktioner &amp; frihet</item>
+        <item>Patchad med kärlek</item>
+        <item>Inga annonser, inga bekymmer</item>
+        <item>Musik utan gränser</item>
+        <item>Ny build, nya låtar</item>
+        <item>Samma app, nya ben</item>
+        <item>Vi lämnar dig aldrig</item>
+        <item>Gör oss inte populära igen.</item>
+        <item>Vi hittar alltid en väg</item>
+        <item>Tillbaka starkare</item>
+    </string-array>
+
+    <string name="nav_home">Hem</string>
+    <string name="nav_downloads">Nedladdningar</string>
+    <string name="nav_settings">Inställningar</string>
+
+    <string name="home_subtitle">Reklamfritt, nya funktioner &amp; frihet</string>
+    <string name="home_empty_title">Ingen katalog än</string>
+    <string name="home_empty_body">Versionslistan visas här så snart backend är ansluten.</string>
+    <string name="home_installed_title">Installerad</string>
+    <string name="home_installed_none">Spotify är inte installerat på den här enheten.</string>
+
+    <string name="downloads_title">Nedladdningar</string>
+    <string name="downloads_empty_title">Inget laddas ner</string>
+    <string name="downloads_empty_body">Builds du laddar ner visas här med förlopp, hastighet och återupptagning.</string>
+    <string name="downloads_active">Nu</string>
+    <string name="downloads_history">Historik</string>
+    <string name="downloads_clear">Rensa</string>
+    <string name="downloads_clear_title">Rensa nedladdningar?</string>
+    <string name="downloads_clear_body">Detta tar bort hela nedladdningshistoriken och raderar alla nedladdade filer från din enhet.</string>
+    <string name="downloads_clear_continue">Fortsätt</string>
+    <string name="download_started">Nedladdning startad</string>
+    <string name="download_paused">Pausad</string>
+    <string name="download_queued">Väntar på att starta…</string>
+    <string name="download_of">%1$s av %2$s</string>
+    <string name="download_eta">%1$s kvar</string>
+    <string name="download_failed">Nedladdningen misslyckades</string>
+    <string name="download_cancelled">Avbruten</string>
+    <string name="download_ready">%1$s · klar att installera</string>
+    <string name="install_done">Installerad</string>
+    <string name="install_checking">Kontrollerar builden…</string>
+    <string name="install_installing">Installerar…</string>
+    <string name="install_permission_body">Tillåt xManager att installera appar och försök igen.</string>
+    <string name="install_permission_action">Tillåt installationer</string>
+
+    <string name="settings_title">Inställningar</string>
+    <string name="settings_back">Tillbaka</string>
+    <string name="settings_save">Spara</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">Allmänt</string>
+    <string name="settings_general_subtitle">Tema och listinställningar</string>
+    <string name="settings_updates_title">Uppdateringar</string>
+    <string name="settings_updates_subtitle">Uppdateringsinställningar och ändringslogg</string>
+    <string name="settings_advance_title">Avancerat</string>
+    <string name="settings_advance_subtitle">Extra verktyg, anslutning och energialternativ</string>
+    <string name="settings_about_title">Om</string>
+    <string name="settings_about_subtitle">Appinformation och support</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">Utseende</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Ljust</string>
+    <string name="settings_theme_dark">Mörkt</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">System följer din telefon. AMOLED använder äkta svart för att spara batteri.</string>
+    <string name="app_icon_section_title">Appikon</string>
+    <string name="app_icon_section_summary">Välj vilken launcher-ikon xManager använder.</string>
+    <string name="app_icon_default_title">Standard</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">Dynamiska färger</string>
+    <string name="dynamic_color_summary">Använd färger som din enhet tillhandahåller</string>
+    <string name="dynamic_color_needs_default">Finns bara med standardaccenten smaragd</string>
+    <string name="accent_title">Accentfärg</string>
+    <string name="accent_summary">Välj appens accentfärg. Smaragd behåller dynamiska färger tillgängliga.</string>
+    <string name="pure_black_title">Helt svart tema</string>
+    <string name="pure_black_summary">Använd helt svarta bakgrunder i mörkt tema</string>
+    <string name="language_title">Språk</string>
+    <string name="language_summary">Välj appens visningsspråk</string>
+    <string name="language_system">Systemstandard</string>
+    <string name="download_via_title">Ladda ner via</string>
+    <string name="download_via_summary">Välj endast Wi-Fi eller tillåt mobildata</string>
+    <string name="download_via_wifi">Endast Wi-Fi</string>
+    <string name="download_via_any">Wi-Fi eller mobildata</string>
+    <string name="settings_section_lists">Listor</string>
+    <string name="home_sort_title">Sortering på Hem</string>
+    <string name="home_sort_summary">Välj hur appar sorteras på Hem</string>
+    <string name="download_sort_title">Sortering av nedladdningar</string>
+    <string name="download_sort_summary">Välj hur nedladdningar sorteras</string>
+    <string name="version_sort_title">Sortering av versioner</string>
+    <string name="version_sort_summary">Välj hur versioner sorteras</string>
+    <string name="sort_newest">Nyaste först</string>
+    <string name="sort_oldest">Äldsta först</string>
+    <string name="sort_name">Namn (A till Ö)</string>
+    <string name="sort_size">Storlek (största först)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">Sök efter uppdateringar vid start</string>
+    <string name="updates_launch_check_summary">Kontrollera automatiskt den senaste utgåvan varje gång du öppnar xManager.</string>
+    <string name="updates_launch_message_title">Visa uppdateringsmeddelande vid start</string>
+    <string name="updates_launch_message_summary">Visa ett meddelande i appen när den senaste utgåvan ändras.</string>
+    <string name="updates_check_now">Sök efter uppdateringar</string>
+    <string name="updates_download_update">Ladda ner uppdatering</string>
+    <string name="update_notifications_title">Uppdateringsnotiser</string>
+    <string name="update_notifications_summary">Få en notis när nya ändringar dyker upp i appen</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">Backend</string>
+    <string name="backend_summary">Ändra länken till appkatalogens källa</string>
+    <string name="settings_backend_body">Extra katalog-URL\'er provas före den inbyggda.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">Stöd annonser</string>
+    <string name="ads_support_summary">Att ha annonser på hjälper utveckling, rättelser och löpande underhåll.</string>
+    <string name="ads_banner_title">Bannerannonser</string>
+    <string name="ads_banner_summary">Listen som visas ovanför flikfältet.</string>
+    <string name="ads_interstitial_title">Interstitialannonser</string>
+    <string name="ads_interstitial_summary">Helskärmsannonser när du rör dig mellan vyer och återvänder till appen.</string>
+    <string name="ads_rewarded_title">Belöningsannonser</string>
+    <string name="ads_rewarded_summary">Videon som visas innan en nedladdning startar.</string>
+    <string name="battery_optimization_title">Batterioptimering</string>
+    <string name="battery_optimization_summary">Valfritt. Att stänga av optimeringen kan göra att bakgrundskontroller körs mer tillförlitligt.</string>
+    <string name="debug_section_title">Verktyg</string>
+    <string name="backend_health_title">Appstatus</string>
+    <string name="backend_health_summary">Kontrollera att katalogkällan svarar och hur många appar den listar.</string>
+    <string name="settings_backup_export_title">Exportera säkerhetskopia av inställningar</string>
+    <string name="settings_backup_export_summary">Spara inställningar och egna backends till en fil</string>
+    <string name="settings_backup_import_title">Importera säkerhetskopia av inställningar</string>
+    <string name="settings_backup_import_summary">Återställ en tidigare säkerhetskopia från xManager</string>
+    <string name="settings_clear_downloads">Rensa nedladdningar</string>
+    <string name="settings_clear_downloads_body">Radera varje nedladdad build och dess rad i historiken.</string>
+    <string name="status_checking">Kontrollerar…</string>
+    <string name="status_backup_saved">Säkerhetskopia sparad</string>
+    <string name="status_backup_restored">Säkerhetskopia återställd</string>
+    <string name="status_backup_failed">Kunde inte läsa säkerhetskopian</string>
+    <string name="status_cleared">Nedladdningar rensade</string>
+
+    <!-- About -->
+    <string name="device_info_title">Om enheten</string>
+    <string name="about_tagline">Frihet för alla</string>
+    <string name="about_description_title">Om xManager</string>
+    <string name="settings_about_body">xManager 6.0 · omskriven i Kotlin och Jetpack Compose</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">Rapportera ett problem</string>
+    <string name="about_issue_summary">Skicka buggar, skavanker eller idéer som kan göra xManager bättre.</string>
+    <string name="about_contributors_title">Personerna bakom xManager</string>
+    <string name="about_contributors_summary">Möt GitHub-bidragsgivarna bakom projektet.</string>
+    <string name="about_supporters_title">xManagers supportrar</string>
+    <string name="about_supporters_summary">Alla som har bidragit på Ko-fi.</string>
+    <string name="about_supporters_open">Öppna på Ko-fi</string>
+    <string name="about_supporters_loading">Laddar supportrar…</string>
+    <string name="about_supporters_failed">Supportrarna kunde inte laddas från Ko-fi.</string>
+    <string name="about_supporters_loaded">Tack till alla %1$d supportrar.</string>
+    <string name="about_licenses_title">Bibliotek och tack</string>
+    <string name="about_licenses_summary">Bläddra bland verktygen och komponenterna med öppen källkod som driver xManager.</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">Senast kontrollerad: %1$s</string>
+    <string name="updates_last_seen">Senast sedda utgåva: %1$s</string>
+    <string name="updates_last_notified">Senast aviserade utgåva: %1$s</string>
+    <string name="updates_never">Aldrig</string>
+    <string name="updates_notifications_on">Notiser: på</string>
+    <string name="updates_notifications_off">Notiser: av</string>
+    <string name="updates_view_changelog">Visa ändringslogg</string>
+    <string name="updates_checking">Kontrollerar…</string>
+    <string name="updates_up_to_date">Ingen ny utgåva hittades.</string>
+    <string name="updates_check_failed">Kunde inte nå GitHub.</string>
+    <string name="updates_new_release">En ny utgåva finns tillgänglig.</string>
+    <string name="updates_latest_release">Senaste utgåvan: %1$s</string>
+    <string name="updates_changelog_loading">Läser in versionsanteckningar…</string>
+    <string name="updates_open_on_github">Öppna på GitHub</string>
+    <string name="updates_no_notes">Den här utgåvan har inga anteckningar.</string>
+    <string name="about_contributors_failed">Kunde inte läsa in bidragsgivare från GitHub.</string>
+    <string name="about_contributors_loading">Läser in bidragsgivare.</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">Standard</string>
+    <string name="settings_value_custom">Anpassad</string>
+    <string name="battery_optimization_value_optimized">Optimerad</string>
+    <string name="battery_optimization_value_unrestricted">Obegränsad</string>
+    <string name="backend_what_title">Vad det här är till för</string>
+    <string name="backend_what_body">Detta styr varifrån appdata, versioner och backend-uppdateringar läses in. Lämna det tomt för att fortsätta använda den inbyggda standardbackend.\n\nKlistra in en direktlänk till en katalog-JSON som slutar på .json och måste använda https. Dess nedladdningslänkar måste peka direkt på APK-filerna, annars kan nedladdning i appen inte starta. Lägg bara till en källa du litar på.</string>
+    <string name="app_status_title">Appstatus</string>
+    <string name="app_status_summary">Visa status för backend, cache, notiser och uppdateringar</string>
+    <string name="export_report_title">Exportera apprapport</string>
+    <string name="export_report_summary">Spara en textrapport om appens tillstånd till en fil</string>
+    <string name="status_report_saved">Rapport sparad</string>
+    <string name="status_urls_rejected">Endast https-kataloglänkar som slutar på .json accepteras</string>
+    <string name="settings_close">Stäng</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">Ny uppdatering tillgänglig</string>
+    <string name="update_dialog_installed">Du har version %1$s.</string>
+    <string name="update_dialog_download">Ladda ner nu</string>
+    <string name="update_dialog_update">Uppdatera</string>
+    <string name="update_dialog_later">Senare</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">Om %1$s</string>
+    <string name="about_section_body">Bläddra bland alla modifierade utgåvor och hantera signerade nedladdningar.</string>
+    <string name="about_quick_links">Snabblänkar</string>
+    <string name="about_link_website">Webbplats</string>
+    <string name="about_link_website_summary">Officiell sida och projektuppdateringar</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">Gemenskapschatt och meddelanden</string>
+    <string name="about_link_donate">Donera</string>
+    <string name="about_link_donate_summary">Stöd det löpande underhållet av appen</string>
+    <string name="about_link_github_summary">Källkod, commits och ärendehistorik</string>
+    <string name="about_contributors_loaded">%1$d bidragsgivare inlästa från GitHub.</string>
+    <string name="about_contributors_thanks">Tack för att du hjälper %1$s framåt.</string>
+    <string name="about_contributors_open">Öppna på GitHub</string>
+    <string name="device_line_version">Version: %1$s (%2$d)</string>
+    <string name="device_line_build">Buildtyp: %1$s</string>
+    <string name="device_line_model">Modell: %1$s</string>
+    <string name="device_line_android">Android-version: %1$s (%2$d)</string>
+    <string name="device_line_arch">Arkitekturer som stöds: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">Läser in annons…</string>
+
+    <string name="action_refresh">Uppdatera</string>
+    <string name="action_open">Öppna</string>
+    <string name="action_cancel">Avbryt</string>
+    <string name="action_close">Stäng</string>
+    <string name="action_pause">Pausa</string>
+    <string name="action_resume">Återuppta</string>
+    <string name="action_stop">Stoppa</string>
+    <string name="action_remove">Ta bort</string>
+    <string name="action_retry">Försök igen</string>
+    <string name="action_install">Installera</string>
+    <string name="action_uninstall">Avinstallera</string>
+    <string name="action_continue">Fortsätt</string>
+
+    <string name="home_search_hint">Sök appar</string>
+    <string name="home_retry">Försök igen</string>
+    <string name="home_versions_count">%1$d builds</string>
+    <string name="home_latest">Senaste</string>
+    <string name="home_source">Källa: %1$s</string>
+    <string name="home_error_title">Kunde inte läsa in katalogen</string>
+    <string name="home_no_results">Inga appar matchar \"%1$s\"</string>
+    <string name="home_refreshing">Uppdaterar…</string>
+    <string name="home_fetching">Hämtar kataloger…</string>
+
+    <string name="sheet_missing_title">Builden hittades inte</string>
+    <string name="sheet_missing_body">Katalogen uppdaterades medan det här bladet var öppet.</string>
+    <string name="sheet_builds">Builds</string>
+    <string name="sheet_version_label">Tillgänglig version</string>
+    <string name="sheet_information">Information</string>
+    <string name="sheet_arch">Arkitekturer</string>
+    <string name="sheet_hash">MD5-hash</string>
+    <string name="sheet_arch_unknown">Okänd</string>
+    <string name="sheet_arch_universal">Universell</string>
+    <string name="sheet_arch_reading">Läser APK:n…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">Ändringslogg</string>
+    <string name="sheet_link_checking">Kontrollerar länken…</string>
+    <string name="sheet_link_ready">Klar att ladda ner</string>
+    <string name="sheet_link_idle">Väntar på länken</string>
+    <string name="sheet_link_failed">Länken är inte tillgänglig</string>
+    <string name="sheet_file_name">Fil</string>
+    <string name="sheet_file_size">Storlek</string>
+    <string name="sheet_file_unknown">Okänd</string>
+    <string name="sheet_resume">Återuppta</string>
+    <string name="sheet_resume_yes">Stöds</string>
+    <string name="sheet_resume_no">Stöds inte</string>
+    <string name="sheet_browser_body">Den här länken öppnar en sida, inte en fil. Använd webbläsaren för att fortsätta.</string>
+    <string name="sheet_open_browser">Öppna i webbläsaren</string>
+    <string name="sheet_download_soon">Ladda ner</string>
+    <string name="sheet_tag_latest">Senaste</string>
+    <string name="sheet_tag_recent">Nyare</string>
+    <string name="sheet_tag_older">Äldre</string>
+</resources>

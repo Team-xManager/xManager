@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>Llibertat per a tothom</item>
+        <item>Ja som aquí de nou!</item>
+        <item>Tornem a la feina</item>
+        <item>El teu Spotify, les teves regles.</item>
+        <item>Sense anuncis, funcions noves &amp; llibertat</item>
+        <item>Patchat amb amor</item>
+        <item>Sense anuncis, sense preocupacions</item>
+        <item>Música sense límits</item>
+        <item>Build nova, música nova</item>
+        <item>Mateixa app, ossos nous</item>
+        <item>Mai no marxem</item>
+        <item>No ens facis populars una altra vegada.</item>
+        <item>Sempre trobem una manera</item>
+        <item>Hem tornat més forts</item>
+    </string-array>
+
+    <string name="nav_home">Inici</string>
+    <string name="nav_downloads">Descàrregues</string>
+    <string name="nav_settings">Configuració</string>
+
+    <string name="home_subtitle">Sense anuncis, funcions noves &amp; llibertat</string>
+    <string name="home_empty_title">Encara no hi ha catàleg</string>
+    <string name="home_empty_body">La llista de versions apareixerà aquí quan el backend estigui connectat.</string>
+    <string name="home_installed_title">Instal·lat</string>
+    <string name="home_installed_none">Spotify no està instal·lat en aquest dispositiu.</string>
+
+    <string name="downloads_title">Descàrregues</string>
+    <string name="downloads_empty_title">No s\'està descarregant res</string>
+    <string name="downloads_empty_body">Les builds que descarreguis apareixeran aquí amb el progrés, la velocitat i la represa.</string>
+    <string name="downloads_active">Ara</string>
+    <string name="downloads_history">Historial</string>
+    <string name="downloads_clear">Esborra</string>
+    <string name="downloads_clear_title">Esborrar les descàrregues?</string>
+    <string name="downloads_clear_body">Això elimina tot l\'historial de descàrregues i suprimeix cada fitxer descarregat del teu dispositiu.</string>
+    <string name="downloads_clear_continue">Continua</string>
+    <string name="download_started">Descàrrega iniciada</string>
+    <string name="download_paused">En pausa</string>
+    <string name="download_queued">Esperant per començar…</string>
+    <string name="download_of">%1$s de %2$s</string>
+    <string name="download_eta">queden %1$s</string>
+    <string name="download_failed">La descàrrega ha fallat</string>
+    <string name="download_cancelled">Cancel·lada</string>
+    <string name="download_ready">%1$s · preparat per instal·lar</string>
+    <string name="install_done">Instal·lat</string>
+    <string name="install_checking">S\'està comprovant la build…</string>
+    <string name="install_installing">S\'està instal·lant…</string>
+    <string name="install_permission_body">Permet que xManager instal·li aplicacions i torna-ho a provar.</string>
+    <string name="install_permission_action">Permet les instal·lacions</string>
+
+    <string name="settings_title">Configuració</string>
+    <string name="settings_back">Enrere</string>
+    <string name="settings_save">Desa</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">General</string>
+    <string name="settings_general_subtitle">Tema i preferències de les llistes</string>
+    <string name="settings_updates_title">Actualitzacions</string>
+    <string name="settings_updates_subtitle">Configuració d\'actualitzacions i registre de canvis</string>
+    <string name="settings_advance_title">Avançat</string>
+    <string name="settings_advance_subtitle">Eines extra, connexió i opcions d\'energia</string>
+    <string name="settings_about_title">Quant a</string>
+    <string name="settings_about_subtitle">Informació de l\'app i detalls de suport</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">Aparença</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Clar</string>
+    <string name="settings_theme_dark">Fosc</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">Sistema segueix el telèfon. AMOLED utilitza negre pur per estalviar bateria.</string>
+    <string name="app_icon_section_title">Icona de l\'app</string>
+    <string name="app_icon_section_summary">Tria quina icona de llançador utilitza xManager.</string>
+    <string name="app_icon_default_title">Per defecte</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">Color dinàmic</string>
+    <string name="dynamic_color_summary">Utilitza els colors que ofereix el teu dispositiu</string>
+    <string name="dynamic_color_needs_default">Només disponible amb l\'accent maragda per defecte</string>
+    <string name="accent_title">Color d\'accent</string>
+    <string name="accent_summary">Tria el color d\'accent de l\'app. El maragda manté el color dinàmic disponible.</string>
+    <string name="pure_black_title">Tema negre pur</string>
+    <string name="pure_black_summary">Utilitza fons negre pur per al tema fosc</string>
+    <string name="language_title">Idioma</string>
+    <string name="language_summary">Tria l\'idioma de visualització de l\'app</string>
+    <string name="language_system">Per defecte del sistema</string>
+    <string name="download_via_title">Descàrrega mitjançant</string>
+    <string name="download_via_summary">Tria només Wi-Fi o permet les dades mòbils</string>
+    <string name="download_via_wifi">Només Wi-Fi</string>
+    <string name="download_via_any">Wi-Fi o dades mòbils</string>
+    <string name="settings_section_lists">Llistes</string>
+    <string name="home_sort_title">Ordenació d\'Inici</string>
+    <string name="home_sort_summary">Tria com s\'ordenen les apps a Inici</string>
+    <string name="download_sort_title">Ordenació de les descàrregues</string>
+    <string name="download_sort_summary">Tria com s\'ordenen les descàrregues</string>
+    <string name="version_sort_title">Ordenació de les versions</string>
+    <string name="version_sort_summary">Tria com s\'ordenen les versions</string>
+    <string name="sort_newest">Més recents primer</string>
+    <string name="sort_oldest">Més antigues primer</string>
+    <string name="sort_name">Nom (de A a Z)</string>
+    <string name="sort_size">Mida (més grans primer)</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">Comprova actualitzacions en iniciar</string>
+    <string name="updates_launch_check_summary">Comprova automàticament la darrera versió cada cop que obris xManager.</string>
+    <string name="updates_launch_message_title">Mostra el missatge d\'actualització en iniciar</string>
+    <string name="updates_launch_message_summary">Mostra un missatge a l\'app quan canvia la darrera versió.</string>
+    <string name="updates_check_now">Comprova actualitzacions</string>
+    <string name="updates_download_update">Descarrega l\'actualització</string>
+    <string name="update_notifications_title">Notificacions d\'actualització</string>
+    <string name="update_notifications_summary">Rep una notificació quan apareguin canvis nous a l\'app</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">Backend</string>
+    <string name="backend_summary">Canvia l\'enllaç d\'origen del catàleg d\'apps</string>
+    <string name="settings_backend_body">Els URL de catàleg addicionals es proven abans que el integrat.</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">Dona suport als anuncis</string>
+    <string name="ads_support_summary">Mantenir els anuncis actius ajuda al desenvolupament, les correccions i el manteniment continu.</string>
+    <string name="ads_banner_title">Anuncis de banner</string>
+    <string name="ads_banner_summary">La franja que es mostra a sobre de la barra de pestanyes.</string>
+    <string name="ads_interstitial_title">Anuncis intersticials</string>
+    <string name="ads_interstitial_summary">Anuncis a pantalla completa quan et mous i tornes a l\'app.</string>
+    <string name="ads_rewarded_title">Anuncis amb recompensa</string>
+    <string name="ads_rewarded_summary">El vídeo que es mostra abans que comenci una descàrrega.</string>
+    <string name="battery_optimization_title">Optimització de la bateria</string>
+    <string name="battery_optimization_summary">Opcional. Desactivar l\'optimització pot ajudar que les comprovacions en segon pla funcionin de manera més fiable.</string>
+    <string name="debug_section_title">Eines</string>
+    <string name="backend_health_title">Estat de l\'app</string>
+    <string name="backend_health_summary">Comprova que la font del catàleg respongui i quantes apps llista.</string>
+    <string name="settings_backup_export_title">Exporta la còpia de seguretat de la configuració</string>
+    <string name="settings_backup_export_summary">Desa les preferències i els backends personalitzats en un fitxer</string>
+    <string name="settings_backup_import_title">Importa la còpia de seguretat de la configuració</string>
+    <string name="settings_backup_import_summary">Restaura un fitxer de còpia de seguretat anterior de xManager</string>
+    <string name="settings_clear_downloads">Esborra les descàrregues</string>
+    <string name="settings_clear_downloads_body">Suprimeix cada build descarregada i la seva fila de l\'historial.</string>
+    <string name="status_checking">S\'està comprovant…</string>
+    <string name="status_backup_saved">Còpia de seguretat desada</string>
+    <string name="status_backup_restored">Còpia de seguretat restaurada</string>
+    <string name="status_backup_failed">No s\'ha pogut llegir aquest fitxer de còpia de seguretat</string>
+    <string name="status_cleared">Descàrregues esborrades</string>
+
+    <!-- About -->
+    <string name="device_info_title">Quant al dispositiu</string>
+    <string name="about_tagline">Llibertat per a tothom</string>
+    <string name="about_description_title">Quant a xManager</string>
+    <string name="settings_about_body">xManager 6.0 · reescrit en Kotlin i Jetpack Compose</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">Informa d\'un problema</string>
+    <string name="about_issue_summary">Envia errors, asprors o idees que podrien millorar xManager.</string>
+    <string name="about_contributors_title">Les persones darrere de xManager</string>
+    <string name="about_contributors_summary">Coneix els col·laboradors de GitHub darrere del projecte.</string>
+    <string name="about_supporters_title">Impulsors de xManager</string>
+    <string name="about_supporters_summary">Tothom qui ha aportat a Ko-fi.</string>
+    <string name="about_supporters_open">Obre a Ko-fi</string>
+    <string name="about_supporters_loading">Carregant els impulsors…</string>
+    <string name="about_supporters_failed">No s’han pogut carregar els impulsors de Ko-fi.</string>
+    <string name="about_supporters_loaded">Gràcies a tots els %1$d impulsors.</string>
+    <string name="about_licenses_title">Biblioteques i crèdits</string>
+    <string name="about_licenses_summary">Explora les eines i components de codi obert que fan funcionar xManager.</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">Darrera comprovació: %1$s</string>
+    <string name="updates_last_seen">Darrera versió vista: %1$s</string>
+    <string name="updates_last_notified">Darrera versió notificada: %1$s</string>
+    <string name="updates_never">Mai</string>
+    <string name="updates_notifications_on">Notificacions: activades</string>
+    <string name="updates_notifications_off">Notificacions: desactivades</string>
+    <string name="updates_view_changelog">Mostra el registre de canvis</string>
+    <string name="updates_checking">S\'està comprovant…</string>
+    <string name="updates_up_to_date">No s\'ha trobat cap versió nova.</string>
+    <string name="updates_check_failed">No s\'ha pogut contactar amb GitHub.</string>
+    <string name="updates_new_release">Hi ha una versió nova disponible.</string>
+    <string name="updates_latest_release">Darrera versió: %1$s</string>
+    <string name="updates_changelog_loading">S\'estan carregant les notes de la versió…</string>
+    <string name="updates_open_on_github">Obre a GitHub</string>
+    <string name="updates_no_notes">Aquesta versió no té notes.</string>
+    <string name="about_contributors_failed">No s\'han pogut carregar els col·laboradors de GitHub.</string>
+    <string name="about_contributors_loading">S\'estan carregant els col·laboradors.</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">Per defecte</string>
+    <string name="settings_value_custom">Personalitzat</string>
+    <string name="battery_optimization_value_optimized">Optimitzat</string>
+    <string name="battery_optimization_value_unrestricted">Sense restriccions</string>
+    <string name="backend_what_title">Per a què serveix</string>
+    <string name="backend_what_body">Això controla d\'on es carreguen les dades de les apps, les versions i les actualitzacions del backend. Deixa-ho buit per continuar utilitzant el backend integrat per defecte.\n\nEnganxa un enllaç directe a un JSON de catàleg que acabi en .json i que ha d\'utilitzar https. Els seus enllaços de descàrrega han d\'apuntar directament als fitxers APK; si no, la descàrrega des de l\'app no es pot iniciar. Afegeix només una font en què confiïs.</string>
+    <string name="app_status_title">Estat de l\'app</string>
+    <string name="app_status_summary">Mostra l\'estat del backend, la memòria cau, les notificacions i les actualitzacions</string>
+    <string name="export_report_title">Exporta l\'informe de l\'app</string>
+    <string name="export_report_summary">Desa un informe de text de l\'estat de l\'app en un fitxer</string>
+    <string name="status_report_saved">Informe desat</string>
+    <string name="status_urls_rejected">Només s\'accepten enllaços https de catàleg que acabin en .json</string>
+    <string name="settings_close">Tanca</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">Hi ha una actualització nova</string>
+    <string name="update_dialog_installed">Tens la versió %1$s.</string>
+    <string name="update_dialog_download">Descarrega ara</string>
+    <string name="update_dialog_update">Actualitza</string>
+    <string name="update_dialog_later">Més tard</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">Quant a %1$s</string>
+    <string name="about_section_body">Explora totes les versions modificades i gestiona les descàrregues signades.</string>
+    <string name="about_quick_links">Enllaços ràpids</string>
+    <string name="about_link_website">Lloc web</string>
+    <string name="about_link_website_summary">Lloc oficial i actualitzacions del projecte</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">Xat de la comunitat i anuncis</string>
+    <string name="about_link_donate">Fes una donació</string>
+    <string name="about_link_donate_summary">Dona suport al manteniment continu de l\'app</string>
+    <string name="about_link_github_summary">Codi font, commits i historial de problemes</string>
+    <string name="about_contributors_loaded">%1$d col·laboradors carregats de GitHub.</string>
+    <string name="about_contributors_thanks">Gràcies per ajudar que %1$s segueixi endavant.</string>
+    <string name="about_contributors_open">Obre a GitHub</string>
+    <string name="device_line_version">Versió: %1$s (%2$d)</string>
+    <string name="device_line_build">Tipus de build: %1$s</string>
+    <string name="device_line_model">Model: %1$s</string>
+    <string name="device_line_android">Versió d\'Android: %1$s (%2$d)</string>
+    <string name="device_line_arch">Arquitectures admeses: %1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">S\'està carregant l\'anunci…</string>
+
+    <string name="action_refresh">Actualitza</string>
+    <string name="action_open">Obre</string>
+    <string name="action_cancel">Cancel·la</string>
+    <string name="action_close">Tanca</string>
+    <string name="action_pause">Pausa</string>
+    <string name="action_resume">Reprèn</string>
+    <string name="action_stop">Atura</string>
+    <string name="action_remove">Elimina</string>
+    <string name="action_retry">Torna-ho a provar</string>
+    <string name="action_install">Instal·la</string>
+    <string name="action_uninstall">Desinstal·la</string>
+    <string name="action_continue">Continua</string>
+
+    <string name="home_search_hint">Cerca apps</string>
+    <string name="home_retry">Torna-ho a provar</string>
+    <string name="home_versions_count">%1$d builds</string>
+    <string name="home_latest">La més recent</string>
+    <string name="home_source">Font: %1$s</string>
+    <string name="home_error_title">No s\'ha pogut carregar el catàleg</string>
+    <string name="home_no_results">Cap app coincideix amb \"%1$s\"</string>
+    <string name="home_refreshing">S\'està actualitzant…</string>
+    <string name="home_fetching">S\'estan obtenint els catàlegs…</string>
+
+    <string name="sheet_missing_title">No s\'ha trobat la build</string>
+    <string name="sheet_missing_body">El catàleg es va actualitzar mentre aquest full era obert.</string>
+    <string name="sheet_builds">Builds</string>
+    <string name="sheet_version_label">Versió disponible</string>
+    <string name="sheet_information">Informació</string>
+    <string name="sheet_arch">Arquitectures</string>
+    <string name="sheet_hash">Hash MD5</string>
+    <string name="sheet_arch_unknown">Desconegut</string>
+    <string name="sheet_arch_universal">Universal</string>
+    <string name="sheet_arch_reading">S\'està llegint l\'APK…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">Registre de canvis</string>
+    <string name="sheet_link_checking">S\'està comprovant l\'enllaç…</string>
+    <string name="sheet_link_ready">Preparat per descarregar</string>
+    <string name="sheet_link_idle">Esperant l\'enllaç</string>
+    <string name="sheet_link_failed">Enllaç no disponible</string>
+    <string name="sheet_file_name">Fitxer</string>
+    <string name="sheet_file_size">Mida</string>
+    <string name="sheet_file_unknown">Desconegut</string>
+    <string name="sheet_resume">Represa</string>
+    <string name="sheet_resume_yes">Admesa</string>
+    <string name="sheet_resume_no">No admesa</string>
+    <string name="sheet_browser_body">Aquest enllaç obre una pàgina, no un fitxer. Utilitza el navegador per continuar.</string>
+    <string name="sheet_open_browser">Obre al navegador</string>
+    <string name="sheet_download_soon">Descarrega</string>
+    <string name="sheet_tag_latest">La més recent</string>
+    <string name="sheet_tag_recent">Recents</string>
+    <string name="sheet_tag_older">Més antigues</string>
+</resources>

@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="splash_taglines">
+        <item>自由属于每个人</item>
+        <item>我们又回来了！</item>
+        <item>再次出手</item>
+        <item>你的 Spotify，你做主。</item>
+        <item>无广告、新功能、更自由</item>
+        <item>用爱修补</item>
+        <item>无广告，无烦恼</item>
+        <item>音乐没有界限</item>
+        <item>新版本，新音乐</item>
+        <item>同一个应用，全新的骨架</item>
+        <item>我们从不离开</item>
+        <item>别再让我们出名了。</item>
+        <item>我们总有办法</item>
+        <item>更强大地归来</item>
+    </string-array>
+
+    <string name="nav_home">主页</string>
+    <string name="nav_downloads">下载</string>
+    <string name="nav_settings">设置</string>
+
+    <string name="home_subtitle">无广告、新功能、更自由</string>
+    <string name="home_empty_title">暂无目录</string>
+    <string name="home_empty_body">连接后端后，版本列表会显示在这里。</string>
+    <string name="home_installed_title">已安装</string>
+    <string name="home_installed_none">此设备未安装 Spotify。</string>
+
+    <string name="downloads_title">下载</string>
+    <string name="downloads_empty_title">没有正在下载的项目</string>
+    <string name="downloads_empty_body">你下载的版本会显示在这里，并带有进度、速度和断点续传。</string>
+    <string name="downloads_active">当前</string>
+    <string name="downloads_history">历史记录</string>
+    <string name="downloads_clear">清除</string>
+    <string name="downloads_clear_title">清除下载记录？</string>
+    <string name="downloads_clear_body">这会移除所有下载历史，并从你的设备中删除每一个已下载的文件。</string>
+    <string name="downloads_clear_continue">继续</string>
+    <string name="download_started">下载已开始</string>
+    <string name="download_paused">已暂停</string>
+    <string name="download_queued">等待开始…</string>
+    <string name="download_of">%1$s / %2$s</string>
+    <string name="download_eta">剩余 %1$s</string>
+    <string name="download_failed">下载失败</string>
+    <string name="download_cancelled">已取消</string>
+    <string name="download_ready">%1$s · 可以安装</string>
+    <string name="install_done">已安装</string>
+    <string name="install_checking">正在检查版本…</string>
+    <string name="install_installing">正在安装…</string>
+    <string name="install_permission_body">允许 xManager 安装应用，然后重试。</string>
+    <string name="install_permission_action">允许安装</string>
+
+    <string name="settings_title">设置</string>
+    <string name="settings_back">返回</string>
+    <string name="settings_save">保存</string>
+
+    <!-- Section cards, wording follows HYDRV -->
+    <string name="settings_general_title">通用</string>
+    <string name="settings_general_subtitle">主题和列表偏好设置</string>
+    <string name="settings_updates_title">更新</string>
+    <string name="settings_updates_subtitle">更新设置和更新日志</string>
+    <string name="settings_advance_title">高级</string>
+    <string name="settings_advance_subtitle">额外工具、连接和电源选项</string>
+    <string name="settings_about_title">关于</string>
+    <string name="settings_about_subtitle">应用信息和帮助信息</string>
+
+    <!-- General -->
+    <string name="settings_section_appearance">外观</string>
+    <string name="settings_theme">主题</string>
+    <string name="settings_theme_system">系统</string>
+    <string name="settings_theme_light">浅色</string>
+    <string name="settings_theme_dark">深色</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_body">“系统”会跟随手机的主题设置。AMOLED 使用纯黑配色以节省电量。</string>
+    <string name="app_icon_section_title">应用图标</string>
+    <string name="app_icon_section_summary">选择 xManager 使用的启动器图标。</string>
+    <string name="app_icon_default_title">默认</string>
+    <string name="app_icon_monet_title">Monet</string>
+    <string name="dynamic_color_title">动态取色</string>
+    <string name="dynamic_color_summary">使用设备提供的颜色</string>
+    <string name="dynamic_color_needs_default">仅在默认的 Emerald 强调色下可用</string>
+    <string name="accent_title">强调色</string>
+    <string name="accent_summary">选择应用的强调色。使用 Emerald 时才能启用动态取色。</string>
+    <string name="pure_black_title">纯黑主题</string>
+    <string name="pure_black_summary">深色主题使用纯黑背景</string>
+    <string name="language_title">语言</string>
+    <string name="language_summary">选择应用的显示语言</string>
+    <string name="language_system">系统默认</string>
+    <string name="download_via_title">下载方式</string>
+    <string name="download_via_summary">选择仅限 Wi-Fi，或允许使用移动数据</string>
+    <string name="download_via_wifi">仅限 Wi-Fi</string>
+    <string name="download_via_any">Wi-Fi 或移动数据</string>
+    <string name="settings_section_lists">列表</string>
+    <string name="home_sort_title">主页排序</string>
+    <string name="home_sort_summary">选择主页中应用的排列方式</string>
+    <string name="download_sort_title">下载排序</string>
+    <string name="download_sort_summary">选择下载记录的排列方式</string>
+    <string name="version_sort_title">版本排序</string>
+    <string name="version_sort_summary">选择版本的排列方式</string>
+    <string name="sort_newest">最新优先</string>
+    <string name="sort_oldest">最旧优先</string>
+    <string name="sort_name">名称（A 到 Z）</string>
+    <string name="sort_size">大小（从大到小）</string>
+
+    <!-- Updates -->
+    <string name="updates_launch_check_title">启动时检查更新</string>
+    <string name="updates_launch_check_summary">每次打开 xManager 时自动检查最新版本。</string>
+    <string name="updates_launch_message_title">启动时显示更新消息</string>
+    <string name="updates_launch_message_summary">当最新版本发生变化时，在应用内显示一条消息。</string>
+    <string name="updates_check_now">检查更新</string>
+    <string name="updates_download_update">下载更新</string>
+    <string name="update_notifications_title">更新通知</string>
+    <string name="update_notifications_summary">应用中出现新变化时接收通知</string>
+
+    <!-- Advanced -->
+    <string name="backend_title">后端</string>
+    <string name="backend_summary">更改应用目录的来源链接</string>
+    <string name="settings_backend_body">会先尝试额外的目录网址，再使用内置的网址。</string>
+    <string name="settings_backend_hint">https://example.com/catalogue.json</string>
+    <string name="ads_support_title">支持广告</string>
+    <string name="ads_support_summary">保留广告有助于支持开发、问题修复和持续维护。</string>
+    <string name="ads_banner_title">横幅广告</string>
+    <string name="ads_banner_summary">显示在标签栏上方的那条横幅。</string>
+    <string name="ads_interstitial_title">插页式广告</string>
+    <string name="ads_interstitial_summary">在页面之间切换以及返回应用时显示的全屏广告。</string>
+    <string name="ads_rewarded_title">激励式广告</string>
+    <string name="ads_rewarded_summary">在下载开始之前播放的视频。</string>
+    <string name="battery_optimization_title">电池优化</string>
+    <string name="battery_optimization_summary">可选。关闭优化有助于后台检查更稳定地运行。</string>
+    <string name="debug_section_title">工具</string>
+    <string name="backend_health_title">应用状态</string>
+    <string name="backend_health_summary">检查目录来源是否能正常响应，以及它列出了多少个应用。</string>
+    <string name="settings_backup_export_title">导出设置备份</string>
+    <string name="settings_backup_export_summary">将偏好设置和自定义后端保存到文件</string>
+    <string name="settings_backup_import_title">导入设置备份</string>
+    <string name="settings_backup_import_summary">恢复之前导出的 xManager 备份文件</string>
+    <string name="settings_clear_downloads">清除下载</string>
+    <string name="settings_clear_downloads_body">删除每一个已下载的版本及其历史记录。</string>
+    <string name="status_checking">正在检查…</string>
+    <string name="status_backup_saved">备份已保存</string>
+    <string name="status_backup_restored">备份已恢复</string>
+    <string name="status_backup_failed">无法读取该备份文件</string>
+    <string name="status_cleared">下载已清除</string>
+
+    <!-- About -->
+    <string name="device_info_title">关于设备</string>
+    <string name="about_tagline">自由属于每个人</string>
+    <string name="about_description_title">关于 xManager</string>
+    <string name="settings_about_body">xManager 6.0 · 使用 Kotlin 和 Jetpack Compose 重写</string>
+    <string name="about_link_github">GitHub</string>
+    <string name="about_issue_title">报告问题</string>
+    <string name="about_issue_summary">提交错误、不足之处，或能让 xManager 变得更好的想法。</string>
+    <string name="about_contributors_title">xManager 背后的人</string>
+    <string name="about_contributors_summary">认识这个项目背后的 GitHub 贡献者。</string>
+    <string name="about_supporters_title">xManager 的支持者</string>
+    <string name="about_supporters_summary">所有在 Ko-fi 上出过力的人。</string>
+    <string name="about_supporters_open">在 Ko-fi 上打开</string>
+    <string name="about_supporters_loading">正在加载支持者…</string>
+    <string name="about_supporters_failed">无法从 Ko-fi 加载支持者。</string>
+    <string name="about_supporters_loaded">感谢全部 %1$d 位支持者。</string>
+    <string name="about_licenses_title">库和鸣谢</string>
+    <string name="about_licenses_summary">浏览为 xManager 提供支持的开源工具和组件。</string>
+
+    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <string name="updates_version_line">v%1$s · %2$s</string>
+    <string name="updates_last_checked">上次检查：%1$s</string>
+    <string name="updates_last_seen">上次发现的版本：%1$s</string>
+    <string name="updates_last_notified">上次通知的版本：%1$s</string>
+    <string name="updates_never">从未</string>
+    <string name="updates_notifications_on">通知：已开启</string>
+    <string name="updates_notifications_off">通知：已关闭</string>
+    <string name="updates_view_changelog">查看更新日志</string>
+    <string name="updates_checking">正在检查…</string>
+    <string name="updates_up_to_date">未发现新版本。</string>
+    <string name="updates_check_failed">无法连接到 GitHub。</string>
+    <string name="updates_new_release">有新版本可用。</string>
+    <string name="updates_latest_release">最新版本：%1$s</string>
+    <string name="updates_changelog_loading">正在加载发行说明…</string>
+    <string name="updates_open_on_github">在 GitHub 上打开</string>
+    <string name="updates_no_notes">此版本没有发行说明。</string>
+    <string name="about_contributors_failed">无法从 GitHub 加载贡献者。</string>
+    <string name="about_contributors_loading">正在加载贡献者。</string>
+
+    <!-- Advanced extras -->
+    <string name="settings_value_default">默认</string>
+    <string name="settings_value_custom">自定义</string>
+    <string name="battery_optimization_value_optimized">已优化</string>
+    <string name="battery_optimization_value_unrestricted">不受限制</string>
+    <string name="backend_what_title">此功能的用途</string>
+    <string name="backend_what_body">这决定了应用数据、版本和后端更新从何处加载。留空则继续使用内置的默认后端。\n\n请粘贴指向目录 JSON 的直接链接，链接必须以 .json 结尾并且必须使用 https。其中的下载链接必须直接指向 APK 文件，否则无法在应用内开始下载。只添加你信任的来源。</string>
+    <string name="app_status_title">应用状态</string>
+    <string name="app_status_summary">查看后端、缓存、通知和更新状态</string>
+    <string name="export_report_title">导出应用报告</string>
+    <string name="export_report_summary">将应用状态的文本报告保存到文件</string>
+    <string name="status_report_saved">报告已保存</string>
+    <string name="status_urls_rejected">仅接受以 .json 结尾的 https 目录 JSON 链接</string>
+    <string name="settings_close">关闭</string>
+
+    <!-- Update dialog -->
+    <string name="update_dialog_title">有新的更新可用</string>
+    <string name="update_dialog_installed">你当前使用的是版本 %1$s。</string>
+    <string name="update_dialog_download">立即下载</string>
+    <string name="update_dialog_update">更新</string>
+    <string name="update_dialog_later">稍后</string>
+
+    <!-- About (HYDRV copy) -->
+    <string name="about_section_title">关于 %1$s</string>
+    <string name="about_section_body">浏览所有修改过的版本，并管理带签名的下载。</string>
+    <string name="about_quick_links">快速链接</string>
+    <string name="about_link_website">官方网站</string>
+    <string name="about_link_website_summary">官方网站和项目动态</string>
+    <string name="about_link_discord">Discord</string>
+    <string name="about_link_discord_summary">社区聊天和公告</string>
+    <string name="about_link_donate">捐赠</string>
+    <string name="about_link_donate_summary">支持应用的持续维护</string>
+    <string name="about_link_github_summary">源代码、提交记录和问题历史</string>
+    <string name="about_contributors_loaded">已从 GitHub 加载 %1$d 位贡献者。</string>
+    <string name="about_contributors_thanks">感谢你帮助 %1$s 不断前进。</string>
+    <string name="about_contributors_open">在 GitHub 上打开</string>
+    <string name="device_line_version">版本：%1$s (%2$d)</string>
+    <string name="device_line_build">构建类型：%1$s</string>
+    <string name="device_line_model">型号：%1$s</string>
+    <string name="device_line_android">Android 版本：%1$s (%2$d)</string>
+    <string name="device_line_arch">支持的架构：%1$s</string>
+
+    <!-- Ads -->
+    <string name="ad_loading">正在加载广告…</string>
+
+    <string name="action_refresh">刷新</string>
+    <string name="action_open">打开</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_close">关闭</string>
+    <string name="action_pause">暂停</string>
+    <string name="action_resume">继续</string>
+    <string name="action_stop">停止</string>
+    <string name="action_remove">移除</string>
+    <string name="action_retry">重试</string>
+    <string name="action_install">安装</string>
+    <string name="action_uninstall">卸载</string>
+    <string name="action_continue">继续</string>
+
+    <string name="home_search_hint">搜索应用</string>
+    <string name="home_retry">重试</string>
+    <string name="home_versions_count">%1$d 个版本</string>
+    <string name="home_latest">最新</string>
+    <string name="home_source">来源：%1$s</string>
+    <string name="home_error_title">无法加载目录</string>
+    <string name="home_no_results">没有与“%1$s”匹配的应用</string>
+    <string name="home_refreshing">正在刷新…</string>
+    <string name="home_fetching">正在获取目录…</string>
+
+    <string name="sheet_missing_title">未找到该版本</string>
+    <string name="sheet_missing_body">此面板打开期间，目录已被刷新。</string>
+    <string name="sheet_builds">版本列表</string>
+    <string name="sheet_version_label">可用版本</string>
+    <string name="sheet_information">信息</string>
+    <string name="sheet_arch">架构</string>
+    <string name="sheet_hash">MD5 哈希值</string>
+    <string name="sheet_arch_unknown">未知</string>
+    <string name="sheet_arch_universal">通用</string>
+    <string name="sheet_arch_reading">正在读取 APK…</string>
+    <string name="sheet_value_pending">…</string>
+    <string name="sheet_changelog">更新日志</string>
+    <string name="sheet_link_checking">正在检查链接…</string>
+    <string name="sheet_link_ready">可以下载</string>
+    <string name="sheet_link_idle">正在等待链接</string>
+    <string name="sheet_link_failed">链接不可用</string>
+    <string name="sheet_file_name">文件</string>
+    <string name="sheet_file_size">大小</string>
+    <string name="sheet_file_unknown">未知</string>
+    <string name="sheet_resume">断点续传</string>
+    <string name="sheet_resume_yes">支持</string>
+    <string name="sheet_resume_no">不支持</string>
+    <string name="sheet_browser_body">此链接打开的是一个网页，而不是文件。请使用浏览器继续。</string>
+    <string name="sheet_open_browser">在浏览器中打开</string>
+    <string name="sheet_download_soon">下载</string>
+    <string name="sheet_tag_latest">最新</string>
+    <string name="sheet_tag_recent">较新</string>
+    <string name="sheet_tag_older">较早</string>
+</resources>
