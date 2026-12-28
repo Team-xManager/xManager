@@ -3,6 +3,9 @@
 import android.app.Activity
 import android.content.Context
 import android.content.ContextWrapper
+import android.view.Window
+import android.view.WindowManager
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -38,6 +41,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -51,6 +55,8 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.window.DialogWindowProvider
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
@@ -135,20 +141,53 @@ fun VersionSheet(
         }
     }
 
+    // The sheet lives in its own dialog window, and that window keeps eating
+    // touches while it slides away. Tapping the same card again inside that
+    // slide (measured: the dialog window lingers up to about 1 s after a back
+    // press) did nothing, so it took a second tap to reopen. While the panel is
+    // on its way down its window is made untouchable, so the tap lands on the
+    // list right behind it.
+    //
+    // The window can only be read from inside the sheet's own content: outside
+    // it, LocalView is the activity's view and knows nothing about the dialog.
+    val sheetWindow = remember { mutableStateOf<Window?>(null) }
+
+    // Every close takes this path (back, scrim tap, swipe down): the window gives
+    // up touches the instant the close starts, then the slide-out runs and the
+    // host is told once it is done.
+    fun closeSheet() {
+        sheetWindow.value?.addFlags(WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE)
+        // Always hand control back to the host once the hide job finishes.
+        // Gating this on sheetState.isVisible could swallow the dismiss when the
+        // hide animation is interrupted, which left the host holding the open app
+        // id: the sheet stayed hidden and tapping the same card did nothing, so it
+        // took a second tap or another card to bring it back.
+        scope.launch { sheetState.hide() }.invokeOnCompletion {
+            onDismiss()
+        }
+    }
+
     ModalBottomSheet(
-        onDismissRequest = {
-            // Always hand control back to the host once the hide job finishes.
-            // Gating this on sheetState.isVisible could swallow the dismiss when
-            // the hide animation is interrupted, which left the host holding the
-            // open app id: the sheet stayed hidden and tapping the same card did
-            // nothing, so it took a second tap or another card to bring it back.
-            scope.launch { sheetState.hide() }.invokeOnCompletion {
-                onDismiss()
-            }
-        },
+        onDismissRequest = { closeSheet() },
         sheetState = sheetState,
         containerColor = MaterialTheme.colorScheme.surface,
     ) {
+        val sheetView = LocalView.current
+        SideEffect {
+            val provider = sheetView as? DialogWindowProvider
+                ?: sheetView.parent as? DialogWindowProvider
+            val window = provider?.window
+            sheetWindow.value = window
+            // Undo the pass-through that closeSheet() set while sliding out.
+            // Compose usually builds a fresh dialog window per sheet, but if the
+            // same one is reused the leftover flag would leave the sheet unable
+            // to receive a single tap.
+            window?.clearFlags(WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE)
+        }
+        // Back is handled here rather than by the sheet's own handler, so the
+        // pass-through is in place the moment the key arrives instead of a few
+        // frames later.
+        BackHandler(enabled = true) { closeSheet() }
         val app = state.app
         if (app == null) {
             MissingSheet(onDismiss)

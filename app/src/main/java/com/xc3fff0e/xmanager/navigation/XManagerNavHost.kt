@@ -24,6 +24,7 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -115,6 +116,13 @@ fun XManagerNavHost() {
     var sheetAppId by rememberSaveable { mutableStateOf<String?>(null) }
     // True once the sheet has been asked to go away but is still sliding out.
     var sheetHiding by rememberSaveable { mutableStateOf(false) }
+    // Bumped on every card tap. While a sheet is sliding out the app id alone
+    // cannot tell a fresh tap on the same card apart from the sheet that is
+    // already closing: the value would not change, so no sheet would open and
+    // the hide job would clear the id a moment later. The tap counter makes
+    // each open request distinct, and lets a stale hide job see that a newer
+    // request arrived so it must not close it.
+    var sheetRequest by rememberSaveable { mutableStateOf(0) }
 
     // Switches tab from the bar or from code. The route is read at call time
     // and compared there: a second call that arrives before the recomposition
@@ -219,7 +227,11 @@ fun XManagerNavHost() {
             popExitTransition = { tabExit(movingRight()) },
         ) {
             composable(XManagerTab.Home.route) {
-                HomeScreen(onAppClick = { appId -> sheetAppId = appId })
+                HomeScreen(onAppClick = { appId ->
+                    sheetAppId = appId
+                    sheetRequest += 1
+                    sheetHiding = false
+                })
             }
             composable(XManagerTab.Downloads.route) { DownloadsScreen() }
             composable(XManagerTab.Settings.route) {
@@ -259,21 +271,32 @@ fun XManagerNavHost() {
     }
 
     sheetAppId?.let { appId ->
-        VersionSheet(
-            appId = appId,
-            onDismiss = {
-                sheetAppId = null
-                sheetHiding = false
-            },
-            onHiding = { sheetHiding = true },
-            onDownloadStarted = {
-                sheetAppId = null
-                sheetHiding = false
-                // The application context: this callback runs from the sheet's
-                // hide job and can outlive the composition that built it.
-                Toast.makeText(context.applicationContext, started, Toast.LENGTH_SHORT).show()
-                goToTab(XManagerTab.Downloads.route, showAd = false)
-            },
-        )
+        // Keyed by the request: a tap while the previous sheet is still sliding
+        // out builds a fresh sheet (and fresh sheet state) instead of reusing
+        // the one that is on its way down.
+        val request = sheetRequest
+        key(appId, request) {
+            VersionSheet(
+                appId = appId,
+                onDismiss = {
+                    // A newer tap already asked for a sheet: leave it alone.
+                    if (sheetRequest == request) {
+                        sheetAppId = null
+                        sheetHiding = false
+                    }
+                },
+                onHiding = { if (sheetRequest == request) sheetHiding = true },
+                onDownloadStarted = {
+                    if (sheetRequest == request) {
+                        sheetAppId = null
+                        sheetHiding = false
+                    }
+                    // The application context: this callback runs from the sheet's
+                    // hide job and can outlive the composition that built it.
+                    Toast.makeText(context.applicationContext, started, Toast.LENGTH_SHORT).show()
+                    goToTab(XManagerTab.Downloads.route, showAd = false)
+                },
+            )
+        }
     }
 }
