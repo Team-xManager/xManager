@@ -97,7 +97,7 @@ internal fun LazyListScope.advancedSection(
     item { DeviceInfoCard() }
 }
 
-/** Backend row plus HYDRV's "What this is for" explainer card. */
+/** Backend row plus xManager's "What this is for" explainer card. */
 @Composable
 internal fun BackendCard(customUrls: String, onSaveUrls: (String) -> Unit) {
     var draft by remember(customUrls) { mutableStateOf(customUrls) }
@@ -439,7 +439,7 @@ internal fun ToolsCard(
     }
 }
 
-/** HYDRV's "About device" block: version, build type, model, Android, archs. */
+/** xManager's "About device" block: version, build type, model, Android, archs. */
 @Composable
 internal fun DeviceInfoCard() {
     val context = LocalContext.current

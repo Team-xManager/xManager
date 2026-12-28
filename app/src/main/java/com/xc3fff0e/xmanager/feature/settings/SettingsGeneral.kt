@@ -188,7 +188,7 @@ internal fun LazyListScope.generalSection(
     }
 }
 
-/** Three 72 dp tiles: System / Light / Dark — HYDRV's theme_options_card. */
+/** Three 72 dp tiles: System / Light / Dark — xManager's theme_options_card. */
 @Composable
 internal fun ThemeTilesCard(selected: ThemeMode, onSelect: (ThemeMode) -> Unit) {
     Card(

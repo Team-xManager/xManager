@@ -205,7 +205,7 @@ private fun SettingsLanding(onOpen: (SettingsSection) -> Unit) {
     }
 }
 
-/** 92 dp tall card, 52 dp icon tile — HYDRV's settings_section_card. */
+/** 92 dp tall card, 52 dp icon tile — xManager's settings_section_card. */
 @Composable
 private fun SectionCard(section: SettingsSection, onClick: () -> Unit) {
     Card(

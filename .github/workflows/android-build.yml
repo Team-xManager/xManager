@@ -54,6 +54,17 @@ jobs:
           EOF
           echo "keystore decoded: $(stat -c%s keystore/xmanager-release.p12) bytes"
 
+      - name: Write local secrets file
+        env:
+          DOWNLOAD_SECRET: ${{ secrets.DOWNLOAD_SECRET }}
+        run: |
+          if [ -z "$DOWNLOAD_SECRET" ]; then
+            echo "::warning::DOWNLOAD_SECRET secret is missing - this APK cannot sign download links"
+            exit 0
+          fi
+          printf 'downloadSecret=%s\n' "$DOWNLOAD_SECRET" > secrets.properties
+          echo "secrets.properties written"
+
       - name: Build release APK
         run: ./gradlew assembleRelease --no-daemon --console=plain
 

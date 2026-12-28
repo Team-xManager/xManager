@@ -52,7 +52,7 @@ internal fun LazyListScope.aboutSection(viewModel: SettingsViewModel) {
     item { AboutRowsCard(viewModel = viewModel) }
 }
 
-/** HYDRV's about hero: icon, name, version, tagline, divider, description. */
+/** xManager's about hero: icon, name, version, tagline, divider, description. */
 @Composable
 internal fun AboutHeroCard() {
     val context = LocalContext.current
@@ -125,7 +125,7 @@ internal fun AboutHeroCard() {
     }
 }
 
-/** 2x2 grid of link cards — HYDRV's about_links_card. */
+/** 2x2 grid of link cards — xManager's about_links_card. */
 @Composable
 internal fun QuickLinksCard() {
     val context = LocalContext.current
@@ -461,7 +461,7 @@ internal fun AboutRowsCard(viewModel: SettingsViewModel) {
     }
 }
 
-/** Same list HYDRV shows, trimmed to what xManager actually ships. */
+/** Same list xManager shows, trimmed to what xManager actually ships. */
 private val LICENSES = listOf(
     "OkHttp" to "Square · 4.12.0 · Apache License 2.0",
     "Kotlin Serialization" to "JetBrains · 1.9.0 · Apache License 2.0",

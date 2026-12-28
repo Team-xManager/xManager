@@ -21,7 +21,7 @@ object CatalogueParser {
 
         val element = json.parseToJsonElement(trimmed)
         val catalogue = when (element) {
-            is JsonArray -> HydrvCatalogueAdapter.parse(element, sourceUrl)
+            is JsonArray -> XManagerCatalogueAdapter.parse(element, sourceUrl)
             is JsonObject -> {
                 val looksLegacy = listOf(
                     "Stock_Patched", "Amoled_Patched", "Stock_Cloned_Patched",
@@ -29,9 +29,9 @@ object CatalogueParser {
                 ).any { element.containsKey(it) }
                 when {
                     looksLegacy -> XManagerLegacyAdapter.parse(element, sourceUrl)
-                    // A HYDRV-style wrapper object: { apps: [...] }
+                    // An xManager-style wrapper object: { apps: [...] }
                     element.arrayAny("apps", "catalogue", "data", "items") != null ->
-                        HydrvCatalogueAdapter.parse(
+                        XManagerCatalogueAdapter.parse(
                             element.arrayAny("apps", "catalogue", "data", "items")!!,
                             sourceUrl,
                             root = element,

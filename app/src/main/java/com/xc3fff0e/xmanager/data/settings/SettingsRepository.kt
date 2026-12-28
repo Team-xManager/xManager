@@ -12,7 +12,7 @@ import kotlinx.coroutines.flow.asStateFlow
 /** How the app picks its colours. AMOLED is dark with true-black surfaces. */
 enum class ThemeMode { SYSTEM, LIGHT, DARK, AMOLED }
 
-/** How a list of builds is ordered. Mirrors HYDRV's sort options. */
+/** How a list of builds is ordered. Mirrors xManager's sort options. */
 enum class SortOrder { NEWEST, OLDEST, NAME, SIZE }
 
 /** How the downloader is allowed to use the network. */
@@ -28,7 +28,7 @@ enum class Accent { EMERALD, BLUE, VIOLET, PINK, ORANGE, AMBER, RED, CYAN }
  * Everything the user can change in Settings, kept in one SharedPreferences
  * file and exposed as flows so the UI and the theme follow instantly.
  *
- * The item list and wording follow HYDRV's Settings screen.
+ * The item list and wording follow xManager's Settings screen.
  */
 @Singleton
 class SettingsRepository @Inject constructor(

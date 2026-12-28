@@ -16,6 +16,12 @@ val keystoreProps = Properties().apply {
     if (keystorePropsFile.exists()) keystorePropsFile.inputStream().use { load(it) }
 }
 
+// Local-only download link key. Not committed; CI passes it as a secret instead.
+val secretsPropsFile = rootProject.file("secrets.properties")
+val secretsProps = Properties().apply {
+    if (secretsPropsFile.exists()) secretsPropsFile.inputStream().use { load(it) }
+}
+
 android {
     namespace = "com.xc3fff0e.xmanager"
     compileSdk = 36
@@ -28,6 +34,16 @@ android {
         versionCode = 26122716
         versionName = "6.0"
         vectorDrawables { useSupportLibrary = true }
+        // The download link key is never written in the source. Locally it comes
+        // from secrets.properties (gitignored); in CI from the DOWNLOAD_SECRET
+        // repository secret. Builds without it still compile, but cannot sign
+        // links, so tell the developer loudly instead of failing silently.
+        val downloadSecret = (System.getenv("DOWNLOAD_SECRET")
+            ?: secretsProps.getProperty("downloadSecret") ?: "").trim()
+        if (downloadSecret.isEmpty() && gradle.startParameter.taskNames.any { it.contains("Release", true) }) {
+            logger.warn("DOWNLOAD_SECRET is not set: this build cannot sign download links.")
+        }
+        buildConfigField("String", "DOWNLOAD_SECRET", "\"$downloadSecret\"")
     }
 
     signingConfigs {

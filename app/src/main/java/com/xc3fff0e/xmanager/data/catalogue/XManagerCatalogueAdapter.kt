@@ -10,10 +10,10 @@ import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonObject
 
 /**
- * HYDRV catalogue shape:
+ * xManager catalogue shape:
  * `[ { name, packageName, icon, tags[], versions[ { version, version_name, url, changelog } ] } ]`
  */
-object HydrvCatalogueAdapter {
+object XManagerCatalogueAdapter {
 
     /** Maps the catalogue's `variant` string onto the enum, defaulting to STANDARD. */
     private fun variantKind(raw: String?): VariantKind = when (raw?.trim()?.uppercase()) {
@@ -92,7 +92,7 @@ object HydrvCatalogueAdapter {
         return Catalogue(
             apps = apps,
             meta = meta,
-            shape = CatalogueShape.HYDRV,
+            shape = CatalogueShape.XMANAGER,
             sourceUrl = sourceUrl,
         )
     }

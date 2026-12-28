@@ -2,6 +2,7 @@ package com.xc3fff0e.xmanager.data.download
 
 import javax.crypto.Mac
 import javax.crypto.spec.SecretKeySpec
+import com.xc3fff0e.xmanager.BuildConfig
 
 /**
  * Signs links to the xManager download host.
@@ -24,14 +25,12 @@ object LinkSigner {
     private const val TTL_SECONDS = 300L
 
     /**
-     * Shared secret with the download Worker. Stored as two halves so it is not
-     * one greppable literal in the APK. xManager is open source, so this is not
-     * a defence against someone reading the repo — it stops leaked links,
-     * hotlinking and scripted scraping.
+     * Shared secret with the download Worker. It is not written in this file:
+     * the build injects it (secrets.properties locally, a repository secret in
+     * CI), so the value never sits in git history again. A build made without
+     * it cannot sign links, which is visible at once as a 403 from the host.
      */
-    private const val SECRET_A = "9f4c1b7a2e5d83c6b0a4f7e1d29c6b3a"
-    private const val SECRET_B = "7c1e5a90d3f64b28a7c0e4d9b16f35ae"
-    private val SECRET: String = SECRET_A + SECRET_B
+    private val SECRET: String = BuildConfig.DOWNLOAD_SECRET
 
     /** The host this signs for, without a scheme. */
     private const val HOST = "download.xmanagerapp.com"
@@ -43,6 +42,7 @@ object LinkSigner {
      */
     fun sign(url: String, nowSeconds: Long = System.currentTimeMillis() / 1000L): String {
         val trimmed = url.trim()
+        if (SECRET.isBlank()) return trimmed
         if (trimmed.isEmpty() || !targetsHost(trimmed) || hasSignature(trimmed)) return trimmed
 
         val hash = trimmed.indexOf('#')

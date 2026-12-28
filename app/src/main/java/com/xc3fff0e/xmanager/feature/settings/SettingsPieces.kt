@@ -74,7 +74,7 @@ internal val CardPadV = 18.dp
 
 // ---------------------------------------------------------------- pieces
 
-/** HYDRV's section label: 18 dp icon, 14 sp bold text, 8 dp gap. */
+/** xManager's section label: 18 dp icon, 14 sp bold text, 8 dp gap. */
 @Composable
 internal fun SectionLabel(icon: ImageVector, text: String) {
     Row(
@@ -107,7 +107,7 @@ internal fun CardDivider() {
     HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
 }
 
-/** Toggle row in its own card, 18 dp vertical padding like HYDRV. */
+/** Toggle row in its own card, 18 dp vertical padding like xManager. */
 @Composable
 internal fun ToggleCard(
     title: String,
@@ -325,7 +325,7 @@ internal fun ActionCard(title: String, body: String, onClick: () -> Unit) {
     }
 }
 
-/** HYDRV's 52 dp emerald pill button. */
+/** xManager's 52 dp emerald pill button. */
 @Composable
 internal fun PrimaryButton(text: String, onClick: () -> Unit, enabled: Boolean = true) {
     Box(
@@ -351,7 +351,7 @@ internal fun PrimaryButton(text: String, onClick: () -> Unit, enabled: Boolean =
     }
 }
 
-/** HYDRV's outlined pill, used for "View changelog". 48 dp: minimum touch target. */
+/** xManager's outlined pill, used for "View changelog". 48 dp: minimum touch target. */
 @Composable
 internal fun SecondaryButton(text: String, onClick: () -> Unit) {
     Box(

@@ -9,6 +9,7 @@
 .cxx
 local.properties
 keystore.properties
+secrets.properties
 *.jks
 *.p12
 /keystore

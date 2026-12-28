@@ -17,7 +17,7 @@ import okhttp3.Request
 
 /**
  * What a catalogue link actually points at, resolved before anything is
- * downloaded. HYDRV hands out `/token/<id>` links that answer with a small
+ * downloaded. xManager hands out `/token/<id>` links that answer with a small
  * JSON envelope holding a short-lived `downloadUrl`; xManager 5.9 handed out
  * plain APK links. Both end up as a real file URL here.
  */

@@ -7,7 +7,7 @@ import javax.inject.Inject
 import javax.inject.Singleton
 
 /**
- * Where the catalogue comes from. The default is HYDRV's live endpoint; a user
+ * Where the catalogue comes from. The default is xManager's live endpoint; a user
  * can add their own URLs in Settings later, and those are tried first.
  */
 @Singleton

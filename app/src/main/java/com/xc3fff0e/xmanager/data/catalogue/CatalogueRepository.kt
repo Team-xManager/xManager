@@ -110,7 +110,7 @@ class CatalogueRepository @Inject constructor(
 
     /**
      * The catalogue may publish its own rewarded ad unit (`Rewarded_Ads` in
-     * xManager's legacy format, `rewarded_ads` in HYDRV's). Applying it here
+     * xManager's legacy format, `rewarded_ads` in xManager's). Applying it here
      * keeps the ads layer free of any catalogue dependency.
      */
     private fun applyRewardedUnit(catalogue: Catalogue) {

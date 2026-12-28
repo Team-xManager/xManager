@@ -119,7 +119,7 @@ internal fun LazyListScope.updatesSection(
     }
 }
 
-/** HYDRV's updates hero card: version, timestamps, changelog button. */
+/** xManager's updates hero card: version, timestamps, changelog button. */
 @Composable
 internal fun UpdatesHeroCard(
     updateState: SettingsViewModel.UpdateState,
