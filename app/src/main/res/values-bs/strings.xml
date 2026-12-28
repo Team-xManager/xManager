@@ -146,7 +146,7 @@
     <string name="device_info_title">O uređaju</string>
     <string name="about_tagline">Sloboda za sve</string>
     <string name="about_description_title">O xManageru</string>
-    <string name="settings_about_body">xManager 6.0 · prepisan u Kotlinu i Jetpack Compose</string>
+    <string name="settings_about_body">xManager · prepisan u Kotlinu i Jetpack Compose</string>
     <string name="about_link_github">GitHub</string>
     <string name="about_issue_title">Prijavi problem</string>
     <string name="about_issue_summary">Pošalji greške, grube ivice ili ideje koje bi mogle poboljšati xManager.</string>

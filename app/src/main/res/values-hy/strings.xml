@@ -146,7 +146,7 @@
     <string name="device_info_title">Սարքի մասին</string>
     <string name="about_tagline">Ազատություն բոլորի համար</string>
     <string name="about_description_title">xManager-ի մասին</string>
-    <string name="settings_about_body">xManager 6.0 · վերաշարադրված Kotlin և Jetpack Compose-ով</string>
+    <string name="settings_about_body">xManager · վերաշարադրված Kotlin և Jetpack Compose-ով</string>
     <string name="about_link_github">GitHub</string>
     <string name="about_issue_title">Հաղորդել խնդրի մասին</string>
     <string name="about_issue_summary">Ուղարկեք սխալներ, թերություններ կամ գաղափարներ, որոնք կդարձնեն xManager-ը ավելի լավը։</string>

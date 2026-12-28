@@ -141,7 +141,7 @@
     <string name="device_info_title">Tungkol sa device</string>
     <string name="about_tagline">Kalayaan Para Sa Lahat</string>
     <string name="about_description_title">Tungkol sa xManager</string>
-    <string name="settings_about_body">xManager 6.0 · muling isinulat sa Kotlin at Jetpack Compose</string>
+    <string name="settings_about_body">xManager · muling isinulat sa Kotlin at Jetpack Compose</string>
     <string name="about_link_github">GitHub</string>
     <string name="about_issue_title">Mag-report ng problema</string>
     <string name="about_issue_summary">Ipadala ang bugs, hindi pantay na detalye, o ideya para mapabuti ang xManager.</string>

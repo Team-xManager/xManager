@@ -146,7 +146,7 @@
     <string name="device_info_title">Төхөөрөмжийн тухай</string>
     <string name="about_tagline">Хүн бүрд эрх чөлөө</string>
     <string name="about_description_title">xManager-ийн тухай</string>
-    <string name="settings_about_body">xManager 6.0 · Kotlin болон Jetpack Compose-оор дахин бичигдсэн</string>
+    <string name="settings_about_body">xManager · Kotlin болон Jetpack Compose-оор дахин бичигдсэн</string>
     <string name="about_link_github">GitHub</string>
     <string name="about_issue_title">Асуудал мэдээлэх</string>
     <string name="about_issue_summary">Алдаа, дутагдал эсвэл xManager-ийг сайжруулах санаагаа илгээнэ үү.</string>

@@ -146,7 +146,7 @@
     <string name="device_info_title">डिव्हाइसबद्दल</string>
     <string name="about_tagline">सर्वांसाठी स्वातंत्र्य</string>
     <string name="about_description_title">xManager बद्दल</string>
-    <string name="settings_about_body">xManager 6.0 · Kotlin आणि Jetpack Compose मध्ये पुन्हा लिहिलेले</string>
+    <string name="settings_about_body">xManager · Kotlin आणि Jetpack Compose मध्ये पुन्हा लिहिलेले</string>
     <string name="about_link_github">GitHub</string>
     <string name="about_issue_title">समस्या नोंदवा</string>
     <string name="about_issue_summary">बग, त्रुटी किंवा xManager अधिक चांगले करू शकतील अशा कल्पना पाठवा.</string>

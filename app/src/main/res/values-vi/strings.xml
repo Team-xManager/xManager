@@ -141,7 +141,7 @@
     <string name="device_info_title">Giới thiệu thiết bị</string>
     <string name="about_tagline">Tự do cho mọi người</string>
     <string name="about_description_title">Giới thiệu xManager</string>
-    <string name="settings_about_body">xManager 6.0 · viết lại bằng Kotlin và Jetpack Compose</string>
+    <string name="settings_about_body">xManager · viết lại bằng Kotlin và Jetpack Compose</string>
     <string name="about_link_github">GitHub</string>
     <string name="about_issue_title">Báo lỗi</string>
     <string name="about_issue_summary">Gửi lỗi, chi tiết chưa mượt, hoặc ý tưởng giúp xManager tốt hơn.</string>

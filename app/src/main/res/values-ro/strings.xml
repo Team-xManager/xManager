@@ -146,7 +146,7 @@
     <string name="device_info_title">Despre dispozitiv</string>
     <string name="about_tagline">Libertate pentru toți</string>
     <string name="about_description_title">Despre xManager</string>
-    <string name="settings_about_body">xManager 6.0 · rescris în Kotlin și Jetpack Compose</string>
+    <string name="settings_about_body">xManager · rescris în Kotlin și Jetpack Compose</string>
     <string name="about_link_github">GitHub</string>
     <string name="about_issue_title">Raportează o problemă</string>
     <string name="about_issue_summary">Trimite bug-uri, asperități sau idei care ar putea face xManager mai bun.</string>

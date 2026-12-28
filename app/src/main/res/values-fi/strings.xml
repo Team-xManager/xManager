@@ -146,7 +146,7 @@
     <string name="device_info_title">Tietoja laitteesta</string>
     <string name="about_tagline">Vapaus kaikille</string>
     <string name="about_description_title">Tietoja xManagerista</string>
-    <string name="settings_about_body">xManager 6.0 · kirjoitettu uudelleen Kotlinilla ja Jetpack Composella</string>
+    <string name="settings_about_body">xManager · kirjoitettu uudelleen Kotlinilla ja Jetpack Composella</string>
     <string name="about_link_github">GitHub</string>
     <string name="about_issue_title">Ilmoita ongelmasta</string>
     <string name="about_issue_summary">Lähetä bugeja, karkeita kohtia tai ideoita, jotka voisivat parantaa xManageria.</string>

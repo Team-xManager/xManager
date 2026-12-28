@@ -149,7 +149,7 @@
     <string name="device_info_title">About device</string>
     <string name="about_tagline">Freedom For Everyone</string>
     <string name="about_description_title">About xManager</string>
-    <string name="settings_about_body">xManager 6.0 · rewritten in Kotlin and Jetpack Compose</string>
+    <string name="settings_about_body">xManager · rewritten in Kotlin and Jetpack Compose</string>
     <string name="about_link_github">GitHub</string>
     <string name="about_issue_title">Report a problem</string>
     <string name="about_issue_summary">Send bugs, rough edges, or ideas that could make xManager better.</string>

@@ -146,7 +146,7 @@
     <string name="device_info_title">אודות המכשיר</string>
     <string name="about_tagline">חופש לכולם</string>
     <string name="about_description_title">אודות xManager</string>
-    <string name="settings_about_body">xManager 6.0 · נכתב מחדש ב-Kotlin וב-Jetpack Compose</string>
+    <string name="settings_about_body">xManager · נכתב מחדש ב-Kotlin וב-Jetpack Compose</string>
     <string name="about_link_github">GitHub</string>
     <string name="about_issue_title">דיווח על בעיה</string>
     <string name="about_issue_summary">שלחו באגים, חוסרים או רעיונות שיכולים לשפר את xManager.</string>

@@ -141,7 +141,7 @@
     <string name="device_info_title">À propos de l\'appareil</string>
     <string name="about_tagline">La liberté pour tous</string>
     <string name="about_description_title">À propos de xManager</string>
-    <string name="settings_about_body">xManager 6.0 · réécrit en Kotlin et Jetpack Compose</string>
+    <string name="settings_about_body">xManager · réécrit en Kotlin et Jetpack Compose</string>
     <string name="about_link_github">GitHub</string>
     <string name="about_issue_title">Signaler un problème</string>
     <string name="about_issue_summary">Envoie des bugs, des détails rugueux ou des idées pour améliorer xManager.</string>

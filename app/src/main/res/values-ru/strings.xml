@@ -146,7 +146,7 @@
     <string name="device_info_title">Об устройстве</string>
     <string name="about_tagline">Свобода для всех</string>
     <string name="about_description_title">О xManager</string>
-    <string name="settings_about_body">xManager 6.0 · переписан на Kotlin и Jetpack Compose</string>
+    <string name="settings_about_body">xManager · переписан на Kotlin и Jetpack Compose</string>
     <string name="about_link_github">GitHub</string>
     <string name="about_issue_title">Сообщить о проблеме</string>
     <string name="about_issue_summary">Присылайте ошибки, шероховатости или идеи, которые сделают xManager лучше.</string>

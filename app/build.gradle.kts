@@ -31,8 +31,8 @@ android {
         minSdk = 24
         targetSdk = 36
         // Date-based code, plus the hour for builds shipped on the same day.
-        versionCode = 26122716
-        versionName = "6.0"
+        versionCode = 26122817
+        versionName = "6.1"
         vectorDrawables { useSupportLibrary = true }
         // The download link key is never written in the source. Locally it comes
         // from secrets.properties (gitignored); in CI from the DOWNLOAD_SECRET

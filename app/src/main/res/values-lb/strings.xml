@@ -146,7 +146,7 @@
     <string name="device_info_title">Iwwer den Apparat</string>
     <string name="about_tagline">Fräiheet fir jiddereen</string>
     <string name="about_description_title">Iwwer xManager</string>
-    <string name="settings_about_body">xManager 6.0 · nei geschriwwen an Kotlin a Jetpack Compose</string>
+    <string name="settings_about_body">xManager · nei geschriwwen an Kotlin a Jetpack Compose</string>
     <string name="about_link_github">GitHub</string>
     <string name="about_issue_title">E Problem mellen</string>
     <string name="about_issue_summary">Schéck Bugs, rau Kanten oder Iddien, déi xManager besser maache kéinten.</string>

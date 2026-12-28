@@ -146,7 +146,7 @@
     <string name="device_info_title">Om enheten</string>
     <string name="about_tagline">Frihet för alla</string>
     <string name="about_description_title">Om xManager</string>
-    <string name="settings_about_body">xManager 6.0 · omskriven i Kotlin och Jetpack Compose</string>
+    <string name="settings_about_body">xManager · omskriven i Kotlin och Jetpack Compose</string>
     <string name="about_link_github">GitHub</string>
     <string name="about_issue_title">Rapportera ett problem</string>
     <string name="about_issue_summary">Skicka buggar, skavanker eller idéer som kan göra xManager bättre.</string>

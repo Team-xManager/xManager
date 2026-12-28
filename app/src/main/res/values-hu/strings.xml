@@ -146,7 +146,7 @@
     <string name="device_info_title">Az eszközről</string>
     <string name="about_tagline">Szabadság mindenkinek</string>
     <string name="about_description_title">Az xManagerről</string>
-    <string name="settings_about_body">xManager 6.0 · újraírva Kotlinban és Jetpack Compose-ban</string>
+    <string name="settings_about_body">xManager · újraírva Kotlinban és Jetpack Compose-ban</string>
     <string name="about_link_github">GitHub</string>
     <string name="about_issue_title">Hiba bejelentése</string>
     <string name="about_issue_summary">Küldj bugokat, durva éleket vagy ötleteket, amelyek jobbá tehetik az xManagert.</string>
