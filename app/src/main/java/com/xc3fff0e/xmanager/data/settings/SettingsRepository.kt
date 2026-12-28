@@ -18,6 +18,15 @@ enum class SortOrder { NEWEST, OLDEST, NAME, SIZE }
 /** How the downloader is allowed to use the network. */
 enum class DownloadNetwork { WIFI_ONLY, ANY }
 
+/** How a downloaded build is handed to the phone. */
+enum class InstallMode {
+    BUILT_IN,
+    EXTERNAL,
+
+    /** Ask which installer each time a build is installed. */
+    ASK,
+}
+
 /**
  * Accent colours offered in Settings. EMERALD is the brand default and the
  * only one that may pair with Android's dynamic colour.
@@ -116,6 +125,15 @@ class SettingsRepository @Inject constructor(
     private val _launchCheck = MutableStateFlow(prefs.getBoolean(KEY_LAUNCH_CHECK, true))
     val launchCheck: StateFlow<Boolean> = _launchCheck.asStateFlow()
 
+    /** Built-in session installer, or a third-party installer app. */
+    private val _installMode = MutableStateFlow(readInstallMode())
+    val installMode: StateFlow<InstallMode> = _installMode.asStateFlow()
+
+    /** Package name of the chosen installer app; blank when none is picked. */
+    private val _installerPackage =
+        MutableStateFlow(prefs.getString(KEY_INSTALLER_PACKAGE, null).orEmpty())
+    val installerPackage: StateFlow<String> = _installerPackage.asStateFlow()
+
     fun setThemeMode(mode: ThemeMode) {
         prefs.edit { putString(KEY_THEME, mode.name) }
         _themeMode.value = mode
@@ -176,6 +194,58 @@ class SettingsRepository @Inject constructor(
     fun setUpdateNotifications(enabled: Boolean) {
         prefs.edit { putBoolean(KEY_UPDATE_NOTIFY, enabled) }
         _updateNotifications.value = enabled
+    }
+
+    /**
+     * Picking EXTERNAL without a chosen app cannot stick, so the mode stays
+     * built-in until an app is actually picked. ASK needs no app, because the
+     * user chooses one per install.
+     */
+    fun setInstallMode(mode: InstallMode) {
+        val next = if (mode == InstallMode.EXTERNAL && _installerPackage.value.isBlank()) {
+            InstallMode.BUILT_IN
+        } else {
+            mode
+        }
+        prefs.edit { putString(KEY_INSTALL_MODE, next.name) }
+        _installMode.value = next
+    }
+
+    /**
+     * Turns "ask which installer every time" on or off. Turning it off goes back
+     * to whichever fixed choice was there before, without forgetting the app.
+     */
+    fun setAskInstaller(enabled: Boolean) {
+        val next = when {
+            enabled -> InstallMode.ASK
+            _installerPackage.value.isNotBlank() -> InstallMode.EXTERNAL
+            else -> InstallMode.BUILT_IN
+        }
+        prefs.edit { putString(KEY_INSTALL_MODE, next.name) }
+        _installMode.value = next
+    }
+
+    /** Choosing an installer app also switches the mode over to it. */
+    fun setInstallerPackage(packageName: String) {
+        val clean = packageName.trim()
+        val toBuiltIn = clean.isBlank() && _installMode.value == InstallMode.EXTERNAL
+        prefs.edit {
+            putString(KEY_INSTALLER_PACKAGE, clean)
+            if (clean.isNotBlank()) putString(KEY_INSTALL_MODE, InstallMode.EXTERNAL.name)
+            if (toBuiltIn) putString(KEY_INSTALL_MODE, InstallMode.BUILT_IN.name)
+        }
+        _installerPackage.value = clean
+        if (clean.isNotBlank()) {
+            _installMode.value = InstallMode.EXTERNAL
+        } else if (toBuiltIn) {
+            _installMode.value = InstallMode.BUILT_IN
+        }
+    }
+
+    /** Switches back to the built-in installer, keeping the picked app. */
+    fun useBuiltInInstaller() {
+        prefs.edit { putString(KEY_INSTALL_MODE, InstallMode.BUILT_IN.name) }
+        _installMode.value = InstallMode.BUILT_IN
     }
 
     /** Off means no rewarded video before a download. */
@@ -283,6 +353,17 @@ class SettingsRepository @Inject constructor(
         return ThemeMode.entries.firstOrNull { it.name == stored } ?: ThemeMode.SYSTEM
     }
 
+    /**
+     * A stored EXTERNAL choice with no app behind it falls back to built-in, so
+     * a cleared or restored backup can never leave installs pointing at nothing.
+     */
+    private fun readInstallMode(): InstallMode {
+        val stored = prefs.getString(KEY_INSTALL_MODE, null)
+        val mode = InstallMode.entries.firstOrNull { it.name == stored } ?: InstallMode.BUILT_IN
+        val pkg = prefs.getString(KEY_INSTALLER_PACKAGE, null).orEmpty()
+        return if (mode == InstallMode.EXTERNAL && pkg.isBlank()) InstallMode.BUILT_IN else mode
+    }
+
     private fun readAccent(): Accent {
         val stored = prefs.getString(KEY_ACCENT, null)
         return Accent.entries.firstOrNull { it.name == stored } ?: Accent.EMERALD
@@ -313,6 +394,8 @@ class SettingsRepository @Inject constructor(
         private const val KEY_ADS_REWARDED = "ads_rewarded"
         private const val KEY_AD_UNIT = "ad_unit_id"
         private const val KEY_LAUNCH_CHECK = "launch_check"
+        private const val KEY_INSTALL_MODE = "install_mode"
+        private const val KEY_INSTALLER_PACKAGE = "installer_package"
         private const val KEY_LAST_CHECKED = "update_last_checked"
         private const val KEY_LAST_SEEN = "update_last_seen"
         private const val KEY_LAST_NOTIFIED = "update_last_notified"

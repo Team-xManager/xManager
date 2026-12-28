@@ -9,6 +9,8 @@ import android.content.pm.PackageManager
 import android.net.Uri
 import android.os.Build
 import android.provider.Settings
+import com.xc3fff0e.xmanager.data.settings.InstallMode
+import com.xc3fff0e.xmanager.data.settings.SettingsRepository
 import com.xc3fff0e.xmanager.domain.model.DownloadTask
 import dagger.hilt.android.qualifiers.ApplicationContext
 import java.io.File
@@ -58,6 +60,18 @@ sealed interface InstallState {
     /** The user must allow xManager to install apps before this can go on. */
     data object NeedsPermission : InstallState
 
+    /**
+     * The APK was handed to the installed app the user picked in Settings.
+     * That app now owns the confirmation, so nothing more comes back here.
+     */
+    data class HandedOff(val installerLabel: String) : InstallState
+
+    /**
+     * "Ask which installer every time" is on, so the row waits for the user to
+     * pick one before anything is committed.
+     */
+    data object AskingInstall : InstallState
+
     data class Blocked(val reason: String) : InstallState
 
     data class Failed(val reason: String) : InstallState
@@ -93,6 +107,7 @@ data class InstalledFacts(
 @Singleton
 class ApkInstaller @Inject constructor(
     @ApplicationContext private val context: Context,
+    private val settings: SettingsRepository,
 ) {
     private val io: CoroutineDispatcher = Dispatchers.IO
 
@@ -342,6 +357,7 @@ class ApkInstaller @Inject constructor(
     }
 
     fun reset(taskId: String) {
+        declinedExternal.remove(taskId)
         _states.update { it - taskId }
     }
 
@@ -365,8 +381,21 @@ class ApkInstaller @Inject constructor(
     /**
      * Checks the APK against the phone, then commits it to an install session.
      * Every refusal comes back as a sentence the Downloads screen can show.
+     *
+     * [chosen] is the installer picked in the chooser: empty means the built-in
+     * installer, a package name means that app, and null means follow Settings.
      */
-    suspend fun install(task: DownloadTask, apkFile: File) = withContext(io) {
+    suspend fun install(task: DownloadTask, apkFile: File) = installInternal(task, apkFile, null)
+
+    /** Installs with an installer the user just picked in the chooser. */
+    suspend fun installWith(task: DownloadTask, apkFile: File, packageName: String) =
+        installInternal(task, apkFile, packageName)
+
+    private suspend fun installInternal(
+        task: DownloadTask,
+        apkFile: File,
+        chosen: String?,
+    ) = withContext(io) {
         if (!apkFile.exists() || apkFile.length() == 0L) {
             setState(task.id, InstallState.Failed("The downloaded file is missing"))
             return@withContext
@@ -437,6 +466,42 @@ class ApkInstaller @Inject constructor(
             return@withContext
         }
 
+        // 5. Hand-off: when the user picked a third-party installer in
+        // Settings, the checked APK goes to that app instead of a session of
+        // our own. That app's own confirm screen takes over from here.
+        val mode = settings.installMode.value
+        val picked = when {
+            chosen != null -> chosen
+            mode == InstallMode.EXTERNAL -> settings.installerPackage.value
+            else -> ""
+        }
+
+        // "Ask every time" with nothing chosen yet: park the row on the chooser
+        // instead of guessing, so the user picks who installs this build.
+        if (chosen == null && mode == InstallMode.ASK) {
+            setState(task.id, InstallState.AskingInstall)
+            return@withContext
+        }
+
+        if (
+            picked.isNotBlank() &&
+            task.id !in declinedExternal
+        ) {
+            when (handOff(task, apkFile, picked)) {
+                // That app has the file now; its own screens finish the job.
+                HandOffResult.OK -> return@withContext
+                // The picked app was uninstalled or disabled, so the stored
+                // choice is stale: forget it and use the built-in installer.
+                HandOffResult.GONE -> {
+                    settings.setInstallerPackage("")
+                    declinedExternal.add(task.id)
+                }
+                // It is there but would not take the file. This build goes
+                // through the built-in installer; the next one may try again.
+                HandOffResult.REFUSED -> declinedExternal.add(task.id)
+            }
+        }
+
         setState(task.id, InstallState.Installing)
 
         val installer = context.packageManager.packageInstaller
@@ -480,6 +545,70 @@ class ApkInstaller @Inject constructor(
             sessionSigners.remove(sessionId)
             setState(task.id, InstallState.Failed(error.message ?: "The install could not be started"))
         }
+    }
+
+    // ------------------------------------------------------------- hand-off
+
+    private enum class HandOffResult { OK, GONE, REFUSED }
+
+    /**
+     * Task ids whose current build already tried the picked installer app and
+     * could not be handed over, so the retry goes straight to the built-in
+     * path instead of failing on the same app again. Cleared by [reset].
+     */
+    private val declinedExternal = ConcurrentHashMap.newKeySet<String>()
+
+    /**
+     * Gives one downloaded APK to the installer app the user picked.
+     *
+     * The file is exposed through our own FileProvider (the only folder shared
+     * is `downloads/`) and the intent names that one package, so no chooser
+     * appears and no other app can catch the file. [HandOffResult] tells the
+     * caller whether to keep going with the built-in installer instead.
+     */
+    private fun handOff(
+        task: DownloadTask,
+        apkFile: File,
+        packageName: String,
+    ): HandOffResult {
+        val pm = context.packageManager
+        val label = runCatching {
+            pm.getApplicationLabel(pm.getApplicationInfo(packageName, 0)).toString()
+        }.getOrNull()?.takeIf { it.isNotBlank() } ?: packageName
+
+        // Gone, disabled or never really there.
+        val info = runCatching { pm.getApplicationInfo(packageName, 0) }.getOrNull()
+            ?: return HandOffResult.GONE
+        if (!info.enabled) return HandOffResult.GONE
+
+        val uri = runCatching {
+            androidx.core.content.FileProvider.getUriForFile(
+                context,
+                context.packageName + ".files",
+                apkFile,
+            )
+        }.getOrNull() ?: return HandOffResult.REFUSED
+
+        val view = Intent(Intent.ACTION_VIEW)
+        view.setDataAndType(uri, APK_MIME)
+        view.setPackage(packageName)
+        view.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_ACTIVITY_NEW_TASK)
+
+        // Some installers only answer the older INSTALL_PACKAGE intent.
+        val install = Intent(Intent.ACTION_INSTALL_PACKAGE)
+        install.setDataAndType(uri, APK_MIME)
+        install.setPackage(packageName)
+        install.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_ACTIVITY_NEW_TASK)
+
+        val target = when {
+            runCatching { context.startActivity(view) }.isSuccess -> true
+            runCatching { context.startActivity(install) }.isSuccess -> true
+            else -> false
+        }
+
+        if (!target) return HandOffResult.REFUSED
+        setState(task.id, InstallState.HandedOff(label))
+        return HandOffResult.OK
     }
 
     // ------------------------------------------------------------- reading
@@ -590,6 +719,7 @@ class ApkInstaller @Inject constructor(
 
     private companion object {
         const val ACTION_INSTALL_RESULT = "com.xc3fff0e.xmanager.INSTALL_RESULT"
+        const val APK_MIME = "application/vnd.android.package-archive"
         const val ACTION_UNINSTALL_RESULT = "com.xc3fff0e.xmanager.UNINSTALL_RESULT"
         const val EXTRA_TASK_ID = "com.xc3fff0e.xmanager.extra.TASK_ID"
         const val EXTRA_PACKAGE_NAME = "com.xc3fff0e.xmanager.extra.PACKAGE_NAME"

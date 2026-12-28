@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only the folder xManager downloads into is ever shared, and only for the
+     single file the chosen installer is handed. Nothing else in app storage
+     can be read through this provider. -->
+<paths>
+    <files-path name="downloads" path="downloads/" />
+</paths>

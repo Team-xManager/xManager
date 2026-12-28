@@ -11,8 +11,11 @@ import com.xc3fff0e.xmanager.data.catalogue.CatalogueRepository
 import com.xc3fff0e.xmanager.data.download.DownloadManager
 import com.xc3fff0e.xmanager.data.github.GitHubContributor
 import com.xc3fff0e.xmanager.data.github.GitHubRepository
+import com.xc3fff0e.xmanager.data.install.ExternalInstallers
+import com.xc3fff0e.xmanager.data.install.InstallerApp
 import com.xc3fff0e.xmanager.data.kofi.KoFiRepository
 import com.xc3fff0e.xmanager.data.settings.Accent
+import com.xc3fff0e.xmanager.data.settings.InstallMode
 import com.xc3fff0e.xmanager.data.settings.SettingsRepository
 import com.xc3fff0e.xmanager.data.settings.SortOrder
 import com.xc3fff0e.xmanager.data.settings.ThemeMode
@@ -31,9 +34,17 @@ import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.jsonObject
 
+/** The installer apps found on the phone, plus how the search went. */
+data class InstallerAppsState(
+    val apps: List<InstallerApp> = emptyList(),
+    val loading: Boolean = false,
+    val failed: Boolean = false,
+)
+
 @HiltViewModel
 class SettingsViewModel @Inject constructor(
     private val settings: SettingsRepository,
+    private val installers: ExternalInstallers,
     private val backend: BackendRepository,
     private val downloads: DownloadManager,
     private val catalogue: CatalogueRepository,
@@ -53,6 +64,10 @@ class SettingsViewModel @Inject constructor(
     val downloadSort: StateFlow<SortOrder> = settings.downloadSort
     val updateNotifications: StateFlow<Boolean> = settings.updateNotifications
     val launchCheck: StateFlow<Boolean> = settings.launchCheck
+
+    /** Built-in installer, or the installer app the user picked. */
+    val installMode: StateFlow<InstallMode> = settings.installMode
+    val installerPackage: StateFlow<String> = settings.installerPackage
     val bannerAds: StateFlow<Boolean> = settings.bannerAds
     val interstitialAds: StateFlow<Boolean> = settings.interstitialAds
     val rewardedAds: StateFlow<Boolean> = settings.rewardedAds
@@ -108,6 +123,45 @@ class SettingsViewModel @Inject constructor(
     fun setUpdateNotifications(enabled: Boolean) = settings.setUpdateNotifications(enabled)
 
     fun setLaunchCheck(enabled: Boolean) = settings.setLaunchCheck(enabled)
+
+    // ------------------------------------------------ installer apps
+
+    private val _installerApps = MutableStateFlow<InstallerAppsState>(InstallerAppsState())
+    val installerApps: StateFlow<InstallerAppsState> = _installerApps.asStateFlow()
+
+    private var appsLoaded = false
+
+    /**
+     * Reads the installer apps already on the phone. Runs once per screen and
+     * again on demand: the phone's app list changes under us, so a stale list
+     * would offer an app that is no longer there.
+     */
+    fun loadInstallerApps(force: Boolean = false) {
+        if (appsLoaded && !force) return
+        appsLoaded = true
+        _installerApps.value = InstallerAppsState(loading = true)
+        viewModelScope.launch {
+            val apps = runCatching { installers.list() }.getOrNull()
+            _installerApps.value = if (apps == null) {
+                InstallerAppsState(failed = true)
+            } else {
+                InstallerAppsState(apps = apps)
+            }
+        }
+    }
+
+    fun useBuiltInInstaller() {
+        settings.useBuiltInInstaller()
+    }
+
+    /** Turns "ask which installer every time" on or off. */
+    fun setAskInstaller(enabled: Boolean) {
+        settings.setAskInstaller(enabled)
+    }
+
+    fun pickInstaller(app: InstallerApp) {
+        settings.setInstallerPackage(app.packageName)
+    }
 
     fun setBannerAds(enabled: Boolean) = settings.setBannerAds(enabled)
 

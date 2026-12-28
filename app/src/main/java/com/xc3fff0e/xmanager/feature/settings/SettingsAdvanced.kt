@@ -14,6 +14,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Delete
@@ -39,11 +40,13 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.xc3fff0e.xmanager.R
 import com.xc3fff0e.xmanager.core.designsystem.XDialog
 import com.xc3fff0e.xmanager.core.util.appVersionCode
 import com.xc3fff0e.xmanager.core.util.appVersionName
+import com.xc3fff0e.xmanager.data.settings.InstallMode
 
 // ---------------------------------------------------------------- Advanced
 
@@ -67,8 +70,18 @@ internal fun LazyListScope.advancedSection(
     unrestricted: Boolean,
     onRefreshBattery: () -> Unit,
     report: () -> String,
+    installMode: InstallMode,
+    installerLabel: String?,
+    onOpenInstaller: () -> Unit,
 ) {
     item { BackendCard(customUrls = customUrls, onSaveUrls = onSaveUrls) }
+    item {
+        InstallerCard(
+            installMode = installMode,
+            installerLabel = installerLabel,
+            onClick = onOpenInstaller,
+        )
+    }
     item {
         ToggleCard(
             title = stringResource(R.string.update_notifications_title),
@@ -95,6 +108,63 @@ internal fun LazyListScope.advancedSection(
     item { StatusCard(status = status, onConsume = onConsumeStatus, report = report) }
     item { ToolsCard(onClear = onClear, onStatus = onStatus, report = report, exportBackup = onExportBackup, importBackup = onImportBackup) }
     item { DeviceInfoCard() }
+}
+
+/**
+ * Advanced card for the installer choice: shows what installs a build today
+ * and opens the Installation page.
+ */
+@Composable
+internal fun InstallerCard(
+    installMode: InstallMode,
+    installerLabel: String?,
+    onClick: () -> Unit,
+) {
+    val value = when {
+        installMode == InstallMode.ASK -> stringResource(R.string.install_ask_title)
+        installMode == InstallMode.EXTERNAL && !installerLabel.isNullOrBlank() -> installerLabel
+        else -> stringResource(R.string.install_built_in_title)
+    }
+    Card(
+        onClick = onClick,
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(top = 12.dp),
+        shape = CardShape,
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = CardPadH, vertical = CardPadV),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Column(modifier = Modifier.weight(1f)) {
+                Text(
+                    text = stringResource(R.string.install_page_title),
+                    style = MaterialTheme.typography.titleMedium,
+                    fontWeight = FontWeight.Bold,
+                )
+                Text(
+                    text = stringResource(R.string.install_section_default),
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(top = 4.dp),
+                )
+            }
+            Text(
+                text = value,
+                style = MaterialTheme.typography.labelLarge,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                textAlign = TextAlign.End,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+                modifier = Modifier
+                    .padding(start = 12.dp)
+                    .widthIn(max = 140.dp),
+            )
+        }
+    }
 }
 
 /** Backend row plus xManager's "What this is for" explainer card. */

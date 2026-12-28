@@ -34,8 +34,8 @@ import androidx.compose.ui.window.DialogProperties
 fun XDialog(
     onDismissRequest: () -> Unit,
     title: String,
-    confirmText: String,
-    onConfirm: () -> Unit,
+    confirmText: String? = null,
+    onConfirm: () -> Unit = {},
     dismissText: String? = null,
     onDismiss: (() -> Unit)? = null,
     body: @Composable () -> Unit,
@@ -97,15 +97,17 @@ fun XDialog(
                             )
                         }
                     }
-                    TextButton(
-                        onClick = onConfirm,
-                        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp),
-                    ) {
-                        Text(
-                            text = confirmText,
-                            style = MaterialTheme.typography.labelLarge,
-                            color = MaterialTheme.colorScheme.primary,
-                        )
+                    if (confirmText != null) {
+                        TextButton(
+                            onClick = onConfirm,
+                            contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp),
+                        ) {
+                            Text(
+                                text = confirmText,
+                                style = MaterialTheme.typography.labelLarge,
+                                color = MaterialTheme.colorScheme.primary,
+                            )
+                        }
                     }
                 }
             }

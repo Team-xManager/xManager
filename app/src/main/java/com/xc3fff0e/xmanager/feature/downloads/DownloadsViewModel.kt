@@ -6,7 +6,9 @@ import androidx.lifecycle.viewModelScope
 import com.xc3fff0e.xmanager.core.util.sortedForDownloads
 import com.xc3fff0e.xmanager.data.download.DownloadManager
 import com.xc3fff0e.xmanager.data.install.ApkInstaller
+import com.xc3fff0e.xmanager.data.install.ExternalInstallers
 import com.xc3fff0e.xmanager.data.install.InstallState
+import com.xc3fff0e.xmanager.data.install.InstallerApp
 import com.xc3fff0e.xmanager.data.install.Ownership
 import com.xc3fff0e.xmanager.data.settings.SettingsRepository
 import com.xc3fff0e.xmanager.domain.model.DownloadStatus
@@ -33,6 +35,8 @@ data class DownloadsUiState(
     val canInstall: Boolean = true,
     /** taskId → who signed the copy of that package sitting on the phone. */
     val ownership: Map<String, Ownership> = emptyMap(),
+    /** Installer apps on the phone, for the "ask every time" chooser. */
+    val chooserApps: List<InstallerApp>? = null,
 )
 
 @HiltViewModel
@@ -41,9 +45,16 @@ class DownloadsViewModel @Inject constructor(
     private val downloads: DownloadManager,
     private val installer: ApkInstaller,
     private val settings: SettingsRepository,
+    private val externalInstallers: ExternalInstallers,
 ) : ViewModel() {
 
     private val canInstall = MutableStateFlow(installer.canInstallPackages())
+
+    /**
+     * The installer apps on the phone. Read on demand: only the "ask every
+     * time" chooser needs them, so nothing is scanned for ordinary installs.
+     */
+    private val chooserApps = MutableStateFlow<List<InstallerApp>?>(null)
 
     /** Re-read on every tab visit: the phone's app list changes under us. */
     private val ownership = MutableStateFlow<Map<String, Ownership>>(emptyMap())
@@ -78,7 +89,8 @@ class DownloadsViewModel @Inject constructor(
     val uiState: StateFlow<DownloadsUiState> = combine(
         snapshot,
         settings.downloadSort,
-    ) { snap, order ->
+        chooserApps,
+    ) { snap, order, apps ->
         val (active, history) = snap.tasks.partition { it.status.isActiveOrPaused() }
         DownloadsUiState(
             active = active.sortedForDownloads(order),
@@ -87,6 +99,7 @@ class DownloadsViewModel @Inject constructor(
             installStates = snap.installs,
             canInstall = snap.allowed,
             ownership = snap.owned,
+            chooserApps = apps,
         )
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), DownloadsUiState())
 
@@ -139,6 +152,25 @@ class DownloadsViewModel @Inject constructor(
     fun install(task: DownloadTask) {
         viewModelScope.launch {
             installer.install(task, downloads.apkFile(task))
+            refreshOwnership()
+        }
+    }
+
+    /** Reads the installer apps the chooser offers, once the row asks for them. */
+    fun loadChooserApps() {
+        if (chooserApps.value != null) return
+        viewModelScope.launch {
+            chooserApps.value = runCatching { externalInstallers.list() }.getOrDefault(emptyList())
+        }
+    }
+
+    /**
+     * Installs with the installer the user just chose. An empty package name
+     * means the built-in installer.
+     */
+    fun installWith(task: DownloadTask, packageName: String) {
+        viewModelScope.launch {
+            installer.installWith(task, downloads.apkFile(task), packageName)
             refreshOwnership()
         }
     }

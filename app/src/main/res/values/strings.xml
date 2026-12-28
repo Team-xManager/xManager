@@ -52,6 +52,28 @@
     <string name="install_installing">Installing…</string>
     <string name="install_permission_body">Allow xManager to install apps, then try again.</string>
     <string name="install_permission_action">Allow installs</string>
+    <!-- Installation page: which app installs a downloaded build. -->
+    <string name="install_page_title">Installation</string>
+    <string name="install_section_default">Default installer</string>
+    <string name="install_built_in_title">Built-in installer</string>
+    <string name="install_built_in_summary">xManager installs the build itself</string>
+    <string name="install_apps_section">Installer apps</string>
+    <string name="install_apps_loading">Looking for installer apps.</string>
+    <string name="install_apps_empty">No installer apps found on this phone. Install one, then come back.</string>
+    <string name="install_apps_failed">Could not read the list of installed apps.</string>
+    <string name="install_confirm_title">Install with %1$s</string>
+    <string name="install_confirm_body">Builds will be handed to %1$s from now on. Its own screens finish the install.</string>
+    <string name="install_confirm_action">Use it</string>
+    <string name="install_mode_current">Current</string>
+    <string name="install_mode_unavailable">Not found</string>
+    <string name="install_handed_off">Handed to %1$s</string>
+    <string name="install_handed_off_body">%1$s has the file now. Finish the install in its own screens.</string>
+    <string name="install_chooser_title">Choose an installer</string>
+    <string name="install_chooser_body">Pick the app that installs this build. Nothing is remembered, so the next one asks again.</string>
+    <string name="install_choose_action">Choose installer</string>
+    <string name="install_ask_title">Ask which installer every time</string>
+    <string name="install_ask_summary">Choose the installer for each build instead of always using one.</string>
+    <string name="install_section_ask">Ask every time</string>
 
     <string name="settings_title">Settings</string>
     <string name="settings_back">Back</string>

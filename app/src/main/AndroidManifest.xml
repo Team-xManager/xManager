@@ -17,6 +17,20 @@
             <action android:name="android.intent.action.MAIN" />
             <category android:name="android.intent.category.LAUNCHER" />
         </intent>
+        <!-- Android 11+ also hides the installer apps already on the phone.
+             Without these two the Settings picker comes back empty. -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:mimeType="application/vnd.android.package-archive" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.INSTALL_PACKAGE" />
+            <data android:scheme="file" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.INSTALL_PACKAGE" />
+            <data android:scheme="content" />
+        </intent>
     </queries>
 
     <!-- allowBackup is off on purpose: the backup would carry the download
@@ -48,6 +62,19 @@
             android:exported="false"
             android:launchMode="singleTop"
             android:theme="@style/Theme.XManager.Starting" />
+
+        <!-- Hands one downloaded APK to the installer the user picked. Only
+             the downloads folder is exposed, and only when the choice is a
+             third-party app; the built-in path never uses this. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
 
         <activity-alias
             android:name=".LauncherDefault"

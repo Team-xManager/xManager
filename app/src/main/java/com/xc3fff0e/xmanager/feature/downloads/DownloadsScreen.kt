@@ -4,6 +4,7 @@ import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -42,6 +43,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -49,6 +51,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.colorResource
@@ -66,11 +69,13 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
 import com.xc3fff0e.xmanager.R
 import com.xc3fff0e.xmanager.core.designsystem.RevealItem
+import com.xc3fff0e.xmanager.core.designsystem.XDialog
 import com.xc3fff0e.xmanager.core.designsystem.XManagerColors
 import com.xc3fff0e.xmanager.core.util.formatBytes
 import com.xc3fff0e.xmanager.core.util.formatEta
 import com.xc3fff0e.xmanager.core.util.formatSpeed
 import com.xc3fff0e.xmanager.data.install.InstallState
+import com.xc3fff0e.xmanager.data.install.InstallerApp
 import com.xc3fff0e.xmanager.data.install.Ownership
 import com.xc3fff0e.xmanager.domain.model.DownloadStatus
 import com.xc3fff0e.xmanager.domain.model.DownloadTask
@@ -90,6 +95,8 @@ fun DownloadsScreen(
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     var confirmClear by remember { mutableStateOf(false) }
+    // The row waiting on the "ask every time" chooser, if any.
+    var chooserTask by remember { mutableStateOf<DownloadTask?>(null) }
 
     // The user may have just granted "install unknown apps" in system
     // settings. That screen pauses the app without closing this one, so a
@@ -165,10 +172,25 @@ fun DownloadsScreen(
                         onRetry = { viewModel.resume(task) },
                         onUninstall = { viewModel.uninstall(task) },
                         onOpen = { viewModel.openApp(task) },
+                        onChooseInstaller = { chooserTask = task },
                     )
                 }
             }
         }
+    }
+
+    val pendingChoice = chooserTask
+    if (pendingChoice != null) {
+        InstallerChooser(
+            task = pendingChoice,
+            apps = state.chooserApps,
+            onLoad = viewModel::loadChooserApps,
+            onDismiss = { chooserTask = null },
+            onPick = { packageName ->
+                chooserTask = null
+                viewModel.installWith(pendingChoice, packageName)
+            },
+        )
     }
 
     if (confirmClear) {
@@ -211,6 +233,126 @@ fun DownloadsScreen(
             },
             containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
         )
+    }
+}
+
+/**
+ * "Ask which installer every time": a dialog listing the built-in installer
+ * and every installer app on the phone. Picking one hands this build over and
+ * nothing is remembered, so the next install asks again.
+ */
+@Composable
+private fun InstallerChooser(
+    task: DownloadTask,
+    apps: List<InstallerApp>?,
+    onLoad: () -> Unit,
+    onDismiss: () -> Unit,
+    onPick: (String) -> Unit,
+) {
+    LaunchedEffect(Unit) { onLoad() }
+
+    XDialog(
+        onDismissRequest = onDismiss,
+        title = stringResource(R.string.install_chooser_title),
+        dismissText = stringResource(R.string.action_cancel),
+        onDismiss = onDismiss,
+    ) {
+        Column(modifier = Modifier.fillMaxWidth()) {
+            Text(
+                text = stringResource(R.string.install_chooser_body),
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(bottom = 6.dp),
+            )
+            ChooserChoice(
+                title = stringResource(R.string.install_built_in_title),
+                subtitle = stringResource(R.string.install_built_in_summary),
+                icon = null,
+                onClick = { onPick("") },
+            )
+            if (apps == null) {
+                Text(
+                    text = stringResource(R.string.install_apps_loading),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(vertical = 14.dp),
+                )
+            } else {
+                apps.forEach { app ->
+                    ChooserChoice(
+                        title = app.label,
+                        subtitle = app.packageName,
+                        icon = app.icon,
+                        onClick = { onPick(app.packageName) },
+                    )
+                }
+            }
+        }
+    }
+}
+
+/** One row inside the chooser: icon (apps only), label and package name. */
+@Composable
+private fun ChooserChoice(
+    title: String,
+    subtitle: String,
+    icon: ImageBitmap?,
+    onClick: () -> Unit,
+) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(12.dp))
+            .clickable(onClick = onClick)
+            .padding(horizontal = 8.dp, vertical = 10.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        Box(
+            modifier = Modifier
+                .size(36.dp)
+                .clip(RoundedCornerShape(10.dp))
+                .background(MaterialTheme.colorScheme.surface),
+            contentAlignment = Alignment.Center,
+        ) {
+            if (icon != null) {
+                Image(
+                    bitmap = icon,
+                    contentDescription = null,
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier
+                        .size(36.dp)
+                        .clip(RoundedCornerShape(10.dp)),
+                )
+            } else {
+                Icon(
+                    imageVector = Icons.Filled.Download,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.size(InlineIconSize),
+                )
+            }
+        }
+        Column(modifier = Modifier.weight(1f)) {
+            Text(
+                text = title,
+                style = MaterialTheme.typography.titleSmall,
+                fontWeight = FontWeight.Bold,
+                color = MaterialTheme.colorScheme.onSurface,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
+            Text(
+                text = subtitle,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
+        }
     }
 }
 
@@ -388,6 +530,7 @@ private fun HistoryCard(
     onRetry: () -> Unit,
     onUninstall: () -> Unit,
     onOpen: () -> Unit,
+    onChooseInstaller: () -> Unit,
 ) {
     Card(
         modifier = Modifier.fillMaxWidth(),
@@ -425,6 +568,7 @@ private fun HistoryCard(
                     onGrant = onGrant,
                     onUninstall = onUninstall,
                     onOpen = onOpen,
+                    onChooseInstaller = onChooseInstaller,
                 )
 
                 DownloadStatus.FAILED -> {
@@ -460,6 +604,7 @@ private fun CompletedFooter(
     onGrant: () -> Unit,
     onUninstall: () -> Unit,
     onOpen: () -> Unit,
+    onChooseInstaller: () -> Unit,
 ) {
     when (installState) {
         is InstallState.Installed -> {
@@ -504,6 +649,32 @@ private fun CompletedFooter(
             filled = true,
             enabled = false,
             busy = true,
+        )
+
+        is InstallState.HandedOff -> {
+            // The chosen installer app has the file now, so the rest of the
+            // install happens in its screens rather than in this row.
+            MessageCard(
+                tone = MaterialTheme.colorScheme.primary,
+                icon = Icons.Filled.CheckCircle,
+                text = stringResource(R.string.install_handed_off, installState.installerLabel),
+            )
+            Spacer(Modifier.height(12.dp))
+            PillButton(
+                icon = Icons.Filled.Download,
+                label = stringResource(R.string.action_retry),
+                onClick = onInstall,
+                filled = false,
+            )
+        }
+
+        // "Ask every time" is on: the row waits for the user to say which
+        // installer takes this build.
+        InstallState.AskingInstall -> PillButton(
+            icon = Icons.Filled.Download,
+            label = stringResource(R.string.install_choose_action),
+            onClick = onChooseInstaller,
+            filled = true,
         )
 
         InstallState.NeedsPermission -> {

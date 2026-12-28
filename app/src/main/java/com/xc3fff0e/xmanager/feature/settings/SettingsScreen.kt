@@ -52,6 +52,7 @@ import com.xc3fff0e.xmanager.core.designsystem.RevealItem
 import com.xc3fff0e.xmanager.core.designsystem.drillEnter
 import com.xc3fff0e.xmanager.core.designsystem.drillExit
 import com.xc3fff0e.xmanager.core.util.findActivity
+import com.xc3fff0e.xmanager.data.settings.InstallMode
 
 @Composable
 fun SettingsScreen(
@@ -79,22 +80,49 @@ fun SettingsScreen(
     val updateState by viewModel.updateState.collectAsStateWithLifecycle()
     val unrestricted by viewModel.unrestricted.collectAsStateWithLifecycle()
     val releaseNotes by viewModel.releaseNotes.collectAsStateWithLifecycle()
+    val installMode by viewModel.installMode.collectAsStateWithLifecycle()
+    val installerPackage by viewModel.installerPackage.collectAsStateWithLifecycle()
+    val installerApps by viewModel.installerApps.collectAsStateWithLifecycle()
 
     var openSectionName by rememberSaveable { mutableStateOf<String?>(null) }
     val openSection = openSectionName?.let { name ->
         SettingsSection.entries.firstOrNull { it.name == name }
     }
 
+    // The Installation page is a drill-down inside Advanced, so it sits beside
+    // the open section rather than becoming a fifth card on the landing.
+    var openInstallation by rememberSaveable { mutableStateOf(false) }
+
     // Switching language rebuilds the activity so the new locale is applied.
     val appContext = LocalContext.current
     val activity = appContext.findActivity()
     val openLink = rememberOpenLink()
     val initialLanguage = remember { language }
+
+    // The Advanced card shows the chosen installer's name, so the app list is
+    // read once as soon as Settings opens rather than only on the inner page.
+    LaunchedEffect(Unit) {
+        if (installMode == InstallMode.EXTERNAL && installerPackage.isNotBlank()) {
+            viewModel.loadInstallerApps()
+        }
+    }
     LaunchedEffect(language) {
         if (language != initialLanguage) activity?.recreate()
     }
 
     BackHandler(enabled = openSection != null) { openSectionName = null }
+
+    // Read the phone's installer apps on the way in, so the page never shows a
+    // stale list even after an app was installed or removed.
+    LaunchedEffect(openInstallation) {
+        if (openInstallation) viewModel.loadInstallerApps(force = true)
+    }
+    // Back leaves the Installation page first, never the whole Settings tab.
+    // Registered after the section handler, so it wins while the page is open.
+    BackHandler(enabled = openInstallation) { openInstallation = false }
+
+    // The page itself is animated inside the section below, so it slides in and
+    // out the same way the sections do instead of cutting hard.
 
     AnimatedContent(
         targetState = openSection,
@@ -110,70 +138,105 @@ fun SettingsScreen(
         if (section == null) {
             SettingsLanding(onOpen = { openSectionName = it.name })
         } else {
-            SectionScaffold(section = section, onBack = { openSectionName = null }) {
-                when (section) {
-                    SettingsSection.General -> generalSection(
-                        themeMode = themeMode,
-                        onThemeMode = viewModel::setThemeMode,
-                        accent = accent,
-                        onAccent = viewModel::setAccent,
-                        dynamicColor = dynamicColor,
-                        onDynamicColor = viewModel::setDynamicColor,
-                        wifiOnly = wifiOnly,
-                        onWifiOnly = viewModel::setWifiOnly,
-                        language = language,
-                        onLanguage = viewModel::setLanguage,
-                        homeSort = homeSort,
-                        onHomeSort = viewModel::setHomeSort,
-                        downloadSort = downloadSort,
-                        onDownloadSort = viewModel::setDownloadSort,
-                        versionSort = versionSort,
-                        onVersionSort = viewModel::setVersionSort,
+            // Installation is a drill-down inside Advanced, so it gets the same
+            // slide a section gets when it opens and closes.
+            AnimatedContent(
+                targetState = openInstallation,
+                transitionSpec = {
+                    if (targetState) {
+                        drillEnter() togetherWith fadeOut(tween(140))
+                    } else {
+                        fadeIn(tween(180)) togetherWith drillExit()
+                    }
+                },
+                label = "settingsInstallPage",
+            ) { showingInstall ->
+                if (showingInstall) {
+                    InstallationPage(
+                        mode = installMode,
+                        installerPackage = installerPackage,
+                        apps = if (installerApps.loading) null else installerApps.apps,
+                        failed = installerApps.failed,
+                        onBack = { openInstallation = false },
+                        onUseBuiltIn = viewModel::useBuiltInInstaller,
+                        onPickApp = viewModel::pickInstaller,
+                        onAskEveryTime = viewModel::setAskInstaller,
                     )
-                    SettingsSection.Updates -> updatesSection(
-                        updateNotifications = updateNotifications,
-                        onUpdateNotifications = viewModel::setUpdateNotifications,
-                        launchCheck = launchCheck,
-                        onLaunchCheck = viewModel::setLaunchCheck,
-                        lastCheckedAt = lastCheckedAt,
-                        lastSeenRelease = lastSeenRelease,
-                        lastNotifiedRelease = lastNotifiedRelease,
-                        updateState = updateState,
-                        onCheck = viewModel::checkForUpdates,
-                        onDownloadUpdate = {
-                            if (viewModel.downloadUpdate()) {
-                                onUpdateDownloadStarted()
-                            } else {
-                                // No APK asset on the release: send the user to
-                                // the release page instead of a dead button.
-                                updateState.latestUrl?.let { openLink(it) }
-                            }
-                        },
-                        releaseNotes = releaseNotes,
-                        onLoadReleaseNotes = viewModel::loadReleaseNotes,
-                    )
-                    SettingsSection.Advanced -> advancedSection(
-                        bannerAds = bannerAds,
-                        onBannerAds = viewModel::setBannerAds,
-                        interstitialAds = interstitialAds,
-                        onInterstitialAds = viewModel::setInterstitialAds,
-                        rewardedAds = rewardedAds,
-                        onRewardedAds = viewModel::setRewardedAds,
-                        updateNotifications = updateNotifications,
-                        onUpdateNotifications = viewModel::setUpdateNotifications,
-                        customUrls = customUrls,
-                        onSaveUrls = viewModel::saveCustomUrls,
-                        onExportBackup = viewModel::exportBackupJson,
-                        onImportBackup = viewModel::importBackupJson,
-                        onClear = viewModel::clearDownloads,
-                        onStatus = viewModel::reportStatus,
-                        status = status,
-                        onConsumeStatus = viewModel::consumeStatus,
-                        unrestricted = unrestricted,
-                        onRefreshBattery = viewModel::refreshBatteryState,
-                        report = viewModel::buildReport,
-                    )
-                    SettingsSection.About -> aboutSection(viewModel = viewModel)
+                } else {
+                    SectionScaffold(section = section, onBack = { openSectionName = null }) {
+                        when (section) {
+                            SettingsSection.General -> generalSection(
+                                themeMode = themeMode,
+                                onThemeMode = viewModel::setThemeMode,
+                                accent = accent,
+                                onAccent = viewModel::setAccent,
+                                dynamicColor = dynamicColor,
+                                onDynamicColor = viewModel::setDynamicColor,
+                                wifiOnly = wifiOnly,
+                                onWifiOnly = viewModel::setWifiOnly,
+                                language = language,
+                                onLanguage = viewModel::setLanguage,
+                                homeSort = homeSort,
+                                onHomeSort = viewModel::setHomeSort,
+                                downloadSort = downloadSort,
+                                onDownloadSort = viewModel::setDownloadSort,
+                                versionSort = versionSort,
+                                onVersionSort = viewModel::setVersionSort,
+                            )
+                            SettingsSection.Updates -> updatesSection(
+                                updateNotifications = updateNotifications,
+                                onUpdateNotifications = viewModel::setUpdateNotifications,
+                                launchCheck = launchCheck,
+                                onLaunchCheck = viewModel::setLaunchCheck,
+                                lastCheckedAt = lastCheckedAt,
+                                lastSeenRelease = lastSeenRelease,
+                                lastNotifiedRelease = lastNotifiedRelease,
+                                updateState = updateState,
+                                onCheck = viewModel::checkForUpdates,
+                                onDownloadUpdate = {
+                                    if (viewModel.downloadUpdate()) {
+                                        onUpdateDownloadStarted()
+                                    } else {
+                                        // No APK asset on the release: send the user to
+                                        // the release page instead of a dead button.
+                                        updateState.latestUrl?.let { openLink(it) }
+                                    }
+                                },
+                                releaseNotes = releaseNotes,
+                                onLoadReleaseNotes = viewModel::loadReleaseNotes,
+                            )
+                            SettingsSection.Advanced -> advancedSection(
+                                bannerAds = bannerAds,
+                                onBannerAds = viewModel::setBannerAds,
+                                interstitialAds = interstitialAds,
+                                onInterstitialAds = viewModel::setInterstitialAds,
+                                rewardedAds = rewardedAds,
+                                onRewardedAds = viewModel::setRewardedAds,
+                                updateNotifications = updateNotifications,
+                                onUpdateNotifications = viewModel::setUpdateNotifications,
+                                customUrls = customUrls,
+                                onSaveUrls = viewModel::saveCustomUrls,
+                                onExportBackup = viewModel::exportBackupJson,
+                                onImportBackup = viewModel::importBackupJson,
+                                onClear = viewModel::clearDownloads,
+                                onStatus = viewModel::reportStatus,
+                                status = status,
+                                onConsumeStatus = viewModel::consumeStatus,
+                                unrestricted = unrestricted,
+                                onRefreshBattery = viewModel::refreshBatteryState,
+                                report = viewModel::buildReport,
+                                installMode = installMode,
+                                installerLabel = installerApps.apps
+                                    .firstOrNull { it.packageName == installerPackage }
+                                    ?.label,
+                                onOpenInstaller = {
+                                    openInstallation = true
+                                    viewModel.loadInstallerApps()
+                                },
+                            )
+                            SettingsSection.About -> aboutSection(viewModel = viewModel)
+                        }
+                    }
                 }
             }
         }
