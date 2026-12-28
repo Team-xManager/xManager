@@ -54,7 +54,7 @@
     <string name="settings_back">Буцах</string>
     <string name="settings_save">Хадгалах</string>
 
-    <!-- Section cards, wording follows HYDRV -->
+    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Ерөнхий</string>
     <string name="settings_general_subtitle">Загвар болон жагсаалтын тохиргоо</string>
     <string name="settings_updates_title">Шинэчлэлт</string>
@@ -161,7 +161,7 @@
     <string name="about_licenses_title">Номын сан ба талархал</string>
     <string name="about_licenses_summary">xManager-ийг ажиллуулж буй нээлттэй эхийн хэрэгсэл, бүрэлдэхүүн хэсгүүдийг үзнэ үү.</string>
 
-    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Хамгийн сүүлд шалгасан: %1$s</string>
     <string name="updates_last_seen">Хамгийн сүүлд харсан хувилбар: %1$s</string>
@@ -203,7 +203,7 @@
     <string name="update_dialog_update">Шинэчлэх</string>
     <string name="update_dialog_later">Дараа</string>
 
-    <!-- About (HYDRV copy) -->
+    <!-- About (xManager copy) -->
     <string name="about_section_title">%1$s-ийн тухай</string>
     <string name="about_section_body">Бүх өөрчлөгдсөн хувилбаруудыг үзэж, гарын үсэгтэй таталтыг удирдана уу.</string>
     <string name="about_quick_links">Хурдан холбоос</string>

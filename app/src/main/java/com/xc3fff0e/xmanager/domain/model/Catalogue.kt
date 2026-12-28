@@ -3,7 +3,7 @@ package com.xc3fff0e.xmanager.domain.model
 /**
  * Which patched build family a row belongs to.
  *
- * [STANDARD] is what the HYDRV array format gives us (one app, no variants).
+ * [STANDARD] is what the xManager array format gives us (one app, no variants).
  * The other five mirror the arrays of xManager's legacy flat catalogue.
  */
 enum class VariantKind {
@@ -17,7 +17,7 @@ enum class VariantKind {
 
 /** Which backend JSON shape the catalogue was decoded from. */
 enum class CatalogueShape {
-    HYDRV,
+    XMANAGER,
     XMANAGER_LEGACY,
     UNKNOWN,
 }
@@ -45,7 +45,7 @@ data class PatchedVersion(
         }
 
     /**
-     * HYDRV hands out short-lived `/token/` links that must be resolved to a
+     * xManager hands out short-lived `/token/` links that must be resolved to a
      * real file before downloading. Phase 4 uses this to pick the right path.
      */
     val isTokenUrl: Boolean
@@ -71,7 +71,7 @@ data class CatalogueApp(
 
 /**
  * Scalar fields from xManager's legacy root object. Everything is optional:
- * a HYDRV catalogue simply leaves them at their defaults.
+ * an xManager catalogue simply leaves them at their defaults.
  */
 data class RemoteMeta(
     val maintenance: Boolean = false,
@@ -95,7 +95,7 @@ data class Catalogue(
     val sourceUrl: String? = null,
     val fetchedAtMillis: Long = System.currentTimeMillis(),
     val fromCache: Boolean = false,
-    /** Legacy `Patched_Changelogs` entries; empty for HYDRV catalogues. */
+    /** Legacy `Patched_Changelogs` entries; empty for xManager catalogues. */
     val changelogs: List<String> = emptyList(),
 ) {
     val isEmpty: Boolean

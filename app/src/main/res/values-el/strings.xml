@@ -54,7 +54,7 @@
     <string name="settings_back">Πίσω</string>
     <string name="settings_save">Αποθήκευση</string>
 
-    <!-- Section cards, wording follows HYDRV -->
+    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Γενικά</string>
     <string name="settings_general_subtitle">Προτιμήσεις θέματος και λιστών</string>
     <string name="settings_updates_title">Ενημερώσεις</string>
@@ -161,7 +161,7 @@
     <string name="about_licenses_title">Βιβλιοθήκες και αναγνωρίσεις</string>
     <string name="about_licenses_summary">Δείτε τα εργαλεία ανοικτού κώδικα και τα στοιχεία που κινούν το xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Τελευταίος έλεγχος: %1$s</string>
     <string name="updates_last_seen">Τελευταία έκδοση που εμφανίστηκε: %1$s</string>
@@ -203,7 +203,7 @@
     <string name="update_dialog_update">Ενημέρωση</string>
     <string name="update_dialog_later">Αργότερα</string>
 
-    <!-- About (HYDRV copy) -->
+    <!-- About (xManager copy) -->
     <string name="about_section_title">Σχετικά με το %1$s</string>
     <string name="about_section_body">Περιηγηθείτε σε όλες τις τροποποιημένες εκδόσεις και διαχειριστείτε τις υπογεγραμμένες λήψεις.</string>
     <string name="about_quick_links">Γρήγοροι σύνδεσμοι</string>

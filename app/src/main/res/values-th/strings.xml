@@ -54,7 +54,7 @@
     <string name="settings_back">ย้อนกลับ</string>
     <string name="settings_save">บันทึก</string>
 
-    <!-- Section cards, wording follows HYDRV -->
+    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">ทั่วไป</string>
     <string name="settings_general_subtitle">ธีมและการตั้งค่ารายการ</string>
     <string name="settings_updates_title">การอัปเดต</string>
@@ -161,7 +161,7 @@
     <string name="about_licenses_title">ไลบรารีและเครดิต</string>
     <string name="about_licenses_summary">ดูเครื่องมือและคอมโพเนนต์โอเพนซอร์สที่ขับเคลื่อน xManager</string>
 
-    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">ตรวจสอบล่าสุด: %1$s</string>
     <string name="updates_last_seen">รีลีสที่เห็นล่าสุด: %1$s</string>
@@ -203,7 +203,7 @@
     <string name="update_dialog_update">อัปเดต</string>
     <string name="update_dialog_later">ไว้ทีหลัง</string>
 
-    <!-- About (HYDRV copy) -->
+    <!-- About (xManager copy) -->
     <string name="about_section_title">เกี่ยวกับ %1$s</string>
     <string name="about_section_body">เรียกดูรีลีสที่ดัดแปลงทั้งหมดและจัดการการดาวน์โหลดที่ลงนามแล้ว</string>
     <string name="about_quick_links">ลิงก์ด่วน</string>

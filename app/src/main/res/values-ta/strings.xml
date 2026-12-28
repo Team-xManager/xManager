@@ -54,7 +54,7 @@
     <string name="settings_back">பின்செல்</string>
     <string name="settings_save">சேமி</string>
 
-    <!-- Section cards, wording follows HYDRV -->
+    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">பொது</string>
     <string name="settings_general_subtitle">தீம் மற்றும் பட்டியல் விருப்பங்கள்</string>
     <string name="settings_updates_title">புதுப்பிப்புகள்</string>
@@ -161,7 +161,7 @@
     <string name="about_licenses_title">நூலகங்கள் மற்றும் நன்றிகள்</string>
     <string name="about_licenses_summary">xManager ஐ இயக்கும் திறந்த மூல கருவிகளையும் கூறுகளையும் பார்க்கவும்.</string>
 
-    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">கடைசியாகச் சரிபார்த்தது: %1$s</string>
     <string name="updates_last_seen">கடைசியாகப் பார்த்த வெளியீடு: %1$s</string>
@@ -203,7 +203,7 @@
     <string name="update_dialog_update">புதுப்பி</string>
     <string name="update_dialog_later">பின்னர்</string>
 
-    <!-- About (HYDRV copy) -->
+    <!-- About (xManager copy) -->
     <string name="about_section_title">%1$s பற்றி</string>
     <string name="about_section_body">மாற்றியமைக்கப்பட்ட அனைத்து வெளியீடுகளையும் உலாவி, கையொப்பமிட்ட பதிவிறக்கங்களை நிர்வகிக்கவும்.</string>
     <string name="about_quick_links">விரைவு இணைப்புகள்</string>

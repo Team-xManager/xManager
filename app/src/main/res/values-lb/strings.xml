@@ -54,7 +54,7 @@
     <string name="settings_back">Zréck</string>
     <string name="settings_save">Späicheren</string>
 
-    <!-- Section cards, wording follows HYDRV -->
+    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Allgemeng</string>
     <string name="settings_general_subtitle">Thema an Lëschtastellungen</string>
     <string name="settings_updates_title">Updates</string>
@@ -161,7 +161,7 @@
     <string name="about_licenses_title">Bibliothéiken an Crédits</string>
     <string name="about_licenses_summary">Duerch d\'Open-Source-Werkzeig an -Komponente bléckelen, déi xManager undreiwen.</string>
 
-    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Lescht gepréift: %1$s</string>
     <string name="updates_last_seen">Lescht gesinn Release: %1$s</string>
@@ -203,7 +203,7 @@
     <string name="update_dialog_update">Aktualiséieren</string>
     <string name="update_dialog_later">Méi spéit</string>
 
-    <!-- About (HYDRV copy) -->
+    <!-- About (xManager copy) -->
     <string name="about_section_title">Iwwer %1$s</string>
     <string name="about_section_body">All geännert Release duerchbléckelen an ënnerschriwwen Downloads verwalten.</string>
     <string name="about_quick_links">Séier Linken</string>

@@ -54,7 +54,7 @@
     <string name="settings_back">തിരികെ</string>
     <string name="settings_save">സേവ് ചെയ്യുക</string>
 
-    <!-- Section cards, wording follows HYDRV -->
+    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">പൊതുവായത്</string>
     <string name="settings_general_subtitle">തീമും പട്ടിക മുൻഗണനകളും</string>
     <string name="settings_updates_title">അപ്ഡേറ്റുകൾ</string>
@@ -161,7 +161,7 @@
     <string name="about_licenses_title">ലൈബ്രറികളും നന്ദിയും</string>
     <string name="about_licenses_summary">xManager-നെ പ്രവർത്തിപ്പിക്കുന്ന ഓപ്പൺ സോഴ്സ് ഉപകരണങ്ങളും ഘടകങ്ങളും കാണുക.</string>
 
-    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">അവസാനം പരിശോധിച്ചത്: %1$s</string>
     <string name="updates_last_seen">അവസാനം കണ്ട റിലീസ്: %1$s</string>
@@ -203,7 +203,7 @@
     <string name="update_dialog_update">അപ്ഡേറ്റ് ചെയ്യുക</string>
     <string name="update_dialog_later">പിന്നീട്</string>
 
-    <!-- About (HYDRV copy) -->
+    <!-- About (xManager copy) -->
     <string name="about_section_title">%1$s-നെക്കുറിച്ച്</string>
     <string name="about_section_body">മാറ്റം വരുത്തിയ എല്ലാ റിലീസുകളും ബ്രൗസ് ചെയ്ത് സൈൻ ചെയ്ത ഡൗൺലോഡുകൾ നിയന്ത്രിക്കുക.</string>
     <string name="about_quick_links">പെട്ടെന്നുള്ള ലിങ്കുകൾ</string>

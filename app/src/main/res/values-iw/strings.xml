@@ -54,7 +54,7 @@
     <string name="settings_back">חזרה</string>
     <string name="settings_save">שמור</string>
 
-    <!-- Section cards, wording follows HYDRV -->
+    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">כללי</string>
     <string name="settings_general_subtitle">העדפות ערכת נושא ורשימות</string>
     <string name="settings_updates_title">עדכונים</string>
@@ -161,7 +161,7 @@
     <string name="about_licenses_title">ספריות וקרדיטים</string>
     <string name="about_licenses_summary">עיינו בכלים וברכיבים בקוד הפתוח שמפעילים את xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">נבדק לאחרונה: %1$s</string>
     <string name="updates_last_seen">הגרסה האחרונה שנראתה: %1$s</string>
@@ -203,7 +203,7 @@
     <string name="update_dialog_update">עדכן</string>
     <string name="update_dialog_later">מאוחר יותר</string>
 
-    <!-- About (HYDRV copy) -->
+    <!-- About (xManager copy) -->
     <string name="about_section_title">אודות %1$s</string>
     <string name="about_section_body">עיינו בכל הגרסאות ששונו ונהלו הורדות חתומות.</string>
     <string name="about_quick_links">קישורים מהירים</string>

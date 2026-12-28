@@ -54,7 +54,7 @@
     <string name="settings_back">Назад</string>
     <string name="settings_save">Зберегти</string>
 
-    <!-- Section cards, wording follows HYDRV -->
+    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Загальні</string>
     <string name="settings_general_subtitle">Тема та параметри списків</string>
     <string name="settings_updates_title">Оновлення</string>
@@ -161,7 +161,7 @@
     <string name="about_licenses_title">Бібліотеки та подяки</string>
     <string name="about_licenses_summary">Перегляньте відкриті інструменти та компоненти, на яких працює xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Остання перевірка: %1$s</string>
     <string name="updates_last_seen">Останній побачений реліз: %1$s</string>
@@ -203,7 +203,7 @@
     <string name="update_dialog_update">Оновити</string>
     <string name="update_dialog_later">Пізніше</string>
 
-    <!-- About (HYDRV copy) -->
+    <!-- About (xManager copy) -->
     <string name="about_section_title">Про %1$s</string>
     <string name="about_section_body">Переглядайте всі змінені релізи та керуйте завантаженнями з підписом.</string>
     <string name="about_quick_links">Швидкі посилання</string>

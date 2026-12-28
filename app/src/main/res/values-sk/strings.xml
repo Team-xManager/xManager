@@ -54,7 +54,7 @@
     <string name="settings_back">Späť</string>
     <string name="settings_save">Uložiť</string>
 
-    <!-- Section cards, wording follows HYDRV -->
+    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Všeobecné</string>
     <string name="settings_general_subtitle">Téma a nastavenia zoznamov</string>
     <string name="settings_updates_title">Aktualizácie</string>
@@ -161,7 +161,7 @@
     <string name="about_licenses_title">Knižnice a zásluhy</string>
     <string name="about_licenses_summary">Prezri si open source nástroje a komponenty, ktoré poháňajú xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Posledná kontrola: %1$s</string>
     <string name="updates_last_seen">Posledné videné vydanie: %1$s</string>
@@ -203,7 +203,7 @@
     <string name="update_dialog_update">Aktualizovať</string>
     <string name="update_dialog_later">Neskôr</string>
 
-    <!-- About (HYDRV copy) -->
+    <!-- About (xManager copy) -->
     <string name="about_section_title">O %1$s</string>
     <string name="about_section_body">Prehliadaj všetky upravené vydania a spravuj podpísané sťahovania.</string>
     <string name="about_quick_links">Rýchle odkazy</string>

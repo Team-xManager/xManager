@@ -54,7 +54,7 @@
     <string name="settings_back">Terug</string>
     <string name="settings_save">Opslaan</string>
 
-    <!-- Section cards, wording follows HYDRV -->
+    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Algemeen</string>
     <string name="settings_general_subtitle">Thema en lijstvoorkeuren</string>
     <string name="settings_updates_title">Updates</string>
@@ -161,7 +161,7 @@
     <string name="about_licenses_title">Bibliotheken en credits</string>
     <string name="about_licenses_summary">Blader door de opensourcehulpmiddelen en -componenten achter xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Laatst gecontroleerd: %1$s</string>
     <string name="updates_last_seen">Laatst geziene release: %1$s</string>
@@ -203,7 +203,7 @@
     <string name="update_dialog_update">Bijwerken</string>
     <string name="update_dialog_later">Later</string>
 
-    <!-- About (HYDRV copy) -->
+    <!-- About (xManager copy) -->
     <string name="about_section_title">Over %1$s</string>
     <string name="about_section_body">Blader door alle aangepaste releases en beheer ondertekende downloads.</string>
     <string name="about_quick_links">Snelkoppelingen</string>

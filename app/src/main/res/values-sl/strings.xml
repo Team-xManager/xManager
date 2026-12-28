@@ -54,7 +54,7 @@
     <string name="settings_back">Nazaj</string>
     <string name="settings_save">Shrani</string>
 
-    <!-- Section cards, wording follows HYDRV -->
+    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Splošno</string>
     <string name="settings_general_subtitle">Tema in nastavitve seznamov</string>
     <string name="settings_updates_title">Posodobitve</string>
@@ -161,7 +161,7 @@
     <string name="about_licenses_title">Knjižnice in zahvale</string>
     <string name="about_licenses_summary">Prebrskaj odprtokodna orodja in komponente, ki poganjajo xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Nazadnje preverjeno: %1$s</string>
     <string name="updates_last_seen">Nazadnje videna izdaja: %1$s</string>
@@ -203,7 +203,7 @@
     <string name="update_dialog_update">Posodobi</string>
     <string name="update_dialog_later">Pozneje</string>
 
-    <!-- About (HYDRV copy) -->
+    <!-- About (xManager copy) -->
     <string name="about_section_title">O %1$s</string>
     <string name="about_section_body">Prebrskaj vse spremenjene izdaje in upravljaj podpisane prenose.</string>
     <string name="about_quick_links">Hitre povezave</string>

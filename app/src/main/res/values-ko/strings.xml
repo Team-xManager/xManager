@@ -54,7 +54,7 @@
     <string name="settings_back">뒤로</string>
     <string name="settings_save">저장</string>
 
-    <!-- Section cards, wording follows HYDRV -->
+    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">일반</string>
     <string name="settings_general_subtitle">테마 및 목록 환경설정</string>
     <string name="settings_updates_title">업데이트</string>
@@ -161,7 +161,7 @@
     <string name="about_licenses_title">라이브러리 및 크레딧</string>
     <string name="about_licenses_summary">xManager를 뒷받침하는 오픈 소스 도구와 구성 요소를 살펴보세요.</string>
 
-    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">마지막 확인: %1$s</string>
     <string name="updates_last_seen">마지막으로 확인한 릴리스: %1$s</string>
@@ -203,7 +203,7 @@
     <string name="update_dialog_update">업데이트</string>
     <string name="update_dialog_later">나중에</string>
 
-    <!-- About (HYDRV copy) -->
+    <!-- About (xManager copy) -->
     <string name="about_section_title">%1$s 정보</string>
     <string name="about_section_body">수정된 모든 릴리스를 살펴보고 서명된 다운로드를 관리합니다.</string>
     <string name="about_quick_links">바로 가기</string>

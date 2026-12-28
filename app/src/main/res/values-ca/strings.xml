@@ -54,7 +54,7 @@
     <string name="settings_back">Enrere</string>
     <string name="settings_save">Desa</string>
 
-    <!-- Section cards, wording follows HYDRV -->
+    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">General</string>
     <string name="settings_general_subtitle">Tema i preferències de les llistes</string>
     <string name="settings_updates_title">Actualitzacions</string>
@@ -161,7 +161,7 @@
     <string name="about_licenses_title">Biblioteques i crèdits</string>
     <string name="about_licenses_summary">Explora les eines i components de codi obert que fan funcionar xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Darrera comprovació: %1$s</string>
     <string name="updates_last_seen">Darrera versió vista: %1$s</string>
@@ -203,7 +203,7 @@
     <string name="update_dialog_update">Actualitza</string>
     <string name="update_dialog_later">Més tard</string>
 
-    <!-- About (HYDRV copy) -->
+    <!-- About (xManager copy) -->
     <string name="about_section_title">Quant a %1$s</string>
     <string name="about_section_body">Explora totes les versions modificades i gestiona les descàrregues signades.</string>
     <string name="about_quick_links">Enllaços ràpids</string>

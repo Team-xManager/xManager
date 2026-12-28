@@ -54,7 +54,7 @@
     <string name="settings_back">ආපසු</string>
     <string name="settings_save">සුරකින්න</string>
 
-    <!-- Section cards, wording follows HYDRV -->
+    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">සාමාන්‍ය</string>
     <string name="settings_general_subtitle">තේමාව සහ ලැයිස්තු මනාප</string>
     <string name="settings_updates_title">යාවත්කාලීන</string>
@@ -161,7 +161,7 @@
     <string name="about_licenses_title">පුස්තකාල සහ කෘතඥතා</string>
     <string name="about_licenses_summary">xManager බලගන්වන විවෘත මූලාශ්‍ර මෙවලම් සහ අංග බලන්න.</string>
 
-    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">අවසන් වරට පරීක්ෂා කළේ: %1$s</string>
     <string name="updates_last_seen">අවසන් වරට දුටු නිකුතුව: %1$s</string>
@@ -203,7 +203,7 @@
     <string name="update_dialog_update">යාවත්කාලීන කරන්න</string>
     <string name="update_dialog_later">පසුව</string>
 
-    <!-- About (HYDRV copy) -->
+    <!-- About (xManager copy) -->
     <string name="about_section_title">%1$s පිළිබඳව</string>
     <string name="about_section_body">වෙනස් කරන ලද සියලු නිකුතු පිරික්සා අත්සන් කරන ලද බාගැනීම් කළමනාකරණය කරන්න.</string>
     <string name="about_quick_links">ඉක්මන් සබැඳි</string>

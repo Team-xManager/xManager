@@ -54,7 +54,7 @@
     <string name="settings_back">返回</string>
     <string name="settings_save">保存</string>
 
-    <!-- Section cards, wording follows HYDRV -->
+    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">通用</string>
     <string name="settings_general_subtitle">主题和列表偏好设置</string>
     <string name="settings_updates_title">更新</string>
@@ -161,7 +161,7 @@
     <string name="about_licenses_title">库和鸣谢</string>
     <string name="about_licenses_summary">浏览为 xManager 提供支持的开源工具和组件。</string>
 
-    <!-- Updates hero + toggles (wording follows HYDRV) -->
+    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">上次检查：%1$s</string>
     <string name="updates_last_seen">上次发现的版本：%1$s</string>
@@ -203,7 +203,7 @@
     <string name="update_dialog_update">更新</string>
     <string name="update_dialog_later">稍后</string>
 
-    <!-- About (HYDRV copy) -->
+    <!-- About (xManager copy) -->
     <string name="about_section_title">关于 %1$s</string>
     <string name="about_section_body">浏览所有修改过的版本，并管理带签名的下载。</string>
     <string name="about_quick_links">快速链接</string>
