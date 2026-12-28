@@ -208,6 +208,14 @@ storePassword=your-password
 keyPassword=your-password
 ```
 
+Downloads only work when the link is signed, and the signing key is not in the source. A local build reads it from `secrets.properties` in the project root, next to `keystore.properties`:
+
+```
+downloadSecret=your-secret-here
+```
+
+That file is ignored by git. A build without it still compiles, but it cannot sign links and every download comes back refused. GitHub Actions reads the same value from the `DOWNLOAD_SECRET` repository secret.
+
 GitHub Actions runs the same build on every push to `dev` and `main`. The workflow reads the key from repository secrets, prints the certificate fingerprint in the log, and attaches the finished APK to the run as an artifact. If the secrets are missing it warns and builds unsigned rather than failing.
 
 <h2 align="center">Project structure</h2>

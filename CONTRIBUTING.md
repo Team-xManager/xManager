@@ -43,6 +43,8 @@ Useful checks before you open the pull request:
 
 On Windows use `gradlew.bat assembleRelease`. The build must pass. If you can, also build a debug version and install it, since a compile is not the same as a working app.
 
+If your change touches downloads, you also need a link signing key in `secrets.properties` at the project root. It is not in the repo, so ask a maintainer for the value, and never commit it.
+
 ## Translations
 
 Every language lives in its own folder under `app/src/main/res/`:

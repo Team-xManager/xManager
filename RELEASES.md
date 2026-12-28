@@ -7,7 +7,7 @@ This is the order we use when a build goes out. Follow it top to bottom and noth
 Open `app/build.gradle.kts` and change two lines:
 
 - `versionName` - the name people see, for example `6.1`
-- `versionCode` - a whole number that must always go up, for example `261212`
+- `versionCode` - a whole number that must always go up. The current shape is the date plus the hour, so `26122817` means 2026-12-28, 17:00 UTC
 
 The version code has to stay above the last one that shipped, otherwise Android refuses the upgrade.
 
@@ -38,6 +38,8 @@ Wait for the Android Build workflow to finish green on both branches. It restore
 
 Open the xManager Editor, connect with the Cloudflare token, and add the new APK to the catalogue with its notes. The Editor uploads the file first and then the catalogue, so the app never sees a build that is not there yet.
 
+The Editor signs its own requests with the same link key. It reads that key from `secrets.properties` in the app folder, so the two always match.
+
 ## 7. Check it live
 
 - Open the app and confirm the update card appears
@@ -46,6 +48,7 @@ Open the xManager Editor, connect with the Cloudflare token, and add the new APK
 
 ## Things to remember
 
-- Never commit `keystore.properties`, the `.p12` file or any password. They live in repository secrets only.
+- Never commit `keystore.properties`, the `.p12` file, `secrets.properties` or any password. They live in repository secrets only.
 - Do not delete an old release. People on older builds still need the file that matches their version code.
 - If the build is signed with a different key, stop. Do not publish it.
+- Changing the download link key means a new build. The download Worker holds the current key and the previous one, so older installs keep working until everyone updates. Drop the old key from the Worker only after that.

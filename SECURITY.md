@@ -6,7 +6,8 @@ Only the latest release gets fixes. If you are on an older build, update first a
 
 | Version | Supported |
 | --- | --- |
-| 6.0 | Yes |
+| 6.1 | Yes |
+| 6.0 | No |
 | 5.9 and older | No |
 
 ## Reporting a problem
