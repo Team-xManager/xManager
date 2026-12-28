@@ -54,7 +54,6 @@
     <string name="settings_back">뒤로</string>
     <string name="settings_save">저장</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">일반</string>
     <string name="settings_general_subtitle">테마 및 목록 환경설정</string>
     <string name="settings_updates_title">업데이트</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">정보</string>
     <string name="settings_about_subtitle">앱 정보 및 지원 안내</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">화면 모양</string>
     <string name="settings_theme">테마</string>
     <string name="settings_theme_system">시스템</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">이름순 (A~Z)</string>
     <string name="sort_size">크기순 (큰 것부터)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">실행 시 업데이트 확인</string>
     <string name="updates_launch_check_summary">xManager를 열 때마다 최신 릴리스를 자동으로 확인합니다.</string>
     <string name="updates_launch_message_title">실행 시 업데이트 메시지 표시</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">업데이트 알림</string>
     <string name="update_notifications_summary">앱에 새로운 변경 사항이 생기면 알림 받기</string>
 
-    <!-- Advanced -->
     <string name="backend_title">백엔드</string>
     <string name="backend_summary">앱 카탈로그의 원본 링크 변경</string>
     <string name="settings_backend_body">추가 카탈로그 URL은 기본 내장 URL보다 먼저 시도됩니다.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">해당 백업 파일을 읽을 수 없습니다</string>
     <string name="status_cleared">다운로드를 지웠습니다</string>
 
-    <!-- About -->
     <string name="device_info_title">기기 정보</string>
     <string name="about_tagline">모두의 자유를 위해</string>
     <string name="about_description_title">xManager 정보</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">라이브러리 및 크레딧</string>
     <string name="about_licenses_summary">xManager를 뒷받침하는 오픈 소스 도구와 구성 요소를 살펴보세요.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">마지막 확인: %1$s</string>
     <string name="updates_last_seen">마지막으로 확인한 릴리스: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">GitHub에서 기여자를 불러올 수 없습니다.</string>
     <string name="about_contributors_loading">기여자를 불러오는 중입니다.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">기본</string>
     <string name="settings_value_custom">사용자 지정</string>
     <string name="battery_optimization_value_optimized">최적화됨</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">.json으로 끝나는 https 카탈로그 JSON 링크만 허용됩니다</string>
     <string name="settings_close">닫기</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">새 업데이트가 있습니다</string>
     <string name="update_dialog_installed">현재 버전은 %1$s입니다.</string>
     <string name="update_dialog_download">지금 다운로드</string>
     <string name="update_dialog_update">업데이트</string>
     <string name="update_dialog_later">나중에</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">%1$s 정보</string>
     <string name="about_section_body">수정된 모든 릴리스를 살펴보고 서명된 다운로드를 관리합니다.</string>
     <string name="about_quick_links">바로 가기</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Android 버전: %1$s (%2$d)</string>
     <string name="device_line_arch">지원 아키텍처: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">광고를 불러오는 중…</string>
 
     <string name="action_refresh">새로고침</string>

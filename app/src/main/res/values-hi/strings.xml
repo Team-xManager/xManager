@@ -54,7 +54,6 @@
     <string name="settings_back">वापस</string>
     <string name="settings_save">सेव करें</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">सामान्य</string>
     <string name="settings_general_subtitle">थीम और सूची की प्राथमिकताएं</string>
     <string name="settings_updates_title">अपडेट</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">ऐप के बारे में</string>
     <string name="settings_about_subtitle">ऐप की जानकारी और सहायता विवरण</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">दिखावट</string>
     <string name="settings_theme">थीम</string>
     <string name="settings_theme_system">सिस्टम</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">नाम (A से Z)</string>
     <string name="sort_size">आकार (सबसे बड़ा पहले)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">खोलते समय अपडेट जांचें</string>
     <string name="updates_launch_check_summary">जब भी आप xManager खोलें, नवीनतम रिलीज़ अपने आप जांची जाएगी।</string>
     <string name="updates_launch_message_title">खोलते समय अपडेट संदेश दिखाएं</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">अपडेट सूचनाएं</string>
     <string name="update_notifications_summary">ऐप में नए बदलाव आने पर सूचना पाएं</string>
 
-    <!-- Advanced -->
     <string name="backend_title">बैकएंड</string>
     <string name="backend_summary">ऐप कैटलॉग स्रोत का लिंक बदलें</string>
     <string name="settings_backend_body">अतिरिक्त कैटलॉग URL अंतर्निहित URL से पहले आज़माए जाते हैं।</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">वह बैकअप फ़ाइल पढ़ी नहीं जा सकी</string>
     <string name="status_cleared">डाउनलोड साफ़ हुए</string>
 
-    <!-- About -->
     <string name="device_info_title">डिवाइस के बारे में</string>
     <string name="about_tagline">सबके लिए आज़ादी</string>
     <string name="about_description_title">xManager के बारे में</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">लाइब्रेरी और श्रेय</string>
     <string name="about_licenses_summary">उन ओपन सोर्स टूल और कंपोनेंट को देखें जो xManager को चलाते हैं।</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">आख़िरी बार जांचा: %1$s</string>
     <string name="updates_last_seen">आख़िरी बार देखी गई रिलीज़: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">GitHub से योगदानकर्ता लोड नहीं हो सके।</string>
     <string name="about_contributors_loading">योगदानकर्ता लोड हो रहे हैं।</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">डिफ़ॉल्ट</string>
     <string name="settings_value_custom">कस्टम</string>
     <string name="battery_optimization_value_optimized">ऑप्टिमाइज़्ड</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">केवल .json पर समाप्त होने वाले https कैटलॉग JSON लिंक स्वीकार किए जाते हैं</string>
     <string name="settings_close">बंद करें</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">नया अपडेट उपलब्ध है</string>
     <string name="update_dialog_installed">आप वर्ज़न %1$s पर हैं।</string>
     <string name="update_dialog_download">अभी डाउनलोड करें</string>
     <string name="update_dialog_update">अपडेट करें</string>
     <string name="update_dialog_later">बाद में</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">%1$s के बारे में</string>
     <string name="about_section_body">सभी संशोधित रिलीज़ ब्राउज़ करें और हस्ताक्षरित डाउनलोड प्रबंधित करें।</string>
     <string name="about_quick_links">त्वरित लिंक</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Android वर्ज़न: %1$s (%2$d)</string>
     <string name="device_line_arch">समर्थित आर्किटेक्चर: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">विज्ञापन लोड हो रहा है…</string>
 
     <string name="action_refresh">रीफ़्रेश करें</string>

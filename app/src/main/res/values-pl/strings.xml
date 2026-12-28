@@ -54,7 +54,6 @@
     <string name="settings_back">Wstecz</string>
     <string name="settings_save">Zapisz</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Ogólne</string>
     <string name="settings_general_subtitle">Motyw i ustawienia list</string>
     <string name="settings_updates_title">Aktualizacje</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">O aplikacji</string>
     <string name="settings_about_subtitle">Informacje o aplikacji i wsparcie</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">Wygląd</string>
     <string name="settings_theme">Motyw</string>
     <string name="settings_theme_system">Systemowy</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">Nazwa (od A do Z)</string>
     <string name="sort_size">Rozmiar (największe najpierw)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">Sprawdzaj aktualizacje przy starcie</string>
     <string name="updates_launch_check_summary">Automatycznie sprawdzaj najnowsze wydanie przy każdym otwarciu xManagera.</string>
     <string name="updates_launch_message_title">Pokazuj komunikat o aktualizacji przy starcie</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">Powiadomienia o aktualizacjach</string>
     <string name="update_notifications_summary">Otrzymuj powiadomienia, gdy w aplikacji pojawią się nowe zmiany</string>
 
-    <!-- Advanced -->
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Zmień link do źródła katalogu aplikacji</string>
     <string name="settings_backend_body">Dodatkowe adresy URL katalogów są sprawdzane przed wbudowanym.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">Nie udało się odczytać tego pliku kopii</string>
     <string name="status_cleared">Pobrane wyczyszczone</string>
 
-    <!-- About -->
     <string name="device_info_title">O urządzeniu</string>
     <string name="about_tagline">Wolność dla wszystkich</string>
     <string name="about_description_title">O xManagerze</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">Biblioteki i podziękowania</string>
     <string name="about_licenses_summary">Przejrzyj narzędzia i komponenty open source, na których działa xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Ostatnie sprawdzenie: %1$s</string>
     <string name="updates_last_seen">Ostatnio widziane wydanie: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">Nie udało się wczytać współtwórców z GitHuba.</string>
     <string name="about_contributors_loading">Wczytywanie współtwórców.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">Domyślne</string>
     <string name="settings_value_custom">Własne</string>
     <string name="battery_optimization_value_optimized">Zoptymalizowano</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">Akceptowane są tylko linki https do katalogu JSON kończące się na .json</string>
     <string name="settings_close">Zamknij</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">Dostępna nowa aktualizacja</string>
     <string name="update_dialog_installed">Masz wersję %1$s.</string>
     <string name="update_dialog_download">Pobierz teraz</string>
     <string name="update_dialog_update">Aktualizuj</string>
     <string name="update_dialog_later">Później</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">O %1$s</string>
     <string name="about_section_body">Przeglądaj wszystkie zmodyfikowane wydania i zarządzaj podpisanymi pobraniami.</string>
     <string name="about_quick_links">Szybkie linki</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Wersja Androida: %1$s (%2$d)</string>
     <string name="device_line_arch">Obsługiwane architektury: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">Wczytywanie reklamy…</string>
 
     <string name="action_refresh">Odśwież</string>

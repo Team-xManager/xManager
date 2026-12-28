@@ -15,21 +15,12 @@ import javax.inject.Singleton
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
-/** One third-party installer app found on the phone. */
 data class InstallerApp(
     val packageName: String,
     val label: String,
     val icon: ImageBitmap?,
 )
 
-/**
- * Finds the installer apps the user already has, so Settings can offer them.
- *
- * Nothing is named in code: the list comes from the phone's own package
- * manager by asking which apps answer the "open an APK" and "install a
- * package" intents. Android 11+ hides other apps unless the manifest declares
- * those two intents in a `<queries>` block, which it does.
- */
 @Singleton
 class ExternalInstallers @Inject constructor(
     @ApplicationContext private val context: Context,
@@ -38,7 +29,6 @@ class ExternalInstallers @Inject constructor(
         val pm = context.packageManager
         val found = LinkedHashMap<String, ResolveInfo>()
 
-        // The modern way an installer advertises itself: a VIEW for an APK.
         runCatching {
             val view = Intent(Intent.ACTION_VIEW).setDataAndType(
                 Uri.parse("content://com.xc3fff0e.xmanager.placeholder/base.apk"),
@@ -49,7 +39,6 @@ class ExternalInstallers @Inject constructor(
             }
         }
 
-        // The older, still widely used way: INSTALL_PACKAGE with a file URI.
         runCatching {
             val install = Intent(Intent.ACTION_INSTALL_PACKAGE).setData(
                 Uri.parse("file:///sdcard/xmanager.apk"),
@@ -74,7 +63,6 @@ class ExternalInstallers @Inject constructor(
         }.sortedBy { it.label.lowercase() }
     }
 
-    /** True when [packageName] is still installed on the phone. */
     fun isInstalled(packageName: String): Boolean {
         if (packageName.isBlank()) return false
         val pm = context.packageManager

@@ -33,7 +33,6 @@ import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 
-// ---------------------------------------------------------------- Updates
 
 internal fun LazyListScope.updatesSection(
     updateNotifications: Boolean,
@@ -88,9 +87,6 @@ internal fun LazyListScope.updatesSection(
             ),
             enabled = !updateState.checking,
             onClick = {
-                // A found release turns the button into "Download update", which
-                // queues the same APK the launch dialog would and drops the user
-                // on Downloads to watch it and install it.
                 if (updateState.message == SettingsViewModel.STATUS_UPDATE_FOUND) {
                     onDownloadUpdate()
                 } else {
@@ -119,7 +115,6 @@ internal fun LazyListScope.updatesSection(
     }
 }
 
-/** xManager's updates hero card: version, timestamps, changelog button. */
 @Composable
 internal fun UpdatesHeroCard(
     updateState: SettingsViewModel.UpdateState,
@@ -149,7 +144,6 @@ internal fun UpdatesHeroCard(
                 .fillMaxWidth()
                 .padding(horizontal = CardPadH, vertical = CardPadV),
         ) {
-            // Centred hero: app name and version on one line, no icon tile.
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.Center,
@@ -170,13 +164,10 @@ internal fun UpdatesHeroCard(
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     maxLines = 1,
-                    // 8 dp gap keeps the name and version reading as two parts.
                     modifier = Modifier.padding(start = 8.dp),
                 )
             }
             Spacer(Modifier.height(14.dp))
-            // The stored values are the source of truth: a check made in an
-            // earlier session still shows here after a restart.
             val checkedMillis = updateState.checkedAtMillis
                 ?.takeIf { it > 0L }
                 ?: lastCheckedAt.takeIf { it > 0L }
@@ -185,8 +176,6 @@ internal fun UpdatesHeroCard(
                 ?: stringResource(R.string.updates_never)
             val seen = updateState.lastSeenRelease?.takeIf { it.isNotBlank() }
                 ?: lastSeenRelease.takeIf { it.isNotBlank() }
-            // The four status lines live in their own inset card, centred, so
-            // they read as one block instead of loose text on the outer card.
             Card(
                 modifier = Modifier.fillMaxWidth(),
                 shape = RoundedCornerShape(12.dp),
@@ -244,7 +233,6 @@ internal fun UpdatesHeroCard(
                 text = stringResource(R.string.updates_view_changelog),
                 onClick = {
                     showChangelog = true
-                    // Reads the latest release's notes from GitHub, cached once loaded.
                     onLoadReleaseNotes()
                 },
             )

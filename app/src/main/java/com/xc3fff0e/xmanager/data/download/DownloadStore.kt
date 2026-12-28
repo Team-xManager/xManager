@@ -8,13 +8,6 @@ import javax.inject.Inject
 import javax.inject.Singleton
 import kotlinx.serialization.json.Json
 
-/**
- * The download list, saved as one small JSON file next to the APKs.
- *
- * It is written on every status change and on a slow tick during a download,
- * so a task that was mid-flight when the app died still shows its progress on
- * the next launch instead of starting from zero.
- */
 @Singleton
 class DownloadStore @Inject constructor(
     @ApplicationContext private val context: Context,
@@ -24,17 +17,9 @@ class DownloadStore @Inject constructor(
     private val file: File
         get() = File(context.filesDir, "downloads.json")
 
-    /**
-     * Folder that holds both the finished APKs and the `.part` files. The
-     * folder is created by whoever writes into it (the download worker checks
-     * for room first). It is deliberately not created here: this getter runs on
-     * the UI thread, and a disk check on every call is not free.
-     */
     val downloadDir: File
         get() = File(context.filesDir, "downloads")
 
-    // Persist is called from the UI thread and from the download worker, so
-    // the read/write pair must not run at the same time.
     @Synchronized
     fun load(): List<DownloadTask> {
         val raw = runCatching { file.readText() }.getOrNull() ?: return emptyList()

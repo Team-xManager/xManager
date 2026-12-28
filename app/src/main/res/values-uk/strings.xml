@@ -54,7 +54,6 @@
     <string name="settings_back">Назад</string>
     <string name="settings_save">Зберегти</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Загальні</string>
     <string name="settings_general_subtitle">Тема та параметри списків</string>
     <string name="settings_updates_title">Оновлення</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">Про застосунок</string>
     <string name="settings_about_subtitle">Інформація про застосунок і підтримка</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">Вигляд</string>
     <string name="settings_theme">Тема</string>
     <string name="settings_theme_system">Системна</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">Назва (від А до Я)</string>
     <string name="sort_size">Розмір (спершу найбільші)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">Перевіряти оновлення під час запуску</string>
     <string name="updates_launch_check_summary">Автоматично перевіряти останній реліз щоразу, коли ви відкриваєте xManager.</string>
     <string name="updates_launch_message_title">Показувати повідомлення про оновлення під час запуску</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">Сповіщення про оновлення</string>
     <string name="update_notifications_summary">Отримувати сповіщення про нові зміни в застосунку</string>
 
-    <!-- Advanced -->
     <string name="backend_title">Бекенд</string>
     <string name="backend_summary">Змінити посилання на джерело каталогу застосунків</string>
     <string name="settings_backend_body">Додаткові URL каталогів перевіряються раніше за вбудований.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">Не вдалося прочитати цей файл резервної копії</string>
     <string name="status_cleared">Завантаження очищено</string>
 
-    <!-- About -->
     <string name="device_info_title">Про пристрій</string>
     <string name="about_tagline">Свобода для всіх</string>
     <string name="about_description_title">Про xManager</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">Бібліотеки та подяки</string>
     <string name="about_licenses_summary">Перегляньте відкриті інструменти та компоненти, на яких працює xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Остання перевірка: %1$s</string>
     <string name="updates_last_seen">Останній побачений реліз: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">Не вдалося завантажити учасників з GitHub.</string>
     <string name="about_contributors_loading">Завантаження учасників.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">За замовчуванням</string>
     <string name="settings_value_custom">Власне</string>
     <string name="battery_optimization_value_optimized">Оптимізовано</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">Приймаються лише посилання на JSON-каталог через https, що закінчуються на .json</string>
     <string name="settings_close">Закрити</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">Доступне нове оновлення</string>
     <string name="update_dialog_installed">У вас версія %1$s.</string>
     <string name="update_dialog_download">Завантажити зараз</string>
     <string name="update_dialog_update">Оновити</string>
     <string name="update_dialog_later">Пізніше</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">Про %1$s</string>
     <string name="about_section_body">Переглядайте всі змінені релізи та керуйте завантаженнями з підписом.</string>
     <string name="about_quick_links">Швидкі посилання</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Версія Android: %1$s (%2$d)</string>
     <string name="device_line_arch">Підтримувані архітектури: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">Завантаження реклами…</string>
 
     <string name="action_refresh">Оновити</string>

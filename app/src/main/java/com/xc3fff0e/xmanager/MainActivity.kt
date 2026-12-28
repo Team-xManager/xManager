@@ -31,11 +31,6 @@ class MainActivity : ComponentActivity() {
     @Inject
     lateinit var settings: SettingsRepository
 
-    /**
-     * Applies the language picked in Settings before anything inflates, so
-     * every string on screen comes from the chosen locale. "system" leaves
-     * Android's own choice alone.
-     */
     override fun attachBaseContext(newBase: Context) {
         val prefs = newBase.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
         val tag = prefs.getString(KEY_LANGUAGE, "system") ?: "system"
@@ -43,8 +38,6 @@ class MainActivity : ComponentActivity() {
             super.attachBaseContext(newBase)
             return
         }
-        // Anything that is not a plain language tag falls back to the system
-        // locale instead of being handed to Locale.forLanguageTag.
         if (!LANGUAGE_TAG.matches(tag)) {
             super.attachBaseContext(newBase)
             return
@@ -58,8 +51,6 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         val splashScreen = installSplashScreen()
-        // The system splash only covers the cold start; the animated brand
-        // intro takes over inside Compose.
         splashScreen.setKeepOnScreenCondition { false }
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -75,8 +66,6 @@ class MainActivity : ComponentActivity() {
             ) {
                 var showIntro by rememberSaveable { mutableStateOf(true) }
 
-                // The intro hands over to the app with a soft cross-fade, so
-                // the splash never cuts to the list abruptly.
                 AnimatedContent(
                     targetState = showIntro,
                     transitionSpec = {
@@ -99,7 +88,6 @@ class MainActivity : ComponentActivity() {
     }
 
     private companion object {
-        /** A short BCP-47 tag, same rule the settings store keeps. */
         val LANGUAGE_TAG = Regex("^[A-Za-z]{2,8}([-_][A-Za-z0-9]{2,8})*$")
 
         const val PREFS = "xmanager_settings"

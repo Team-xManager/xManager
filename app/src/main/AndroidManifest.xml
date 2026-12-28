@@ -3,22 +3,14 @@
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-    <!-- In-app installer: xManager commits the APK itself, no other app opens it. -->
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
-    <!-- Uninstall of a build xManager installed itself goes through the package
-         installer, which refuses any app that cannot request package deletion. -->
     <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
 
-    <!-- Android 11+ hides other installed apps unless asked for. The installer
-         must see the app already on the phone to compare its signature and
-         version before committing an update. -->
     <queries>
         <intent>
             <action android:name="android.intent.action.MAIN" />
             <category android:name="android.intent.category.LAUNCHER" />
         </intent>
-        <!-- Android 11+ also hides the installer apps already on the phone.
-             Without these two the Settings picker comes back empty. -->
         <intent>
             <action android:name="android.intent.action.VIEW" />
             <data android:mimeType="application/vnd.android.package-archive" />
@@ -33,11 +25,6 @@
         </intent>
     </queries>
 
-    <!-- allowBackup is off on purpose: the backup would carry the download
-         history and the custom catalogue URLs, so a restored or crafted backup
-         could decide where xManager fetches APKs from on another device.
-         usesCleartextTraffic is off too: every endpoint is https and a URL the
-         user typed should not silently fall back to plain http. -->
     <application
         android:name=".xManagerApp"
         android:allowBackup="false"
@@ -48,24 +35,16 @@
         android:theme="@style/Theme.XManager"
         android:usesCleartextTraffic="false">
 
-        <!-- AdMob app id (publisher 3319548483346434). -->
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
             android:value="@string/admob_app_id" />
 
-        <!-- No launcher filter here: the two aliases below own it, so Settings
-             can switch the icon without reinstalling the app. The activity is
-             not exported either: the launcher reaches it through the aliases,
-             so nothing outside can start it directly. -->
         <activity
             android:name=".MainActivity"
             android:exported="false"
             android:launchMode="singleTop"
             android:theme="@style/Theme.XManager.Starting" />
 
-        <!-- Hands one downloaded APK to the installer the user picked. Only
-             the downloads folder is exposed, and only when the choice is a
-             third-party app; the built-in path never uses this. -->
         <provider
             android:name="androidx.core.content.FileProvider"
             android:authorities="${applicationId}.files"

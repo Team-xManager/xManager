@@ -51,7 +51,6 @@ import com.xc3fff0e.xmanager.core.designsystem.RevealItem
 import com.xc3fff0e.xmanager.core.designsystem.XManagerColors
 import com.xc3fff0e.xmanager.domain.model.CatalogueApp
 
-/** One size for the hero icon of an empty state, matching Downloads. */
 private val EmptyStateIconSize = 56.dp
 
 @Composable
@@ -62,15 +61,11 @@ fun HomeScreen(
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     var query by remember { mutableStateOf("") }
 
-    // Coming back to the app re-reads the catalogue if the copy on screen has
-    // gone stale, so a build added to the bucket or an edited catalogue.json
-    // appears without a manual refresh.
     LifecycleResumeEffect(Unit) {
         viewModel.refreshIfStale()
         onPauseOrDispose { }
     }
 
-    // A reload from the header button replaces the list with a centred spinner.
     val reloading = state.isRefreshing
 
     val filtered = remember(state.apps, query) {
@@ -96,7 +91,6 @@ fun HomeScreen(
         )
 
         if (reloading) {
-            // Centred in everything under the header.
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -106,8 +100,6 @@ fun HomeScreen(
                 RefreshingState()
             }
         } else {
-            // The search bar is always there, including while the first
-            // catalogue is still being fetched, so the layout never jumps.
             Spacer(Modifier.height(12.dp))
             OutlinedTextField(
                 value = query,
@@ -122,9 +114,6 @@ fun HomeScreen(
             )
             Spacer(Modifier.height(12.dp))
 
-            // Every waiting, empty and error state fills what is left of
-            // the body, so its spinner, card or message sits dead centre
-            // in that space rather than hugging the search bar.
             val noResults =
                 filtered.isEmpty() && state.apps.isNotEmpty() && query.isNotBlank()
 
@@ -168,11 +157,6 @@ fun HomeScreen(
     }
 }
 
-/**
- * Holds one of the body states in the exact middle of the space it is given.
- * A lazy list with one full-height item centres the content in the viewport of
- * that space at any screen size, including when the keyboard shrinks it.
- */
 @Composable
 private fun CenteredState(
     modifier: Modifier = Modifier,
@@ -246,7 +230,6 @@ private fun RefreshingState() {
     }
 }
 
-/** Shown while the very first catalogue is being fetched. */
 @Composable
 private fun FetchingState() {
     Column(horizontalAlignment = Alignment.CenterHorizontally) {
@@ -293,8 +276,6 @@ private fun ErrorCard(message: String, onRetry: () -> Unit) {
                     text = stringResource(R.string.home_retry),
                     style = MaterialTheme.typography.labelLarge,
                     color = MaterialTheme.colorScheme.onPrimary,
-                    // 20sp line + 14dp top and bottom = the 48dp touch target
-                    // every other button on these two screens already has.
                     modifier = Modifier.padding(horizontal = 18.dp, vertical = 14.dp),
                 )
             }
@@ -391,8 +372,6 @@ private fun AppRow(app: CatalogueApp, onClick: () -> Unit) {
 @Composable
 private fun AppIcon(iconUrl: String?, name: String) {
     val fallback = name.take(1).uppercase()
-    // If the remote icon fails to decode, fall back to the letter tile instead
-    // of leaving an empty box.
     var failed by remember(iconUrl) { mutableStateOf(false) }
     Box(
         modifier = Modifier

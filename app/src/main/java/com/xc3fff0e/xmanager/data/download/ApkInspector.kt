@@ -10,25 +10,13 @@ import kotlinx.coroutines.withContext
 import okhttp3.OkHttpClient
 import okhttp3.Request
 
-/** What the sheet can tell the user about one APK before downloading it. */
 data class ApkInfo(
     val sizeBytes: Long? = null,
-    /** MD5 of the file, taken from the storage ETag when it is one. */
     val md5: String? = null,
-    /** Display names such as `ARM64`, `ARM32`, `x86`, `x86_64`, newest first. */
     val architectures: List<String> = emptyList(),
-    /** False when the APK carries no `lib/` folder at all. */
     val hasNativeLibs: Boolean = false,
 )
 
-/**
- * Reads the architecture list out of an APK without downloading it.
- *
- * An APK is a ZIP file, and a ZIP ends with a central directory that lists
- * every entry name. Two ranged GETs — the last few KB, then the directory —
- * are enough to see which `lib/<abi>/` folders exist. The hash and size come
- * from the storage headers, so nothing is hashed locally.
- */
 @Singleton
 class ApkInspector @Inject constructor(
     private val client: OkHttpClient,
@@ -65,7 +53,6 @@ class ApkInspector @Inject constructor(
         )
     }
 
-    /** The last bytes hold the end-of-central-directory record. */
     private fun entryNames(url: String, size: Long): List<String> {
         val tailLen = minOf(size, TAIL_BYTES)
         val tailStart = size - tailLen
@@ -76,8 +63,6 @@ class ApkInspector @Inject constructor(
         var cdSize = readInt(tail, eocd + 12).toLong() and 0xFFFFFFFFL
         var cdOffset = readInt(tail, eocd + 16).toLong() and 0xFFFFFFFFL
 
-        // ZIP64 keeps the real values in a separate record when the 32-bit
-        // fields overflow. Large APKs can hit this, so follow the locator.
         if (cdSize == 0xFFFFFFFFL || cdOffset == 0xFFFFFFFFL) {
             val zip64 = zip64Directory(url, tail, eocd)
             if (zip64 != null) {
@@ -87,7 +72,6 @@ class ApkInspector @Inject constructor(
         }
 
         if (cdSize <= 0 || cdOffset <= 0 || cdSize > MAX_DIRECTORY_BYTES) return emptyList()
-        // A central directory that does not fit in the file is malformed.
         if (cdOffset + cdSize > size) return emptyList()
 
         val directory = range(url, cdOffset, cdOffset + cdSize - 1) ?: return emptyList()
@@ -143,11 +127,8 @@ class ApkInspector @Inject constructor(
         return runCatching {
             client.newCall(request).execute().use { response ->
                 if (!response.isSuccessful) return@use null
-                // A server that ignores Range answers 200 with the whole APK;
-                // only accept that when the range really starts at byte 0.
                 if (start > 0L && response.code != 206) return@use null
                 val body = response.body ?: return@use null
-                // Bounded read: never pull more than the range we asked for.
                 val expected = (end - start + 1).coerceAtMost(MAX_READ_BYTES)
                 val out = java.io.ByteArrayOutputStream()
                 val stream = body.byteStream()
@@ -199,7 +180,6 @@ class ApkInspector @Inject constructor(
 
     private fun md5Of(etag: String?): String? {
         val raw = etag?.trim()?.trim('"')?.lowercase(Locale.US) ?: return null
-        // Multipart uploads put a dash in the ETag; those are not a plain MD5.
         if (raw.length != 32 || raw.any { it !in "0123456789abcdef" }) return null
         return raw
     }

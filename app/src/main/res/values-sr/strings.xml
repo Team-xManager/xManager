@@ -54,7 +54,6 @@
     <string name="settings_back">Назад</string>
     <string name="settings_save">Сачувај</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Опште</string>
     <string name="settings_general_subtitle">Тема и подешавања листа</string>
     <string name="settings_updates_title">Ажурирања</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">О апликацији</string>
     <string name="settings_about_subtitle">Подаци о апликацији и подршка</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">Изглед</string>
     <string name="settings_theme">Тема</string>
     <string name="settings_theme_system">Системска</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">Назив (од А до Ш)</string>
     <string name="sort_size">Величина (највеће прво)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">Проверавај ажурирања при покретању</string>
     <string name="updates_launch_check_summary">Аутоматски провери најновије издање сваки пут када отворите xManager.</string>
     <string name="updates_launch_message_title">Прикажи поруку о ажурирању при покретању</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">Обавештења о ажурирањима</string>
     <string name="update_notifications_summary">Примај обавештења када се појаве нове промене у апликацији</string>
 
-    <!-- Advanced -->
     <string name="backend_title">Бекенд</string>
     <string name="backend_summary">Промени везу ка извору каталога апликација</string>
     <string name="settings_backend_body">Додатни URL-ови каталога покушавају се пре уграђеног.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">Није могуће прочитати тај фајл резервне копије</string>
     <string name="status_cleared">Преузимања су очишћена</string>
 
-    <!-- About -->
     <string name="device_info_title">О уређају</string>
     <string name="about_tagline">Слобода за све</string>
     <string name="about_description_title">О xManager-у</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">Библиотеке и захвалнице</string>
     <string name="about_licenses_summary">Прегледајте алате и компоненте отвореног кода који покрећу xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Последња провера: %1$s</string>
     <string name="updates_last_seen">Последње виђено издање: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">Није могуће учитати сараднике са GitHub-а.</string>
     <string name="about_contributors_loading">Учитавање сарадника.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">Подразумевано</string>
     <string name="settings_value_custom">Прилагођено</string>
     <string name="battery_optimization_value_optimized">Оптимизовано</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">Прихватају се само https везе ка JSON каталогу које се завршавају на .json</string>
     <string name="settings_close">Затвори</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">Доступно је ново ажурирање</string>
     <string name="update_dialog_installed">Користите верзију %1$s.</string>
     <string name="update_dialog_download">Преузми сада</string>
     <string name="update_dialog_update">Ажурирај</string>
     <string name="update_dialog_later">Касније</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">О %1$s</string>
     <string name="about_section_body">Прегледајте сва измењена издања и управљајте потписаним преузимањима.</string>
     <string name="about_quick_links">Брзе везе</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Верзија Android-а: %1$s (%2$d)</string>
     <string name="device_line_arch">Подржане архитектуре: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">Учитавање рекламе…</string>
 
     <string name="action_refresh">Освежи</string>

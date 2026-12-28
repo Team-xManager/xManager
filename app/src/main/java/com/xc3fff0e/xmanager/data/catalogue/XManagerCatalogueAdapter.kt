@@ -9,13 +9,8 @@ import com.xc3fff0e.xmanager.domain.model.VariantKind
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonObject
 
-/**
- * xManager catalogue shape:
- * `[ { name, packageName, icon, tags[], versions[ { version, version_name, url, changelog } ] } ]`
- */
 object XManagerCatalogueAdapter {
 
-    /** Maps the catalogue's `variant` string onto the enum, defaulting to STANDARD. */
     private fun variantKind(raw: String?): VariantKind = when (raw?.trim()?.uppercase()) {
         "STOCK" -> VariantKind.STOCK
         "AMOLED" -> VariantKind.AMOLED
@@ -59,9 +54,6 @@ object XManagerCatalogueAdapter {
                     )
                 }
                 .distinctBy { it.versionName }
-                // The server sends `version` as an ordinal that grows with each
-                // release, so it is the reliable newest-first key; the parsed
-                // version name is only a tie-breaker for odd catalogues.
                 .sortedWith(
                     compareByDescending<PatchedVersion> { it.versionCode }
                         .thenByDescending { it.versionName.length }

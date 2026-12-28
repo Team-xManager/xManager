@@ -26,21 +26,14 @@ import com.xc3fff0e.xmanager.R
 import com.xc3fff0e.xmanager.core.designsystem.XManagerColors
 import kotlinx.coroutines.delay
 
-/** Matches the 1.5 s glitch intro clip (30 frames at 50 ms). */
 private const val SPLASH_DURATION_MS = 1_500L
 
-/**
- * Brand intro: the keyed-out logo animation plays once on the graphite
- * background, then hands over to the app shell.
- */
 @Composable
 fun SplashScreen(onFinished: () -> Unit) {
     val context = LocalContext.current
     val gifUri = remember(context) {
         "android.resource://${context.packageName}/${R.raw.splash_intro}"
     }
-    // One tagline is drawn per launch and held for the whole splash. Saveable,
-    // so a rotation mid-intro does not swap the line the user is reading.
     val tagline = rememberSaveable {
         context.resources.getStringArray(R.array.splash_taglines).random()
     }

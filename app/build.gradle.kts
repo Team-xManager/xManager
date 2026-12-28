@@ -9,14 +9,11 @@ plugins {
     alias(libs.plugins.hilt)
 }
 
-// Release signing is read from keystore.properties (not committed).
-// The key is the original xManager xC3FFF0E certificate, so 6.0 upgrades 5.9 in place.
 val keystorePropsFile = rootProject.file("keystore.properties")
 val keystoreProps = Properties().apply {
     if (keystorePropsFile.exists()) keystorePropsFile.inputStream().use { load(it) }
 }
 
-// Local-only download link key. Not committed; CI passes it as a secret instead.
 val secretsPropsFile = rootProject.file("secrets.properties")
 val secretsProps = Properties().apply {
     if (secretsPropsFile.exists()) secretsPropsFile.inputStream().use { load(it) }
@@ -30,14 +27,9 @@ android {
         applicationId = "com.xc3fff0e.xmanager"
         minSdk = 24
         targetSdk = 36
-        // Date-based code, plus the hour for builds shipped on the same day.
         versionCode = 26122817
         versionName = "6.1"
         vectorDrawables { useSupportLibrary = true }
-        // The download link key is never written in the source. Locally it comes
-        // from secrets.properties (gitignored); in CI from the DOWNLOAD_SECRET
-        // repository secret. Builds without it still compile, but cannot sign
-        // links, so tell the developer loudly instead of failing silently.
         val downloadSecret = (System.getenv("DOWNLOAD_SECRET")
             ?: secretsProps.getProperty("downloadSecret") ?: "").trim()
         if (downloadSecret.isEmpty() && gradle.startParameter.taskNames.any { it.contains("Release", true) }) {
@@ -71,8 +63,6 @@ android {
             }
         }
         debug {
-            // Sign debug builds with the same key so they can be installed over
-            // an existing xManager 5.9 install as well.
             if (keystorePropsFile.exists()) {
                 signingConfig = signingConfigs.getByName("release")
             }
@@ -92,8 +82,6 @@ android {
 
     buildFeatures {
         compose = true
-        // BuildConfig.VERSION_NAME is the single source for the User-Agent and
-        // the version fallbacks, so the version lives in exactly one place.
         buildConfig = true
     }
 
@@ -129,9 +117,7 @@ dependencies {
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.coil.compose)
     implementation(libs.coil.gif)
-    // Coil 3 needs a network fetcher module before it can load http(s) images.
     implementation(libs.coil.network.okhttp)
 
-    // Rewarded video ads, as in xManager 5.9 (see Settings > Advanced > Support ads).
     implementation(libs.play.services.ads)
 }

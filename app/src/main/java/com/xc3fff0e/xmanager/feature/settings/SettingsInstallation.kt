@@ -18,6 +18,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowBack
+import androidx.compose.material.icons.filled.Bolt
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.PhoneAndroid
 import androidx.compose.material3.Card
@@ -34,6 +35,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.layout.ContentScale
@@ -44,41 +46,31 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.xc3fff0e.xmanager.R
 import com.xc3fff0e.xmanager.core.designsystem.XDialog
-import com.xc3fff0e.xmanager.core.designsystem.XSwitch
 import com.xc3fff0e.xmanager.data.install.InstallerApp
 import com.xc3fff0e.xmanager.data.settings.InstallMode
 
-/** Icon tile on an installer row: 44 dp, like a download row's app icon. */
 private val InstallerIconSize = 44.dp
 
-/** The ring beside each choice: 24 dp, filled with the primary colour when picked. */
 private val RadioSize = 24.dp
 
-/**
- * The Installation page: which app installs a downloaded build.
- *
- * It mirrors the layout of a dedicated installer screen — a back arrow in a
- * round button beside the title, then one card of choices with a radio ring on
- * each, the picked one ringed in the primary colour. Only what xManager can
- * really do is listed: the built-in installer and the installer apps already on
- * the phone. Silent-install options (root, Shizuku) are deliberately absent
- * because xManager has no way to use them.
- */
 @Composable
 fun InstallationPage(
     mode: InstallMode,
     installerPackage: String,
     apps: List<InstallerApp>?,
     failed: Boolean,
+    rootAvailable: Boolean,
     onBack: () -> Unit,
     onUseBuiltIn: () -> Unit,
     onPickApp: (InstallerApp) -> Unit,
+    onAutoInstall: () -> Unit,
     onAskEveryTime: (Boolean) -> Unit,
+    onManualInstall: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    // A tapped app waits here until the confirm dialog is answered, so the
-    // switch never happens on a stray tap.
     var pending by remember { mutableStateOf<InstallerApp?>(null) }
+
+    val pickLocked = mode == InstallMode.ASK
 
     LazyColumn(
         modifier = modifier.fillMaxSize(),
@@ -136,67 +128,86 @@ fun InstallationPage(
                     InstallerChoice(
                         title = stringResource(R.string.install_built_in_title),
                         subtitle = stringResource(R.string.install_built_in_summary),
-                        selected = mode == InstallMode.BUILT_IN,
+                        selected = installerPackage.isBlank(),
                         icon = null,
+                        enabled = !pickLocked,
                         onClick = onUseBuiltIn,
                     )
-                    // Installed installer apps, one row each. The chosen one is
-                    // ringed in the primary colour, like the screenshot's pick.
                     apps.orEmpty().forEach { app ->
                         CardDivider()
                         InstallerChoice(
                             title = app.label,
                             subtitle = app.packageName,
-                            selected = mode == InstallMode.EXTERNAL &&
-                                installerPackage == app.packageName,
+                            selected = installerPackage == app.packageName,
                             icon = app.icon,
+                            enabled = !pickLocked,
                             onClick = { pending = app },
                         )
+                    }
+                    if (pickLocked) {
+                        Box(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .background(MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.4f))
+                                .padding(horizontal = CardPadH, vertical = 10.dp),
+                        ) {
+                            Text(
+                                text = stringResource(R.string.install_default_locked),
+                                style = MaterialTheme.typography.labelLarge,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                textAlign = TextAlign.Center,
+                                modifier = Modifier.fillMaxWidth(),
+                            )
+                        }
                     }
                 }
             }
         }
 
-        // Ask every time sits under the fixed choice: it wins over both, so
-        // whichever installer is ringed above is ignored while it is on.
+        item {
+            SectionLabel(
+                icon = Icons.Filled.Bolt,
+                text = stringResource(R.string.install_section_after),
+            )
+        }
+
         item {
             Card(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(top = 20.dp),
+                    .padding(top = 12.dp),
                 shape = CardShape,
                 colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
             ) {
-                Row(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(horizontal = CardPadH, vertical = CardPadV),
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    Column(modifier = Modifier.weight(1f)) {
-                        Text(
-                            text = stringResource(R.string.install_ask_title),
-                            style = MaterialTheme.typography.titleMedium,
-                            fontWeight = FontWeight.Bold,
-                            color = MaterialTheme.colorScheme.onSurface,
-                        )
-                        Text(
-                            text = stringResource(R.string.install_ask_summary),
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            modifier = Modifier.padding(top = 2.dp),
-                        )
-                    }
-                    XSwitch(
-                        checked = mode == InstallMode.ASK,
-                        onCheckedChange = onAskEveryTime,
+                Column(modifier = Modifier.fillMaxWidth()) {
+                    AfterDownloadChoice(
+                        title = stringResource(R.string.install_ask_title),
+                        subtitle = stringResource(R.string.install_ask_summary),
+                        selected = mode == InstallMode.ASK,
+                        enabled = true,
+                        onClick = { onAskEveryTime(true) },
+                    )
+                    CardDivider()
+                    AfterDownloadChoice(
+                        title = stringResource(R.string.install_manual_title),
+                        subtitle = stringResource(R.string.install_manual_summary),
+                        selected = mode == InstallMode.BUILT_IN || mode == InstallMode.EXTERNAL,
+                        enabled = true,
+                        onClick = onManualInstall,
+                    )
+                    CardDivider()
+                    AfterDownloadChoice(
+                        title = stringResource(R.string.install_auto_title),
+                        subtitle = stringResource(R.string.install_auto_summary),
+                        selected = mode == InstallMode.AUTO,
+                        enabled = rootAvailable,
+                        footnote = if (rootAvailable) null else stringResource(R.string.install_auto_root),
+                        onClick = onAutoInstall,
                     )
                 }
             }
         }
 
-        // Loading, failure and "nothing installed" all sit centred in the body
-        // under the choices, the same way Home and Downloads show an empty state.
         if (apps == null && !failed) {
             item { CenteredNote(stringResource(R.string.install_apps_loading), busy = true) }
         } else if (failed) {
@@ -228,7 +239,64 @@ fun InstallationPage(
     }
 }
 
-/** One row of the choices card: radio ring, icon (apps only), label and detail. */
+@Composable
+private fun AfterDownloadChoice(
+    title: String,
+    subtitle: String,
+    selected: Boolean,
+    enabled: Boolean,
+    onClick: () -> Unit,
+    footnote: String? = null,
+) {
+    val titleColor = if (enabled) MaterialTheme.colorScheme.onSurface
+    else MaterialTheme.colorScheme.onSurfaceVariant
+    val subColor = if (enabled) MaterialTheme.colorScheme.onSurfaceVariant
+    else MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.6f)
+
+    Column(modifier = Modifier.fillMaxWidth()) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .then(if (enabled) Modifier.clickable(onClick = onClick) else Modifier)
+                .padding(horizontal = CardPadH, vertical = CardPadV),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(14.dp),
+        ) {
+            RadioRing(selected = selected, enabled = enabled)
+            Column(modifier = Modifier.weight(1f)) {
+                Text(
+                    text = title,
+                    style = MaterialTheme.typography.titleMedium,
+                    fontWeight = FontWeight.Bold,
+                    color = titleColor,
+                )
+                Text(
+                    text = subtitle,
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = subColor,
+                    modifier = Modifier.padding(top = 2.dp),
+                )
+            }
+        }
+        if (footnote != null) {
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.4f))
+                    .padding(horizontal = CardPadH, vertical = 10.dp),
+            ) {
+                Text(
+                    text = footnote,
+                    style = MaterialTheme.typography.labelLarge,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            }
+        }
+    }
+}
+
 @Composable
 private fun InstallerChoice(
     title: String,
@@ -236,32 +304,37 @@ private fun InstallerChoice(
     selected: Boolean,
     icon: ImageBitmap?,
     onClick: () -> Unit,
+    enabled: Boolean = true,
 ) {
+    val titleColor = if (enabled) MaterialTheme.colorScheme.onSurface
+    else MaterialTheme.colorScheme.onSurfaceVariant
+    val subColor = if (enabled) MaterialTheme.colorScheme.onSurfaceVariant
+    else MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.6f)
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .clickable(onClick = onClick)
+            .clickable(enabled = enabled, onClick = onClick)
             .padding(horizontal = CardPadH, vertical = CardPadV),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(14.dp),
     ) {
-        RadioRing(selected = selected)
+        RadioRing(selected = selected, enabled = enabled)
         if (icon != null) {
-            AppIcon(icon)
+            Box(modifier = Modifier.alpha(if (enabled) 1f else 0.5f)) { AppIcon(icon) }
         }
         Column(modifier = Modifier.weight(1f)) {
             Text(
                 text = title,
                 style = MaterialTheme.typography.titleMedium,
                 fontWeight = FontWeight.Bold,
-                color = MaterialTheme.colorScheme.onSurface,
+                color = titleColor,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
             )
             Text(
                 text = subtitle,
                 style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                color = subColor,
                 modifier = Modifier.padding(top = 2.dp),
                 maxLines = 2,
                 overflow = TextOverflow.Ellipsis,
@@ -270,9 +343,9 @@ private fun InstallerChoice(
     }
 }
 
-/** The pick indicator: an empty ring, or a filled disc with a tick. */
 @Composable
-private fun RadioRing(selected: Boolean) {
+private fun RadioRing(selected: Boolean, enabled: Boolean = true) {
+    val ring = if (selected) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.outline
     Box(
         modifier = Modifier
             .size(RadioSize)
@@ -282,8 +355,7 @@ private fun RadioRing(selected: Boolean) {
             )
             .border(
                 width = 1.5.dp,
-                color = if (selected) MaterialTheme.colorScheme.primary
-                else MaterialTheme.colorScheme.outline,
+                color = if (enabled) ring else ring.copy(alpha = 0.5f),
                 shape = CircleShape,
             ),
         contentAlignment = Alignment.Center,
@@ -299,7 +371,6 @@ private fun RadioRing(selected: Boolean) {
     }
 }
 
-/** An installer app's own launcher icon, so the list reads at a glance. */
 @Composable
 private fun AppIcon(icon: ImageBitmap) {
     androidx.compose.foundation.Image(
@@ -312,7 +383,6 @@ private fun AppIcon(icon: ImageBitmap) {
     )
 }
 
-/** Centred empty / loading / error note, the same shape across the app. */
 @Composable
 private fun CenteredNote(text: String, busy: Boolean = false, okay: Boolean = true) {
     Column(

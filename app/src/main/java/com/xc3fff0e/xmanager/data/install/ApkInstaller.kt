@@ -27,49 +27,28 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.Serializable
 
-/** Who signed the copy of a package that is already on the phone. */
 enum class Ownership {
-    /** Not installed at all. */
     NOT_INSTALLED,
 
-    /** Signed with xManager's own certificate — ours to update or remove. */
     OURS,
 
-    /** Signed by somebody else (Spotify, ReVanced, another patcher). Hands off. */
     FOREIGN,
 }
 
-/** What the app knows about installing one downloaded APK. */
 @Serializable
 sealed interface InstallState {
     data object Idle : InstallState
 
-    /** Reading the APK and comparing it with what is already on the phone. */
     data object Checking : InstallState
 
-    /** The session is open and the APK is being copied into it. */
     data object Installing : InstallState
 
-    /**
-     * The build is on the phone. [owned] is true when the copy installed there
-     * carries xManager's own signing certificate, which is what lets us offer
-     * Uninstall and Open without touching somebody else's app.
-     */
     data class Installed(val owned: Boolean = false) : InstallState
 
-    /** The user must allow xManager to install apps before this can go on. */
     data object NeedsPermission : InstallState
 
-    /**
-     * The APK was handed to the installed app the user picked in Settings.
-     * That app now owns the confirmation, so nothing more comes back here.
-     */
     data class HandedOff(val installerLabel: String) : InstallState
 
-    /**
-     * "Ask which installer every time" is on, so the row waits for the user to
-     * pick one before anything is committed.
-     */
     data object AskingInstall : InstallState
 
     data class Blocked(val reason: String) : InstallState
@@ -77,7 +56,6 @@ sealed interface InstallState {
     data class Failed(val reason: String) : InstallState
 }
 
-/** Facts read out of an APK file sitting on disk. */
 data class ApkFacts(
     val packageName: String,
     val versionCode: Long,
@@ -86,7 +64,6 @@ data class ApkFacts(
     val abis: List<String>,
 )
 
-/** What is already installed under the same package name. */
 data class InstalledFacts(
     val packageName: String,
     val versionCode: Long,
@@ -94,16 +71,6 @@ data class InstalledFacts(
     val signers: Set<String>,
 )
 
-/**
- * Installs a downloaded APK without handing the file to another app.
- *
- * The APK goes into a `PackageInstaller` session owned by xManager: the file
- * never leaves the app, no browser or file manager is involved, and there is
- * no DownloadManager notification. Before committing, the APK is compared with
- * whatever is already installed under the same package name — signature,
- * version code and CPU architecture — so a refusal is explained in plain words
- * instead of a bare "App not installed".
- */
 @Singleton
 class ApkInstaller @Inject constructor(
     @ApplicationContext private val context: Context,
@@ -114,19 +81,14 @@ class ApkInstaller @Inject constructor(
     private val _states = MutableStateFlow<Map<String, InstallState>>(emptyMap())
     val states: StateFlow<Map<String, InstallState>> = _states.asStateFlow()
 
-    /** sessionId → taskId, so the broadcast can be matched back to its row. */
     private val sessions = ConcurrentHashMap<Int, String>()
 
-    /** sessionId → package name, so a finished install can be checked for ownership. */
     private val sessionPackages = ConcurrentHashMap<Int, String>()
 
-    /** sessionId → the signers of the APK we just committed. */
     private val sessionSigners = ConcurrentHashMap<Int, Set<String>>()
 
-    /** file key → signers of a downloaded APK, so we do not re-read the zip. */
     private val signerCache = ConcurrentHashMap<String, Set<String>>()
 
-    /** xManager's own signing certificate, read once. */
     private var ownSignerCache: Set<String>? = null
 
     private var receiver: BroadcastReceiver? = null
@@ -139,15 +101,11 @@ class ApkInstaller @Inject constructor(
                 if (intent == null) return
                 val statusCode = intent.getIntExtra(PackageInstaller.EXTRA_STATUS, -1)
 
-                // An uninstall we started: on success the row goes back to
-                // "ready to install", since the build is no longer on the phone.
                 if (intent.action == ACTION_UNINSTALL_RESULT) {
                     val taskId = intent.getStringExtra(EXTRA_TASK_ID) ?: return
                     val packageName = intent.getStringExtra(EXTRA_PACKAGE_NAME)
                     val message = intent.getStringExtra(PackageInstaller.EXTRA_STATUS_MESSAGE)
 
-                    // Some phones ask the user to confirm the removal. Open that
-                    // prompt instead of reporting a failure.
                     if (statusCode == PackageInstaller.STATUS_PENDING_USER_ACTION) {
                         val confirm = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
                             intent.getParcelableExtra(Intent.EXTRA_INTENT, Intent::class.java)
@@ -163,9 +121,6 @@ class ApkInstaller @Inject constructor(
                         }
                     }
 
-                    // The system sometimes sends no status at all. Ask the phone
-                    // whether the package is really gone before calling it a
-                    // failure, so a removal that worked is never reported as an error.
                     val stillInstalled = packageName != null &&
                         runCatching { installedInfo(context.packageManager, packageName) }.isSuccess
                     if (statusCode == PackageInstaller.STATUS_SUCCESS || !stillInstalled) {
@@ -183,15 +138,10 @@ class ApkInstaller @Inject constructor(
                 }
 
                 val sessionId = intent.getIntExtra(PackageInstaller.EXTRA_SESSION_ID, -1)
-                // Look up without removing: the confirmation branch below still
-                // needs the mapping when the real result arrives later.
                 val taskId = sessions[sessionId] ?: return
                 val status = intent.getIntExtra(PackageInstaller.EXTRA_STATUS, -1)
                 val message = intent.getStringExtra(PackageInstaller.EXTRA_STATUS_MESSAGE)
 
-                // Some phones refuse a silent commit and ask the user to confirm
-                // first. That confirmation is still driven by xManager, so open
-                // it instead of reporting a failure.
                 if (status == PackageInstaller.STATUS_PENDING_USER_ACTION) {
                     val confirm = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
                         intent.getParcelableExtra(Intent.EXTRA_INTENT, Intent::class.java)
@@ -259,14 +209,6 @@ class ApkInstaller @Inject constructor(
 
     fun stateOf(taskId: String): InstallState = _states.value[taskId] ?: InstallState.Idle
 
-    /**
-     * Who signed the copy of [packageName] sitting on the phone right now.
-     * This is the gate for Uninstall and Open. A copy counts as ours when it
-     * carries xManager's own certificate, or the certificate of the build we
-     * downloaded from our catalogue ([expected]) — a patched Spotify signed by
-     * ReVanced is still ours to manage, while the official app from the Play
-     * Store is never touched.
-     */
     fun ownershipOf(packageName: String, expected: Set<String> = emptySet()): Ownership {
         val installed = installedFacts(packageName) ?: return Ownership.NOT_INSTALLED
         if (installed.signers.isEmpty()) return Ownership.FOREIGN
@@ -278,11 +220,6 @@ class ApkInstaller @Inject constructor(
         }
     }
 
-    /**
-     * Signing certificates of a downloaded APK file. A build from our own
-     * catalogue is trusted, so the copy installed from it can be opened or
-     * removed from here even when another patcher signed it.
-     */
     fun signersOf(file: File): Set<String> {
         if (!file.exists()) return emptySet()
         val key = file.absolutePath + ":" + file.lastModified() + ":" + file.length()
@@ -295,7 +232,6 @@ class ApkInstaller @Inject constructor(
         return digests
     }
 
-    /** SHA-256 of xManager's own signing certificate, read from our own package. */
     private fun ownSigners(): Set<String> {
         ownSignerCache?.let { return it }
         val pm = context.packageManager
@@ -307,10 +243,6 @@ class ApkInstaller @Inject constructor(
         return digests
     }
 
-    /**
-     * Removes a build xManager installed itself. Refuses anything whose
-     * signature is not ours, so a foreign app is never uninstalled.
-     */
     fun uninstall(packageName: String, taskId: String, expected: Set<String> = emptySet()): Boolean {
         if (ownershipOf(packageName, expected) != Ownership.OURS) return false
         return runCatching {
@@ -335,7 +267,6 @@ class ApkInstaller @Inject constructor(
         }
     }
 
-    /** Launches an installed build. Only our own signature is opened. */
     fun openApp(packageName: String, expected: Set<String> = emptySet()): Boolean {
         if (ownershipOf(packageName, expected) != Ownership.OURS) return false
         val intent = context.packageManager.getLaunchIntentForPackage(packageName) ?: return false
@@ -343,11 +274,9 @@ class ApkInstaller @Inject constructor(
         return runCatching { context.startActivity(intent) }.isSuccess
     }
 
-    /** True when the system will let xManager start an install at all. */
     fun canInstallPackages(): Boolean =
         context.packageManager.canRequestPackageInstalls()
 
-    /** Opens the system screen where the user grants "install unknown apps". */
     fun openInstallPermissionSettings() {
         val intent = Intent(
             Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
@@ -361,11 +290,6 @@ class ApkInstaller @Inject constructor(
         _states.update { it - taskId }
     }
 
-    /**
-     * Drops an "allow installs" refusal that is no longer true. Once the
-     * permission is granted, a row still sitting on [InstallState.NeedsPermission]
-     * would keep showing the grant prompt even though installing now works.
-     */
     fun clearNeedsPermission() {
         _states.update { states ->
             if (states.none { it.value == InstallState.NeedsPermission }) {
@@ -378,16 +302,20 @@ class ApkInstaller @Inject constructor(
         }
     }
 
-    /**
-     * Checks the APK against the phone, then commits it to an install session.
-     * Every refusal comes back as a sentence the Downloads screen can show.
-     *
-     * [chosen] is the installer picked in the chooser: empty means the built-in
-     * installer, a package name means that app, and null means follow Settings.
-     */
+    fun clearAsking() {
+        _states.update { states ->
+            if (states.none { it.value == InstallState.AskingInstall }) {
+                states
+            } else {
+                states.mapValues { (_, state) ->
+                    if (state == InstallState.AskingInstall) InstallState.Idle else state
+                }
+            }
+        }
+    }
+
     suspend fun install(task: DownloadTask, apkFile: File) = installInternal(task, apkFile, null)
 
-    /** Installs with an installer the user just picked in the chooser. */
     suspend fun installWith(task: DownloadTask, apkFile: File, packageName: String) =
         installInternal(task, apkFile, packageName)
 
@@ -408,7 +336,6 @@ class ApkInstaller @Inject constructor(
             return@withContext
         }
 
-        // The catalogue and the file must agree, or something is wrong.
         if (task.packageName.isNotBlank() && apk.packageName != task.packageName) {
             setState(
                 task.id,
@@ -421,7 +348,6 @@ class ApkInstaller @Inject constructor(
 
         val installed = installedFacts(apk.packageName)
 
-        // 1. Architecture: a build with only foreign native code cannot run.
         if (apk.abis.isNotEmpty()) {
             val deviceAbis = Build.SUPPORTED_ABIS.toSet()
             if (apk.abis.none { it in deviceAbis }) {
@@ -435,7 +361,6 @@ class ApkInstaller @Inject constructor(
             }
         }
 
-        // 2. Signature: a different signer means Android will always refuse.
         if (installed != null && installed.signers.isNotEmpty() && apk.signers.isNotEmpty()) {
             val shared = installed.signers.intersect(apk.signers)
             if (shared.isEmpty()) {
@@ -449,7 +374,6 @@ class ApkInstaller @Inject constructor(
             }
         }
 
-        // 3. Version: installing an older build over a newer one is a downgrade.
         if (installed != null && apk.versionCode < installed.versionCode) {
             setState(
                 task.id,
@@ -460,46 +384,37 @@ class ApkInstaller @Inject constructor(
             return@withContext
         }
 
-        // 4. Permission: without this the system never opens a session.
-        if (!canInstallPackages()) {
-            setState(task.id, InstallState.NeedsPermission)
+        val mode = settings.installMode.value
+
+        if (chosen == null && mode == InstallMode.ASK) {
+            setState(task.id, InstallState.AskingInstall)
             return@withContext
         }
 
-        // 5. Hand-off: when the user picked a third-party installer in
-        // Settings, the checked APK goes to that app instead of a session of
-        // our own. That app's own confirm screen takes over from here.
-        val mode = settings.installMode.value
         val picked = when {
             chosen != null -> chosen
             mode == InstallMode.EXTERNAL -> settings.installerPackage.value
             else -> ""
         }
 
-        // "Ask every time" with nothing chosen yet: park the row on the chooser
-        // instead of guessing, so the user picks who installs this build.
-        if (chosen == null && mode == InstallMode.ASK) {
-            setState(task.id, InstallState.AskingInstall)
-            return@withContext
-        }
-
-        if (
-            picked.isNotBlank() &&
-            task.id !in declinedExternal
-        ) {
+        if (picked.isNotBlank() && task.id !in declinedExternal) {
             when (handOff(task, apkFile, picked)) {
-                // That app has the file now; its own screens finish the job.
                 HandOffResult.OK -> return@withContext
-                // The picked app was uninstalled or disabled, so the stored
-                // choice is stale: forget it and use the built-in installer.
                 HandOffResult.GONE -> {
                     settings.setInstallerPackage("")
                     declinedExternal.add(task.id)
                 }
-                // It is there but would not take the file. This build goes
-                // through the built-in installer; the next one may try again.
                 HandOffResult.REFUSED -> declinedExternal.add(task.id)
             }
+        }
+
+        if (chosen == null && mode == InstallMode.AUTO && RootShell.available()) {
+            if (installAsRoot(task, apkFile, apk)) return@withContext
+        }
+
+        if (!canInstallPackages()) {
+            setState(task.id, InstallState.NeedsPermission)
+            return@withContext
         }
 
         setState(task.id, InstallState.Installing)
@@ -547,25 +462,31 @@ class ApkInstaller @Inject constructor(
         }
     }
 
-    // ------------------------------------------------------------- hand-off
+
+    private suspend fun installAsRoot(task: DownloadTask, apkFile: File, apk: ApkFacts): Boolean {
+        setState(task.id, InstallState.Installing)
+        val quoted = "'" + apkFile.absolutePath.replace("'", "'\\''") + "'"
+        val result = withContext(io) { RootShell.run("pm install -r $quoted") }
+        val out = (result.out + result.err).trim()
+        return when {
+            result.ok && out.contains("Success", ignoreCase = true) -> {
+                setState(
+                    task.id,
+                    InstallState.Installed(
+                        owned = ownershipOf(apk.packageName, apk.signers) == Ownership.OURS,
+                    ),
+                )
+                true
+            }
+            else -> false
+        }
+    }
+
 
     private enum class HandOffResult { OK, GONE, REFUSED }
 
-    /**
-     * Task ids whose current build already tried the picked installer app and
-     * could not be handed over, so the retry goes straight to the built-in
-     * path instead of failing on the same app again. Cleared by [reset].
-     */
     private val declinedExternal = ConcurrentHashMap.newKeySet<String>()
 
-    /**
-     * Gives one downloaded APK to the installer app the user picked.
-     *
-     * The file is exposed through our own FileProvider (the only folder shared
-     * is `downloads/`) and the intent names that one package, so no chooser
-     * appears and no other app can catch the file. [HandOffResult] tells the
-     * caller whether to keep going with the built-in installer instead.
-     */
     private fun handOff(
         task: DownloadTask,
         apkFile: File,
@@ -576,7 +497,6 @@ class ApkInstaller @Inject constructor(
             pm.getApplicationLabel(pm.getApplicationInfo(packageName, 0)).toString()
         }.getOrNull()?.takeIf { it.isNotBlank() } ?: packageName
 
-        // Gone, disabled or never really there.
         val info = runCatching { pm.getApplicationInfo(packageName, 0) }.getOrNull()
             ?: return HandOffResult.GONE
         if (!info.enabled) return HandOffResult.GONE
@@ -594,7 +514,6 @@ class ApkInstaller @Inject constructor(
         view.setPackage(packageName)
         view.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_ACTIVITY_NEW_TASK)
 
-        // Some installers only answer the older INSTALL_PACKAGE intent.
         val install = Intent(Intent.ACTION_INSTALL_PACKAGE)
         install.setDataAndType(uri, APK_MIME)
         install.setPackage(packageName)
@@ -611,7 +530,6 @@ class ApkInstaller @Inject constructor(
         return HandOffResult.OK
     }
 
-    // ------------------------------------------------------------- reading
 
     private fun readApk(file: File): ApkFacts? {
         val pm = context.packageManager
@@ -672,7 +590,6 @@ class ApkInstaller @Inject constructor(
             pm.getPackageInfo(packageName, signingFlags().toInt())
         }
 
-    /** API 28 added signing history; older systems only have the bare signatures. */
     @Suppress("DEPRECATION")
     private fun signingFlags(): Long =
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
@@ -689,7 +606,6 @@ class ApkInstaller @Inject constructor(
             info.versionCode.toLong()
         }
 
-    /** SHA-256 of every signing certificate, hex encoded. */
     @Suppress("DEPRECATION")
     private fun signingDigests(info: android.content.pm.PackageInfo): Set<String> {
         val certs = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {

@@ -54,7 +54,6 @@
     <string name="settings_back">Atpakaļ</string>
     <string name="settings_save">Saglabāt</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Vispārīgi</string>
     <string name="settings_general_subtitle">Motīvs un sarakstu preferences</string>
     <string name="settings_updates_title">Atjauninājumi</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">Par</string>
     <string name="settings_about_subtitle">Lietotnes informācija un atbalsta detaļas</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">Izskats</string>
     <string name="settings_theme">Motīvs</string>
     <string name="settings_theme_system">Sistēma</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">Nosaukums (no A līdz Z)</string>
     <string name="sort_size">Izmērs (lielākās vispirms)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">Pārbaudīt atjauninājumus palaižot</string>
     <string name="updates_launch_check_summary">Automātiski pārbaudīt jaunāko laidienu katru reizi, kad atver xManager.</string>
     <string name="updates_launch_message_title">Rādīt atjauninājuma ziņojumu palaižot</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">Atjauninājumu paziņojumi</string>
     <string name="update_notifications_summary">Saņem paziņojumu, kad lietotnē parādās jaunas izmaiņas</string>
 
-    <!-- Advanced -->
     <string name="backend_title">Aizmugursistēma</string>
     <string name="backend_summary">Mainīt lietotņu kataloga avota saiti</string>
     <string name="settings_backend_body">Papildu kataloga URL tiek izmēģināti pirms iebūvētā.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">Nevarēja nolasīt šo dublējuma failu</string>
     <string name="status_cleared">Lejupielādes notīrītas</string>
 
-    <!-- About -->
     <string name="device_info_title">Par ierīci</string>
     <string name="about_tagline">Brīvība visiem</string>
     <string name="about_description_title">Par xManager</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">Bibliotēkas un pateicības</string>
     <string name="about_licenses_summary">Pārlūko atvērtā koda rīkus un komponentus, kas darbina xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Pēdējoreiz pārbaudīts: %1$s</string>
     <string name="updates_last_seen">Pēdējais redzētais laidiena numurs: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">Nevarēja ielādēt līdzautorus no GitHub.</string>
     <string name="about_contributors_loading">Ielādē līdzautorus.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">Noklusējums</string>
     <string name="settings_value_custom">Pielāgots</string>
     <string name="battery_optimization_value_optimized">Optimizēts</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">Tiek pieņemtas tikai https kataloga saites, kas beidzas ar .json</string>
     <string name="settings_close">Aizvērt</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">Pieejams jauns atjauninājums</string>
     <string name="update_dialog_installed">Tev ir versija %1$s.</string>
     <string name="update_dialog_download">Lejupielādēt tagad</string>
     <string name="update_dialog_update">Atjaunināt</string>
     <string name="update_dialog_later">Vēlāk</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">Par %1$s</string>
     <string name="about_section_body">Pārlūko visus modificētos laidienus un pārvaldi parakstītās lejupielādes.</string>
     <string name="about_quick_links">Ātrās saites</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Android versija: %1$s (%2$d)</string>
     <string name="device_line_arch">Atbalstītās arhitektūras: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">Ielādē reklāmu…</string>
 
     <string name="action_refresh">Atsvaidzināt</string>

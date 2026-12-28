@@ -15,36 +15,20 @@ import kotlinx.serialization.json.contentOrNull
 import okhttp3.OkHttpClient
 import okhttp3.Request
 
-/**
- * What a catalogue link actually points at, resolved before anything is
- * downloaded. xManager hands out `/token/<id>` links that answer with a small
- * JSON envelope holding a short-lived `downloadUrl`; xManager 5.9 handed out
- * plain APK links. Both end up as a real file URL here.
- */
 sealed interface ResolvedLink {
-    /** A direct file: size and name come from a HEAD request. */
     data class File(
         val url: String,
         val fileName: String?,
         val sizeBytes: Long?,
         val resumable: Boolean,
-        /** Storage ETag; an MD5 when the upload was not multipart. */
         val etag: String? = null,
     ) : ResolvedLink
 
-    /** The link answered, but with a page instead of a file (browser needed). */
     data class WebPage(val url: String) : ResolvedLink
 
-    /** The link is dead or the server refused. */
     data class Broken(val message: String) : ResolvedLink
 }
 
-/**
- * Turns a catalogue link into a downloadable file URL, following the token
- * envelope when present. Read-only: it never downloads the body, it only
- * resolves and probes with HEAD, so the version sheet can tell the user what
- * they are about to get before a single byte is written.
- */
 @Singleton
 class LinkResolver @Inject constructor(
     private val client: OkHttpClient,
@@ -56,8 +40,6 @@ class LinkResolver @Inject constructor(
         if (url.isBlank()) return@withContext ApiResult.Error("This build has no download link")
 
         try {
-            // A token link answers with JSON, a plain link with the file itself.
-            // HEAD first: it is cheap and tells the two apart without a body.
             val head = head(url)
             if (head != null && isJson(head.contentType)) {
                 return@withContext resolveToken(url)
@@ -67,7 +49,6 @@ class LinkResolver @Inject constructor(
                 return@withContext ApiResult.Success(head.toResolved(url))
             }
 
-            // HEAD refused or unsupported: fall back to a ranged GET of one byte.
             val probe = probeWithRange(url)
                 ?: return@withContext ApiResult.Error(head?.message ?: "The server did not answer")
 
@@ -80,7 +61,6 @@ class LinkResolver @Inject constructor(
         }
     }
 
-    /** GET the token envelope and pull out the short-lived file URL. */
     private fun resolveToken(tokenUrl: String): ApiResult<ResolvedLink> {
         val request = Request.Builder()
             .url(tokenUrl)
@@ -137,10 +117,6 @@ class LinkResolver @Inject constructor(
         }.getOrNull()
     }
 
-    /**
-     * Some servers refuse HEAD. One ranged byte is enough to read the headers,
-     * and `206` also proves the file can resume later.
-     */
     private fun probeWithRange(url: String): HeadInfo? {
         val request = Request.Builder()
             .url(url)
@@ -157,8 +133,6 @@ class LinkResolver @Inject constructor(
                     isSuccessful = response.isSuccessful,
                     code = response.code,
                     contentType = response.header("Content-Type"),
-                    // A 206 with a range carries one byte, not the file size:
-                    // only the total from Content-Range may stand in for it.
                     contentLength = total ?: length?.takeIf { response.code != 206 },
                     fileName = fileNameOf(response.header("Content-Disposition"), url),
                     acceptsRanges = response.code == 206,
@@ -206,7 +180,6 @@ class LinkResolver @Inject constructor(
 
     private companion object {
 
-        /** `attachment; filename="BonusTV_v3.3.29.apk"; filename*=UTF-8''...` */
         fun fileNameOf(disposition: String?, url: String): String? {
             val raw = disposition ?: return null
             val star = Regex("""filename\*\s*=\s*(?:UTF-8'')?([^;]+)""", RegexOption.IGNORE_CASE)
@@ -220,18 +193,12 @@ class LinkResolver @Inject constructor(
             return decodeName(url.substringBefore('?').substringAfterLast('/'))
         }
 
-        /** `%5BReVanced%20%2B%20xManager%5D` → `[ReVanced + xManager]`. */
         fun decodedSegment(url: String): String? {
             val raw = url.substringBefore('?').substringAfterLast('/')
             if (raw.isBlank()) return null
             return decodeName(raw)
         }
 
-        /**
-         * Percent-decodes a server-supplied name and keeps only its base name:
-         * a `filename="../../x.apk"` must never become a path. `+` is literal in
-         * a URL path and in `filename*`, so it is escaped before decoding.
-         */
         fun decodeName(raw: String): String? {
             val decoded = runCatching {
                 java.net.URLDecoder.decode(raw.replace("+", "%2B"), "UTF-8")

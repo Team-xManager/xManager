@@ -9,15 +9,6 @@ import com.xc3fff0e.xmanager.domain.model.VariantKind
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonObject
 
-/**
- * xManager 5.9 flat catalogue shape:
- * `{ Stock_Patched: [{ Title, Link_1, Link_2 }], Amoled_Patched: [...],
- *    Stock_Cloned_Patched: [...], Amoled_Cloned_Patched: [...],
- *    Other_Patched: [{ Title, Description, Link_1, Link_2 }],
- *    Patched_Changelogs: [{ Patched_Changelogs }],
- *    Stock_Patched_Latest, Amoled_Patched_Latest, SCP_Latest, ACP_Latest,
- *    Supporters, Update, App_Changelogs, Server, Rewarded_Ads, Telegram }`
- */
 object XManagerLegacyAdapter {
 
     private const val STOCK_PACKAGE = "com.spotify.music"
@@ -94,7 +85,6 @@ object XManagerLegacyAdapter {
         )
     }
 
-    /** `Other_Patched` carries a loose mix of tools, so each row is its own app. */
     private fun otherSection(root: JsonObject): List<CatalogueApp> {
         return items(root.arrayAny("Other_Patched") ?: return emptyList(), VariantKind.OTHER, "", "")
             .map { version ->

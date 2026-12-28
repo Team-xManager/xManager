@@ -54,7 +54,6 @@
     <string name="settings_back">Vissza</string>
     <string name="settings_save">Mentés</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Általános</string>
     <string name="settings_general_subtitle">Téma és listabeállítások</string>
     <string name="settings_updates_title">Frissítések</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">Névjegy</string>
     <string name="settings_about_subtitle">Appinfók és támogatási adatok</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">Megjelenés</string>
     <string name="settings_theme">Téma</string>
     <string name="settings_theme_system">Rendszer</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">Név (A-tól Z-ig)</string>
     <string name="sort_size">Méret (legnagyobb elöl)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">Frissítések keresése indításkor</string>
     <string name="updates_launch_check_summary">Automatikusan ellenőrizd a legújabb kiadást, valahányszor megnyitod az xManagert.</string>
     <string name="updates_launch_message_title">Frissítési üzenet megjelenítése indításkor</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">Frissítési értesítések</string>
     <string name="update_notifications_summary">Értesítés, amikor új változások jelennek meg az appban</string>
 
-    <!-- Advanced -->
     <string name="backend_title">Háttérrendszer</string>
     <string name="backend_summary">Az appkatalógus forráslinkjének módosítása</string>
     <string name="settings_backend_body">Az extra katalógus-URL\'eket a beépített előtt próbálja ki.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">A biztonsági mentési fájl nem olvasható</string>
     <string name="status_cleared">Letöltések törölve</string>
 
-    <!-- About -->
     <string name="device_info_title">Az eszközről</string>
     <string name="about_tagline">Szabadság mindenkinek</string>
     <string name="about_description_title">Az xManagerről</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">Könyvtárak és köszönet</string>
     <string name="about_licenses_summary">Böngészd az xManagert működtető nyílt forráskódú eszközöket és komponenseket.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Utolsó ellenőrzés: %1$s</string>
     <string name="updates_last_seen">Utoljára látott kiadás: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">A közreműködők nem tölthetők be a GitHubról.</string>
     <string name="about_contributors_loading">Közreműködők betöltése.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">Alapértelmezett</string>
     <string name="settings_value_custom">Egyéni</string>
     <string name="battery_optimization_value_optimized">Optimalizált</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">Csak .json-ra végződő https katalóguslinkeket fogad el</string>
     <string name="settings_close">Bezárás</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">Új frissítés érhető el</string>
     <string name="update_dialog_installed">A(z) %1$s verziót használod.</string>
     <string name="update_dialog_download">Letöltés most</string>
     <string name="update_dialog_update">Frissítés</string>
     <string name="update_dialog_later">Később</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">A(z) %1$s névjegye</string>
     <string name="about_section_body">Böngészd az összes módosított kiadást, és kezeld az aláírt letöltéseket.</string>
     <string name="about_quick_links">Gyorslinkek</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Android verzió: %1$s (%2$d)</string>
     <string name="device_line_arch">Támogatott architektúrák: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">Reklám betöltése…</string>
 
     <string name="action_refresh">Frissítés</string>

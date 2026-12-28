@@ -3,10 +3,6 @@ package com.xc3fff0e.xmanager.core.designsystem
 import androidx.compose.ui.graphics.Color
 import com.xc3fff0e.xmanager.data.settings.Accent
 
-/**
- * xManager brand palette. Emerald seed kept from the logo, graphite neutrals
- * for the dark theme, true black reserved for AMOLED mode.
- */
 object XManagerColors {
     val Emerald = Color(0xFF10B981)
     val EmeraldBright = Color(0xFF34D399)
@@ -24,20 +20,17 @@ object XManagerColors {
     val Amoled = Color(0xFF000000)
     val Paper = Color(0xFFF7FAF9)
 
-    /** Light-theme page colour: a touch darker than a card, so cards show. */
     val PaperBackground = Color(0xFFE9EFED)
     val PaperElevated = Color(0xFFFFFFFF)
     val Ink = Color(0xFF11161C)
     val InkMuted = Color(0xFF475467)
     val Error = Color(0xFFEF4444)
 
-    /** Tag pills: recent is warm amber, older is the muted graphite grey. */
     val Amber = Color(0xFFF59E0B)
     val AmberContainerDark = Color(0xFF3A2A0C)
     val OlderContainerDark = Color(0xFF232B35)
 }
 
-/** The accent colours Settings offers. EMERALD is the brand default. */
 class AccentPalette(
     val primary: Color,
     val bright: Color,

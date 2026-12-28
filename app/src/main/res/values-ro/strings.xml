@@ -54,7 +54,6 @@
     <string name="settings_back">Înapoi</string>
     <string name="settings_save">Salvează</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">General</string>
     <string name="settings_general_subtitle">Tema și preferințele listelor</string>
     <string name="settings_updates_title">Actualizări</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">Despre</string>
     <string name="settings_about_subtitle">Informații despre aplicație și suport</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">Aspect</string>
     <string name="settings_theme">Temă</string>
     <string name="settings_theme_system">Sistem</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">Nume (A până la Z)</string>
     <string name="sort_size">Dimensiune (cele mai mari primele)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">Verifică actualizările la pornire</string>
     <string name="updates_launch_check_summary">Verifică automat cea mai recentă versiune de fiecare dată când deschizi xManager.</string>
     <string name="updates_launch_message_title">Afișează mesajul de actualizare la pornire</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">Notificări de actualizare</string>
     <string name="update_notifications_summary">Primești o notificare când apar modificări noi în aplicație</string>
 
-    <!-- Advanced -->
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Schimbă linkul sursei catalogului de aplicații</string>
     <string name="settings_backend_body">URL\'urile suplimentare de catalog sunt încercate înaintea celui integrat.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">Fișierul de backup nu a putut fi citit</string>
     <string name="status_cleared">Descărcări golite</string>
 
-    <!-- About -->
     <string name="device_info_title">Despre dispozitiv</string>
     <string name="about_tagline">Libertate pentru toți</string>
     <string name="about_description_title">Despre xManager</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">Biblioteci și mulțumiri</string>
     <string name="about_licenses_summary">Răsfoiește instrumentele și componentele open source care pun xManager în mișcare.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Ultima verificare: %1$s</string>
     <string name="updates_last_seen">Ultima versiune văzută: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">Contribuitorii nu au putut fi încărcați de pe GitHub.</string>
     <string name="about_contributors_loading">Se încarcă contribuitorii.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">Implicit</string>
     <string name="settings_value_custom">Personalizat</string>
     <string name="battery_optimization_value_optimized">Optimizat</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">Se acceptă doar linkuri https de catalog care se termină cu .json</string>
     <string name="settings_close">Închide</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">Actualizare nouă disponibilă</string>
     <string name="update_dialog_installed">Ai versiunea %1$s.</string>
     <string name="update_dialog_download">Descarcă acum</string>
     <string name="update_dialog_update">Actualizează</string>
     <string name="update_dialog_later">Mai târziu</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">Despre %1$s</string>
     <string name="about_section_body">Răsfoiește toate versiunile modificate și gestionează descărcările semnate.</string>
     <string name="about_quick_links">Linkuri rapide</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Versiune Android: %1$s (%2$d)</string>
     <string name="device_line_arch">Arhitecturi acceptate: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">Se încarcă reclama…</string>
 
     <string name="action_refresh">Reîmprospătează</string>

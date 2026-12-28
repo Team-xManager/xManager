@@ -14,26 +14,12 @@ import kotlinx.serialization.json.JsonPrimitive
 import okhttp3.OkHttpClient
 import okhttp3.Request
 
-/**
- * Reads the names of everyone who has tipped xManager on Ko-fi.
- *
- * Two sources, tried in order:
- *
- * 1. A roster file hosted on the download domain, in `supporters.json`. This is
- *    the full list, built from the creator's own Ko-fi dashboard export — the
- *    only place every name is available. When it is there, it wins.
- * 2. The public activity feed, which names each tipper ("Clyffe bought a coffee"),
- *    twelve per page. Anyone can read it, but it only reaches back about twenty
- *    pages, so older tippers are missing. It covers the case where the roster has
- *    not been uploaded yet.
- */
 @Singleton
 class KoFiRepository @Inject constructor(
     private val client: OkHttpClient,
 ) {
     private val io: CoroutineDispatcher = Dispatchers.IO
 
-    /** Returns the supporter names, newest first, with repeats collapsed. */
     suspend fun supporters(): ApiResult<List<String>> = withContext(io) {
         val roster = fetchRoster()
         if (roster is ApiResult.Success && roster.data.isNotEmpty()) {
@@ -42,10 +28,6 @@ class KoFiRepository @Inject constructor(
         fromFeed()
     }
 
-    /**
-     * The hosted roster, if it has been uploaded. A missing file answers 404 with
-     * an HTML page, which fails to parse as JSON and quietly hands over to the feed.
-     */
     private suspend fun fetchRoster(): ApiResult<List<String>> = withContext(io) {
         val body = runCatching {
             val request = Request.Builder()
@@ -63,11 +45,6 @@ class KoFiRepository @Inject constructor(
         else ApiResult.Success(names)
     }
 
-    /**
-     * Accepts either a bare array of names or an object holding them under
-     * "names" (or "supporters"), so the hosted file can grow extra fields later
-     * without breaking older builds.
-     */
     private fun parseRoster(body: String): List<String> {
         val element = json.parseToJsonElement(body.trimStart('\uFEFF', ' ', '\n', '\r', '\t'))
         val array: JsonArray = when (element) {
@@ -85,15 +62,12 @@ class KoFiRepository @Inject constructor(
         return seen.toList()
     }
 
-    /** Walks the public activity feed, twelve names per page. */
     private suspend fun fromFeed(): ApiResult<List<String>> = withContext(io) {
         val seen = LinkedHashSet<String>()
         var page = 0
         while (page < MAX_PAGES) {
             val html = fetchPage(page)
             if (html is ApiResult.Error) {
-                // Keep whatever earlier pages gave us; only report a failure when
-                // nothing at all came back, so one flaky page does not blank the list.
                 if (seen.isEmpty()) return@withContext html
                 break
             }
@@ -101,7 +75,6 @@ class KoFiRepository @Inject constructor(
             if (names.isEmpty()) break
             val before = seen.size
             seen.addAll(names)
-            // A page that adds nothing means the feed has started repeating itself.
             if (seen.size == before) break
             page++
         }
@@ -124,10 +97,6 @@ class KoFiRepository @Inject constructor(
         }
     }.getOrElse { ApiResult.Error(it.message ?: "Could not reach Ko-fi", it) }
 
-    /**
-     * One feed unit holds one entry. Only the display name is taken: the amount,
-     * the message and the avatar are left alone.
-     */
     private fun parseNames(html: String): List<String> {
         val units = html.split("feeditem-unit").drop(1)
         return units.mapNotNull { unit ->
@@ -137,14 +106,9 @@ class KoFiRepository @Inject constructor(
         }
     }
 
-    /**
-     * Ko-fi fills in a stand-in name when the tipper kept theirs private, so those
-     * rows would otherwise repeat the same word a dozen times.
-     */
     private fun isPlaceholder(name: String): Boolean =
         PLACEHOLDERS.any { it.equals(name, ignoreCase = true) }
 
-    /** Just enough entity decoding for display names: numeric plus the usual five. */
     private fun decodeEntities(input: String): String {
         if ('&' !in input) return input
         val out = StringBuilder(input.length)
@@ -187,7 +151,6 @@ class KoFiRepository @Inject constructor(
     companion object {
         const val PROFILE_URL = "https://ko-fi.com/xc3fff0e"
 
-        /** Full roster, built from the creator's Ko-fi dashboard export. */
         const val ROSTER_URL = "https://download.xmanagerapp.com/supporters.json"
         private const val API = "https://ko-fi.com/Feed/LoadPageFeed"
         private const val BUTTON_ID = "I3I0IPJ3W"
@@ -197,7 +160,6 @@ class KoFiRepository @Inject constructor(
             isLenient = true
         }
 
-        /** The feed is 20 pages deep today; a few extra pages cost nothing if it grows. */
         private const val MAX_PAGES = 30
         private const val MAX_NAME = 48
 

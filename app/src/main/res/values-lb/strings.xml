@@ -54,7 +54,6 @@
     <string name="settings_back">Zréck</string>
     <string name="settings_save">Späicheren</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Allgemeng</string>
     <string name="settings_general_subtitle">Thema an Lëschtastellungen</string>
     <string name="settings_updates_title">Updates</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">Iwwer</string>
     <string name="settings_about_subtitle">App-Informatiounen an Support</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">Ausgesinn</string>
     <string name="settings_theme">Thema</string>
     <string name="settings_theme_system">System</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">Numm (A bis Z)</string>
     <string name="sort_size">Gréisst (gréisst fir d\'éischt)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">No Updates sichen beim Start</string>
     <string name="updates_launch_check_summary">Automatesch déi neist Release préifen, jidder Kéier wann s du xManager opmaachs.</string>
     <string name="updates_launch_message_title">Update-Meldung beim Start weisen</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">Update-Notifikatiounen</string>
     <string name="update_notifications_summary">Eng Notifikatioun kréien, wann nei Ännerungen an der App erschéngen</string>
 
-    <!-- Advanced -->
     <string name="backend_title">Backend</string>
     <string name="backend_summary">De Quell-Link vum App-Katalog änneren</string>
     <string name="settings_backend_body">Extra Katalog-URL\'e ginn virum agebaute probéiert.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">Dës Backup-Datei konnt net gelies ginn</string>
     <string name="status_cleared">Downloads geläscht</string>
 
-    <!-- About -->
     <string name="device_info_title">Iwwer den Apparat</string>
     <string name="about_tagline">Fräiheet fir jiddereen</string>
     <string name="about_description_title">Iwwer xManager</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">Bibliothéiken an Crédits</string>
     <string name="about_licenses_summary">Duerch d\'Open-Source-Werkzeig an -Komponente bléckelen, déi xManager undreiwen.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Lescht gepréift: %1$s</string>
     <string name="updates_last_seen">Lescht gesinn Release: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">D\'Matwierker konnte net vu GitHub geluede ginn.</string>
     <string name="about_contributors_loading">Matwierker ginn gelueden.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">Standard</string>
     <string name="settings_value_custom">Personaliséiert</string>
     <string name="battery_optimization_value_optimized">Optiméiert</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">Nëmmen https-Kataloglinke mat .json um Enn ginn akzeptéiert</string>
     <string name="settings_close">Zoumaachen</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">Neit Update verfügbar</string>
     <string name="update_dialog_installed">Du bass op der Versioun %1$s.</string>
     <string name="update_dialog_download">Elo eroflueden</string>
     <string name="update_dialog_update">Aktualiséieren</string>
     <string name="update_dialog_later">Méi spéit</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">Iwwer %1$s</string>
     <string name="about_section_body">All geännert Release duerchbléckelen an ënnerschriwwen Downloads verwalten.</string>
     <string name="about_quick_links">Séier Linken</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Android-Versioun: %1$s (%2$d)</string>
     <string name="device_line_arch">Ënnerstëtzt Architekturen: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">Reklamm gëtt gelueden…</string>
 
     <string name="action_refresh">Aktualiséieren</string>

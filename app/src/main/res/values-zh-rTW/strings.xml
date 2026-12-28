@@ -54,7 +54,6 @@
     <string name="settings_back">返回</string>
     <string name="settings_save">儲存</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">一般</string>
     <string name="settings_general_subtitle">主題與清單偏好設定</string>
     <string name="settings_updates_title">更新</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">關於</string>
     <string name="settings_about_subtitle">應用程式資訊與支援資料</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">外觀</string>
     <string name="settings_theme">主題</string>
     <string name="settings_theme_system">系統</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">名稱（A 到 Z）</string>
     <string name="sort_size">大小（由大到小）</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">啟動時檢查更新</string>
     <string name="updates_launch_check_summary">每次開啟 xManager 時自動檢查最新版本。</string>
     <string name="updates_launch_message_title">啟動時顯示更新訊息</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">更新通知</string>
     <string name="update_notifications_summary">應用程式中有新變動時接收通知</string>
 
-    <!-- Advanced -->
     <string name="backend_title">後端</string>
     <string name="backend_summary">變更應用程式目錄的來源連結</string>
     <string name="settings_backend_body">會先嘗試額外的目錄網址，再使用內建的網址。</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">無法讀取該備份檔案</string>
     <string name="status_cleared">下載已清除</string>
 
-    <!-- About -->
     <string name="device_info_title">關於裝置</string>
     <string name="about_tagline">自由屬於每個人</string>
     <string name="about_description_title">關於 xManager</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">函式庫與鳴謝</string>
     <string name="about_licenses_summary">瀏覽為 xManager 提供支援的開放原始碼工具和元件。</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">上次檢查：%1$s</string>
     <string name="updates_last_seen">上次發現的版本：%1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">無法從 GitHub 載入貢獻者。</string>
     <string name="about_contributors_loading">正在載入貢獻者。</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">預設</string>
     <string name="settings_value_custom">自訂</string>
     <string name="battery_optimization_value_optimized">已最佳化</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">僅接受以 .json 結尾的 https 目錄 JSON 連結</string>
     <string name="settings_close">關閉</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">有新的更新可用</string>
     <string name="update_dialog_installed">你目前使用的是版本 %1$s。</string>
     <string name="update_dialog_download">立即下載</string>
     <string name="update_dialog_update">更新</string>
     <string name="update_dialog_later">稍後</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">關於 %1$s</string>
     <string name="about_section_body">瀏覽所有修改過的版本，並管理經過簽署的下載。</string>
     <string name="about_quick_links">快速連結</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Android 版本：%1$s (%2$d)</string>
     <string name="device_line_arch">支援的架構：%1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">正在載入廣告…</string>
 
     <string name="action_refresh">重新整理</string>

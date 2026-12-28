@@ -16,18 +16,15 @@ import kotlinx.serialization.json.jsonPrimitive
 import okhttp3.OkHttpClient
 import okhttp3.Request
 
-/** One published xManager release on GitHub. */
 data class GitHubRelease(
     val tag: String,
     val name: String,
     val publishedAt: String?,
     val body: String,
     val htmlUrl: String?,
-    /** Direct link to the release's APK asset, when the release carries one. */
     val apkUrl: String? = null,
 )
 
-/** One contributor row from the GitHub contributors API. */
 data class GitHubContributor(
     val login: String,
     val avatarUrl: String,
@@ -35,10 +32,6 @@ data class GitHubContributor(
     val htmlUrl: String?,
 )
 
-/**
- * Reads xManager's public GitHub data: the latest release for the Updates
- * section, and everyone who ever committed for the About section.
- */
 @Singleton
 class GitHubRepository @Inject constructor(
     private val client: OkHttpClient,
@@ -50,10 +43,6 @@ class GitHubRepository @Inject constructor(
         val result = get("$API/repos/$OWNER/$REPO/releases/latest")
         when (result) {
             is ApiResult.Error -> {
-                // GitHub allows only 60 anonymous API calls an hour per IP, and a
-                // shared carrier address burns through them fast. The releases
-                // feed is a plain static file with no such limit, so the app still
-                // shows the notes instead of a "could not reach GitHub" message.
                 val fallback = latestReleaseFromFeed()
                 if (fallback != null) ApiResult.Success(fallback) else result
             }
@@ -68,10 +57,6 @@ class GitHubRepository @Inject constructor(
         }
     }
 
-    /**
-     * Reads the newest release from the public Atom feed. The feed carries the
-     * notes as HTML rather than markdown, so the body is converted first.
-     */
     private fun latestReleaseFromFeed(): GitHubRelease? {
         val xml = when (val result = get("$WEB/$OWNER/$REPO/releases.atom")) {
             is ApiResult.Success -> result.data
@@ -87,7 +72,7 @@ class GitHubRepository @Inject constructor(
         var htmlUrl: String? = null
         var body = ""
         var inEntry = false
-       
+
         runCatching {
             var event = parser.eventType
             while (event != org.xmlpull.v1.XmlPullParser.END_DOCUMENT) {
@@ -105,7 +90,6 @@ class GitHubRepository @Inject constructor(
                         tag = parser.nextText().substringAfterLast('/')
                     }
                 } else if (event == org.xmlpull.v1.XmlPullParser.END_TAG && parser.name == "entry") {
-                    // The feed lists newest first, so the first entry is enough.
                     return@runCatching
                 }
                 event = parser.next()
@@ -124,7 +108,6 @@ class GitHubRepository @Inject constructor(
         )
     }
 
-    /** Finds the release's own APK link inside the feed's notes. */
     private fun firstApkLinkIn(markdown: String): String? =
         Regex("""https?://[^\s)"]+\.apk""").find(markdown)?.value
 
@@ -132,10 +115,6 @@ class GitHubRepository @Inject constructor(
         val result = get("$API/repos/$OWNER/$REPO/contributors?per_page=100")
         when (result) {
             is ApiResult.Error -> {
-                // Same rate limit as the release call: the anonymous API gives 60
-                // calls an hour per IP. GitHub's own contributors page reads the
-                // same list from a static JSON file with no such limit, so fall
-                // back to it rather than showing an empty dialog.
                 val fallback = contributorsFromWeb()
                 if (fallback != null) ApiResult.Success(fallback) else result
             }
@@ -150,11 +129,6 @@ class GitHubRepository @Inject constructor(
         }
     }
 
-    /**
-     * Reads the commit graph from the repository's contributors page instead of
-     * the REST API. Each row carries the author's login, avatar and commit
-     * count, which is everything the About dialog lists.
-     */
     private fun contributorsFromWeb(): List<GitHubContributor>? {
         val raw = when (val result = get("$WEB/$OWNER/$REPO/graphs/contributors-data", xhr = true)) {
             is ApiResult.Success -> result.data
@@ -211,7 +185,6 @@ class GitHubRepository @Inject constructor(
         )
     }
 
-    /** The first release asset that is an .apk, so the update can download itself. */
     private fun firstApkAsset(obj: JsonObject): String? {
         val assets = obj["assets"] as? JsonArray ?: return null
         return assets.mapNotNull { element ->
@@ -240,8 +213,6 @@ class GitHubRepository @Inject constructor(
     private fun JsonObject.str(key: String): String? {
         val primitive = this[key] as? kotlinx.serialization.json.JsonPrimitive ?: return null
         if (primitive is kotlinx.serialization.json.JsonNull) return null
-        // contentOrNull only works on a non-string primitive via jsonPrimitive,
-        // and it throws on a JSON object/array value; stay on the safe path.
         return primitive.contentOrNull
     }
 

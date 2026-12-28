@@ -54,7 +54,6 @@
     <string name="settings_back">ย้อนกลับ</string>
     <string name="settings_save">บันทึก</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">ทั่วไป</string>
     <string name="settings_general_subtitle">ธีมและการตั้งค่ารายการ</string>
     <string name="settings_updates_title">การอัปเดต</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">เกี่ยวกับ</string>
     <string name="settings_about_subtitle">ข้อมูลแอปและรายละเอียดการช่วยเหลือ</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">รูปลักษณ์</string>
     <string name="settings_theme">ธีม</string>
     <string name="settings_theme_system">ระบบ</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">ชื่อ (A ถึง Z)</string>
     <string name="sort_size">ขนาด (ใหญ่สุดก่อน)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">ตรวจหาการอัปเดตเมื่อเปิดแอป</string>
     <string name="updates_launch_check_summary">ตรวจหารีลีสล่าสุดอัตโนมัติทุกครั้งที่คุณเปิด xManager</string>
     <string name="updates_launch_message_title">แสดงข้อความอัปเดตเมื่อเปิดแอป</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">การแจ้งเตือนการอัปเดต</string>
     <string name="update_notifications_summary">รับการแจ้งเตือนเมื่อมีการเปลี่ยนแปลงใหม่ในแอป</string>
 
-    <!-- Advanced -->
     <string name="backend_title">แบ็กเอนด์</string>
     <string name="backend_summary">เปลี่ยนลิงก์แหล่งแคตตาล็อกของแอป</string>
     <string name="settings_backend_body">URL แคตตาล็อกเพิ่มเติมจะถูกทดลองก่อน URL ที่มาพร้อมแอป</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">อ่านไฟล์สำรองนั้นไม่ได้</string>
     <string name="status_cleared">ล้างรายการดาวน์โหลดแล้ว</string>
 
-    <!-- About -->
     <string name="device_info_title">เกี่ยวกับอุปกรณ์</string>
     <string name="about_tagline">อิสรภาพสำหรับทุกคน</string>
     <string name="about_description_title">เกี่ยวกับ xManager</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">ไลบรารีและเครดิต</string>
     <string name="about_licenses_summary">ดูเครื่องมือและคอมโพเนนต์โอเพนซอร์สที่ขับเคลื่อน xManager</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">ตรวจสอบล่าสุด: %1$s</string>
     <string name="updates_last_seen">รีลีสที่เห็นล่าสุด: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">โหลดผู้มีส่วนร่วมจาก GitHub ไม่ได้</string>
     <string name="about_contributors_loading">กำลังโหลดผู้มีส่วนร่วม</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">ค่าเริ่มต้น</string>
     <string name="settings_value_custom">กำหนดเอง</string>
     <string name="battery_optimization_value_optimized">ปรับแต่งแล้ว</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">รับเฉพาะลิงก์แคตตาล็อก JSON แบบ https ที่ลงท้ายด้วย .json เท่านั้น</string>
     <string name="settings_close">ปิด</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">มีการอัปเดตใหม่</string>
     <string name="update_dialog_installed">คุณใช้เวอร์ชัน %1$s อยู่</string>
     <string name="update_dialog_download">ดาวน์โหลดเลย</string>
     <string name="update_dialog_update">อัปเดต</string>
     <string name="update_dialog_later">ไว้ทีหลัง</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">เกี่ยวกับ %1$s</string>
     <string name="about_section_body">เรียกดูรีลีสที่ดัดแปลงทั้งหมดและจัดการการดาวน์โหลดที่ลงนามแล้ว</string>
     <string name="about_quick_links">ลิงก์ด่วน</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">เวอร์ชัน Android: %1$s (%2$d)</string>
     <string name="device_line_arch">สถาปัตยกรรมที่รองรับ: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">กำลังโหลดโฆษณา…</string>
 
     <string name="action_refresh">รีเฟรช</string>

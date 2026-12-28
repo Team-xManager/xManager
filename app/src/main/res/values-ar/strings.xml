@@ -54,7 +54,6 @@
     <string name="settings_back">رجوع</string>
     <string name="settings_save">حفظ</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">عام</string>
     <string name="settings_general_subtitle">تفضيلات السمة والقوائم</string>
     <string name="settings_updates_title">التحديثات</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">حول</string>
     <string name="settings_about_subtitle">معلومات التطبيق وتفاصيل الدعم</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">المظهر</string>
     <string name="settings_theme">السمة</string>
     <string name="settings_theme_system">النظام</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">الاسم (من A إلى Z)</string>
     <string name="sort_size">الحجم (الأكبر أولاً)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">التحقق من التحديثات عند التشغيل</string>
     <string name="updates_launch_check_summary">التحقق تلقائياً من أحدث إصدار عند فتح xManager.</string>
     <string name="updates_launch_message_title">إظهار رسالة التحديث عند التشغيل</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">إشعارات التحديث</string>
     <string name="update_notifications_summary">احصل على إشعار عند ظهور تغييرات جديدة في التطبيق</string>
 
-    <!-- Advanced -->
     <string name="backend_title">الخادم الخلفي</string>
     <string name="backend_summary">تغيير رابط مصدر كتالوج التطبيقات</string>
     <string name="settings_backend_body">تتم تجربة عناوين URL الإضافية للكتالوج قبل العنوان المدمج.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">تعذّرت قراءة ملف النسخة الاحتياطية</string>
     <string name="status_cleared">تم مسح التنزيلات</string>
 
-    <!-- About -->
     <string name="device_info_title">حول الجهاز</string>
     <string name="about_tagline">الحرية للجميع</string>
     <string name="about_description_title">حول xManager</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">المكتبات والشكر</string>
     <string name="about_licenses_summary">استعرض الأدوات والمكوّنات مفتوحة المصدر التي تشغّل xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">آخر تحقق: %1$s</string>
     <string name="updates_last_seen">آخر إصدار ظاهر: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">تعذّر تحميل المساهمين من GitHub.</string>
     <string name="about_contributors_loading">جارٍ تحميل المساهمين.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">الافتراضي</string>
     <string name="settings_value_custom">مخصص</string>
     <string name="battery_optimization_value_optimized">محسّن</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">لا يُقبل إلا روابط JSON للكتالوج التي تستخدم https وتنتهي بالنهاية .json</string>
     <string name="settings_close">إغلاق</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">تحديث جديد متاح</string>
     <string name="update_dialog_installed">أنت تستخدم الإصدار %1$s.</string>
     <string name="update_dialog_download">تنزيل الآن</string>
     <string name="update_dialog_update">تحديث</string>
     <string name="update_dialog_later">لاحقاً</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">حول %1$s</string>
     <string name="about_section_body">تصفّح جميع الإصدارات المعدّلة وأدر التنزيلات الموقّعة.</string>
     <string name="about_quick_links">روابط سريعة</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">إصدار Android: %1$s (%2$d)</string>
     <string name="device_line_arch">المعماريات المدعومة: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">جارٍ تحميل الإعلان…</string>
 
     <string name="action_refresh">تحديث</string>

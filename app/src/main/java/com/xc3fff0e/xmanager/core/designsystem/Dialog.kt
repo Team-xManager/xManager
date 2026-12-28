@@ -22,14 +22,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 
-/**
- * The one dialog in xManager. It wraps its content instead of stretching to
- * Material's default 280 dp minimum, so short confirmations stay small and
- * long ones (contributors, libraries) get a tidy card with breathing room.
- *
- * The body always scrolls and the card never grows past 90 % of the screen, so
- * a long list or a small screen cannot push the buttons out of reach.
- */
 @Composable
 fun XDialog(
     onDismissRequest: () -> Unit,
@@ -42,9 +34,6 @@ fun XDialog(
 ) {
     Dialog(
         onDismissRequest = onDismissRequest,
-        // The default platform width is off so the card can hug its content;
-        // dismissOnBackPress and dismissOnClickOutside stay at their defaults
-        // (both on), so back and a tap outside still close the dialog.
         properties = DialogProperties(usePlatformDefaultWidth = false),
     ) {
         Surface(
@@ -70,9 +59,6 @@ fun XDialog(
                     modifier = Modifier
                         .fillMaxWidth()
                         .padding(top = 10.dp)
-                        // weight, not a fixed height: the body takes what is
-                        // left of the capped card, so the button row is never
-                        // squeezed off screen.
                         .weight(1f, fill = false)
                         .verticalScroll(rememberScrollState()),
                 ) {

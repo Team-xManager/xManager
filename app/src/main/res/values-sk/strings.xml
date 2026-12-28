@@ -54,7 +54,6 @@
     <string name="settings_back">Späť</string>
     <string name="settings_save">Uložiť</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Všeobecné</string>
     <string name="settings_general_subtitle">Téma a nastavenia zoznamov</string>
     <string name="settings_updates_title">Aktualizácie</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">O aplikácii</string>
     <string name="settings_about_subtitle">Informácie o aplikácii a podpora</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">Vzhľad</string>
     <string name="settings_theme">Téma</string>
     <string name="settings_theme_system">Systémová</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">Názov (od A po Z)</string>
     <string name="sort_size">Veľkosť (najväčšie najprv)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">Kontrolovať aktualizácie pri spustení</string>
     <string name="updates_launch_check_summary">Automaticky skontrolovať najnovšie vydanie pri každom otvorení xManagera.</string>
     <string name="updates_launch_message_title">Zobraziť správu o aktualizácii pri spustení</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">Upozornenia na aktualizácie</string>
     <string name="update_notifications_summary">Dostávať upozornenia, keď sa v aplikácii objavia nové zmeny</string>
 
-    <!-- Advanced -->
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Zmeniť odkaz na zdroj katalógu aplikácií</string>
     <string name="settings_backend_body">Ďalšie URL adresy katalógov sa skúšajú pred vstavanou.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">Tento súbor zálohy sa nepodarilo prečítať</string>
     <string name="status_cleared">Stiahnuté súbory vymazané</string>
 
-    <!-- About -->
     <string name="device_info_title">O zariadení</string>
     <string name="about_tagline">Sloboda pre všetkých</string>
     <string name="about_description_title">O xManagere</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">Knižnice a zásluhy</string>
     <string name="about_licenses_summary">Prezri si open source nástroje a komponenty, ktoré poháňajú xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Posledná kontrola: %1$s</string>
     <string name="updates_last_seen">Posledné videné vydanie: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">Nepodarilo sa načítať prispievateľov z GitHubu.</string>
     <string name="about_contributors_loading">Načítavanie prispievateľov.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">Predvolené</string>
     <string name="settings_value_custom">Vlastné</string>
     <string name="battery_optimization_value_optimized">Optimalizované</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">Prijímajú sa iba https odkazy na JSON katalóg končiace na .json</string>
     <string name="settings_close">Zavrieť</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">Dostupná nová aktualizácia</string>
     <string name="update_dialog_installed">Máš verziu %1$s.</string>
     <string name="update_dialog_download">Stiahnuť teraz</string>
     <string name="update_dialog_update">Aktualizovať</string>
     <string name="update_dialog_later">Neskôr</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">O %1$s</string>
     <string name="about_section_body">Prehliadaj všetky upravené vydania a spravuj podpísané sťahovania.</string>
     <string name="about_quick_links">Rýchle odkazy</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Verzia Androidu: %1$s (%2$d)</string>
     <string name="device_line_arch">Podporované architektúry: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">Načítava sa reklama…</string>
 
     <string name="action_refresh">Obnoviť</string>

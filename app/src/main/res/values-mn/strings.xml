@@ -54,7 +54,6 @@
     <string name="settings_back">Буцах</string>
     <string name="settings_save">Хадгалах</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Ерөнхий</string>
     <string name="settings_general_subtitle">Загвар болон жагсаалтын тохиргоо</string>
     <string name="settings_updates_title">Шинэчлэлт</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">Тухай</string>
     <string name="settings_about_subtitle">Аппын мэдээлэл ба дэмжлэгийн дэлгэрэнгүй</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">Харагдах байдал</string>
     <string name="settings_theme">Загвар</string>
     <string name="settings_theme_system">Систем</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">Нэр (A-аас Z)</string>
     <string name="sort_size">Хэмжээ (том нь эхэнд)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">Нээхэд шинэчлэлт шалгах</string>
     <string name="updates_launch_check_summary">xManager-ийг нээх бүрд хамгийн сүүлийн хувилбарыг автоматаар шалгана.</string>
     <string name="updates_launch_message_title">Нээхэд шинэчлэлтийн мэдэгдэл харуулах</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">Шинэчлэлтийн мэдэгдэл</string>
     <string name="update_notifications_summary">Аппад шинэ өөрчлөлт гарч ирэхэд мэдэгдэл авах</string>
 
-    <!-- Advanced -->
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Аппын каталогийн эх сурвалжийн холбоосыг өөрчлөх</string>
     <string name="settings_backend_body">Нэмэлт каталогийн URL-уудыг суурилагдсан хаягаас өмнө туршина.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">Тэр нөөц файлыг уншиж чадсангүй</string>
     <string name="status_cleared">Таталт цэвэрлэгдлээ</string>
 
-    <!-- About -->
     <string name="device_info_title">Төхөөрөмжийн тухай</string>
     <string name="about_tagline">Хүн бүрд эрх чөлөө</string>
     <string name="about_description_title">xManager-ийн тухай</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">Номын сан ба талархал</string>
     <string name="about_licenses_summary">xManager-ийг ажиллуулж буй нээлттэй эхийн хэрэгсэл, бүрэлдэхүүн хэсгүүдийг үзнэ үү.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Хамгийн сүүлд шалгасан: %1$s</string>
     <string name="updates_last_seen">Хамгийн сүүлд харсан хувилбар: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">GitHub-оос хувь нэмэр оруулагчдыг ачаалж чадсангүй.</string>
     <string name="about_contributors_loading">Хувь нэмэр оруулагчдыг ачаалж байна.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">Анхдагч</string>
     <string name="settings_value_custom">Өөрийн</string>
     <string name="battery_optimization_value_optimized">Оновчлогдсон</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">Зөвхөн .json-оор төгсдөг https каталогийн JSON холбоосыг хүлээн авна</string>
     <string name="settings_close">Хаах</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">Шинэ шинэчлэлт гарлаа</string>
     <string name="update_dialog_installed">Та %1$s хувилбар дээр байна.</string>
     <string name="update_dialog_download">Одоо татах</string>
     <string name="update_dialog_update">Шинэчлэх</string>
     <string name="update_dialog_later">Дараа</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">%1$s-ийн тухай</string>
     <string name="about_section_body">Бүх өөрчлөгдсөн хувилбаруудыг үзэж, гарын үсэгтэй таталтыг удирдана уу.</string>
     <string name="about_quick_links">Хурдан холбоос</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Android хувилбар: %1$s (%2$d)</string>
     <string name="device_line_arch">Дэмжигдсэн архитектур: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">Сурталчилгаа ачаалж байна…</string>
 
     <string name="action_refresh">Сэргээх</string>

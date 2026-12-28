@@ -54,7 +54,6 @@
     <string name="settings_back">חזרה</string>
     <string name="settings_save">שמור</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">כללי</string>
     <string name="settings_general_subtitle">העדפות ערכת נושא ורשימות</string>
     <string name="settings_updates_title">עדכונים</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">אודות</string>
     <string name="settings_about_subtitle">מידע על האפליקציה ופרטי תמיכה</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">מראה</string>
     <string name="settings_theme">ערכת נושא</string>
     <string name="settings_theme_system">מערכת</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">שם (A עד Z)</string>
     <string name="sort_size">גודל (הגדול ביותר קודם)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">בדוק עדכונים בהפעלה</string>
     <string name="updates_launch_check_summary">בדקו אוטומטית את הגרסה האחרונה בכל פעם שאתם פותחים את xManager.</string>
     <string name="updates_launch_message_title">הצג הודעת עדכון בהפעלה</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">התראות עדכון</string>
     <string name="update_notifications_summary">קבלו התראה כשמופיעים שינויים חדשים באפליקציה</string>
 
-    <!-- Advanced -->
     <string name="backend_title">שרת</string>
     <string name="backend_summary">שנו את קישור המקור של קטלוג האפליקציות</string>
     <string name="settings_backend_body">כתובות URL נוספות של קטלוג נבדקות לפני הכתובת המובנית.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">לא ניתן היה לקרוא את קובץ הגיבוי</string>
     <string name="status_cleared">ההורדות נוקו</string>
 
-    <!-- About -->
     <string name="device_info_title">אודות המכשיר</string>
     <string name="about_tagline">חופש לכולם</string>
     <string name="about_description_title">אודות xManager</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">ספריות וקרדיטים</string>
     <string name="about_licenses_summary">עיינו בכלים וברכיבים בקוד הפתוח שמפעילים את xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">נבדק לאחרונה: %1$s</string>
     <string name="updates_last_seen">הגרסה האחרונה שנראתה: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">לא ניתן היה לטעון תורמים מ-GitHub.</string>
     <string name="about_contributors_loading">טוען תורמים.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">ברירת מחדל</string>
     <string name="settings_value_custom">מותאם אישית</string>
     <string name="battery_optimization_value_optimized">אופטימלי</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">מתקבלים רק קישורי JSON של קטלוג ב-https שמסתיימים ב-.json</string>
     <string name="settings_close">סגור</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">עדכון חדש זמין</string>
     <string name="update_dialog_installed">אתם על גרסה %1$s.</string>
     <string name="update_dialog_download">הורד עכשיו</string>
     <string name="update_dialog_update">עדכן</string>
     <string name="update_dialog_later">מאוחר יותר</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">אודות %1$s</string>
     <string name="about_section_body">עיינו בכל הגרסאות ששונו ונהלו הורדות חתומות.</string>
     <string name="about_quick_links">קישורים מהירים</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">גרסת Android: %1$s (%2$d)</string>
     <string name="device_line_arch">ארכיטקטורות נתמכות: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">טוען פרסומת…</string>
 
     <string name="action_refresh">רענן</string>

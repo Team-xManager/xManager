@@ -80,27 +80,17 @@ import com.xc3fff0e.xmanager.domain.model.CatalogueApp
 import com.xc3fff0e.xmanager.domain.model.PatchedVersion
 import com.xc3fff0e.xmanager.domain.model.buildTagFor
 
-// One value per icon role: the same mark must not drift between states.
 private val HeaderIconSize = 56.dp
 private val InlineIconSize = 18.dp
 private val ButtonIconSize = 20.dp
 
-// Shared vertical rhythm: every labelled block keeps the same label->card gap
-// and the same gap to the next block, so the sheet reads as one column.
 private val LabelGap = 8.dp
 private val BlockGap = 20.dp
 
-// Width of the changelog bullet column, so the mark sits at one x and every
-// wrapped line starts at the first line's text, not under the bullet.
 private val BulletWidth = 10.dp
 
-// Fixed label column of the Information card: every label starts at the same
-// x and every value ends at the same right edge, row after row.
 private val InfoLabelWidth = 104.dp
 
-// Tallest state of the Information card: three labelMedium rows (3 x 16) plus
-// two 8dp gaps. Non-row states keep this height so the bottom-anchored sheet
-// never jumps when the link state changes.
 private val InfoStateMinHeight = 64.dp
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -120,7 +110,6 @@ fun VersionSheet(
     val context = LocalContext.current
     val activity = remember(context) { context.findActivity() }
 
-    // Enqueue the build, then close the sheet and hand over to Downloads.
     fun startDownload() {
         if (viewModel.startDownload()) {
             scope.launch { sheetState.hide() }.invokeOnCompletion {
@@ -131,8 +120,6 @@ fun VersionSheet(
 
     LaunchedEffect(appId) { viewModel.open(appId) }
 
-    // Tell the host the moment the panel starts going away, so the blur behind
-    // it is dropped in the same frame instead of lingering after the sheet.
     LaunchedEffect(sheetState) {
         var shown = false
         snapshotFlow { sheetState.targetValue }.collect { target ->
@@ -141,27 +128,10 @@ fun VersionSheet(
         }
     }
 
-    // The sheet lives in its own dialog window, and that window keeps eating
-    // touches while it slides away. Tapping the same card again inside that
-    // slide (measured: the dialog window lingers up to about 1 s after a back
-    // press) did nothing, so it took a second tap to reopen. While the panel is
-    // on its way down its window is made untouchable, so the tap lands on the
-    // list right behind it.
-    //
-    // The window can only be read from inside the sheet's own content: outside
-    // it, LocalView is the activity's view and knows nothing about the dialog.
     val sheetWindow = remember { mutableStateOf<Window?>(null) }
 
-    // Every close takes this path (back, scrim tap, swipe down): the window gives
-    // up touches the instant the close starts, then the slide-out runs and the
-    // host is told once it is done.
     fun closeSheet() {
         sheetWindow.value?.addFlags(WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE)
-        // Always hand control back to the host once the hide job finishes.
-        // Gating this on sheetState.isVisible could swallow the dismiss when the
-        // hide animation is interrupted, which left the host holding the open app
-        // id: the sheet stayed hidden and tapping the same card did nothing, so it
-        // took a second tap or another card to bring it back.
         scope.launch { sheetState.hide() }.invokeOnCompletion {
             onDismiss()
         }
@@ -178,15 +148,8 @@ fun VersionSheet(
                 ?: sheetView.parent as? DialogWindowProvider
             val window = provider?.window
             sheetWindow.value = window
-            // Undo the pass-through that closeSheet() set while sliding out.
-            // Compose usually builds a fresh dialog window per sheet, but if the
-            // same one is reused the leftover flag would leave the sheet unable
-            // to receive a single tap.
             window?.clearFlags(WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE)
         }
-        // Back is handled here rather than by the sheet's own handler, so the
-        // pass-through is in place the moment the key arrives instead of a few
-        // frames later.
         BackHandler(enabled = true) { closeSheet() }
         val app = state.app
         if (app == null) {
@@ -199,9 +162,6 @@ fun VersionSheet(
                 onSelect = viewModel::select,
                 onRetryLink = viewModel::retryLink,
                 onDownload = {
-                    // With ads on, the rewarded video plays first; the download
-                    // starts once the reward is earned. If no ad is ready, or
-                    // the user switched ads off, go straight through.
                     if (rewardedAds && activity != null) {
                         viewModel.ads.show(activity) { outcome ->
                             when (outcome) {
@@ -244,8 +204,6 @@ private fun MissingSheet(onDismiss: () -> Unit) {
             onClick = onDismiss,
             color = MaterialTheme.colorScheme.primary,
             shape = RoundedCornerShape(12.dp),
-            // A pill under 48dp is an awkward tap target; pad the hit area,
-            // not the visible shape.
             modifier = Modifier.heightIn(min = 48.dp),
         ) {
             Text(
@@ -324,8 +282,6 @@ private fun SheetBody(
                         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                             changelog.forEach { line ->
                                 Row(verticalAlignment = Alignment.Top) {
-                                    // Fixed-width bullet column: the mark keeps one x
-                                    // and wrapped lines align to the text, not to it.
                                     Text(
                                         text = "\u2022",
                                         style = MaterialTheme.typography.bodyMedium,
@@ -357,11 +313,6 @@ private fun SheetBody(
     }
 }
 
-/**
- * End-to-end pill that opens a list of builds. The pill and the list are one
- * surface, so the menu grows straight out of the pill instead of floating
- * over it. Four rows are visible at a time; anything longer scrolls inside.
- */
 @Composable
 private fun VersionDropdown(
     versions: List<PatchedVersion>,
@@ -371,8 +322,6 @@ private fun VersionDropdown(
 ) {
     var expanded by remember { mutableStateOf(false) }
 
-    // `versions` is always the catalogue's newest-first list, so a build's tag
-    // stays correct no matter how the list is currently ordered for display.
     val ordered = remember(versions, sort) { versions.sortedForVersions(sort) }
 
     XDropdown(
@@ -410,7 +359,6 @@ private fun VersionDropdown(
     )
 }
 
-/** Small "Latest / Recent / Older" pill shown beside a build. */
 @Composable
 private fun TagPill(tag: BuildTag) {
     val label = when (tag) {
@@ -470,8 +418,6 @@ private fun AppHeader(app: CatalogueApp) {
                     model = app.iconUrl,
                     contentDescription = null,
                     contentScale = ContentScale.Crop,
-                    // Fills the already-clipped container, so the image can
-                    // never size itself past the rounded frame.
                     modifier = Modifier.fillMaxSize(),
                 )
             }
@@ -483,8 +429,6 @@ private fun AppHeader(app: CatalogueApp) {
             Text(
                 text = app.name,
                 style = MaterialTheme.typography.titleLarge,
-                // One line: a wrapped name pushes the package line out of
-                // step with the icon's vertical centre.
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
             )
@@ -508,9 +452,6 @@ private fun InformationCard(state: VersionSheetUiState, onRetry: () -> Unit) {
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
             when (val link = state.link) {
-                // Idle, checking and ready all draw the same three rows, so the
-                // card keeps one height and the sheet never jumps when a build
-                // is picked.
                 is LinkState.Idle, is LinkState.Checking, is LinkState.Ready -> Column(
                     verticalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
@@ -574,8 +515,6 @@ private fun InformationCard(state: VersionSheetUiState, onRetry: () -> Unit) {
                         onClick = onRetry,
                         color = MaterialTheme.colorScheme.surface,
                         shape = RoundedCornerShape(10.dp),
-                        // Retry used to be ~36dp tall; the visible pill keeps
-                        // its size while the hit area reaches 48dp.
                         modifier = Modifier.heightIn(min = 48.dp),
                     ) {
                         Row(
@@ -603,14 +542,11 @@ private fun InformationCard(state: VersionSheetUiState, onRetry: () -> Unit) {
     }
 }
 
-/** `ARM64 · ARM32` when the APK ships native code, else a plain reason. */
 @Composable
 private fun architectureLabel(state: VersionSheetUiState): String {
     val info = state.apkInfo
     val pending = stringResource(R.string.sheet_value_pending)
     return when {
-        // The link is not known yet, so there is nothing to read: keep the row
-        // at the same height with a placeholder instead of guessing.
         state.link is LinkState.Idle || state.link is LinkState.Checking -> pending
         info == null && state.inspecting -> stringResource(R.string.sheet_arch_reading)
         info == null -> stringResource(R.string.sheet_arch_unknown)
@@ -627,9 +563,6 @@ private fun InfoRow(label: String, value: String) {
         modifier = Modifier.fillMaxWidth(),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        // Fixed label column instead of SpaceBetween: the labels share one
-        // left edge and the values one right edge across all three rows, even
-        // when a value is long enough to want to push back.
         Text(
             text = label,
             style = MaterialTheme.typography.labelMedium,
@@ -651,16 +584,12 @@ private fun InfoRow(label: String, value: String) {
     }
 }
 
-/** Walks up the context wrappers until the Activity that owns the window. */
 @Composable
 private fun DownloadAction(
     state: VersionSheetUiState,
     onDownload: () -> Unit,
     onOpenBrowser: (String) -> Unit,
 ) {
-    // One fixed height in every state. The sheet's content is bottom-anchored,
-    // so a button that appears and disappears slides the whole sheet up and
-    // down each time a build is picked — that is the jump you see.
     val buttonHeight = 56.dp
     when (val link = state.link) {
         is LinkState.Ready -> ActionButton(
@@ -670,8 +599,6 @@ private fun DownloadAction(
             onClick = onDownload,
         )
 
-        // Idle and Checking draw the same button, dimmed, so the height never
-        // changes while the link is being resolved.
         is LinkState.Idle, is LinkState.Checking -> ActionButton(
             icon = Icons.Outlined.Download,
             label = stringResource(R.string.sheet_download_soon),
@@ -687,7 +614,6 @@ private fun DownloadAction(
             onClick = { onOpenBrowser(link.url) },
         )
 
-        // Nothing to press, but keep the space so the sheet does not shrink.
         is LinkState.Failed -> Spacer(
             modifier = Modifier
                 .fillMaxWidth()
@@ -743,8 +669,6 @@ private fun ActionButton(
                 text = label,
                 style = MaterialTheme.typography.titleMedium,
                 color = MaterialTheme.colorScheme.onPrimary,
-                // One line, so icon + label stay one centred group in every
-                // state instead of wrapping and drifting off centre.
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
             )

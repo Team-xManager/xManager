@@ -13,7 +13,6 @@ import androidx.compose.ui.platform.LocalContext
 import com.xc3fff0e.xmanager.data.settings.Accent
 import com.xc3fff0e.xmanager.data.settings.ThemeMode
 
-/** Dark graphite scheme, accented by [palette]. Cards sit one step above the page. */
 private fun darkScheme(palette: AccentPalette): ColorScheme = darkColorScheme(
     primary = palette.primary,
     onPrimary = XManagerColors.Graphite950,
@@ -21,7 +20,6 @@ private fun darkScheme(palette: AccentPalette): ColorScheme = darkColorScheme(
     onPrimaryContainer = palette.bright,
     secondary = palette.bright,
     onSecondary = XManagerColors.Graphite950,
-    // The nav-bar pill reads secondaryContainer.
     secondaryContainer = palette.containerDark,
     onSecondaryContainer = palette.bright,
     tertiary = palette.bright,
@@ -51,7 +49,6 @@ private fun darkScheme(palette: AccentPalette): ColorScheme = darkColorScheme(
     onError = XManagerColors.PaperElevated,
 )
 
-/** Light scheme: cards are pure white over a slightly darker paper page. */
 private fun lightScheme(palette: AccentPalette): ColorScheme = lightColorScheme(
     primary = palette.dim,
     onPrimary = XManagerColors.PaperElevated,
@@ -88,10 +85,6 @@ private fun lightScheme(palette: AccentPalette): ColorScheme = lightColorScheme(
     onError = XManagerColors.PaperElevated,
 )
 
-/**
- * AMOLED keeps the page true black but lifts cards to graphite, so they stay
- * visible instead of melting into the background.
- */
 private fun amoledScheme(palette: AccentPalette): ColorScheme = darkScheme(palette).copy(
     background = XManagerColors.Amoled,
     surface = XManagerColors.Graphite900,
@@ -105,13 +98,6 @@ private fun amoledScheme(palette: AccentPalette): ColorScheme = darkScheme(palet
     surfaceBright = XManagerColors.Graphite800,
 )
 
-/**
- * @param themeMode System / Light / Dark / AMOLED.
- * @param accent the accent colour picked in Settings.
- * @param dynamicColor Android 12+ Material You. Only honoured while the accent
- *   is the default Emerald, and only its accent roles are borrowed so our
- *   graphite surfaces survive.
- */
 @Composable
 fun XManagerTheme(
     themeMode: ThemeMode = ThemeMode.SYSTEM,

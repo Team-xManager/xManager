@@ -83,24 +83,20 @@ fun SettingsScreen(
     val installMode by viewModel.installMode.collectAsStateWithLifecycle()
     val installerPackage by viewModel.installerPackage.collectAsStateWithLifecycle()
     val installerApps by viewModel.installerApps.collectAsStateWithLifecycle()
+    val rootAvailable by viewModel.rootAvailable.collectAsStateWithLifecycle()
 
     var openSectionName by rememberSaveable { mutableStateOf<String?>(null) }
     val openSection = openSectionName?.let { name ->
         SettingsSection.entries.firstOrNull { it.name == name }
     }
 
-    // The Installation page is a drill-down inside Advanced, so it sits beside
-    // the open section rather than becoming a fifth card on the landing.
     var openInstallation by rememberSaveable { mutableStateOf(false) }
 
-    // Switching language rebuilds the activity so the new locale is applied.
     val appContext = LocalContext.current
     val activity = appContext.findActivity()
     val openLink = rememberOpenLink()
     val initialLanguage = remember { language }
 
-    // The Advanced card shows the chosen installer's name, so the app list is
-    // read once as soon as Settings opens rather than only on the inner page.
     LaunchedEffect(Unit) {
         if (installMode == InstallMode.EXTERNAL && installerPackage.isNotBlank()) {
             viewModel.loadInstallerApps()
@@ -112,17 +108,14 @@ fun SettingsScreen(
 
     BackHandler(enabled = openSection != null) { openSectionName = null }
 
-    // Read the phone's installer apps on the way in, so the page never shows a
-    // stale list even after an app was installed or removed.
     LaunchedEffect(openInstallation) {
-        if (openInstallation) viewModel.loadInstallerApps(force = true)
+        if (openInstallation) {
+            viewModel.loadInstallerApps(force = true)
+            viewModel.checkRoot()
+        }
     }
-    // Back leaves the Installation page first, never the whole Settings tab.
-    // Registered after the section handler, so it wins while the page is open.
     BackHandler(enabled = openInstallation) { openInstallation = false }
 
-    // The page itself is animated inside the section below, so it slides in and
-    // out the same way the sections do instead of cutting hard.
 
     AnimatedContent(
         targetState = openSection,
@@ -138,8 +131,6 @@ fun SettingsScreen(
         if (section == null) {
             SettingsLanding(onOpen = { openSectionName = it.name })
         } else {
-            // Installation is a drill-down inside Advanced, so it gets the same
-            // slide a section gets when it opens and closes.
             AnimatedContent(
                 targetState = openInstallation,
                 transitionSpec = {
@@ -157,10 +148,13 @@ fun SettingsScreen(
                         installerPackage = installerPackage,
                         apps = if (installerApps.loading) null else installerApps.apps,
                         failed = installerApps.failed,
+                        rootAvailable = rootAvailable,
                         onBack = { openInstallation = false },
                         onUseBuiltIn = viewModel::useBuiltInInstaller,
                         onPickApp = viewModel::pickInstaller,
+                        onAutoInstall = viewModel::useAutoInstall,
                         onAskEveryTime = viewModel::setAskInstaller,
+                        onManualInstall = viewModel::useManualInstall,
                     )
                 } else {
                     SectionScaffold(section = section, onBack = { openSectionName = null }) {
@@ -197,8 +191,6 @@ fun SettingsScreen(
                                     if (viewModel.downloadUpdate()) {
                                         onUpdateDownloadStarted()
                                     } else {
-                                        // No APK asset on the release: send the user to
-                                        // the release page instead of a dead button.
                                         updateState.latestUrl?.let { openLink(it) }
                                     }
                                 },
@@ -248,8 +240,6 @@ fun SettingsScreen(
 private fun SettingsLanding(onOpen: (SettingsSection) -> Unit) {
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
-        // Same 16 dp gutters and 48 dp tail as every drill-down list, so the
-        // left edge never shifts when a section opens.
         contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 24.dp, bottom = 48.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
@@ -268,7 +258,6 @@ private fun SettingsLanding(onOpen: (SettingsSection) -> Unit) {
     }
 }
 
-/** 92 dp tall card, 52 dp icon tile — xManager's settings_section_card. */
 @Composable
 private fun SectionCard(section: SettingsSection, onClick: () -> Unit) {
     Card(
@@ -344,7 +333,6 @@ private fun SectionScaffold(
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(4.dp),
             ) {
-                // 48 dp: Material's minimum touch target, was a cramped 40 dp.
                 IconButton(onClick = onBack, modifier = Modifier.size(48.dp)) {
                     Icon(
                         imageVector = Icons.Filled.ArrowBack,

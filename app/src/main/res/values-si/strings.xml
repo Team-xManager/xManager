@@ -54,7 +54,6 @@
     <string name="settings_back">ආපසු</string>
     <string name="settings_save">සුරකින්න</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">සාමාන්‍ය</string>
     <string name="settings_general_subtitle">තේමාව සහ ලැයිස්තු මනාප</string>
     <string name="settings_updates_title">යාවත්කාලීන</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">පිළිබඳව</string>
     <string name="settings_about_subtitle">යෙදුම් තොරතුරු සහ සහාය විස්තර</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">පෙනුම</string>
     <string name="settings_theme">තේමාව</string>
     <string name="settings_theme_system">පද්ධතිය</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">නම (A සිට Z දක්වා)</string>
     <string name="sort_size">ප්‍රමාණය (විශාලතම මුලින්)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">ඇරඹීමේදී යාවත්කාලීන පරීක්ෂා කරන්න</string>
     <string name="updates_launch_check_summary">ඔබ xManager විවෘත කරන සෑම විටම නවතම නිකුතුව ස්වයංක්‍රීයව පරීක්ෂා වේ.</string>
     <string name="updates_launch_message_title">ඇරඹීමේදී යාවත්කාලීන පණිවිඩය පෙන්වන්න</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">යාවත්කාලීන දැනුම්දීම්</string>
     <string name="update_notifications_summary">යෙදුමේ නව වෙනස්කම් ඇති වූ විට දැනුම් දෙන්න</string>
 
-    <!-- Advanced -->
     <string name="backend_title">පසුබිම</string>
     <string name="backend_summary">යෙදුම් නාමාවලි මූලාශ්‍ර සබැඳිය වෙනස් කරන්න</string>
     <string name="settings_backend_body">අමතර නාමාවලි URL ඒවා ඇතුළු කර ඇති URL එකට පෙර උත්සාහ කෙරේ.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">එම උපස්ථ ගොනුව කියවිය නොහැකි විය</string>
     <string name="status_cleared">බාගැනීම් හිස් කරන ලදි</string>
 
-    <!-- About -->
     <string name="device_info_title">උපාංගය පිළිබඳව</string>
     <string name="about_tagline">සැමට නිදහස</string>
     <string name="about_description_title">xManager පිළිබඳව</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">පුස්තකාල සහ කෘතඥතා</string>
     <string name="about_licenses_summary">xManager බලගන්වන විවෘත මූලාශ්‍ර මෙවලම් සහ අංග බලන්න.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">අවසන් වරට පරීක්ෂා කළේ: %1$s</string>
     <string name="updates_last_seen">අවසන් වරට දුටු නිකුතුව: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">GitHub වෙතින් දායකයන් පූරණය කළ නොහැකි විය.</string>
     <string name="about_contributors_loading">දායකයන් පූරණය වෙමින්.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">පෙරනිමිය</string>
     <string name="settings_value_custom">අභිරුචි</string>
     <string name="battery_optimization_value_optimized">ප්‍රශස්ත කර ඇත</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">.json වලින් අවසන් වන https නාමාවලි JSON සබැඳි පමණක් පිළිගැනේ</string>
     <string name="settings_close">වසන්න</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">නව යාවත්කාලීනයක් ලබා ගත හැක</string>
     <string name="update_dialog_installed">ඔබ සිටින්නේ අනුවාද %1$s හි ය.</string>
     <string name="update_dialog_download">දැන් බාගන්න</string>
     <string name="update_dialog_update">යාවත්කාලීන කරන්න</string>
     <string name="update_dialog_later">පසුව</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">%1$s පිළිබඳව</string>
     <string name="about_section_body">වෙනස් කරන ලද සියලු නිකුතු පිරික්සා අත්සන් කරන ලද බාගැනීම් කළමනාකරණය කරන්න.</string>
     <string name="about_quick_links">ඉක්මන් සබැඳි</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Android අනුවාදය: %1$s (%2$d)</string>
     <string name="device_line_arch">සහාය දක්වන ආකෘති: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">දැන්වීම පූරණය වෙමින්…</string>
 
     <string name="action_refresh">නැවුම් කරන්න</string>

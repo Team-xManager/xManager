@@ -14,12 +14,6 @@ import com.xc3fff0e.xmanager.core.designsystem.XDialog
 import com.xc3fff0e.xmanager.core.util.formatReleaseNotes
 import com.xc3fff0e.xmanager.data.github.GitHubRelease
 
-/**
- * The "new version" dialog, shown once per release when a check finds a build
- * newer than the installed one. It uses the same shape as the Changelog dialog
- * in Settings: the release tag in the accent colour on top, the notes as
- * bullets underneath, then Later / Update.
- */
 @Composable
 fun UpdateDialog(
     release: GitHubRelease,

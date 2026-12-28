@@ -54,7 +54,6 @@
     <string name="settings_back">Πίσω</string>
     <string name="settings_save">Αποθήκευση</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Γενικά</string>
     <string name="settings_general_subtitle">Προτιμήσεις θέματος και λιστών</string>
     <string name="settings_updates_title">Ενημερώσεις</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">Σχετικά</string>
     <string name="settings_about_subtitle">Πληροφορίες εφαρμογής και στοιχεία υποστήριξης</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">Εμφάνιση</string>
     <string name="settings_theme">Θέμα</string>
     <string name="settings_theme_system">Σύστημα</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">Όνομα (A έως Z)</string>
     <string name="sort_size">Μέγεθος (μεγαλύτερα πρώτα)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">Έλεγχος ενημερώσεων στην εκκίνηση</string>
     <string name="updates_launch_check_summary">Αυτόματος έλεγχος της τελευταίας έκδοσης κάθε φορά που ανοίγετε το xManager.</string>
     <string name="updates_launch_message_title">Εμφάνιση μηνύματος ενημέρωσης στην εκκίνηση</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">Ειδοποιήσεις ενημερώσεων</string>
     <string name="update_notifications_summary">Ειδοποίηση όταν εμφανίζονται νέες αλλαγές στην εφαρμογή</string>
 
-    <!-- Advanced -->
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Αλλαγή του συνδέσμου πηγής του καταλόγου εφαρμογών</string>
     <string name="settings_backend_body">Πρόσθετα URL καταλόγου δοκιμάζονται πριν από το ενσωματωμένο.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">Δεν ήταν δυνατή η ανάγνωση αυτού του αντιγράφου ασφαλείας</string>
     <string name="status_cleared">Οι λήψεις εκκαθαρίστηκαν</string>
 
-    <!-- About -->
     <string name="device_info_title">Σχετικά με τη συσκευή</string>
     <string name="about_tagline">Ελευθερία για όλους</string>
     <string name="about_description_title">Σχετικά με το xManager</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">Βιβλιοθήκες και αναγνωρίσεις</string>
     <string name="about_licenses_summary">Δείτε τα εργαλεία ανοικτού κώδικα και τα στοιχεία που κινούν το xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Τελευταίος έλεγχος: %1$s</string>
     <string name="updates_last_seen">Τελευταία έκδοση που εμφανίστηκε: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">Δεν ήταν δυνατή η φόρτωση των συντελεστών από το GitHub.</string>
     <string name="about_contributors_loading">Φόρτωση συντελεστών.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">Προεπιλογή</string>
     <string name="settings_value_custom">Προσαρμοσμένο</string>
     <string name="battery_optimization_value_optimized">Βελτιστοποιημένη</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">Γίνονται δεκτοί μόνο σύνδεσμοι JSON καταλόγου με https που τελειώνουν σε .json</string>
     <string name="settings_close">Κλείσιμο</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">Διαθέσιμη νέα ενημέρωση</string>
     <string name="update_dialog_installed">Χρησιμοποιείτε την έκδοση %1$s.</string>
     <string name="update_dialog_download">Λήψη τώρα</string>
     <string name="update_dialog_update">Ενημέρωση</string>
     <string name="update_dialog_later">Αργότερα</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">Σχετικά με το %1$s</string>
     <string name="about_section_body">Περιηγηθείτε σε όλες τις τροποποιημένες εκδόσεις και διαχειριστείτε τις υπογεγραμμένες λήψεις.</string>
     <string name="about_quick_links">Γρήγοροι σύνδεσμοι</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Έκδοση Android: %1$s (%2$d)</string>
     <string name="device_line_arch">Υποστηριζόμενες αρχιτεκτονικές: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">Φόρτωση διαφήμισης…</string>
 
     <string name="action_refresh">Ανανέωση</string>

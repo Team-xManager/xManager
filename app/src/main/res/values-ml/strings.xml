@@ -54,7 +54,6 @@
     <string name="settings_back">തിരികെ</string>
     <string name="settings_save">സേവ് ചെയ്യുക</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">പൊതുവായത്</string>
     <string name="settings_general_subtitle">തീമും പട്ടിക മുൻഗണനകളും</string>
     <string name="settings_updates_title">അപ്ഡേറ്റുകൾ</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">കുറിച്ച്</string>
     <string name="settings_about_subtitle">ആപ്പ് വിവരങ്ങളും പിന്തുണാ വിശദാംശങ്ങളും</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">രൂപം</string>
     <string name="settings_theme">തീം</string>
     <string name="settings_theme_system">സിസ്റ്റം</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">പേര് (A മുതൽ Z വരെ)</string>
     <string name="sort_size">വലുപ്പം (വലുത് ആദ്യം)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">തുറക്കുമ്പോൾ അപ്ഡേറ്റുകൾ പരിശോധിക്കുക</string>
     <string name="updates_launch_check_summary">നിങ്ങൾ xManager തുറക്കുമ്പോഴെല്ലാം ഏറ്റവും പുതിയ റിലീസ് സ്വയമേവ പരിശോധിക്കപ്പെടും.</string>
     <string name="updates_launch_message_title">തുറക്കുമ്പോൾ അപ്ഡേറ്റ് സന്ദേശം കാണിക്കുക</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">അപ്ഡേറ്റ് അറിയിപ്പുകൾ</string>
     <string name="update_notifications_summary">ആപ്പിൽ പുതിയ മാറ്റങ്ങൾ വരുമ്പോൾ അറിയിപ്പ് ലഭിക്കുക</string>
 
-    <!-- Advanced -->
     <string name="backend_title">ബാക്കെൻഡ്</string>
     <string name="backend_summary">ആപ്പ് കാറ്റലോഗ് ഉറവിടത്തിന്റെ ലിങ്ക് മാറ്റുക</string>
     <string name="settings_backend_body">അധിക കാറ്റലോഗ് URL-കൾ ബിൽറ്റ്-ഇൻ URL-ന് മുമ്പ് പരിശോധിക്കും.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">ആ ബാക്കപ്പ് ഫയൽ വായിക്കാനായില്ല</string>
     <string name="status_cleared">ഡൗൺലോഡുകൾ മായ്ച്ചു</string>
 
-    <!-- About -->
     <string name="device_info_title">ഉപകരണത്തെക്കുറിച്ച്</string>
     <string name="about_tagline">എല്ലാവർക്കും സ്വാതന്ത്ര്യം</string>
     <string name="about_description_title">xManager-നെക്കുറിച്ച്</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">ലൈബ്രറികളും നന്ദിയും</string>
     <string name="about_licenses_summary">xManager-നെ പ്രവർത്തിപ്പിക്കുന്ന ഓപ്പൺ സോഴ്സ് ഉപകരണങ്ങളും ഘടകങ്ങളും കാണുക.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">അവസാനം പരിശോധിച്ചത്: %1$s</string>
     <string name="updates_last_seen">അവസാനം കണ്ട റിലീസ്: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">GitHub-ൽ നിന്ന് സംഭാവകരെ ലോഡ് ചെയ്യാനായില്ല.</string>
     <string name="about_contributors_loading">സംഭാവകരെ ലോഡ് ചെയ്യുന്നു.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">സ്ഥിരസ്ഥിതി</string>
     <string name="settings_value_custom">കസ്റ്റം</string>
     <string name="battery_optimization_value_optimized">ഒപ്റ്റിമൈസ്ഡ്</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">.json എന്നതിൽ അവസാനിക്കുന്ന https കാറ്റലോഗ് JSON ലിങ്കുകൾ മാത്രമേ സ്വീകരിക്കൂ</string>
     <string name="settings_close">അടയ്ക്കുക</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">പുതിയ അപ്ഡേറ്റ് ലഭ്യമാണ്</string>
     <string name="update_dialog_installed">നിങ്ങൾ പതിപ്പ് %1$s-ൽ ആണ്.</string>
     <string name="update_dialog_download">ഇപ്പോൾ ഡൗൺലോഡ് ചെയ്യുക</string>
     <string name="update_dialog_update">അപ്ഡേറ്റ് ചെയ്യുക</string>
     <string name="update_dialog_later">പിന്നീട്</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">%1$s-നെക്കുറിച്ച്</string>
     <string name="about_section_body">മാറ്റം വരുത്തിയ എല്ലാ റിലീസുകളും ബ്രൗസ് ചെയ്ത് സൈൻ ചെയ്ത ഡൗൺലോഡുകൾ നിയന്ത്രിക്കുക.</string>
     <string name="about_quick_links">പെട്ടെന്നുള്ള ലിങ്കുകൾ</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Android പതിപ്പ്: %1$s (%2$d)</string>
     <string name="device_line_arch">പിന്തുണയ്ക്കുന്ന ആർക്കിടെക്ചറുകൾ: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">പരസ്യം ലോഡ് ചെയ്യുന്നു…</string>
 
     <string name="action_refresh">പുതുക്കുക</string>

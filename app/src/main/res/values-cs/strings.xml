@@ -54,7 +54,6 @@
     <string name="settings_back">Zpět</string>
     <string name="settings_save">Uložit</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Obecné</string>
     <string name="settings_general_subtitle">Motiv a nastavení seznamů</string>
     <string name="settings_updates_title">Aktualizace</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">O aplikaci</string>
     <string name="settings_about_subtitle">Informace o aplikaci a podpora</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">Vzhled</string>
     <string name="settings_theme">Motiv</string>
     <string name="settings_theme_system">Systémový</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">Název (od A do Z)</string>
     <string name="sort_size">Velikost (největší první)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">Kontrolovat aktualizace při spuštění</string>
     <string name="updates_launch_check_summary">Automaticky zkontrolovat nejnovější vydání při každém otevření xManageru.</string>
     <string name="updates_launch_message_title">Zobrazit zprávu o aktualizaci při spuštění</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">Upozornění na aktualizace</string>
     <string name="update_notifications_summary">Dostávat upozornění, když se v aplikaci objeví nové změny</string>
 
-    <!-- Advanced -->
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Změnit odkaz na zdroj katalogu aplikací</string>
     <string name="settings_backend_body">Další URL adresy katalogů se zkoušejí před vestavěnou.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">Tento soubor zálohy se nepodařilo přečíst</string>
     <string name="status_cleared">Stahování vymazáno</string>
 
-    <!-- About -->
     <string name="device_info_title">O zařízení</string>
     <string name="about_tagline">Svoboda pro všechny</string>
     <string name="about_description_title">O xManageru</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">Knihovny a poděkování</string>
     <string name="about_licenses_summary">Projdi si open source nástroje a komponenty, které pohánějí xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Poslední kontrola: %1$s</string>
     <string name="updates_last_seen">Poslední viděné vydání: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">Nepodařilo se načíst přispěvatele z GitHubu.</string>
     <string name="about_contributors_loading">Načítání přispěvatelů.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">Výchozí</string>
     <string name="settings_value_custom">Vlastní</string>
     <string name="battery_optimization_value_optimized">Optimalizováno</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">Přijímají se jen https odkazy na JSON katalog končící na .json</string>
     <string name="settings_close">Zavřít</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">Je dostupná nová aktualizace</string>
     <string name="update_dialog_installed">Máš verzi %1$s.</string>
     <string name="update_dialog_download">Stáhnout teď</string>
     <string name="update_dialog_update">Aktualizovat</string>
     <string name="update_dialog_later">Později</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">O %1$s</string>
     <string name="about_section_body">Procházej všechna upravená vydání a spravuj podepsaná stahování.</string>
     <string name="about_quick_links">Rychlé odkazy</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Verze Androidu: %1$s (%2$d)</string>
     <string name="device_line_arch">Podporované architektury: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">Načítání reklamy…</string>
 
     <string name="action_refresh">Obnovit</string>

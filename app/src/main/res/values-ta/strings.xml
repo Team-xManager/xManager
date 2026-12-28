@@ -54,7 +54,6 @@
     <string name="settings_back">பின்செல்</string>
     <string name="settings_save">சேமி</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">பொது</string>
     <string name="settings_general_subtitle">தீம் மற்றும் பட்டியல் விருப்பங்கள்</string>
     <string name="settings_updates_title">புதுப்பிப்புகள்</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">பற்றி</string>
     <string name="settings_about_subtitle">ஆப் தகவல் மற்றும் ஆதரவு விவரங்கள்</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">தோற்றம்</string>
     <string name="settings_theme">தீம்</string>
     <string name="settings_theme_system">கணினி</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">பெயர் (A முதல் Z வரை)</string>
     <string name="sort_size">அளவு (பெரியது முதலில்)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">திறக்கும்போது புதுப்பிப்புகளைச் சரிபார்</string>
     <string name="updates_launch_check_summary">நீங்கள் xManager திறக்கும் ஒவ்வொரு முறையும் சமீபத்திய வெளியீடு தானாகச் சரிபார்க்கப்படும்.</string>
     <string name="updates_launch_message_title">திறக்கும்போது புதுப்பிப்பு செய்தியைக் காட்டு</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">புதுப்பிப்பு அறிவிப்புகள்</string>
     <string name="update_notifications_summary">ஆப்பில் புதிய மாற்றங்கள் வரும்போது அறிவிப்பு பெறவும்</string>
 
-    <!-- Advanced -->
     <string name="backend_title">பின்தளம்</string>
     <string name="backend_summary">ஆப் பட்டியல் மூல இணைப்பை மாற்றவும்</string>
     <string name="settings_backend_body">கூடுதல் பட்டியல் URL கள் உள்ளமைந்த URL க்கு முன் முயற்சிக்கப்படும்.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">அந்தக் காப்புப்பிரதி கோப்பைப் படிக்க முடியவில்லை</string>
     <string name="status_cleared">பதிவிறக்கங்கள் அழிக்கப்பட்டன</string>
 
-    <!-- About -->
     <string name="device_info_title">சாதனத்தைப் பற்றி</string>
     <string name="about_tagline">அனைவருக்கும் சுதந்திரம்</string>
     <string name="about_description_title">xManager பற்றி</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">நூலகங்கள் மற்றும் நன்றிகள்</string>
     <string name="about_licenses_summary">xManager ஐ இயக்கும் திறந்த மூல கருவிகளையும் கூறுகளையும் பார்க்கவும்.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">கடைசியாகச் சரிபார்த்தது: %1$s</string>
     <string name="updates_last_seen">கடைசியாகப் பார்த்த வெளியீடு: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">GitHub இலிருந்து பங்களிப்பாளர்களை ஏற்ற முடியவில்லை.</string>
     <string name="about_contributors_loading">பங்களிப்பாளர்கள் ஏற்றப்படுகின்றனர்.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">இயல்பு</string>
     <string name="settings_value_custom">தனிப்பயன்</string>
     <string name="battery_optimization_value_optimized">மேம்படுத்தப்பட்டது</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">.json இல் முடியும் https பட்டியல் JSON இணைப்புகள் மட்டுமே ஏற்கப்படும்</string>
     <string name="settings_close">மூடு</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">புதிய புதுப்பிப்பு கிடைக்கிறது</string>
     <string name="update_dialog_installed">நீங்கள் பதிப்பு %1$s இல் உள்ளீர்கள்.</string>
     <string name="update_dialog_download">இப்போது பதிவிறக்கு</string>
     <string name="update_dialog_update">புதுப்பி</string>
     <string name="update_dialog_later">பின்னர்</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">%1$s பற்றி</string>
     <string name="about_section_body">மாற்றியமைக்கப்பட்ட அனைத்து வெளியீடுகளையும் உலாவி, கையொப்பமிட்ட பதிவிறக்கங்களை நிர்வகிக்கவும்.</string>
     <string name="about_quick_links">விரைவு இணைப்புகள்</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Android பதிப்பு: %1$s (%2$d)</string>
     <string name="device_line_arch">ஆதரிக்கப்படும் கட்டமைப்புகள்: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">விளம்பரம் ஏற்றப்படுகிறது…</string>
 
     <string name="action_refresh">புதுப்பி</string>

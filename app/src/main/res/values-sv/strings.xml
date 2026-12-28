@@ -54,7 +54,6 @@
     <string name="settings_back">Tillbaka</string>
     <string name="settings_save">Spara</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Allmänt</string>
     <string name="settings_general_subtitle">Tema och listinställningar</string>
     <string name="settings_updates_title">Uppdateringar</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">Om</string>
     <string name="settings_about_subtitle">Appinformation och support</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">Utseende</string>
     <string name="settings_theme">Tema</string>
     <string name="settings_theme_system">System</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">Namn (A till Ö)</string>
     <string name="sort_size">Storlek (största först)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">Sök efter uppdateringar vid start</string>
     <string name="updates_launch_check_summary">Kontrollera automatiskt den senaste utgåvan varje gång du öppnar xManager.</string>
     <string name="updates_launch_message_title">Visa uppdateringsmeddelande vid start</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">Uppdateringsnotiser</string>
     <string name="update_notifications_summary">Få en notis när nya ändringar dyker upp i appen</string>
 
-    <!-- Advanced -->
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Ändra länken till appkatalogens källa</string>
     <string name="settings_backend_body">Extra katalog-URL\'er provas före den inbyggda.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">Kunde inte läsa säkerhetskopian</string>
     <string name="status_cleared">Nedladdningar rensade</string>
 
-    <!-- About -->
     <string name="device_info_title">Om enheten</string>
     <string name="about_tagline">Frihet för alla</string>
     <string name="about_description_title">Om xManager</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">Bibliotek och tack</string>
     <string name="about_licenses_summary">Bläddra bland verktygen och komponenterna med öppen källkod som driver xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Senast kontrollerad: %1$s</string>
     <string name="updates_last_seen">Senast sedda utgåva: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">Kunde inte läsa in bidragsgivare från GitHub.</string>
     <string name="about_contributors_loading">Läser in bidragsgivare.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">Standard</string>
     <string name="settings_value_custom">Anpassad</string>
     <string name="battery_optimization_value_optimized">Optimerad</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">Endast https-kataloglänkar som slutar på .json accepteras</string>
     <string name="settings_close">Stäng</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">Ny uppdatering tillgänglig</string>
     <string name="update_dialog_installed">Du har version %1$s.</string>
     <string name="update_dialog_download">Ladda ner nu</string>
     <string name="update_dialog_update">Uppdatera</string>
     <string name="update_dialog_later">Senare</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">Om %1$s</string>
     <string name="about_section_body">Bläddra bland alla modifierade utgåvor och hantera signerade nedladdningar.</string>
     <string name="about_quick_links">Snabblänkar</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Android-version: %1$s (%2$d)</string>
     <string name="device_line_arch">Arkitekturer som stöds: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">Läser in annons…</string>
 
     <string name="action_refresh">Uppdatera</string>

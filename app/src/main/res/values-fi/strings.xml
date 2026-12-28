@@ -54,7 +54,6 @@
     <string name="settings_back">Takaisin</string>
     <string name="settings_save">Tallenna</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Yleiset</string>
     <string name="settings_general_subtitle">Teema ja listojen asetukset</string>
     <string name="settings_updates_title">Päivitykset</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">Tietoja</string>
     <string name="settings_about_subtitle">Sovellustiedot ja tuki</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">Ulkoasu</string>
     <string name="settings_theme">Teema</string>
     <string name="settings_theme_system">Järjestelmä</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">Nimi (A–Ö)</string>
     <string name="sort_size">Koko (suurin ensin)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">Tarkista päivitykset käynnistyksessä</string>
     <string name="updates_launch_check_summary">Tarkista uusin julkaisu automaattisesti aina, kun avaat xManagerin.</string>
     <string name="updates_launch_message_title">Näytä päivitysilmoitus käynnistyksessä</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">Päivitysilmoitukset</string>
     <string name="update_notifications_summary">Saat ilmoituksen, kun sovellukseen tulee uusia muutoksia</string>
 
-    <!-- Advanced -->
     <string name="backend_title">Taustapalvelu</string>
     <string name="backend_summary">Muuta sovellusluettelon lähdelinkkiä</string>
     <string name="settings_backend_body">Ylimääräisiä luettelo-URL\'eja kokeillaan ennen sisäänrakennettua.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">Varmuuskopiotiedostoa ei voitu lukea</string>
     <string name="status_cleared">Lataukset tyhjennetty</string>
 
-    <!-- About -->
     <string name="device_info_title">Tietoja laitteesta</string>
     <string name="about_tagline">Vapaus kaikille</string>
     <string name="about_description_title">Tietoja xManagerista</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">Kirjastot ja kiitokset</string>
     <string name="about_licenses_summary">Selaa avoimen lähdekoodin työkaluja ja komponentteja, jotka pyörittävät xManageria.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Viimeksi tarkistettu: %1$s</string>
     <string name="updates_last_seen">Viimeksi nähty julkaisu: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">Avustajia ei voitu ladata GitHubista.</string>
     <string name="about_contributors_loading">Ladataan avustajia.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">Oletus</string>
     <string name="settings_value_custom">Mukautettu</string>
     <string name="battery_optimization_value_optimized">Optimoitu</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">Vain https-luettelolinkit, jotka päättyvät .json, hyväksytään</string>
     <string name="settings_close">Sulje</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">Uusi päivitys saatavilla</string>
     <string name="update_dialog_installed">Käytössäsi on versio %1$s.</string>
     <string name="update_dialog_download">Lataa nyt</string>
     <string name="update_dialog_update">Päivitä</string>
     <string name="update_dialog_later">Myöhemmin</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">Tietoja: %1$s</string>
     <string name="about_section_body">Selaa kaikkia muokattuja julkaisuja ja hallitse allekirjoitettuja latauksia.</string>
     <string name="about_quick_links">Pikalinkit</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Android-versio: %1$s (%2$d)</string>
     <string name="device_line_arch">Tuetut arkkitehtuurit: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">Ladataan mainosta…</string>
 
     <string name="action_refresh">Päivitä</string>

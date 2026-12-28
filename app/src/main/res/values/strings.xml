@@ -52,7 +52,6 @@
     <string name="install_installing">Installing…</string>
     <string name="install_permission_body">Allow xManager to install apps, then try again.</string>
     <string name="install_permission_action">Allow installs</string>
-    <!-- Installation page: which app installs a downloaded build. -->
     <string name="install_page_title">Installation</string>
     <string name="install_section_default">Default installer</string>
     <string name="install_built_in_title">Built-in installer</string>
@@ -72,14 +71,13 @@
     <string name="install_chooser_body">Pick the app that installs this build. Nothing is remembered, so the next one asks again.</string>
     <string name="install_choose_action">Choose installer</string>
     <string name="install_ask_title">Ask which installer every time</string>
-    <string name="install_ask_summary">Choose the installer for each build instead of always using one.</string>
+    <string name="install_ask_summary">Asks which installer to use as soon as a download finishes.</string>
     <string name="install_section_ask">Ask every time</string>
 
     <string name="settings_title">Settings</string>
     <string name="settings_back">Back</string>
     <string name="settings_save">Save</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">General</string>
     <string name="settings_general_subtitle">Theme and list preferences</string>
     <string name="settings_updates_title">Updates</string>
@@ -89,7 +87,6 @@
     <string name="settings_about_title">About</string>
     <string name="settings_about_subtitle">App info and support details</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">Appearance</string>
     <string name="settings_theme">Theme</string>
     <string name="settings_theme_system">System</string>
@@ -127,7 +124,6 @@
     <string name="sort_name">Name (A to Z)</string>
     <string name="sort_size">Size (largest first)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">Check for updates on launch</string>
     <string name="updates_launch_check_summary">Automatically check the latest release whenever you open xManager.</string>
     <string name="updates_launch_message_title">Show update message on launch</string>
@@ -137,7 +133,6 @@
     <string name="update_notifications_title">Update notifications</string>
     <string name="update_notifications_summary">Get notified when new changes appear in the app</string>
 
-    <!-- Advanced -->
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Change the app catalog source link</string>
     <string name="settings_backend_body">Extra catalogue URLs are tried before the built-in one.</string>
@@ -167,7 +162,6 @@
     <string name="status_backup_failed">Could not read that backup file</string>
     <string name="status_cleared">Downloads cleared</string>
 
-    <!-- About -->
     <string name="device_info_title">About device</string>
     <string name="about_tagline">Freedom For Everyone</string>
     <string name="about_description_title">About xManager</string>
@@ -186,7 +180,6 @@
     <string name="about_licenses_title">Libraries and credits</string>
     <string name="about_licenses_summary">Browse the open source tools and components that power xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Last checked: %1$s</string>
     <string name="updates_last_seen">Last seen release: %1$s</string>
@@ -206,7 +199,6 @@
     <string name="about_contributors_failed">Could not load contributors from GitHub.</string>
     <string name="about_contributors_loading">Loading contributors.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">Default</string>
     <string name="settings_value_custom">Custom</string>
     <string name="battery_optimization_value_optimized">Optimized</string>
@@ -221,14 +213,12 @@
     <string name="status_urls_rejected">Only https catalogue JSON links ending in .json are accepted</string>
     <string name="settings_close">Close</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">New update available</string>
     <string name="update_dialog_installed">You are on version %1$s.</string>
     <string name="update_dialog_download">Download now</string>
     <string name="update_dialog_update">Update</string>
     <string name="update_dialog_later">Later</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">About %1$s</string>
     <string name="about_section_body">Browse all modified releases and manage signed downloads.</string>
     <string name="about_quick_links">Quick links</string>
@@ -248,7 +238,6 @@
     <string name="device_line_android">Android version: %1$s (%2$d)</string>
     <string name="device_line_arch">Supported Archs: %1$s</string>
 
-    <!-- Ads -->
     <string name="admob_app_id" translatable="false">ca-app-pub-3319548483346434~3436027799</string>
     <string name="admob_rewarded_unit_id" translatable="false">ca-app-pub-3319548483346434/5639572396</string>
     <string name="admob_interstitial_unit_id" translatable="false">ca-app-pub-3319548483346434/3904393745</string>
@@ -309,4 +298,21 @@
     <string name="sheet_tag_older">Older</string>
     <string name="action_back">Back</string>
     <string name="browser_failed">This page could not be loaded.</string>
+
+    <string name="install_section_after">After download</string>
+    <string name="install_manual_title">Install manually</string>
+    <string name="install_manual_summary">Keeps the build until you tap Install.</string>
+    <string name="install_auto_title">Install automatically</string>
+    <string name="install_auto_summary">Installs the build as soon as the download finishes, with no taps.</string>
+    <string name="install_auto_root">Requires root access</string>
+    <string name="install_default_locked">Ask every time is on, so the default installer is not used.</string>
+
+    <string name="perm_dialog_title">Permissions xManager needs</string>
+    <string name="perm_dialog_body">Two switches live in your phone\'s settings. Turn them on so downloads and installs work without a hitch.</string>
+    <string name="perm_install_title">Allow unknown sources</string>
+    <string name="perm_install_summary">Lets xManager install the builds you download.</string>
+    <string name="perm_battery_title">Battery optimization</string>
+    <string name="perm_battery_summary">Keeps long downloads running while the screen is off.</string>
+    <string name="perm_dialog_close">Close</string>
+    <string name="perm_waiting">Waiting for your phone to confirm.</string>
 </resources>

@@ -15,11 +15,6 @@ import kotlinx.coroutines.withContext
 import okhttp3.OkHttpClient
 import okhttp3.Request
 
-/**
- * Fetches the catalogue from the first backend that answers, validates it,
- * remembers the raw body, and falls back to the cached copy when the network
- * (or the payload) fails.
- */
 @Singleton
 class CatalogueRepository @Inject constructor(
     private val client: OkHttpClient,
@@ -33,7 +28,6 @@ class CatalogueRepository @Inject constructor(
 
     private val io: CoroutineDispatcher = Dispatchers.IO
 
-    /** Fresh fetch; falls back to memory, then disk, then an error. */
     suspend fun fetch(forceRefresh: Boolean = false): ApiResult<Catalogue> = withContext(io) {
         if (!forceRefresh) {
             lastGood?.takeIf { System.currentTimeMillis() - it.fetchedAtMillis < FRESH_WINDOW_MS }
@@ -61,12 +55,10 @@ class CatalogueRepository @Inject constructor(
         ApiResult.Error(lastError ?: "Could not reach the catalogue server")
     }
 
-    /** The cached copy, if any, without touching the network. */
     suspend fun cached(): Catalogue? = withContext(io) {
         lastGood ?: cache.read()?.also { lastGood = it }
     }
 
-    /** Whatever catalogue is in memory right now, without suspending. */
     fun snapshot(): Catalogue? = lastGood
 
     fun clearCache() {
@@ -108,16 +100,9 @@ class CatalogueRepository @Inject constructor(
         }
     }
 
-    /**
-     * The catalogue may publish its own rewarded ad unit (`Rewarded_Ads` in
-     * xManager's legacy format, `rewarded_ads` in xManager's). Applying it here
-     * keeps the ads layer free of any catalogue dependency.
-     */
     private fun applyRewardedUnit(catalogue: Catalogue) {
         val unit = catalogue.meta.rewardedAdsUnitId?.trim().orEmpty()
         if (unit.isEmpty()) return
-        // Only a well-formed AdMob unit is remembered, so a bad catalogue
-        // cannot leave a junk value behind in preferences.
         if (!AdsManager.isValidUnitId(unit)) return
         if (unit == settings.adUnitId.value) return
         settings.setAdUnitId(unit)

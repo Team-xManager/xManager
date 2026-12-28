@@ -48,7 +48,6 @@ import com.xc3fff0e.xmanager.core.util.appVersionCode
 import com.xc3fff0e.xmanager.core.util.appVersionName
 import com.xc3fff0e.xmanager.data.settings.InstallMode
 
-// ---------------------------------------------------------------- Advanced
 
 internal fun LazyListScope.advancedSection(
     bannerAds: Boolean,
@@ -110,10 +109,6 @@ internal fun LazyListScope.advancedSection(
     item { DeviceInfoCard() }
 }
 
-/**
- * Advanced card for the installer choice: shows what installs a build today
- * and opens the Installation page.
- */
 @Composable
 internal fun InstallerCard(
     installMode: InstallMode,
@@ -122,6 +117,7 @@ internal fun InstallerCard(
 ) {
     val value = when {
         installMode == InstallMode.ASK -> stringResource(R.string.install_ask_title)
+        installMode == InstallMode.AUTO -> stringResource(R.string.install_auto_title)
         installMode == InstallMode.EXTERNAL && !installerLabel.isNullOrBlank() -> installerLabel
         else -> stringResource(R.string.install_built_in_title)
     }
@@ -167,7 +163,6 @@ internal fun InstallerCard(
     }
 }
 
-/** Backend row plus xManager's "What this is for" explainer card. */
 @Composable
 internal fun BackendCard(customUrls: String, onSaveUrls: (String) -> Unit) {
     var draft by remember(customUrls) { mutableStateOf(customUrls) }
@@ -205,7 +200,6 @@ internal fun BackendCard(customUrls: String, onSaveUrls: (String) -> Unit) {
                     ),
                     style = MaterialTheme.typography.labelLarge,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    // End-aligned like every other value label beside a title.
                     textAlign = TextAlign.End,
                     modifier = Modifier.padding(start = 12.dp),
                 )
@@ -231,7 +225,6 @@ internal fun BackendCard(customUrls: String, onSaveUrls: (String) -> Unit) {
                 OutlinedTextField(
                     value = draft,
                     onValueChange = { value ->
-                        // One line only: a pasted newline would break the box.
                         draft = value.replace("\n", " ")
                     },
                     modifier = Modifier.fillMaxWidth(),
@@ -302,7 +295,6 @@ internal fun BatteryCard(unrestricted: Boolean, onRefresh: () -> Unit) {
                 ),
                 style = MaterialTheme.typography.labelLarge,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
-                // End-aligned like its siblings, so values form one right edge.
                 textAlign = TextAlign.End,
                 modifier = Modifier.padding(start = 12.dp),
             )
@@ -310,7 +302,6 @@ internal fun BatteryCard(unrestricted: Boolean, onRefresh: () -> Unit) {
     }
 }
 
-/** "App status": the live state of every store, shown in a dialog. */
 @Composable
 internal fun StatusCard(status: String?, onConsume: () -> Unit, report: () -> String) {
     var showReport by remember { mutableStateOf(false) }
@@ -353,8 +344,6 @@ internal fun StatusCard(status: String?, onConsume: () -> Unit, report: () -> St
                     color = MaterialTheme.colorScheme.primary,
                     modifier = Modifier.padding(top = 10.dp),
                 )
-                // Consuming from composition wrote state mid-frame; run it as an
-                // effect so the status is cleared after it has been drawn once.
                 LaunchedEffect(it) { onConsume() }
             }
         }
@@ -376,7 +365,6 @@ internal fun StatusCard(status: String?, onConsume: () -> Unit, report: () -> St
     }
 }
 
-/** Export report, export/import backup, clear downloads. */
 @Composable
 internal fun ToolsCard(
     onClear: () -> Unit,
@@ -421,8 +409,6 @@ internal fun ToolsCard(
             onStatus(SettingsViewModel.STATUS_BACKUP_FAILED)
             return@rememberLauncherForActivityResult
         }
-        // The view model applies the values to the live stores, so the theme,
-        // accent and sorts change straight away instead of only on next launch.
         val restored = importBackup(text)
         onStatus(
             if (restored) SettingsViewModel.STATUS_BACKUP_RESTORED
@@ -509,7 +495,6 @@ internal fun ToolsCard(
     }
 }
 
-/** xManager's "About device" block: version, build type, model, Android, archs. */
 @Composable
 internal fun DeviceInfoCard() {
     val context = LocalContext.current

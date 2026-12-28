@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Window background before the Compose splash draws. Matches the splash graphite. -->
     <color name="splash_background">#0E1116</color>
 
-    <!-- Adaptive icon background, taken from the original xManager 5.9 branding. -->
     <color name="ic_launcher_background">#171717</color>
 </resources>

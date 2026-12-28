@@ -54,7 +54,6 @@
     <string name="settings_back">بازگشت</string>
     <string name="settings_save">ذخیره</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">عمومی</string>
     <string name="settings_general_subtitle">ترجیحات پوسته و فهرست‌ها</string>
     <string name="settings_updates_title">به‌روزرسانی‌ها</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">درباره</string>
     <string name="settings_about_subtitle">اطلاعات اپ و جزئیات پشتیبانی</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">ظاهر</string>
     <string name="settings_theme">پوسته</string>
     <string name="settings_theme_system">سیستم</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">نام (A تا Z)</string>
     <string name="sort_size">حجم (بزرگ‌ترین اول)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">بررسی به‌روزرسانی هنگام اجرا</string>
     <string name="updates_launch_check_summary">هر بار که xManager را باز می‌کنید، آخرین انتشار به‌طور خودکار بررسی شود.</string>
     <string name="updates_launch_message_title">نمایش پیام به‌روزرسانی هنگام اجرا</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">اعلان‌های به‌روزرسانی</string>
     <string name="update_notifications_summary">وقتی تغییرات تازه در اپ ظاهر شد، مطلع شوید</string>
 
-    <!-- Advanced -->
     <string name="backend_title">بک‌اند</string>
     <string name="backend_summary">تغییر پیوند منبع کاتالوگ اپ</string>
     <string name="settings_backend_body">نشانی‌های URL اضافی کاتالوگ پیش از نشانی داخلی آزمایش می‌شوند.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">خواندن آن فایل پشتیبان ممکن نشد</string>
     <string name="status_cleared">دانلودها پاک شد</string>
 
-    <!-- About -->
     <string name="device_info_title">دربارهٔ دستگاه</string>
     <string name="about_tagline">آزادی برای همه</string>
     <string name="about_description_title">دربارهٔ xManager</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">کتابخانه‌ها و تقدیرها</string>
     <string name="about_licenses_summary">ابزارها و مؤلفه‌های متن‌بازی را که xManager را به کار می‌اندازند مرور کنید.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">آخرین بررسی: %1$s</string>
     <string name="updates_last_seen">آخرین نسخهٔ مشاهده‌شده: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">بارگذاری مشارکت‌کنندگان از GitHub ممکن نشد.</string>
     <string name="about_contributors_loading">در حال بارگذاری مشارکت‌کنندگان.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">پیش‌فرض</string>
     <string name="settings_value_custom">سفارشی</string>
     <string name="battery_optimization_value_optimized">بهینه‌شده</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">فقط پیوندهای JSON کاتالوگ با https که به .json ختم می‌شوند پذیرفته می‌شوند</string>
     <string name="settings_close">بستن</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">به‌روزرسانی جدید در دسترس است</string>
     <string name="update_dialog_installed">شما روی نسخهٔ %1$s هستید.</string>
     <string name="update_dialog_download">الان دانلود کنید</string>
     <string name="update_dialog_update">به‌روزرسانی</string>
     <string name="update_dialog_later">بعداً</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">دربارهٔ %1$s</string>
     <string name="about_section_body">همهٔ نسخه‌های تغییریافته را مرور کنید و دانلودهای امضاشده را مدیریت کنید.</string>
     <string name="about_quick_links">پیوندهای سریع</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">نسخهٔ Android: %1$s (%2$d)</string>
     <string name="device_line_arch">معماری‌های پشتیبانی‌شده: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">در حال بارگذاری تبلیغ…</string>
 
     <string name="action_refresh">بازخوانی</string>

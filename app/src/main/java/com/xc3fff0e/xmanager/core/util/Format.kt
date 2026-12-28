@@ -2,7 +2,6 @@ package com.xc3fff0e.xmanager.core.util
 
 import java.util.Locale
 
-/** `65200003` → `62.2 MB`. Binary units, the way Android shows file sizes. */
 fun formatBytes(bytes: Long?): String? {
     if (bytes == null || bytes <= 0L) return null
     if (bytes < 1024) return "$bytes B"
@@ -20,11 +19,6 @@ fun formatBytes(bytes: Long?): String? {
     }
 }
 
-/**
- * Catalogue changelogs arrive as one blob with a bullet marker in front of
- * every line (`• Works on all accounts…`). Split, strip the marker, drop
- * blanks, so the sheet can render a real list.
- */
 fun changelogLines(text: String?): List<String> {
     if (text.isNullOrBlank()) return emptyList()
     return text.split('\n')
@@ -32,18 +26,15 @@ fun changelogLines(text: String?): List<String> {
         .filter { it.isNotEmpty() }
 }
 
-/** Version names are already readable; this only guards the empty case. */
 fun versionLabel(versionName: String, fallback: String): String =
     versionName.ifBlank { fallback }
 
-/** `1048576` → `1.0 MB/s`. */
 fun formatSpeed(bytesPerSecond: Long): String? {
     if (bytesPerSecond <= 0L) return null
     val size = formatBytes(bytesPerSecond) ?: return null
     return "$size/s"
 }
 
-/** `92160` → `1:32`, used for the time left on a download. */
 fun formatEta(seconds: Long): String? {
     if (seconds <= 0L) return null
     if (seconds < 60L) return "${seconds}s"

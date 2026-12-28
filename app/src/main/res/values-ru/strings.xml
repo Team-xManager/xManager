@@ -54,7 +54,6 @@
     <string name="settings_back">Назад</string>
     <string name="settings_save">Сохранить</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Общие</string>
     <string name="settings_general_subtitle">Тема и настройки списков</string>
     <string name="settings_updates_title">Обновления</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">О приложении</string>
     <string name="settings_about_subtitle">Информация о приложении и поддержка</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">Внешний вид</string>
     <string name="settings_theme">Тема</string>
     <string name="settings_theme_system">Системная</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">Название (от А до Я)</string>
     <string name="sort_size">Размер (сначала большие)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">Проверять обновления при запуске</string>
     <string name="updates_launch_check_summary">Автоматически проверять последний релиз при каждом открытии xManager.</string>
     <string name="updates_launch_message_title">Показывать сообщение об обновлении при запуске</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">Уведомления об обновлениях</string>
     <string name="update_notifications_summary">Получать уведомления о новых изменениях в приложении</string>
 
-    <!-- Advanced -->
     <string name="backend_title">Бэкенд</string>
     <string name="backend_summary">Изменить ссылку на источник каталога приложений</string>
     <string name="settings_backend_body">Дополнительные URL каталогов проверяются раньше встроенного.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">Не удалось прочитать этот файл резервной копии</string>
     <string name="status_cleared">Загрузки очищены</string>
 
-    <!-- About -->
     <string name="device_info_title">Об устройстве</string>
     <string name="about_tagline">Свобода для всех</string>
     <string name="about_description_title">О xManager</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">Библиотеки и благодарности</string>
     <string name="about_licenses_summary">Посмотрите открытые инструменты и компоненты, на которых работает xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Последняя проверка: %1$s</string>
     <string name="updates_last_seen">Последний увиденный релиз: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">Не удалось загрузить участников с GitHub.</string>
     <string name="about_contributors_loading">Загрузка участников.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">По умолчанию</string>
     <string name="settings_value_custom">Своё</string>
     <string name="battery_optimization_value_optimized">Оптимизировано</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">Принимаются только ссылки на JSON-каталог по https, заканчивающиеся на .json</string>
     <string name="settings_close">Закрыть</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">Доступно новое обновление</string>
     <string name="update_dialog_installed">У вас версия %1$s.</string>
     <string name="update_dialog_download">Скачать сейчас</string>
     <string name="update_dialog_update">Обновить</string>
     <string name="update_dialog_later">Позже</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">О %1$s</string>
     <string name="about_section_body">Просматривайте все изменённые релизы и управляйте загрузками с подписью.</string>
     <string name="about_quick_links">Быстрые ссылки</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Версия Android: %1$s (%2$d)</string>
     <string name="device_line_arch">Поддерживаемые архитектуры: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">Загрузка рекламы…</string>
 
     <string name="action_refresh">Обновить</string>

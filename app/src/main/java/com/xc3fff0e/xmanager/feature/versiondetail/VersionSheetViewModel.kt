@@ -26,7 +26,6 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
-/** What the sheet knows about the link the user is about to download. */
 sealed interface LinkState {
     data object Idle : LinkState
     data object Checking : LinkState
@@ -39,7 +38,6 @@ data class VersionSheetUiState(
     val app: CatalogueApp? = null,
     val selected: PatchedVersion? = null,
     val link: LinkState = LinkState.Idle,
-    /** True while the APK directory is being read for architectures. */
     val inspecting: Boolean = false,
     val apkInfo: ApkInfo? = null,
 ) {
@@ -49,7 +47,6 @@ data class VersionSheetUiState(
     val isLoading: Boolean
         get() = app == null
 
-    /** Size to show: the live header wins, the catalogue value is the fallback. */
     val sizeBytes: Long?
         get() = (link as? LinkState.Ready)?.file?.sizeBytes
             ?: apkInfo?.sizeBytes
@@ -67,10 +64,8 @@ class VersionSheetViewModel @Inject constructor(
     settings: SettingsRepository,
 ) : ViewModel() {
 
-    /** Whether the rewarded video plays before a download. */
     val rewardedAds: StateFlow<Boolean> = settings.rewardedAds
 
-    /** How the build list is ordered; the Latest/Recent/Older tags stay true. */
     val versionSort: StateFlow<SortOrder> = settings.versionSort
 
     private var appId: String = savedStateHandle.get<String>(ARG_APP_ID).orEmpty()
@@ -78,20 +73,14 @@ class VersionSheetViewModel @Inject constructor(
     private val _uiState = MutableStateFlow(VersionSheetUiState())
     val uiState: StateFlow<VersionSheetUiState> = _uiState.asStateFlow()
 
-    /** One in-flight check at a time, so fast tapping cannot race. */
     private var resolveJob: Job? = null
 
-    /**
-     * The APK read runs on its own job: cancelling only the link check left the
-     * previous build's architectures and hash landing on the newly picked build.
-     */
     private var inspectJob: Job? = null
 
     init {
         if (appId.isNotBlank()) load()
     }
 
-    /** Called by the sheet once it knows which app it is showing. */
     fun open(id: String) {
         if (id == appId && _uiState.value.app != null) return
         appId = id
@@ -101,8 +90,6 @@ class VersionSheetViewModel @Inject constructor(
 
     fun select(version: PatchedVersion) {
         if (_uiState.value.selected?.id == version.id) return
-        // Drop both in-flight reads before switching, so nothing from the old
-        // build can write into the new build's state.
         resolveJob?.cancel()
         inspectJob?.cancel()
         _uiState.update {
@@ -115,10 +102,6 @@ class VersionSheetViewModel @Inject constructor(
         _uiState.value.selected?.let(::checkLink)
     }
 
-    /**
-     * Hands the checked link to the download queue. Returns false when there is
-     * nothing to start yet, so the sheet can leave the button alone.
-     */
     fun startDownload(): Boolean {
         val app = _uiState.value.app ?: return false
         val version = _uiState.value.selected ?: return false
@@ -177,7 +160,6 @@ class VersionSheetViewModel @Inject constructor(
         }
     }
 
-    /** Reads architectures and hash out of the APK, only after the link is good. */
     private fun inspect(file: ResolvedLink.File) {
         inspectJob?.cancel()
         inspectJob = viewModelScope.launch {
@@ -187,8 +169,6 @@ class VersionSheetViewModel @Inject constructor(
                 knownSize = file.sizeBytes,
                 knownEtag = file.etag,
             )
-            // The build can change while the read is in flight; keep the old
-            // result out of the new build's card.
             val current = (_uiState.value.link as? LinkState.Ready)?.file
             if (current?.url != file.url) return@launch
             _uiState.update { it.copy(inspecting = false, apkInfo = info) }

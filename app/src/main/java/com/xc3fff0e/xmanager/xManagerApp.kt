@@ -14,11 +14,6 @@ class xManagerApp : Application() {
 
     override fun onCreate() {
         super.onCreate()
-        // Warm up the ads SDK off the main thread. Doing this inline in
-        // Application.onCreate delayed the first frame: the SDK reads its own
-        // config files and spins up a webview-backed thread pool, which is a
-        // few hundred milliseconds of launch time. The rewarded video is only
-        // needed when the user taps Download, long after the first frame.
         warmUpExecutor.execute {
             runCatching { ads.prepare() }
         }

@@ -53,7 +53,6 @@ import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import kotlin.math.roundToInt
 
-/** One row inside an [XDropdown]. */
 data class DropdownOption(
     val label: String,
     val selected: Boolean,
@@ -61,14 +60,6 @@ data class DropdownOption(
     val onClick: () -> Unit,
 )
 
-/**
- * The one dropdown used everywhere in xManager: a header pill that grows a
- * connected panel of rows, at most [maxVisibleRows] visible before it scrolls.
- * The panel is the same surface as the pill, so the two read as one piece.
- *
- * When the list fits, the selected highlight runs edge to edge. When it
- * scrolls, rows stop short of the scroll thumb so the two never overlap.
- */
 @Composable
 fun XDropdown(
     expanded: Boolean,
@@ -87,7 +78,6 @@ fun XDropdown(
         animationSpec = tween(durationMillis = 220, easing = FastOutSlowInEasing),
         label = "dropdownChevron",
     )
-    // Only a list that overflows needs the gutter for the scroll thumb.
     val scrolls = options.size > maxVisibleRows
 
     Surface(
@@ -123,8 +113,6 @@ fun XDropdown(
 
             AnimatedVisibility(
                 visible = expanded,
-                // Plain tween, no spring: a spring overshoots and reads as a
-                // bounce when the host re-measures its own height.
                 enter = expandVertically(
                     animationSpec = tween(durationMillis = 220, easing = FastOutSlowInEasing),
                 ),
@@ -197,7 +185,6 @@ fun XDropdown(
                             }
                         }
 
-                        // Slim scroll hint: only drawn while there is more to see.
                         val maxScroll = scrollState.maxValue
                         if (scrolls && maxScroll > 0 && viewportPx > 0) {
                             val minThumbPx = with(density) { 28.dp.toPx() }
@@ -225,7 +212,6 @@ fun XDropdown(
     }
 }
 
-/** The one switch in xManager: accent coloured when on, a visible thumb when off. */
 @Composable
 fun XSwitch(
     checked: Boolean,

@@ -46,7 +46,6 @@ import com.xc3fff0e.xmanager.data.settings.Accent
 import com.xc3fff0e.xmanager.data.settings.SortOrder
 import com.xc3fff0e.xmanager.data.settings.ThemeMode
 
-// ---------------------------------------------------------------- General
 
 internal fun LazyListScope.generalSection(
     themeMode: ThemeMode,
@@ -188,7 +187,6 @@ internal fun LazyListScope.generalSection(
     }
 }
 
-/** Three 72 dp tiles: System / Light / Dark — xManager's theme_options_card. */
 @Composable
 internal fun ThemeTilesCard(selected: ThemeMode, onSelect: (ThemeMode) -> Unit) {
     Card(
@@ -236,7 +234,6 @@ internal fun ThemeTilesCard(selected: ThemeMode, onSelect: (ThemeMode) -> Unit) 
     }
 }
 
-/** Accent colour swatches. Emerald is the default; the rest disable dynamic colour. */
 @Composable
 internal fun AccentCard(selected: Accent, onSelect: (Accent) -> Unit) {
     Card(
@@ -354,7 +351,6 @@ internal fun ThemeTile(
             color = if (active) MaterialTheme.colorScheme.primary
             else MaterialTheme.colorScheme.onSurfaceVariant,
             fontWeight = if (active) FontWeight.Bold else FontWeight.Normal,
-            // One word per tile: a second line would push the tile row uneven.
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
             modifier = Modifier.padding(top = 10.dp),

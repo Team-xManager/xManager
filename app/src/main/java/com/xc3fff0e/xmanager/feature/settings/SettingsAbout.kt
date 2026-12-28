@@ -44,7 +44,6 @@ import com.xc3fff0e.xmanager.core.designsystem.XDialog
 import com.xc3fff0e.xmanager.core.util.appVersionCode
 import com.xc3fff0e.xmanager.core.util.appVersionName
 
-// ---------------------------------------------------------------- About
 
 internal fun LazyListScope.aboutSection(viewModel: SettingsViewModel) {
     item { AboutHeroCard() }
@@ -52,7 +51,6 @@ internal fun LazyListScope.aboutSection(viewModel: SettingsViewModel) {
     item { AboutRowsCard(viewModel = viewModel) }
 }
 
-/** xManager's about hero: icon, name, version, tagline, divider, description. */
 @Composable
 internal fun AboutHeroCard() {
     val context = LocalContext.current
@@ -72,7 +70,6 @@ internal fun AboutHeroCard() {
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                // Transparent gear mark: painted straight onto the card, no plate.
                 Image(
                     painter = painterResource(R.drawable.about_logo),
                     contentDescription = null,
@@ -92,7 +89,6 @@ internal fun AboutHeroCard() {
                         ),
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        // 4 dp, matching the other title-to-subtitle gaps.
                         modifier = Modifier.padding(top = 4.dp),
                     )
                 }
@@ -125,7 +121,6 @@ internal fun AboutHeroCard() {
     }
 }
 
-/** 2x2 grid of link cards — xManager's about_links_card. */
 @Composable
 internal fun QuickLinksCard() {
     val context = LocalContext.current
@@ -171,7 +166,6 @@ internal fun QuickLinksCard() {
     }
 }
 
-/** One GitHub contributor: avatar, login, commit count. */
 @Composable
 internal fun ContributorRow(
     login: String,
@@ -182,7 +176,6 @@ internal fun ContributorRow(
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            // 48 dp row: the 40 dp avatar alone was an under-sized touch target.
             .heightIn(min = 48.dp)
             .clip(RoundedCornerShape(12.dp))
             .clickable(onClick = onClick),
@@ -219,7 +212,6 @@ internal fun ContributorRow(
     }
 }
 
-/** One Ko-fi supporter: just the name they tipped with, nothing else. */
 @Composable
 internal fun SupporterRow(name: String) {
     Row(
@@ -272,7 +264,6 @@ internal fun LinkCard(
     }
 }
 
-/** Report a problem / People behind xManager / Libraries and credits. */
 @Composable
 internal fun AboutRowsCard(viewModel: SettingsViewModel) {
     val context = LocalContext.current
@@ -461,7 +452,6 @@ internal fun AboutRowsCard(viewModel: SettingsViewModel) {
     }
 }
 
-/** Same list xManager shows, trimmed to what xManager actually ships. */
 private val LICENSES = listOf(
     "OkHttp" to "Square · 4.12.0 · Apache License 2.0",
     "Kotlin Serialization" to "JetBrains · 1.9.0 · Apache License 2.0",

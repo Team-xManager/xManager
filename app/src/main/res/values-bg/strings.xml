@@ -54,7 +54,6 @@
     <string name="settings_back">Назад</string>
     <string name="settings_save">Запази</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Общи</string>
     <string name="settings_general_subtitle">Тема и настройки на списъците</string>
     <string name="settings_updates_title">Актуализации</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">Относно</string>
     <string name="settings_about_subtitle">Информация за приложението и поддръжка</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">Изглед</string>
     <string name="settings_theme">Тема</string>
     <string name="settings_theme_system">Системна</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">Име (от А до Я)</string>
     <string name="sort_size">Размер (най-големите първи)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">Проверявай за актуализации при стартиране</string>
     <string name="updates_launch_check_summary">Автоматично проверявай най-новия release всеки път, когато отвориш xManager.</string>
     <string name="updates_launch_message_title">Показвай съобщение за актуализация при стартиране</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">Известия за актуализации</string>
     <string name="update_notifications_summary">Получавай известия при нови промени в приложението</string>
 
-    <!-- Advanced -->
     <string name="backend_title">Бекенд</string>
     <string name="backend_summary">Промени връзката към източника на каталога с приложения</string>
     <string name="settings_backend_body">Допълнителните URL адреси на каталози се пробват преди вградения.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">Файлът с резервното копие не можа да бъде прочетен</string>
     <string name="status_cleared">Изтеглянията са изчистени</string>
 
-    <!-- About -->
     <string name="device_info_title">Относно устройството</string>
     <string name="about_tagline">Свобода за всички</string>
     <string name="about_description_title">Относно xManager</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">Библиотеки и благодарности</string>
     <string name="about_licenses_summary">Разгледай инструментите и компонентите с отворен код, които задвижват xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Последна проверка: %1$s</string>
     <string name="updates_last_seen">Последен видян release: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">Участниците не можаха да се заредят от GitHub.</string>
     <string name="about_contributors_loading">Зареждане на участниците.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">По подразбиране</string>
     <string name="settings_value_custom">Собствено</string>
     <string name="battery_optimization_value_optimized">Оптимизирано</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">Приемат се само https връзки към JSON каталог, завършващи на .json</string>
     <string name="settings_close">Затвори</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">Налична е нова актуализация</string>
     <string name="update_dialog_installed">Използваш версия %1$s.</string>
     <string name="update_dialog_download">Изтегли сега</string>
     <string name="update_dialog_update">Актуализирай</string>
     <string name="update_dialog_later">По-късно</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">Относно %1$s</string>
     <string name="about_section_body">Разглеждай всички променени release-и и управлявай подписани изтегляния.</string>
     <string name="about_quick_links">Бързи връзки</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Версия на Android: %1$s (%2$d)</string>
     <string name="device_line_arch">Поддържани архитектури: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">Зареждане на реклама…</string>
 
     <string name="action_refresh">Опресни</string>

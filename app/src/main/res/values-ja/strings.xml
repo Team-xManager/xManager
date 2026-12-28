@@ -54,7 +54,6 @@
     <string name="settings_back">戻る</string>
     <string name="settings_save">保存</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">一般</string>
     <string name="settings_general_subtitle">テーマとリストの設定</string>
     <string name="settings_updates_title">アップデート</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">アプリ情報</string>
     <string name="settings_about_subtitle">アプリの情報とサポートの詳細</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">外観</string>
     <string name="settings_theme">テーマ</string>
     <string name="settings_theme_system">システム</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">名前（A から Z）</string>
     <string name="sort_size">サイズ（大きい順）</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">起動時にアップデートを確認</string>
     <string name="updates_launch_check_summary">xManager を開くたびに最新リリースを自動で確認します。</string>
     <string name="updates_launch_message_title">起動時に更新メッセージを表示</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">アップデート通知</string>
     <string name="update_notifications_summary">アプリに新しい変更が現れたときに通知を受け取る</string>
 
-    <!-- Advanced -->
     <string name="backend_title">バックエンド</string>
     <string name="backend_summary">アプリカタログの取得元リンクを変更</string>
     <string name="settings_backend_body">追加のカタログ URL は組み込みの URL より先に試されます。</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">そのバックアップファイルを読み込めませんでした</string>
     <string name="status_cleared">ダウンロードをクリアしました</string>
 
-    <!-- About -->
     <string name="device_info_title">端末情報</string>
     <string name="about_tagline">すべての人に自由を</string>
     <string name="about_description_title">xManager について</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">ライブラリと謝辞</string>
     <string name="about_licenses_summary">xManager を支えるオープンソースのツールとコンポーネントをご覧いただけます。</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">最終確認：%1$s</string>
     <string name="updates_last_seen">最後に確認したリリース：%1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">GitHub からコントリビューターを読み込めませんでした。</string>
     <string name="about_contributors_loading">コントリビューターを読み込み中。</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">デフォルト</string>
     <string name="settings_value_custom">カスタム</string>
     <string name="battery_optimization_value_optimized">最適化済み</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">.json で終わる https のカタログ JSON リンクのみ受け付けます</string>
     <string name="settings_close">閉じる</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">新しいアップデートがあります</string>
     <string name="update_dialog_installed">現在のバージョンは %1$s です。</string>
     <string name="update_dialog_download">今すぐダウンロード</string>
     <string name="update_dialog_update">更新</string>
     <string name="update_dialog_later">後で</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">%1$s について</string>
     <string name="about_section_body">改造されたすべてのリリースを閲覧し、署名付きダウンロードを管理します。</string>
     <string name="about_quick_links">クイックリンク</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Android バージョン：%1$s (%2$d)</string>
     <string name="device_line_arch">対応アーキテクチャ：%1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">広告を読み込み中…</string>
 
     <string name="action_refresh">更新</string>

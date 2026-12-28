@@ -5,7 +5,6 @@ import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.contentOrNull
 
-/** Small readers shared by both catalogue adapters. */
 
 internal fun JsonObject.string(key: String): String? {
     val raw = (this[key] as? JsonPrimitive)?.contentOrNull ?: return null
@@ -22,7 +21,6 @@ internal fun JsonObject.obj(key: String): JsonObject? = this[key] as? JsonObject
 
 internal fun JsonObject.array(key: String): JsonArray? = this[key] as? JsonArray
 
-/** Case-insensitive lookup, because the legacy export is not consistent. */
 internal fun JsonObject.stringAny(vararg keys: String): String? {
     keys.forEach { key ->
         string(key)?.let { return it }

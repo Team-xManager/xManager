@@ -80,13 +80,10 @@ import com.xc3fff0e.xmanager.data.install.Ownership
 import com.xc3fff0e.xmanager.domain.model.DownloadStatus
 import com.xc3fff0e.xmanager.domain.model.DownloadTask
 
-/** One size for every icon inside a card or button, so they line up. */
 private val InlineIconSize = 18.dp
 
-/** One size for the hero icon of an empty state, shared with Home. */
 private val EmptyStateIconSize = 56.dp
 
-/** One size for the round action buttons on a running download. */
 private val ActionIconSize = 24.dp
 
 @Composable
@@ -95,16 +92,25 @@ fun DownloadsScreen(
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     var confirmClear by remember { mutableStateOf(false) }
-    // The row waiting on the "ask every time" chooser, if any.
     var chooserTask by remember { mutableStateOf<DownloadTask?>(null) }
 
-    // The user may have just granted "install unknown apps" in system
-    // settings. That screen pauses the app without closing this one, so a
-    // one-time effect would never see the new permission: re-check on every
-    // resume instead, or the row keeps offering "Allow installs".
     LifecycleResumeEffect(Unit) {
         viewModel.refreshPermission()
         onPauseOrDispose { }
+    }
+
+    val parked = remember(state.history, state.installStates, state.askEveryTime) {
+        if (!state.askEveryTime) {
+            null
+        } else {
+            state.history.firstOrNull { state.installStates[it.id] == InstallState.AskingInstall }
+        }
+    }
+    LaunchedEffect(parked, state.askEveryTime) {
+        if (parked != null) chooserTask = parked
+    }
+    LaunchedEffect(state.askEveryTime) {
+        if (!state.askEveryTime) chooserTask = null
     }
 
     if (state.active.isEmpty() && state.history.isEmpty()) {
@@ -236,11 +242,6 @@ fun DownloadsScreen(
     }
 }
 
-/**
- * "Ask which installer every time": a dialog listing the built-in installer
- * and every installer app on the phone. Picking one hands this build over and
- * nothing is remembered, so the next install asks again.
- */
 @Composable
 private fun InstallerChooser(
     task: DownloadTask,
@@ -294,7 +295,6 @@ private fun InstallerChooser(
     }
 }
 
-/** One row inside the chooser: icon (apps only), label and package name. */
 @Composable
 private fun ChooserChoice(
     title: String,
@@ -397,7 +397,6 @@ private fun EmptyDownloads() {
     }
 }
 
-/** A build that is queued, running or paused. */
 @Composable
 private fun ActiveCard(
     task: DownloadTask,
@@ -490,7 +489,6 @@ private fun ActiveCard(
     }
 }
 
-/** `42.1 MB of 96.2 MB · 3.4 MB/s · 0:18 left` */
 @Composable
 private fun progressLine(task: DownloadTask, speedBps: Long): String {
     val parts = buildList {
@@ -517,7 +515,6 @@ private fun progressLine(task: DownloadTask, speedBps: Long): String {
     return parts.joinToString(" · ")
 }
 
-/** A finished, failed or cancelled build. */
 @Composable
 private fun HistoryCard(
     task: DownloadTask,
@@ -613,8 +610,6 @@ private fun CompletedFooter(
                 icon = Icons.Filled.CheckCircle,
                 text = stringResource(R.string.install_done),
             )
-            // Uninstall and Open are only offered for a build xManager signed
-            // itself; a stock Spotify or another patcher's app is left alone.
             if (installState.owned && ownership == Ownership.OURS) {
                 Spacer(Modifier.height(12.dp))
                 Row(
@@ -640,8 +635,6 @@ private fun CompletedFooter(
         }
 
         InstallState.Checking -> BusyLine(stringResource(R.string.install_checking))
-        // The Install button stays in place, disabled, so the row keeps its
-        // height while the session is being committed.
         InstallState.Installing -> PillButton(
             icon = Icons.Filled.Download,
             label = stringResource(R.string.install_installing),
@@ -652,8 +645,6 @@ private fun CompletedFooter(
         )
 
         is InstallState.HandedOff -> {
-            // The chosen installer app has the file now, so the rest of the
-            // install happens in its screens rather than in this row.
             MessageCard(
                 tone = MaterialTheme.colorScheme.primary,
                 icon = Icons.Filled.CheckCircle,
@@ -668,8 +659,6 @@ private fun CompletedFooter(
             )
         }
 
-        // "Ask every time" is on: the row waits for the user to say which
-        // installer takes this build.
         InstallState.AskingInstall -> PillButton(
             icon = Icons.Filled.Download,
             label = stringResource(R.string.install_choose_action),
@@ -697,8 +686,6 @@ private fun CompletedFooter(
                 text = installState.reason,
             )
             Spacer(Modifier.height(12.dp))
-            // When the copy on the phone is ours, the refusal can be cleared
-            // right here: uninstall it, then install this build.
             if (ownership == Ownership.OURS) {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
@@ -773,9 +760,6 @@ private fun TaskHeader(
             contentAlignment = Alignment.Center,
         ) {
             if (task.selfUpdate) {
-                // xManager updating itself: paint the real launcher icon. The
-                // adaptive icon cannot be drawn by painterResource, so its
-                // bitmap layer goes over its own background colour.
                 Box(
                     modifier = Modifier
                         .fillMaxSize()
@@ -822,8 +806,6 @@ private fun TaskHeader(
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
             )
-            // Third line of the same column, so name, version and status all
-            // share one left edge and the icon centres against the block.
             if (detail != null) {
                 Spacer(Modifier.height(4.dp))
                 Text(
@@ -840,12 +822,6 @@ private fun TaskHeader(
     }
 }
 
-/**
- * Style for the message inside a card. Material's default splits the extra
- * leading unevenly, which pushes the letters up and leaves the card looking
- * bottom-heavy next to a centred icon. Centring the leading keeps the ink in
- * the middle of the line box, so the text lines up with the icon beside it.
- */
 @Composable
 private fun messageTextStyle(): TextStyle = MaterialTheme.typography.labelMedium.copy(
     lineHeightStyle = LineHeightStyle(
@@ -854,7 +830,6 @@ private fun messageTextStyle(): TextStyle = MaterialTheme.typography.labelMedium
     ),
 )
 
-/** A tinted card that holds one message — an error, a refusal, a success. */
 @Composable
 private fun MessageCard(
     tone: androidx.compose.ui.graphics.Color,
@@ -872,8 +847,6 @@ private fun MessageCard(
             modifier = Modifier.padding(horizontal = 14.dp, vertical = 12.dp),
             verticalAlignment = Alignment.Top,
         ) {
-            // The icon sits in a slot exactly as tall as one text line, so it
-            // centres on that line whether the message is one line or four.
             Box(
                 modifier = Modifier.height(firstLine),
                 contentAlignment = Alignment.Center,
@@ -897,8 +870,6 @@ private fun MessageCard(
 
 @Composable
 private fun BusyLine(text: String) {
-    // Same card as every other message, with a spinner in the icon slot so
-    // "checking" and "installing" line up with the error and success cards.
     val style = messageTextStyle()
     val firstLine = with(LocalDensity.current) { style.lineHeight.toDp() }
     Surface(
@@ -980,8 +951,6 @@ private fun PillButton(
                 style = MaterialTheme.typography.labelLarge,
                 fontWeight = FontWeight.SemiBold,
                 color = content,
-                // A long action label ("Allow installs" and similar) shrinks to
-                // an ellipsis instead of pushing the icon off the centre line.
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
                 textAlign = TextAlign.Center,

@@ -60,15 +60,12 @@ import com.xc3fff0e.xmanager.feature.settings.SettingsScreen
 import com.xc3fff0e.xmanager.core.util.Links
 import com.xc3fff0e.xmanager.core.util.LocalLinkOpener
 import com.xc3fff0e.xmanager.feature.browser.WebScreen
+import com.xc3fff0e.xmanager.feature.permissions.PermissionsDialog
+import com.xc3fff0e.xmanager.feature.permissions.PermissionsViewModel
 import com.xc3fff0e.xmanager.feature.update.UpdateDialog
 import com.xc3fff0e.xmanager.feature.update.UpdateViewModel
 import com.xc3fff0e.xmanager.feature.versiondetail.VersionSheet
 
-/**
- * True when the tab being opened sits to the right of the one being left, so
- * the pages slide in from the right and the animation matches the direction
- * the user moved along the bar.
- */
 private fun AnimatedContentTransitionScope<NavBackStackEntry>.movingRight(): Boolean {
     val from = XManagerTab.entries
         .firstOrNull { it.route == initialState.destination.route }?.ordinal ?: 0
@@ -91,46 +88,30 @@ fun XManagerNavHost() {
     val bannerAds by adsViewModel.bannerAds.collectAsStateWithLifecycle()
     val activity = remember(context) { context.findActivity() }
     val lifecycleOwner = LocalLifecycleOwner.current
+    val permissionsViewModel: PermissionsViewModel = hiltViewModel()
+    val permissionsState by permissionsViewModel.state.collectAsStateWithLifecycle()
 
-    // App-open ad: shown once the intro has handed over (first resume) and
-    // again when the user switches back to xManager from another app. The
-    // manager itself skips it when a full-screen ad was shown very recently.
     DisposableEffect(lifecycleOwner) {
         val observer = LifecycleEventObserver { _, event ->
             if (event == Lifecycle.Event.ON_RESUME && activity != null) {
                 adsViewModel.onAppForeground(activity)
+                permissionsViewModel.refresh()
             }
         }
         lifecycleOwner.lifecycle.addObserver(observer)
         onDispose { lifecycleOwner.lifecycle.removeObserver(observer) }
     }
 
-    // The launch check runs once per process, after the first frame, so it
-    // never delays startup. A release the user has already seen stays quiet.
     LaunchedEffect(Unit) { updateViewModel.checkOnLaunch() }
 
-    // The version sheet is a dialog over the current tab, not a screen of its
-    // own: keeping it here means Home stays behind it, dimmed and blurred.
-    // Saveable, so the sheet the user had open is still open after the process
-    // is killed and the activity is recreated.
+    LaunchedEffect(currentRoute) {
+        if (currentRoute == XManagerTab.Home.route) permissionsViewModel.checkOnReachHome()
+    }
+
     var sheetAppId by rememberSaveable { mutableStateOf<String?>(null) }
-    // True once the sheet has been asked to go away but is still sliding out.
     var sheetHiding by rememberSaveable { mutableStateOf(false) }
-    // Bumped on every card tap. While a sheet is sliding out the app id alone
-    // cannot tell a fresh tap on the same card apart from the sheet that is
-    // already closing: the value would not change, so no sheet would open and
-    // the hide job would clear the id a moment later. The tap counter makes
-    // each open request distinct, and lets a stale hide job see that a newer
-    // request arrived so it must not close it.
     var sheetRequest by rememberSaveable { mutableStateOf(0) }
 
-    // Switches tab from the bar or from code. The route is read at call time
-    // and compared there: a second call that arrives before the recomposition
-    // that marks the tab selected would otherwise push the same tab twice.
-    // `showAd` is false for the jumps the app makes on the user's behalf
-    // (a download starting, an update queued): those land the user on
-    // Downloads to watch progress, so an ad there would cover the very screen
-    // they were sent to. Only a tab tap the user made rolls for one.
     fun goToTab(route: String, showAd: Boolean = true) {
         if (navController.currentBackStackEntry?.destination?.route == route) return
         navController.navigate(route) {
@@ -140,22 +121,14 @@ fun XManagerNavHost() {
             launchSingleTop = true
             restoreState = true
         }
-        // Interstitial only now and then: the manager rolls and enforces its
-        // own gap, so most tab taps show nothing.
         if (showAd && activity != null) adsViewModel.onTabChanged(activity)
     }
 
     val started = stringResource(R.string.download_started)
 
-    // The in-app browser: a full-screen overlay above the tabs, so the user
-    // never leaves xManager for a changelog, a contributor profile or a link
-    // in a release note. Only links that need another app (Discord, Play Store,
-    // mail) are handed to the system.
     var webUrl by rememberSaveable { mutableStateOf<String?>(null) }
     val openInApp: (String) -> Unit = { url -> webUrl = url }
 
-    // "Download now" queues the release APK like any other build and lands the
-    // user on Downloads, where its progress and Install button live.
     LaunchedEffect(updateStarted) {
         if (updateStarted) {
             updateViewModel.consumeStarted()
@@ -169,16 +142,12 @@ fun XManagerNavHost() {
     Scaffold(
         bottomBar = {
             Column {
-                // Sticky banner directly above the tab bar, gone the moment
-                // ads are switched off in Settings.
                 if (bannerAds) {
                     BannerAd(unitId = adsViewModel.bannerUnitId)
                 }
                 NavigationBar {
                 XManagerTab.entries.forEach { tab ->
                     val selected = currentRoute == tab.route
-                    // The selected icon lifts a touch, so tapping a tab reads
-                    // as a press rather than a colour swap.
                     val iconScale by animateFloatAsState(
                         targetValue = if (selected) 1.08f else 1f,
                         animationSpec = tween(XMotion.DURATION_FAST),
@@ -206,9 +175,6 @@ fun XManagerNavHost() {
             }
         },
     ) { innerPadding ->
-        // While the sheet is open the page behind it stays put but softens,
-        // so the list is still readable instead of vanishing. The blur is cut
-        // as soon as the sheet starts hiding, not when it has finished.
         val blurTarget = if (sheetAppId != null && !sheetHiding) 10.dp else 0.dp
         val behindBlur by animateDpAsState(
             targetValue = blurTarget,
@@ -245,8 +211,6 @@ fun XManagerNavHost() {
         }
     }
 
-        // The in-app browser covers the tabs while it is open: no bottom bar,
-        // no banner, back walks the page history first.
         webUrl?.let { url ->
             WebScreen(url = url, onBack = { webUrl = null })
         }
@@ -259,8 +223,6 @@ fun XManagerNavHost() {
             installedVersion = updateViewModel.installedVersion,
             onDownload = {
                 if (!updateViewModel.download(release)) {
-                    // No APK asset on the release: show the release page inside
-                    // the app instead of leaving the user with a dead button.
                     val url = release.htmlUrl ?: GitHubRepository.RELEASES_URL
                     Links.open(context, url, openInApp)
                     updateViewModel.dismiss()
@@ -270,16 +232,18 @@ fun XManagerNavHost() {
         )
     }
 
+    PermissionsDialog(
+        state = permissionsState,
+        onToggle = permissionsViewModel::toggle,
+        onDismiss = permissionsViewModel::dismiss,
+    )
+
     sheetAppId?.let { appId ->
-        // Keyed by the request: a tap while the previous sheet is still sliding
-        // out builds a fresh sheet (and fresh sheet state) instead of reusing
-        // the one that is on its way down.
         val request = sheetRequest
         key(appId, request) {
             VersionSheet(
                 appId = appId,
                 onDismiss = {
-                    // A newer tap already asked for a sheet: leave it alone.
                     if (sheetRequest == request) {
                         sheetAppId = null
                         sheetHiding = false
@@ -291,8 +255,6 @@ fun XManagerNavHost() {
                         sheetAppId = null
                         sheetHiding = false
                     }
-                    // The application context: this callback runs from the sheet's
-                    // hide job and can outlive the composition that built it.
                     Toast.makeText(context.applicationContext, started, Toast.LENGTH_SHORT).show()
                     goToTab(XManagerTab.Downloads.route, showAd = false)
                 },

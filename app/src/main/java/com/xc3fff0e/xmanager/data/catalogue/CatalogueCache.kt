@@ -12,11 +12,6 @@ import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.buildJsonObject
 import kotlinx.serialization.json.put
 
-/**
- * Last good catalogue, kept as the raw response body plus the URL it came from.
- * Storing the body (not the parsed model) means a cached entry always decodes
- * through the same adapter as a fresh one.
- */
 @Singleton
 class CatalogueCache @Inject constructor(
     @ApplicationContext private val context: Context,
@@ -26,8 +21,6 @@ class CatalogueCache @Inject constructor(
     private val cacheFile: File
         get() = File(context.filesDir, FILE_NAME)
 
-    // Called from the catalogue fetcher and from the UI thread on clear, so the
-    // read/delete pair is serialised.
     @Synchronized
     fun read(): Catalogue? = runCatching {
         if (!cacheFile.exists()) return null
@@ -45,8 +38,6 @@ class CatalogueCache @Inject constructor(
                 put("savedAt", System.currentTimeMillis())
                 put("body", body)
             }
-            // Write to a temp file first, so a crash mid-write never leaves a
-            // truncated cache the next launch would try to parse.
             val temp = File(context.filesDir, "$FILE_NAME.tmp")
             temp.writeText(json.encodeToString(JsonObject.serializer(), payload))
             if (!temp.renameTo(cacheFile)) {

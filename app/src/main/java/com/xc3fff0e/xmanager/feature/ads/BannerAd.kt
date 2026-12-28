@@ -14,11 +14,6 @@ import com.google.android.gms.ads.AdRequest
 import com.google.android.gms.ads.AdSize
 import com.google.android.gms.ads.AdView
 
-/**
- * The sticky banner that sits above the bottom navigation bar. The AdView is
- * created once per composition and destroyed when the bar leaves the screen,
- * so it does not keep a webview alive behind the tabs.
- */
 @Composable
 fun BannerAd(unitId: String, modifier: Modifier = Modifier) {
     if (unitId.isBlank()) return

@@ -54,7 +54,6 @@
     <string name="settings_back">Enrere</string>
     <string name="settings_save">Desa</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">General</string>
     <string name="settings_general_subtitle">Tema i preferències de les llistes</string>
     <string name="settings_updates_title">Actualitzacions</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">Quant a</string>
     <string name="settings_about_subtitle">Informació de l\'app i detalls de suport</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">Aparença</string>
     <string name="settings_theme">Tema</string>
     <string name="settings_theme_system">Sistema</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">Nom (de A a Z)</string>
     <string name="sort_size">Mida (més grans primer)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">Comprova actualitzacions en iniciar</string>
     <string name="updates_launch_check_summary">Comprova automàticament la darrera versió cada cop que obris xManager.</string>
     <string name="updates_launch_message_title">Mostra el missatge d\'actualització en iniciar</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">Notificacions d\'actualització</string>
     <string name="update_notifications_summary">Rep una notificació quan apareguin canvis nous a l\'app</string>
 
-    <!-- Advanced -->
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Canvia l\'enllaç d\'origen del catàleg d\'apps</string>
     <string name="settings_backend_body">Els URL de catàleg addicionals es proven abans que el integrat.</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">No s\'ha pogut llegir aquest fitxer de còpia de seguretat</string>
     <string name="status_cleared">Descàrregues esborrades</string>
 
-    <!-- About -->
     <string name="device_info_title">Quant al dispositiu</string>
     <string name="about_tagline">Llibertat per a tothom</string>
     <string name="about_description_title">Quant a xManager</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">Biblioteques i crèdits</string>
     <string name="about_licenses_summary">Explora les eines i components de codi obert que fan funcionar xManager.</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Darrera comprovació: %1$s</string>
     <string name="updates_last_seen">Darrera versió vista: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">No s\'han pogut carregar els col·laboradors de GitHub.</string>
     <string name="about_contributors_loading">S\'estan carregant els col·laboradors.</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">Per defecte</string>
     <string name="settings_value_custom">Personalitzat</string>
     <string name="battery_optimization_value_optimized">Optimitzat</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">Només s\'accepten enllaços https de catàleg que acabin en .json</string>
     <string name="settings_close">Tanca</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">Hi ha una actualització nova</string>
     <string name="update_dialog_installed">Tens la versió %1$s.</string>
     <string name="update_dialog_download">Descarrega ara</string>
     <string name="update_dialog_update">Actualitza</string>
     <string name="update_dialog_later">Més tard</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">Quant a %1$s</string>
     <string name="about_section_body">Explora totes les versions modificades i gestiona les descàrregues signades.</string>
     <string name="about_quick_links">Enllaços ràpids</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Versió d\'Android: %1$s (%2$d)</string>
     <string name="device_line_arch">Arquitectures admeses: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">S\'està carregant l\'anunci…</string>
 
     <string name="action_refresh">Actualitza</string>

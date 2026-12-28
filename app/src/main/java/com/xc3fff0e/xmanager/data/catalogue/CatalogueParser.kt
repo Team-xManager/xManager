@@ -6,7 +6,6 @@ import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonObject
 
-/** Decodes whichever catalogue shape the backend returned. */
 object CatalogueParser {
 
     private val json = Json {
@@ -29,7 +28,6 @@ object CatalogueParser {
                 ).any { element.containsKey(it) }
                 when {
                     looksLegacy -> XManagerLegacyAdapter.parse(element, sourceUrl)
-                    // An xManager-style wrapper object: { apps: [...] }
                     element.arrayAny("apps", "catalogue", "data", "items") != null ->
                         XManagerCatalogueAdapter.parse(
                             element.arrayAny("apps", "catalogue", "data", "items")!!,
@@ -52,9 +50,6 @@ object CatalogueParser {
         val cleaned = catalogue.apps.mapNotNull { app ->
             val versions = app.versions
                 .filter {
-                    // https only: a cleartext link would fail anyway, and
-                    // dropping it here keeps a bad catalogue from offering a
-                    // build the app cannot securely fetch.
                     CatalogueHosts.isSecure(it.downloadUrl) ||
                         (!it.mirrorUrl.isNullOrBlank() && CatalogueHosts.isSecure(it.mirrorUrl))
                 }
@@ -65,9 +60,6 @@ object CatalogueParser {
             val duplicateIndex = seen.getOrPut(baseKey) { 0 }
             seen[baseKey] = duplicateIndex + 1
 
-            // The download task id is "appId:versionId" and the installer
-            // matches packageName against the APK, so both must be unique and
-            // real for a duplicate row.
             val uniqueId = if (duplicateIndex == 0) app.id else "${app.id}#$duplicateIndex"
             val uniquePackage = if (duplicateIndex == 0) {
                 app.packageName

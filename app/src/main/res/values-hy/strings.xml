@@ -54,7 +54,6 @@
     <string name="settings_back">Հետ</string>
     <string name="settings_save">Պահել</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">Ընդհանուր</string>
     <string name="settings_general_subtitle">Թեմայի և ցանկերի նախասիրություններ</string>
     <string name="settings_updates_title">Թարմացումներ</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">Մասին</string>
     <string name="settings_about_subtitle">Հավելվածի տվյալներ և աջակցության մանրամասներ</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">Տեսք</string>
     <string name="settings_theme">Թեմա</string>
     <string name="settings_theme_system">Համակարգ</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">Անուն (A-ից Z)</string>
     <string name="sort_size">Չափ (ամենամեծը սկզբում)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">Ստուգել թարմացումները գործարկելիս</string>
     <string name="updates_launch_check_summary">Ամեն անգամ xManager-ը բացելիս ավտոմատ ստուգել վերջին թողարկումը։</string>
     <string name="updates_launch_message_title">Ցույց տալ թարմացման հաղորդագրությունը գործարկելիս</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">Թարմացումների ծանուցումներ</string>
     <string name="update_notifications_summary">Ծանուցում ստանալ, երբ հավելվածում նոր փոփոխություններ են հայտնվում</string>
 
-    <!-- Advanced -->
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Փոխել հավելվածի կատալոգի աղբյուրի հղումը</string>
     <string name="settings_backend_body">Լրացուցիչ կատալոգի URL-ները փորձարկվում են ներկառուցվածից առաջ։</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">Չհաջողվեց կարդալ այդ պահուստային ֆայլը</string>
     <string name="status_cleared">Ներբեռնումները մաքրվեցին</string>
 
-    <!-- About -->
     <string name="device_info_title">Սարքի մասին</string>
     <string name="about_tagline">Ազատություն բոլորի համար</string>
     <string name="about_description_title">xManager-ի մասին</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">Գրադարաններ և շնորհակալություններ</string>
     <string name="about_licenses_summary">Դիտեք բաց կոդով գործիքներն ու բաղադրիչները, որոնք աշխատեցնում են xManager-ը։</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">Վերջին ստուգումը՝ %1$s</string>
     <string name="updates_last_seen">Վերջին տեսած թողարկումը՝ %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">Չհաջողվեց բեռնել ներդրողներին GitHub-ից։</string>
     <string name="about_contributors_loading">Ներդրողները բեռնվում են։</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">Կանխադրված</string>
     <string name="settings_value_custom">Անհատական</string>
     <string name="battery_optimization_value_optimized">Օպտիմիզացված</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">Ընդունվում են միայն https կատալոգի JSON հղումներ, որոնք վերջանում են .json-ով</string>
     <string name="settings_close">Փակել</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">Նոր թարմացում է հասանելի</string>
     <string name="update_dialog_installed">Դուք օգտագործում եք %1$s տարբերակը։</string>
     <string name="update_dialog_download">Ներբեռնել հիմա</string>
     <string name="update_dialog_update">Թարմացնել</string>
     <string name="update_dialog_later">Ավելի ուշ</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">%1$s-ի մասին</string>
     <string name="about_section_body">Դիտեք բոլոր փոփոխված թողարկումները և կառավարեք ստորագրված ներբեռնումները։</string>
     <string name="about_quick_links">Արագ հղումներ</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Android-ի տարբերակը՝ %1$s (%2$d)</string>
     <string name="device_line_arch">Աջակցվող ճարտարապետություններ՝ %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">Գովազդը բեռնվում է…</string>
 
     <string name="action_refresh">Թարմացնել</string>

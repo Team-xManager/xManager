@@ -54,7 +54,6 @@
     <string name="settings_back">पछाडि</string>
     <string name="settings_save">बचत गर्नुहोस्</string>
 
-    <!-- Section cards, wording follows xManager -->
     <string name="settings_general_title">सामान्य</string>
     <string name="settings_general_subtitle">थिम र सूचीका प्राथमिकता</string>
     <string name="settings_updates_title">अपडेट</string>
@@ -64,7 +63,6 @@
     <string name="settings_about_title">बारेमा</string>
     <string name="settings_about_subtitle">एप जानकारी र सहायता विवरण</string>
 
-    <!-- General -->
     <string name="settings_section_appearance">देखावट</string>
     <string name="settings_theme">थिम</string>
     <string name="settings_theme_system">प्रणाली</string>
@@ -102,7 +100,6 @@
     <string name="sort_name">नाम (A देखि Z)</string>
     <string name="sort_size">आकार (सबैभन्दा ठूलो पहिले)</string>
 
-    <!-- Updates -->
     <string name="updates_launch_check_title">खोल्दा अपडेट जाँच गर्नुहोस्</string>
     <string name="updates_launch_check_summary">तपाईंले xManager खोल्ने बित्तिकै नवीनतम रिलिज स्वतः जाँचिनेछ।</string>
     <string name="updates_launch_message_title">खोल्दा अपडेट सन्देश देखाउनुहोस्</string>
@@ -112,7 +109,6 @@
     <string name="update_notifications_title">अपडेट सूचना</string>
     <string name="update_notifications_summary">एपमा नयाँ परिवर्तन आएपछि जानकारी पाउनुहोस्</string>
 
-    <!-- Advanced -->
     <string name="backend_title">ब्याकएन्ड</string>
     <string name="backend_summary">एप क्याटलग स्रोतको लिंक परिवर्तन गर्नुहोस्</string>
     <string name="settings_backend_body">थप क्याटलग URL हरू बिल्ट-इन URL भन्दा पहिले प्रयोग गरिन्छ।</string>
@@ -142,7 +138,6 @@
     <string name="status_backup_failed">त्यो ब्याकअप फाइल पढ्न सकिएन</string>
     <string name="status_cleared">डाउनलोड खाली भयो</string>
 
-    <!-- About -->
     <string name="device_info_title">यन्त्रको बारेमा</string>
     <string name="about_tagline">सबैका लागि स्वतन्त्रता</string>
     <string name="about_description_title">xManager को बारेमा</string>
@@ -161,7 +156,6 @@
     <string name="about_licenses_title">लाइब्रेरी र श्रेय</string>
     <string name="about_licenses_summary">xManager चलाउने खुला स्रोत औजार र कम्पोनेन्टहरू हेर्नुहोस्।</string>
 
-    <!-- Updates hero + toggles (wording follows xManager) -->
     <string name="updates_version_line">v%1$s · %2$s</string>
     <string name="updates_last_checked">अन्तिम जाँच: %1$s</string>
     <string name="updates_last_seen">अन्तिम देखिएको रिलिज: %1$s</string>
@@ -181,7 +175,6 @@
     <string name="about_contributors_failed">GitHub बाट योगदानकर्ता लोड गर्न सकिएन।</string>
     <string name="about_contributors_loading">योगदानकर्ता लोड हुँदै छन्।</string>
 
-    <!-- Advanced extras -->
     <string name="settings_value_default">पूर्वनिर्धारित</string>
     <string name="settings_value_custom">अनुकूलन</string>
     <string name="battery_optimization_value_optimized">अनुकूलित</string>
@@ -196,14 +189,12 @@
     <string name="status_urls_rejected">.json मा अन्त्य हुने https क्याटलग JSON लिंक मात्र स्वीकार गरिन्छ</string>
     <string name="settings_close">बन्द गर्नुहोस्</string>
 
-    <!-- Update dialog -->
     <string name="update_dialog_title">नयाँ अपडेट उपलब्ध छ</string>
     <string name="update_dialog_installed">तपाईं संस्करण %1$s मा हुनुहुन्छ।</string>
     <string name="update_dialog_download">अहिले डाउनलोड गर्नुहोस्</string>
     <string name="update_dialog_update">अपडेट गर्नुहोस्</string>
     <string name="update_dialog_later">पछि</string>
 
-    <!-- About (xManager copy) -->
     <string name="about_section_title">%1$s को बारेमा</string>
     <string name="about_section_body">सबै परिमार्जित रिलिजहरू हेर्नुहोस् र हस्ताक्षरित डाउनलोडहरू व्यवस्थापन गर्नुहोस्।</string>
     <string name="about_quick_links">द्रुत लिंक</string>
@@ -223,7 +214,6 @@
     <string name="device_line_android">Android संस्करण: %1$s (%2$d)</string>
     <string name="device_line_arch">समर्थित आर्किटेक्चर: %1$s</string>
 
-    <!-- Ads -->
     <string name="ad_loading">विज्ञापन लोड हुँदै छ…</string>
 
     <string name="action_refresh">रिफ्रेस गर्नुहोस्</string>

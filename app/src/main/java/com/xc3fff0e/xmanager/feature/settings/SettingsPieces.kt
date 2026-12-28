@@ -46,7 +46,6 @@ import com.xc3fff0e.xmanager.data.settings.SortOrder
 import com.xc3fff0e.xmanager.core.util.Links
 import com.xc3fff0e.xmanager.core.util.LocalLinkOpener
 
-/** The cards on the Settings landing screen. Tapping one opens its items. */
 internal enum class SettingsSection(
     val titleRes: Int,
     val subtitleRes: Int,
@@ -58,23 +57,17 @@ internal enum class SettingsSection(
     About(R.string.settings_about_title, R.string.settings_about_subtitle, Icons.Filled.Info),
 }
 
-// Shared by every section file: same radii, icon sizes and card padding so a
-// card never drifts between General, Updates, Advanced and About.
 internal val CardShape = RoundedCornerShape(16.dp)
 internal val TileShape = RoundedCornerShape(18.dp)
 
-// Icon sizes pinned once so the same role never drifts between cards.
-internal val SectionIconSize = 22.dp // glyph inside a 52 / 64 dp tile
-internal val InlineIconSize = 20.dp // glyph sitting beside a line of text
-internal val LabelIconSize = 18.dp // leading glyph of a section label
+internal val SectionIconSize = 22.dp
+internal val InlineIconSize = 20.dp
+internal val LabelIconSize = 18.dp
 
-// Card inner padding: the dominant 16 x 18 every full-width card uses.
 internal val CardPadH = 16.dp
 internal val CardPadV = 18.dp
 
-// ---------------------------------------------------------------- pieces
 
-/** xManager's section label: 18 dp icon, 14 sp bold text, 8 dp gap. */
 @Composable
 internal fun SectionLabel(icon: ImageVector, text: String) {
     Row(
@@ -94,7 +87,6 @@ internal fun SectionLabel(icon: ImageVector, text: String) {
             style = MaterialTheme.typography.labelLarge,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             fontWeight = FontWeight.Bold,
-            // Label is one line; the card below carries the detail.
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
             modifier = Modifier.padding(start = 8.dp),
@@ -107,7 +99,6 @@ internal fun CardDivider() {
     HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
 }
 
-/** Toggle row in its own card, 18 dp vertical padding like xManager. */
 @Composable
 internal fun ToggleCard(
     title: String,
@@ -148,10 +139,6 @@ internal fun ToggleCard(
     }
 }
 
-/**
- * The three per-format ad switches. Each one gates only its own format, so the
- * user can keep banners and drop the full-screen ads, or the other way round.
- */
 @Composable
 internal fun AdsCard(
     bannerAds: Boolean,
@@ -220,7 +207,6 @@ internal fun AdsCard(
     }
 }
 
-/** One format row inside [AdsCard]: title, one-line description, switch. */
 @Composable
 internal fun AdsFormatRow(
     title: String,
@@ -252,7 +238,6 @@ internal fun AdsFormatRow(
     }
 }
 
-/** Row whose value is shown at the right; tapping opens a dropdown. */
 @Composable
 internal fun <T> ValueCard(
     title: String,
@@ -325,7 +310,6 @@ internal fun ActionCard(title: String, body: String, onClick: () -> Unit) {
     }
 }
 
-/** xManager's 52 dp emerald pill button. */
 @Composable
 internal fun PrimaryButton(text: String, onClick: () -> Unit, enabled: Boolean = true) {
     Box(
@@ -351,7 +335,6 @@ internal fun PrimaryButton(text: String, onClick: () -> Unit, enabled: Boolean =
     }
 }
 
-/** xManager's outlined pill, used for "View changelog". 48 dp: minimum touch target. */
 @Composable
 internal fun SecondaryButton(text: String, onClick: () -> Unit) {
     Box(
@@ -379,11 +362,6 @@ internal fun sortLabel(order: SortOrder): Int = when (order) {
     SortOrder.SIZE -> R.string.sort_size
 }
 
-/**
- * The link action for a settings screen: plain web pages open in xManager's
- * own browser, and links that need another app (Discord, Play Store, mail)
- * are handed to the system.
- */
 @Composable
 internal fun rememberOpenLink(): (String) -> Unit {
     val context = LocalContext.current
