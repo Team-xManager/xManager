@@ -27,8 +27,8 @@ android {
         applicationId = "com.xc3fff0e.xmanager"
         minSdk = 24
         targetSdk = 36
-        versionCode = 26122817
-        versionName = "6.1"
+        versionCode = 27010101
+        versionName = "6.2"
         vectorDrawables { useSupportLibrary = true }
         val downloadSecret = (System.getenv("DOWNLOAD_SECRET")
             ?: secretsProps.getProperty("downloadSecret") ?: "").trim()

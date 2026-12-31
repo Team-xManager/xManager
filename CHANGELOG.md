@@ -2,6 +2,27 @@
 
 All notable changes to xManager. Newest first.
 
+## 6.2
+
+The beta channel. Builds now live in two sections, Stable and Beta, and the app keeps both visible so you always know which one you are looking at.
+
+### Added
+
+- A Stable and Beta section, picked in the version sheet of any app. A section with nothing in it stays visible but locked, and unlocks on its own once a build lands there
+- Builds are recognised by the folder they were uploaded to, so a beta build joins its app row without a separate catalogue entry
+- An empty state that simply says there are no builds yet, instead of suggesting a section to visit
+
+### Changed
+
+- Home lists every app that has a build in either section, and each row follows the newest build for that app
+- The version sheet opens on the section you came from, so tapping an app on the Beta list gives you the beta build and its changelog
+- The channel and installer strings were translated across all 46 languages
+
+### Removed
+
+- The Stable and Beta switch under the Home search field. The section is chosen in the version sheet instead, where the builds are listed
+- The stable builds from the catalogue. xManager is beta only for now
+
 ## 6.1
 
 A small release. Nothing new to see in the app itself, the work sits under the hood where it belongs.
