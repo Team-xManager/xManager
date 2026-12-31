@@ -289,10 +289,8 @@
     <string name="install_section_ask">Tanya setiap kali</string>
     <string name="channel_stable">Stabil</string>
     <string name="channel_beta">Beta</string>
-    <string name="home_stable_empty_title">Tidak ada build stabil</string>
-    <string name="home_stable_empty_body">Belum ada yang diterbitkan ke saluran stabil. Cek lagi setelah build berikutnya.</string>
-    <string name="home_beta_empty_title">Tidak ada build beta</string>
-    <string name="home_beta_empty_body">Belum ada yang diterbitkan ke saluran beta. Cek lagi setelah build beta berikutnya.</string>
+    <string name="home_no_builds_title">Belum ada build</string>
+    <string name="home_no_builds_body">Belum ada yang diterbitkan. Cek lagi setelah build berikutnya.</string>
     <string name="action_back">Kembali</string>
     <string name="browser_failed">Halaman ini tidak dapat dimuat.</string>
     <string name="install_section_after">Setelah unduhan</string>

@@ -69,6 +69,9 @@ data class CatalogueApp(
         ReleaseChannel.STABLE -> stableVersions
         ReleaseChannel.BETA -> betaVersions
     }
+
+    val primaryChannel: ReleaseChannel
+        get() = latestVersion?.channel ?: ReleaseChannel.BETA
 }
 
 data class RemoteMeta(

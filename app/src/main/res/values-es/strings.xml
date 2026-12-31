@@ -289,10 +289,8 @@
     <string name="install_section_ask">Preguntar cada vez</string>
     <string name="channel_stable">Estable</string>
     <string name="channel_beta">Beta</string>
-    <string name="home_stable_empty_title">No hay compilaciones estables</string>
-    <string name="home_stable_empty_body">Todavía no se ha publicado nada en el canal estable. Vuelve después de la próxima compilación.</string>
-    <string name="home_beta_empty_title">No hay compilaciones beta</string>
-    <string name="home_beta_empty_body">Todavía no se ha publicado nada en el canal beta. Vuelve después de la próxima compilación beta.</string>
+    <string name="home_no_builds_title">Aún no hay compilaciones</string>
+    <string name="home_no_builds_body">Todavía no se ha publicado nada. Vuelve después de la próxima compilación.</string>
     <string name="action_back">Atrás</string>
     <string name="browser_failed">No se pudo cargar esta página.</string>
     <string name="install_section_after">Tras la descarga</string>

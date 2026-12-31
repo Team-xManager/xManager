@@ -65,6 +65,7 @@ import com.xc3fff0e.xmanager.feature.permissions.PermissionsViewModel
 import com.xc3fff0e.xmanager.feature.update.UpdateDialog
 import com.xc3fff0e.xmanager.feature.update.UpdateViewModel
 import com.xc3fff0e.xmanager.feature.versiondetail.VersionSheet
+import com.xc3fff0e.xmanager.domain.model.ReleaseChannel
 
 private fun AnimatedContentTransitionScope<NavBackStackEntry>.movingRight(): Boolean {
     val from = XManagerTab.entries
@@ -109,6 +110,7 @@ fun XManagerNavHost() {
     }
 
     var sheetAppId by rememberSaveable { mutableStateOf<String?>(null) }
+    var sheetChannel by rememberSaveable { mutableStateOf(ReleaseChannel.STABLE) }
     var sheetHiding by rememberSaveable { mutableStateOf(false) }
     var sheetRequest by rememberSaveable { mutableStateOf(0) }
 
@@ -193,8 +195,9 @@ fun XManagerNavHost() {
             popExitTransition = { tabExit(movingRight()) },
         ) {
             composable(XManagerTab.Home.route) {
-                HomeScreen(onAppClick = { appId ->
+                HomeScreen(onAppClick = { appId, channel ->
                     sheetAppId = appId
+                    sheetChannel = channel
                     sheetRequest += 1
                     sheetHiding = false
                 })
@@ -243,6 +246,7 @@ fun XManagerNavHost() {
         key(appId, request) {
             VersionSheet(
                 appId = appId,
+                initialChannel = sheetChannel,
                 onDismiss = {
                     if (sheetRequest == request) {
                         sheetAppId = null

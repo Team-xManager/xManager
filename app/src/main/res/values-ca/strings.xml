@@ -290,10 +290,8 @@
     <string name="install_section_ask">Pregunta cada vegada</string>
     <string name="channel_stable">Estable</string>
     <string name="channel_beta">Beta</string>
-    <string name="home_stable_empty_title">No hi ha versions estables</string>
-    <string name="home_stable_empty_body">Encara no hi ha res publicat al canal estable. Torna després de la propera versió.</string>
-    <string name="home_beta_empty_title">No hi ha versions beta</string>
-    <string name="home_beta_empty_body">Encara no hi ha res publicat al canal beta. Torna després de la propera versió beta.</string>
+    <string name="home_no_builds_title">Encara no hi ha versions</string>
+    <string name="home_no_builds_body">Encara no hi ha res publicat. Torna després de la propera versió.</string>
     <string name="action_back">Enrere</string>
     <string name="browser_failed">No es pot carregar aquesta pàgina.</string>
     <string name="install_section_after">Després de la descàrrega</string>

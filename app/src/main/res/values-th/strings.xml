@@ -290,10 +290,8 @@
     <string name="install_section_ask">ถามทุกครั้ง</string>
     <string name="channel_stable">เสถียร</string>
     <string name="channel_beta">เบต้า</string>
-    <string name="home_stable_empty_title">ยังไม่มีบิลด์เสถียร</string>
-    <string name="home_stable_empty_body">ยังไม่มีบิลด์ไหนเผยแพร่ในช่องเสถียร กลับมาดูใหม่หลังบิลด์ถัดไป</string>
-    <string name="home_beta_empty_title">ยังไม่มีบิลด์เบต้า</string>
-    <string name="home_beta_empty_body">ยังไม่มีบิลด์ไหนเผยแพร่ในช่องเบต้า กลับมาดูใหม่หลังบิลด์เบต้าถัดไป</string>
+    <string name="home_no_builds_title">ยังไม่มีบิลด์</string>
+    <string name="home_no_builds_body">ยังไม่มีอะไรเผยแพร่ กลับมาดูใหม่หลังบิลด์ถัดไป</string>
     <string name="action_back">ย้อนกลับ</string>
     <string name="browser_failed">โหลดหน้านี้ไม่ได้</string>
     <string name="install_section_after">หลังดาวน์โหลด</string>

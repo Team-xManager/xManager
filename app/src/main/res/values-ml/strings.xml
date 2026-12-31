@@ -290,10 +290,8 @@
     <string name="install_section_ask">എപ്പോഴും ചോദിക്കുക</string>
     <string name="channel_stable">സ്റ്റേബിൾ</string>
     <string name="channel_beta">ബീറ്റ</string>
-    <string name="home_stable_empty_title">സ്റ്റേബിൾ ബിൽഡുകളില്ല</string>
-    <string name="home_stable_empty_body">സ്റ്റേബിൾ ചാനലിൽ ഇതുവരെ ഒന്നും പ്രസിദ്ധീകരിച്ചിട്ടില്ല. അടുത്ത ബിൽഡിന് ശേഷം വീണ്ടും നോക്കൂ.</string>
-    <string name="home_beta_empty_title">ബീറ്റ ബിൽഡുകളില്ല</string>
-    <string name="home_beta_empty_body">ബീറ്റ ചാനലിൽ ഇതുവരെ ഒന്നും പ്രസിദ്ധീകരിച്ചിട്ടില്ല. അടുത്ത ബീറ്റ ബിൽഡിന് ശേഷം വീണ്ടും നോക്കൂ.</string>
+    <string name="home_no_builds_title">ഇതുവരെ ബിൽഡുകളില്ല</string>
+    <string name="home_no_builds_body">ഇതുവരെ ഒന്നും പ്രസിദ്ധീകരിച്ചിട്ടില്ല. അടുത്ത ബിൽഡിന് ശേഷം വീണ്ടും നോക്കൂ.</string>
     <string name="action_back">തിരികെ</string>
     <string name="browser_failed">ഈ പേജ് ലോഡ് ചെയ്യാനായില്ല.</string>
     <string name="install_section_after">ഡൗൺലോഡിന് ശേഷം</string>

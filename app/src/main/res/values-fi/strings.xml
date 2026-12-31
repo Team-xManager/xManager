@@ -290,10 +290,8 @@
     <string name="install_section_ask">Kysy joka kerta</string>
     <string name="channel_stable">Vakaa</string>
     <string name="channel_beta">Beta</string>
-    <string name="home_stable_empty_title">Ei vakaita versioita</string>
-    <string name="home_stable_empty_body">Vakaaseen kanavaan ei ole vielä julkaistu mitään. Tarkista uudelleen seuraavan version jälkeen.</string>
-    <string name="home_beta_empty_title">Ei beta-versioita</string>
-    <string name="home_beta_empty_body">Beta-kanavaan ei ole vielä julkaistu mitään. Tarkista uudelleen seuraavan beta-version jälkeen.</string>
+    <string name="home_no_builds_title">Ei vielä versioita</string>
+    <string name="home_no_builds_body">Mitään ei ole vielä julkaistu. Tarkista uudelleen seuraavan version jälkeen.</string>
     <string name="action_back">Takaisin</string>
     <string name="browser_failed">Tätä sivua ei voitu ladata.</string>
     <string name="install_section_after">Latauksen jälkeen</string>

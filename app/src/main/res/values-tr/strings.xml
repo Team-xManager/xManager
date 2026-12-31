@@ -290,10 +290,8 @@
     <string name="install_section_ask">Her seferinde sor</string>
     <string name="channel_stable">Kararlı</string>
     <string name="channel_beta">Beta</string>
-    <string name="home_stable_empty_title">Kararlı sürüm yok</string>
-    <string name="home_stable_empty_body">Kararlı kanala henüz bir şey yayınlanmadı. Sonraki sürümden sonra tekrar bak.</string>
-    <string name="home_beta_empty_title">Beta sürüm yok</string>
-    <string name="home_beta_empty_body">Beta kanalına henüz bir şey yayınlanmadı. Sonraki beta sürümünden sonra tekrar bak.</string>
+    <string name="home_no_builds_title">Henüz sürüm yok</string>
+    <string name="home_no_builds_body">Henüz bir şey yayınlanmadı. Sonraki sürümden sonra tekrar bak.</string>
     <string name="action_back">Geri</string>
     <string name="browser_failed">Bu sayfa yüklenemedi.</string>
     <string name="install_section_after">İndirdikten sonra</string>

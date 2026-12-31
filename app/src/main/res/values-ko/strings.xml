@@ -290,10 +290,8 @@
     <string name="install_section_ask">매번 묻기</string>
     <string name="channel_stable">안정</string>
     <string name="channel_beta">베타</string>
-    <string name="home_stable_empty_title">안정 빌드가 없습니다</string>
-    <string name="home_stable_empty_body">안정 채널에 아직 아무것도 올라오지 않았습니다. 다음 빌드가 나온 뒤 다시 확인해 주세요.</string>
-    <string name="home_beta_empty_title">베타 빌드가 없습니다</string>
-    <string name="home_beta_empty_body">베타 채널에 아직 아무것도 올라오지 않았습니다. 다음 베타 빌드가 나온 뒤 다시 확인해 주세요.</string>
+    <string name="home_no_builds_title">아직 빌드가 없습니다</string>
+    <string name="home_no_builds_body">아직 아무것도 올라오지 않았습니다. 다음 빌드가 나온 뒤 다시 확인해 주세요.</string>
     <string name="action_back">뒤로</string>
     <string name="browser_failed">이 페이지를 불러올 수 없습니다.</string>
     <string name="install_section_after">다운로드 후</string>

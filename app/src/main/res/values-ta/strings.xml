@@ -290,10 +290,8 @@
     <string name="install_section_ask">ஒவ்வொரு முறையும் கேள்</string>
     <string name="channel_stable">நிலையானது</string>
     <string name="channel_beta">பீட்டா</string>
-    <string name="home_stable_empty_title">நிலையான பில்ட்கள் இல்லை</string>
-    <string name="home_stable_empty_body">நிலையான சேனலில் இன்னும் எதுவும் வெளியிடப்படவில்லை. அடுத்த பில்ட்டுக்குப் பிறகு மீண்டும் பாருங்கள்.</string>
-    <string name="home_beta_empty_title">பீட்டா பில்ட்கள் இல்லை</string>
-    <string name="home_beta_empty_body">பீட்டா சேனலில் இன்னும் எதுவும் வெளியிடப்படவில்லை. அடுத்த பீட்டா பில்ட்டுக்குப் பிறகு மீண்டும் பாருங்கள்.</string>
+    <string name="home_no_builds_title">இன்னும் பில்ட்கள் இல்லை</string>
+    <string name="home_no_builds_body">இன்னும் எதுவும் வெளியிடப்படவில்லை. அடுத்த பில்ட்டுக்குப் பிறகு மீண்டும் பாருங்கள்.</string>
     <string name="action_back">பின்செல்</string>
     <string name="browser_failed">இந்தப் பக்கம் ஏற்றப்படவில்லை.</string>
     <string name="install_section_after">பதிவிறக்கத்திற்குப் பிறகு</string>

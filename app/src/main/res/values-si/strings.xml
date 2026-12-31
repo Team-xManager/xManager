@@ -290,10 +290,8 @@
     <string name="install_section_ask">සෑම විටම අසන්න</string>
     <string name="channel_stable">ස්ථාවර</string>
     <string name="channel_beta">බීටා</string>
-    <string name="home_stable_empty_title">ස්ථාවර ගොඩනැගිලි නැත</string>
-    <string name="home_stable_empty_body">ස්ථාවර නාලිකාවට තවම කිසිවක් පළ කර නැත. ඊළඟ ගොඩනැගිල්ලෙන් පසු නැවත බලන්න.</string>
-    <string name="home_beta_empty_title">බීටා ගොඩනැගිලි නැත</string>
-    <string name="home_beta_empty_body">බීටා නාලිකාවට තවම කිසිවක් පළ කර නැත. ඊළඟ බීටා ගොඩනැගිල්ලෙන් පසු නැවත බලන්න.</string>
+    <string name="home_no_builds_title">තවම ගොඩනැගිලි නැත</string>
+    <string name="home_no_builds_body">තවම කිසිවක් පළ කර නැත. ඊළඟ ගොඩනැගිල්ලෙන් පසු නැවත බලන්න.</string>
     <string name="action_back">ආපසු</string>
     <string name="browser_failed">මෙම පිටුව පූරණය කළ නොහැකි විය.</string>
     <string name="install_section_after">බාගැනීමෙන් පසු</string>

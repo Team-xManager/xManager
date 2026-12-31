@@ -290,10 +290,8 @@
     <string name="install_section_ask">Ερώτηση κάθε φορά</string>
     <string name="channel_stable">Σταθερή</string>
     <string name="channel_beta">Beta</string>
-    <string name="home_stable_empty_title">Δεν υπάρχουν σταθερές εκδόσεις</string>
-    <string name="home_stable_empty_body">Δεν έχει δημοσιευτεί τίποτα στο σταθερό κανάλι ακόμα. Έλα ξανά μετά την επόμενη έκδοση.</string>
-    <string name="home_beta_empty_title">Δεν υπάρχουν εκδόσεις beta</string>
-    <string name="home_beta_empty_body">Δεν έχει δημοσιευτεί τίποτα στο κανάλι beta ακόμα. Έλα ξανά μετά την επόμενη έκδοση beta.</string>
+    <string name="home_no_builds_title">Δεν υπάρχουν εκδόσεις ακόμα</string>
+    <string name="home_no_builds_body">Δεν έχει δημοσιευτεί τίποτα ακόμα. Έλα ξανά μετά την επόμενη έκδοση.</string>
     <string name="action_back">Πίσω</string>
     <string name="browser_failed">Δεν ήταν δυνατή η φόρτωση αυτής της σελίδας.</string>
     <string name="install_section_after">Μετά τη λήψη</string>

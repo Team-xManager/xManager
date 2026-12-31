@@ -290,10 +290,8 @@
     <string name="install_section_ask">Питай всеки път</string>
     <string name="channel_stable">Стабилна</string>
     <string name="channel_beta">Бета</string>
-    <string name="home_stable_empty_title">Няма стабилни издания</string>
-    <string name="home_stable_empty_body">Още нищо не е публикувано в стабилния канал. Провери отново след следващото издание.</string>
-    <string name="home_beta_empty_title">Няма бета издания</string>
-    <string name="home_beta_empty_body">Още нищо не е публикувано в бета канала. Провери отново след следващото бета издание.</string>
+    <string name="home_no_builds_title">Още няма издания</string>
+    <string name="home_no_builds_body">Още нищо не е публикувано. Провери отново след следващото издание.</string>
     <string name="action_back">Назад</string>
     <string name="browser_failed">Тази страница не можа да се зареди.</string>
     <string name="install_section_after">След изтегляне</string>

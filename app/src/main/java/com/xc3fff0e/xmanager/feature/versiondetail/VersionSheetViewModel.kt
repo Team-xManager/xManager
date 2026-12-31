@@ -17,6 +17,7 @@ import com.xc3fff0e.xmanager.data.settings.SortOrder
 import com.xc3fff0e.xmanager.domain.model.CatalogueApp
 import com.xc3fff0e.xmanager.domain.model.DownloadTask
 import com.xc3fff0e.xmanager.domain.model.PatchedVersion
+import com.xc3fff0e.xmanager.domain.model.ReleaseChannel
 import dagger.hilt.android.lifecycle.HiltViewModel
 import javax.inject.Inject
 import kotlinx.coroutines.Job
@@ -70,6 +71,8 @@ class VersionSheetViewModel @Inject constructor(
 
     private var appId: String = savedStateHandle.get<String>(ARG_APP_ID).orEmpty()
 
+    private var channel: ReleaseChannel = ReleaseChannel.STABLE
+
     private val _uiState = MutableStateFlow(VersionSheetUiState())
     val uiState: StateFlow<VersionSheetUiState> = _uiState.asStateFlow()
 
@@ -81,9 +84,10 @@ class VersionSheetViewModel @Inject constructor(
         if (appId.isNotBlank()) load()
     }
 
-    fun open(id: String) {
-        if (id == appId && _uiState.value.app != null) return
+    fun open(id: String, channel: ReleaseChannel = ReleaseChannel.STABLE) {
+        if (id == appId && _uiState.value.app != null && this.channel == channel) return
         appId = id
+        this.channel = channel
         _uiState.update { VersionSheetUiState() }
         load()
     }
@@ -132,7 +136,7 @@ class VersionSheetViewModel @Inject constructor(
                 _uiState.update { it.copy(app = null) }
                 return@launch
             }
-            val newest = app.latestVersion
+            val newest = app.versionsFor(channel).firstOrNull() ?: app.latestVersion
             _uiState.update { it.copy(app = app, selected = newest) }
             newest?.let(::checkLink)
         }

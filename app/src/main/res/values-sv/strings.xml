@@ -290,10 +290,8 @@
     <string name="install_section_ask">Fråga varje gång</string>
     <string name="channel_stable">Stabil</string>
     <string name="channel_beta">Beta</string>
-    <string name="home_stable_empty_title">Inga stabila byggen</string>
-    <string name="home_stable_empty_body">Inget har publicerats i den stabila kanalen än. Kom tillbaka efter nästa bygge.</string>
-    <string name="home_beta_empty_title">Inga beta-byggen</string>
-    <string name="home_beta_empty_body">Inget har publicerats i betakanalen än. Kom tillbaka efter nästa beta-bygge.</string>
+    <string name="home_no_builds_title">Inga byggen än</string>
+    <string name="home_no_builds_body">Inget har publicerats än. Kom tillbaka efter nästa bygge.</string>
     <string name="action_back">Tillbaka</string>
     <string name="browser_failed">Sidan kunde inte laddas.</string>
     <string name="install_section_after">Efter nedladdning</string>

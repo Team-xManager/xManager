@@ -290,10 +290,8 @@
     <string name="install_section_ask">שאל כל פעם</string>
     <string name="channel_stable">יציב</string>
     <string name="channel_beta">בטא</string>
-    <string name="home_stable_empty_title">אין גרסאות יציבות</string>
-    <string name="home_stable_empty_body">עדיין לא פורסם כלום לערוץ היציב. בדוק שוב אחרי הגרסה הבאה.</string>
-    <string name="home_beta_empty_title">אין גרסאות בטא</string>
-    <string name="home_beta_empty_body">עדיין לא פורסם כלום לערוץ הבטא. בדוק שוב אחרי גרסת הבטא הבאה.</string>
+    <string name="home_no_builds_title">אין עדיין גרסאות</string>
+    <string name="home_no_builds_body">עדיין לא פורסם כלום. בדוק שוב אחרי הגרסה הבאה.</string>
     <string name="action_back">חזרה</string>
     <string name="browser_failed">לא ניתן לטעון את הדף הזה.</string>
     <string name="install_section_after">אחרי ההורדה</string>

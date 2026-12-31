@@ -290,10 +290,8 @@
     <string name="install_section_ask">हरेक पटक सोध्ने</string>
     <string name="channel_stable">स्थिर</string>
     <string name="channel_beta">बिटा</string>
-    <string name="home_stable_empty_title">स्थिर बिल्ड छैनन्</string>
-    <string name="home_stable_empty_body">स्थिर च्यानलमा अझै केही प्रकाशित भएको छैन। अर्को बिल्डपछि फेरि हेर्नुहोस्।</string>
-    <string name="home_beta_empty_title">बिटा बिल्ड छैनन्</string>
-    <string name="home_beta_empty_body">बिटा च्यानलमा अझै केही प्रकाशित भएको छैन। अर्को बिटा बिल्डपछि फेरि हेर्नुहोस्।</string>
+    <string name="home_no_builds_title">अझै कुनै बिल्ड छैन</string>
+    <string name="home_no_builds_body">अझै केही प्रकाशित भएको छैन। अर्को बिल्डपछि फेरि हेर्नुहोस्।</string>
     <string name="action_back">पछाडि</string>
     <string name="browser_failed">यो पृष्ठ लोड हुन सकेन।</string>
     <string name="install_section_after">डाउनलोडपछि</string>

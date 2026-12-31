@@ -290,10 +290,8 @@
     <string name="install_section_ask">Întreabă de fiecare dată</string>
     <string name="channel_stable">Stabil</string>
     <string name="channel_beta">Beta</string>
-    <string name="home_stable_empty_title">Nicio versiune stabilă</string>
-    <string name="home_stable_empty_body">Nimic nu a fost publicat încă pe canalul stabil. Revino după următoarea versiune.</string>
-    <string name="home_beta_empty_title">Nicio versiune beta</string>
-    <string name="home_beta_empty_body">Nimic nu a fost publicat încă pe canalul beta. Revino după următoarea versiune beta.</string>
+    <string name="home_no_builds_title">Încă nu există versiuni</string>
+    <string name="home_no_builds_body">Nimic nu a fost publicat încă. Revino după următoarea versiune.</string>
     <string name="action_back">Înapoi</string>
     <string name="browser_failed">Această pagină nu a putut fi încărcată.</string>
     <string name="install_section_after">După descărcare</string>

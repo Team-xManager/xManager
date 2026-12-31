@@ -290,10 +290,8 @@
     <string name="install_section_ask">每次都问</string>
     <string name="channel_stable">稳定版</string>
     <string name="channel_beta">测试版</string>
-    <string name="home_stable_empty_title">没有稳定版本</string>
-    <string name="home_stable_empty_body">稳定通道还没有发布内容。等下一个版本发布后再来看看。</string>
-    <string name="home_beta_empty_title">没有测试版本</string>
-    <string name="home_beta_empty_body">测试通道还没有发布内容。等下一个测试版本发布后再来看看。</string>
+    <string name="home_no_builds_title">还没有版本</string>
+    <string name="home_no_builds_body">还没有发布任何内容。等下一个版本发布后再来看看。</string>
     <string name="action_back">返回</string>
     <string name="browser_failed">这个页面打不开。</string>
     <string name="install_section_after">下载之后</string>

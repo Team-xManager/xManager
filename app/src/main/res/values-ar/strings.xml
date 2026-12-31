@@ -290,10 +290,8 @@
     <string name="install_section_ask">اسأل في كل مرة</string>
     <string name="channel_stable">مستقر</string>
     <string name="channel_beta">بيتا</string>
-    <string name="home_stable_empty_title">لا توجد إصدارات مستقرة</string>
-    <string name="home_stable_empty_body">لم يُنشر شيء في القناة المستقرة بعد. عُد بعد الإصدار التالي.</string>
-    <string name="home_beta_empty_title">لا توجد إصدارات بيتا</string>
-    <string name="home_beta_empty_body">لم يُنشر شيء في قناة بيتا بعد. عُد بعد إصدار بيتا التالي.</string>
+    <string name="home_no_builds_title">لا توجد إصدارات بعد</string>
+    <string name="home_no_builds_body">لم يُنشر أي شيء بعد. عُد بعد الإصدار التالي.</string>
     <string name="action_back">رجوع</string>
     <string name="browser_failed">تعذّر تحميل هذه الصفحة.</string>
     <string name="install_section_after">بعد التنزيل</string>

@@ -290,10 +290,8 @@
     <string name="install_section_ask">প্রতিবার জিজ্ঞাসা</string>
     <string name="channel_stable">স্টেবল</string>
     <string name="channel_beta">বিটা</string>
-    <string name="home_stable_empty_title">কোনো স্টেবল বিল্ড নেই</string>
-    <string name="home_stable_empty_body">স্টেবল চ্যানেলে এখনো কিছু প্রকাশিত হয়নি। পরের বিল্ডের পর আবার দেখুন।</string>
-    <string name="home_beta_empty_title">কোনো বিটা বিল্ড নেই</string>
-    <string name="home_beta_empty_body">বিটা চ্যানেলে এখনো কিছু প্রকাশিত হয়নি। পরের বিটা বিল্ডের পর আবার দেখুন।</string>
+    <string name="home_no_builds_title">এখনো কোনো বিল্ড নেই</string>
+    <string name="home_no_builds_body">এখনো কিছু প্রকাশিত হয়নি। পরের বিল্ডের পর আবার দেখুন।</string>
     <string name="action_back">পেছনে</string>
     <string name="browser_failed">এই পৃষ্ঠাটি লোড করা যায়নি।</string>
     <string name="install_section_after">ডাউনলোডের পর</string>

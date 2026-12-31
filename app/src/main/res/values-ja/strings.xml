@@ -290,10 +290,8 @@
     <string name="install_section_ask">毎回確認する</string>
     <string name="channel_stable">安定版</string>
     <string name="channel_beta">ベータ版</string>
-    <string name="home_stable_empty_title">安定版ビルドはありません</string>
-    <string name="home_stable_empty_body">安定版チャンネルにはまだ何も公開されていません。次のビルドの後にまた確認してください。</string>
-    <string name="home_beta_empty_title">ベータ版ビルドはありません</string>
-    <string name="home_beta_empty_body">ベータ版チャンネルにはまだ何も公開されていません。次のベータビルドの後にまた確認してください。</string>
+    <string name="home_no_builds_title">ビルドはまだありません</string>
+    <string name="home_no_builds_body">まだ何も公開されていません。次のビルドの後にまた確認してください。</string>
     <string name="action_back">戻る</string>
     <string name="browser_failed">このページを読み込めませんでした。</string>
     <string name="install_section_after">ダウンロード後</string>

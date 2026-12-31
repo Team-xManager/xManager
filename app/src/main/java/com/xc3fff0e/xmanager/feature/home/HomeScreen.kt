@@ -47,7 +47,6 @@ import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
 import com.xc3fff0e.xmanager.R
-import com.xc3fff0e.xmanager.core.designsystem.ChannelSwitchBar
 import com.xc3fff0e.xmanager.core.designsystem.RevealItem
 import com.xc3fff0e.xmanager.core.designsystem.XManagerColors
 import com.xc3fff0e.xmanager.domain.model.CatalogueApp
@@ -57,7 +56,7 @@ private val EmptyStateIconSize = 56.dp
 
 @Composable
 fun HomeScreen(
-    onAppClick: (String) -> Unit,
+    onAppClick: (String, ReleaseChannel) -> Unit,
     viewModel: HomeViewModel = hiltViewModel(),
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
@@ -116,12 +115,6 @@ fun HomeScreen(
                 },
             )
             Spacer(Modifier.height(12.dp))
-            ChannelSwitchBar(
-                channels = ReleaseChannel.entries,
-                selected = state.channel,
-                onSelect = viewModel::selectChannel,
-            )
-            Spacer(Modifier.height(12.dp))
 
             val noResults =
                 filtered.isEmpty() && state.channelApps.isNotEmpty() && query.isNotBlank()
@@ -138,7 +131,7 @@ fun HomeScreen(
 
                         state.isEmpty -> EmptyCard()
 
-                        state.channelApps.isEmpty() -> ChannelEmpty(channel = state.channel)
+                        state.channelApps.isEmpty() -> ChannelEmpty()
 
                         else -> Text(
                             text = stringResource(R.string.home_no_results, query.trim()),
@@ -161,8 +154,8 @@ fun HomeScreen(
                         RevealItem(index = index) {
                             AppRow(
                                 app = app,
-                                channel = state.channel,
-                                onClick = { onAppClick(app.id) },
+                                channel = app.primaryChannel,
+                                onClick = { onAppClick(app.id, app.primaryChannel) },
                             )
                         }
                     }
@@ -335,7 +328,7 @@ private fun EmptyCard() {
 }
 
 @Composable
-private fun ChannelEmpty(channel: ReleaseChannel) {
+private fun ChannelEmpty() {
     Column(
         modifier = Modifier
             .fillMaxWidth()
@@ -350,24 +343,14 @@ private fun ChannelEmpty(channel: ReleaseChannel) {
         )
         Spacer(Modifier.height(12.dp))
         Text(
-            text = stringResource(
-                when (channel) {
-                    ReleaseChannel.STABLE -> R.string.home_stable_empty_title
-                    ReleaseChannel.BETA -> R.string.home_beta_empty_title
-                },
-            ),
+            text = stringResource(R.string.home_no_builds_title),
             style = MaterialTheme.typography.titleMedium,
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
         )
         Spacer(Modifier.height(4.dp))
         Text(
-            text = stringResource(
-                when (channel) {
-                    ReleaseChannel.STABLE -> R.string.home_stable_empty_body
-                    ReleaseChannel.BETA -> R.string.home_beta_empty_body
-                },
-            ),
+            text = stringResource(R.string.home_no_builds_body),
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             textAlign = TextAlign.Center,

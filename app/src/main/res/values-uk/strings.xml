@@ -290,10 +290,8 @@
     <string name="install_section_ask">Питати щоразу</string>
     <string name="channel_stable">Стабільна</string>
     <string name="channel_beta">Бета</string>
-    <string name="home_stable_empty_title">Немає стабільних збірок</string>
-    <string name="home_stable_empty_body">У стабільному каналі ще нічого не опубліковано. Зазирніть після наступної збірки.</string>
-    <string name="home_beta_empty_title">Немає бета-збірок</string>
-    <string name="home_beta_empty_body">У бета-каналі ще нічого не опубліковано. Зазирніть після наступної бета-збірки.</string>
+    <string name="home_no_builds_title">Збірок ще немає</string>
+    <string name="home_no_builds_body">Ще нічого не опубліковано. Зазирніть після наступної збірки.</string>
     <string name="action_back">Назад</string>
     <string name="browser_failed">Не вдалося завантажити цю сторінку.</string>
     <string name="install_section_after">Після завантаження</string>

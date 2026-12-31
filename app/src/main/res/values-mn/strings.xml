@@ -290,10 +290,8 @@
     <string name="install_section_ask">Бүр асуух</string>
     <string name="channel_stable">Тогтвортой</string>
     <string name="channel_beta">Бета</string>
-    <string name="home_stable_empty_title">Тогтвортой хувилбар байхгүй</string>
-    <string name="home_stable_empty_body">Тогтвортой сувагт одоогоор юу ч нийтлэгдээгүй. Дараагийн хувилбарын дараа дахин хараарай.</string>
-    <string name="home_beta_empty_title">Бета хувилбар байхгүй</string>
-    <string name="home_beta_empty_body">Бета сувагт одоогоор юу ч нийтлэгдээгүй. Дараагийн бета хувилбарын дараа дахин хараарай.</string>
+    <string name="home_no_builds_title">Одоогоор хувилбар байхгүй</string>
+    <string name="home_no_builds_body">Одоогоор юу ч нийтлэгдээгүй. Дараагийн хувилбарын дараа дахин хараарай.</string>
     <string name="action_back">Буцах</string>
     <string name="browser_failed">Энэ хуудсыг ачаалж чадсангүй.</string>
     <string name="install_section_after">Таталтын дараа</string>

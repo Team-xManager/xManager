@@ -289,10 +289,8 @@
     <string name="install_section_ask">Demander à chaque fois</string>
     <string name="channel_stable">Stable</string>
     <string name="channel_beta">Bêta</string>
-    <string name="home_stable_empty_title">Aucune version stable</string>
-    <string name="home_stable_empty_body">Aucune version publiée pour le canal stable pour le moment. Revenez après la prochaine version.</string>
-    <string name="home_beta_empty_title">Aucune version bêta</string>
-    <string name="home_beta_empty_body">Aucune version publiée pour le canal bêta pour le moment. Revenez après la prochaine version bêta.</string>
+    <string name="home_no_builds_title">Aucune version pour le moment</string>
+    <string name="home_no_builds_body">Rien de publié pour le moment. Revenez après la prochaine version.</string>
     <string name="action_back">Retour</string>
     <string name="browser_failed">Impossible de charger cette page.</string>
     <string name="install_section_after">Après le téléchargement</string>

@@ -290,10 +290,8 @@
     <string name="install_section_ask">Питај сваки пут</string>
     <string name="channel_stable">Стабилна</string>
     <string name="channel_beta">Бета</string>
-    <string name="home_stable_empty_title">Нема стабилних градњи</string>
-    <string name="home_stable_empty_body">На стабилном каналу још ништа није објављено. Проверите поново после следеће градње.</string>
-    <string name="home_beta_empty_title">Нема бета градњи</string>
-    <string name="home_beta_empty_body">На бета каналу још ништа није објављено. Проверите поново после следеће бета градње.</string>
+    <string name="home_no_builds_title">Још нема градњи</string>
+    <string name="home_no_builds_body">Још ништа није објављено. Проверите поново после следеће градње.</string>
     <string name="action_back">Назад</string>
     <string name="browser_failed">Ову страницу није могуће учитати.</string>
     <string name="install_section_after">Након преузимања</string>

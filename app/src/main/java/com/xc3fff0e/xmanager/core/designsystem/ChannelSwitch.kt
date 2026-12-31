@@ -5,6 +5,7 @@ import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -15,6 +16,9 @@ import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.Lock
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -50,6 +54,7 @@ fun ChannelSwitchBar(
     onSelect: (ReleaseChannel) -> Unit,
     modifier: Modifier = Modifier,
     height: Dp = 46.dp,
+    locked: Set<ReleaseChannel> = emptySet(),
 ) {
     val density = LocalDensity.current
     val insetPx = with(density) { SwitchInset.toPx() }
@@ -87,9 +92,12 @@ fun ChannelSwitchBar(
         Row(modifier = Modifier.fillMaxSize()) {
             channels.forEachIndexed { index, channel ->
                 val active = index == selectedIndex
+                val isLocked = channel in locked
                 val labelColor by animateColorAsState(
                     targetValue = if (active) {
                         MaterialTheme.colorScheme.onPrimary
+                    } else if (isLocked) {
+                        MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.4f)
                     } else {
                         MaterialTheme.colorScheme.onSurfaceVariant
                     },
@@ -106,27 +114,42 @@ fun ChannelSwitchBar(
                         .weight(1f)
                         .fillMaxHeight()
                         .clip(SwitchInnerShape)
-                        .clickable { if (!active) onSelect(channel) },
+                        .clickable(enabled = !active && !isLocked) { onSelect(channel) },
                     contentAlignment = Alignment.Center,
                 ) {
-                    Text(
-                        text = stringResource(
-                            when (channel) {
-                                ReleaseChannel.STABLE -> R.string.channel_stable
-                                ReleaseChannel.BETA -> R.string.channel_beta
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(5.dp),
+                    ) {
+                        if (isLocked) {
+                            Icon(
+                                imageVector = Icons.Outlined.Lock,
+                                contentDescription = null,
+                                tint = labelColor,
+                                modifier = Modifier
+                                    .width(13.dp)
+                                    .height(13.dp),
+                            )
+                        }
+                        Text(
+                            text = stringResource(
+                                when (channel) {
+                                    ReleaseChannel.STABLE -> R.string.channel_stable
+                                    ReleaseChannel.BETA -> R.string.channel_beta
+                                },
+                            ),
+                            style = MaterialTheme.typography.labelLarge,
+                            color = labelColor,
+                            fontWeight = if (active) FontWeight.SemiBold else FontWeight.Normal,
+                            textAlign = TextAlign.Center,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.graphicsLayer {
+                                scaleX = labelScale
+                                scaleY = labelScale
                             },
-                        ),
-                        style = MaterialTheme.typography.labelLarge,
-                        color = labelColor,
-                        fontWeight = if (active) FontWeight.SemiBold else FontWeight.Normal,
-                        textAlign = TextAlign.Center,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
-                        modifier = Modifier.graphicsLayer {
-                            scaleX = labelScale
-                            scaleY = labelScale
-                        },
-                    )
+                        )
+                    }
                 }
             }
         }

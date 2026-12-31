@@ -290,10 +290,8 @@
     <string name="install_section_ask">Pytaj za każdym razem</string>
     <string name="channel_stable">Stabilna</string>
     <string name="channel_beta">Beta</string>
-    <string name="home_stable_empty_title">Brak stabilnych buildów</string>
-    <string name="home_stable_empty_body">Na kanale stabilnym jeszcze nic nie opublikowano. Zajrzyj po następnym buildzie.</string>
-    <string name="home_beta_empty_title">Brak buildów beta</string>
-    <string name="home_beta_empty_body">Na kanale beta jeszcze nic nie opublikowano. Zajrzyj po następnym buildzie beta.</string>
+    <string name="home_no_builds_title">Brak buildów</string>
+    <string name="home_no_builds_body">Jeszcze nic nie opublikowano. Zajrzyj po następnym buildzie.</string>
     <string name="action_back">Wstecz</string>
     <string name="browser_failed">Nie udało się wczytać tej strony.</string>
     <string name="install_section_after">Po pobraniu</string>

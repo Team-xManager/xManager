@@ -290,10 +290,8 @@
     <string name="install_section_ask">Elke keer vragen</string>
     <string name="channel_stable">Stabiel</string>
     <string name="channel_beta">Bèta</string>
-    <string name="home_stable_empty_title">Geen stabiele builds</string>
-    <string name="home_stable_empty_body">Er is nog niets gepubliceerd in het stabiele kanaal. Kom na de volgende build terug.</string>
-    <string name="home_beta_empty_title">Geen bèta-builds</string>
-    <string name="home_beta_empty_body">Er is nog niets gepubliceerd in het bètakanaal. Kom na de volgende bètabuild terug.</string>
+    <string name="home_no_builds_title">Nog geen builds</string>
+    <string name="home_no_builds_body">Er is nog niets gepubliceerd. Kom na de volgende build terug.</string>
     <string name="action_back">Terug</string>
     <string name="browser_failed">Deze pagina kon niet worden geladen.</string>
     <string name="install_section_after">Na het downloaden</string>

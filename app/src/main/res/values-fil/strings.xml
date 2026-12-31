@@ -289,10 +289,8 @@
     <string name="install_section_ask">Itanong bawat beses</string>
     <string name="channel_stable">Stable</string>
     <string name="channel_beta">Beta</string>
-    <string name="home_stable_empty_title">Walang stable builds</string>
-    <string name="home_stable_empty_body">Wala pang nailalabas sa stable channel. Balik ka pagkatapos ng susunod na build.</string>
-    <string name="home_beta_empty_title">Walang beta builds</string>
-    <string name="home_beta_empty_body">Wala pang nailalabas sa beta channel. Balik ka pagkatapos ng susunod na beta build.</string>
+    <string name="home_no_builds_title">Wala pang build</string>
+    <string name="home_no_builds_body">Wala pang nailalabas. Balik ka pagkatapos ng susunod na build.</string>
     <string name="action_back">Bumalik</string>
     <string name="browser_failed">Hindi ma-load ang page na ito.</string>
     <string name="install_section_after">Pagkatapos ng download</string>

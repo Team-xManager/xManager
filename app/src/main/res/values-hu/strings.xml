@@ -290,10 +290,8 @@
     <string name="install_section_ask">Mindig rákérdez</string>
     <string name="channel_stable">Stabil</string>
     <string name="channel_beta">Béta</string>
-    <string name="home_stable_empty_title">Nincsenek stabil buildek</string>
-    <string name="home_stable_empty_body">A stabil csatornára még semmit sem publikáltak. Nézz vissza a következő build után.</string>
-    <string name="home_beta_empty_title">Nincsenek béta buildek</string>
-    <string name="home_beta_empty_body">A béta csatornára még semmit sem publikáltak. Nézz vissza a következő béta build után.</string>
+    <string name="home_no_builds_title">Még nincsenek buildek</string>
+    <string name="home_no_builds_body">Még semmit sem publikáltak. Nézz vissza a következő build után.</string>
     <string name="action_back">Vissza</string>
     <string name="browser_failed">Az oldalt nem sikerült betölteni.</string>
     <string name="install_section_after">Letöltés után</string>

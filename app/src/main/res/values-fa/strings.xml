@@ -290,10 +290,8 @@
     <string name="install_section_ask">هر بار بپرس</string>
     <string name="channel_stable">پایدار</string>
     <string name="channel_beta">بتا</string>
-    <string name="home_stable_empty_title">بیلد پایداری نیست</string>
-    <string name="home_stable_empty_body">هنوز چیزی در کانال پایدار منتشر نشده. بعد از بیلد بعدی سر بزنید.</string>
-    <string name="home_beta_empty_title">بیلد بتایی نیست</string>
-    <string name="home_beta_empty_body">هنوز چیزی در کانال بتا منتشر نشده. بعد از بیلد بتای بعدی سر بزنید.</string>
+    <string name="home_no_builds_title">هنوز بیلدی نیست</string>
+    <string name="home_no_builds_body">هنوز چیزی منتشر نشده. بعد از بیلد بعدی سر بزنید.</string>
     <string name="action_back">بازگشت</string>
     <string name="browser_failed">این صفحه بارگذاری نشد.</string>
     <string name="install_section_after">بعد از دانلود</string>

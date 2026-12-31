@@ -290,10 +290,8 @@
     <string name="install_section_ask">Vsakič vprašaj</string>
     <string name="channel_stable">Stabilna</string>
     <string name="channel_beta">Beta</string>
-    <string name="home_stable_empty_title">Ni stabilnih gradenj</string>
-    <string name="home_stable_empty_body">Na stabilnem kanalu še ni bilo nič objavljeno. Poglejte znova po naslednji gradnji.</string>
-    <string name="home_beta_empty_title">Ni beta gradenj</string>
-    <string name="home_beta_empty_body">Na beta kanalu še ni bilo nič objavljeno. Poglejte znova po naslednji beta gradnji.</string>
+    <string name="home_no_builds_title">Ni še gradenj</string>
+    <string name="home_no_builds_body">Še ni bilo nič objavljeno. Poglejte znova po naslednji gradnji.</string>
     <string name="action_back">Nazaj</string>
     <string name="browser_failed">Te strani ni bilo mogoče naložiti.</string>
     <string name="install_section_after">Po prenosu</string>

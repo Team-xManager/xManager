@@ -290,10 +290,8 @@
     <string name="install_section_ask">All Kéier froen</string>
     <string name="channel_stable">Stabil</string>
     <string name="channel_beta">Beta</string>
-    <string name="home_stable_empty_title">Keng stabil Builds</string>
-    <string name="home_stable_empty_body">Op der stabiler Spann ass nach näischt publizéiert ginn. Kuck no dem nächste Build nees no.</string>
-    <string name="home_beta_empty_title">Keng Beta-Builds</string>
-    <string name="home_beta_empty_body">Op der Beta-Spann ass nach näischt publizéiert ginn. Kuck no dem nächsten Beta-Build nees no.</string>
+    <string name="home_no_builds_title">Nach keng Builds</string>
+    <string name="home_no_builds_body">Et ass nach näischt publizéiert ginn. Kuck no dem nächste Build nees no.</string>
     <string name="action_back">Zeréck</string>
     <string name="browser_failed">Dës Säit konnt net gelueden ginn.</string>
     <string name="install_section_after">No dem Download</string>

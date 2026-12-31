@@ -290,10 +290,8 @@
     <string name="install_section_ask">Ամեն անգամ հարցնել</string>
     <string name="channel_stable">Կայուն</string>
     <string name="channel_beta">Բետա</string>
-    <string name="home_stable_empty_title">Կայուն թողարկումներ չկան</string>
-    <string name="home_stable_empty_body">Կայուն ալիքում դեռ ոչինչ չի հրապարակվել։ Ստուգիր հաջորդ թողարկումից հետո։</string>
-    <string name="home_beta_empty_title">Բետա թողարկումներ չկան</string>
-    <string name="home_beta_empty_body">Բետա ալիքում դեռ ոչինչ չի հրապարակվել։ Ստուգիր հաջորդ բետա թողարկումից հետո։</string>
+    <string name="home_no_builds_title">Դեռ թողարկումներ չկան</string>
+    <string name="home_no_builds_body">Դեռ ոչինչ չի հրապարակվել։ Ստուգիր հաջորդ թողարկումից հետո։</string>
     <string name="action_back">Հետ</string>
     <string name="browser_failed">Այս էջը չհաջողվեց բեռնել։</string>
     <string name="install_section_after">Ներբեռնումից հետո</string>

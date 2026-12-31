@@ -290,10 +290,8 @@
     <string name="install_section_ask">Ptát se pokaždé</string>
     <string name="channel_stable">Stabilní</string>
     <string name="channel_beta">Beta</string>
-    <string name="home_stable_empty_title">Žádná stabilní sestavení</string>
-    <string name="home_stable_empty_body">Ve stabilním kanálu zatím nic není. Zkontroluj to po dalším sestavení.</string>
-    <string name="home_beta_empty_title">Žádná beta sestavení</string>
-    <string name="home_beta_empty_body">V beta kanálu zatím nic není. Zkontroluj to po dalším beta sestavení.</string>
+    <string name="home_no_builds_title">Zatím žádná sestavení</string>
+    <string name="home_no_builds_body">Zatím nic nebylo zveřejněno. Zkontroluj to po dalším sestavení.</string>
     <string name="action_back">Zpět</string>
     <string name="browser_failed">Tuto stránku se nepodařilo načíst.</string>
     <string name="install_section_after">Po stažení</string>

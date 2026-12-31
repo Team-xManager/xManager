@@ -289,10 +289,8 @@
     <string name="install_section_ask">Hỏi mỗi lần</string>
     <string name="channel_stable">Ổn định</string>
     <string name="channel_beta">Beta</string>
-    <string name="home_stable_empty_title">Chưa có bản dựng ổn định</string>
-    <string name="home_stable_empty_body">Chưa có gì được đăng lên kênh ổn định. Quay lại sau bản dựng tiếp theo nhé.</string>
-    <string name="home_beta_empty_title">Chưa có bản dựng beta</string>
-    <string name="home_beta_empty_body">Chưa có gì được đăng lên kênh beta. Quay lại sau bản dựng beta tiếp theo nhé.</string>
+    <string name="home_no_builds_title">Chưa có bản dựng</string>
+    <string name="home_no_builds_body">Chưa có gì được đăng lên. Quay lại sau bản dựng tiếp theo nhé.</string>
     <string name="action_back">Quay lại</string>
     <string name="browser_failed">Không tải được trang này.</string>
     <string name="install_section_after">Sau khi tải xong</string>

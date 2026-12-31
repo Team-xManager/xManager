@@ -290,10 +290,8 @@
     <string name="install_section_ask">Jautāt katru reizi</string>
     <string name="channel_stable">Stabilā</string>
     <string name="channel_beta">Beta</string>
-    <string name="home_stable_empty_title">Nav stabilo būvējumu</string>
-    <string name="home_stable_empty_body">Stabilajā kanālā vēl nekas nav publicēts. Ieskaties pēc nākamā būvējuma.</string>
-    <string name="home_beta_empty_title">Nav beta būvējumu</string>
-    <string name="home_beta_empty_body">Beta kanālā vēl nekas nav publicēts. Ieskaties pēc nākamā beta būvējuma.</string>
+    <string name="home_no_builds_title">Vēl nav būvējumu</string>
+    <string name="home_no_builds_body">Vēl nekas nav publicēts. Ieskaties pēc nākamā būvējuma.</string>
     <string name="action_back">Atpakaļ</string>
     <string name="browser_failed">Šo lapu nevarēja ielādēt.</string>
     <string name="install_section_after">Pēc lejupielādes</string>

@@ -58,6 +58,7 @@ import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.window.DialogWindowProvider
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
@@ -99,6 +100,7 @@ private val InfoStateMinHeight = 64.dp
 @Composable
 fun VersionSheet(
     appId: String,
+    initialChannel: ReleaseChannel = ReleaseChannel.STABLE,
     onDismiss: () -> Unit,
     onHiding: () -> Unit = {},
     onDownloadStarted: () -> Unit = {},
@@ -120,7 +122,7 @@ fun VersionSheet(
         }
     }
 
-    LaunchedEffect(appId) { viewModel.open(appId) }
+    LaunchedEffect(appId, initialChannel) { viewModel.open(appId, initialChannel) }
 
     LaunchedEffect(sheetState) {
         var shown = false
@@ -230,15 +232,27 @@ private fun SheetBody(
     val selected = state.selected
     val uriHandler = LocalUriHandler.current
 
-    val availableChannels = remember(app.versions) {
-        ReleaseChannel.entries.filter { channel -> app.versionsFor(channel).isNotEmpty() }
+    val channels = ReleaseChannel.entries
+    val locked = remember(app.versions) {
+        ReleaseChannel.entries
+            .filter { channel -> app.versionsFor(channel).isEmpty() }
+            .toSet()
     }
-    var channel by remember(app.id) {
+    var channel by remember(app.id, selected?.channel) {
         mutableStateOf(
             selected?.channel
-                ?: availableChannels.firstOrNull()
-                ?: ReleaseChannel.STABLE,
+                ?.takeIf { app.versionsFor(it).isNotEmpty() }
+                ?: app.primaryChannel,
         )
+    }
+    LaunchedEffect(app.versions, channel) {
+        if (app.versionsFor(channel).isEmpty()) {
+            val fallback = app.primaryChannel
+            if (app.versionsFor(fallback).isNotEmpty()) {
+                channel = fallback
+                app.versionsFor(fallback).firstOrNull()?.let(onSelect)
+            }
+        }
     }
     val channelVersions = remember(app.versions, channel) { app.versionsFor(channel) }
 
@@ -251,27 +265,26 @@ private fun SheetBody(
     ) {
         AppHeader(app)
 
-        if (app.versions.size > 1 && selected != null) {
+        if (selected != null) {
             Spacer(Modifier.height(BlockGap))
             Text(
                 text = stringResource(R.string.sheet_version_label),
                 style = MaterialTheme.typography.labelLarge,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
-            if (availableChannels.size > 1) {
-                Spacer(Modifier.height(LabelGap))
-                ChannelSwitchBar(
-                    channels = availableChannels,
-                    selected = channel,
-                    onSelect = { next ->
-                        if (next != channel) {
-                            channel = next
-                            app.versionsFor(next).firstOrNull()?.let(onSelect)
-                        }
-                    },
-                    height = 40.dp,
-                )
-            }
+            Spacer(Modifier.height(LabelGap))
+            ChannelSwitchBar(
+                channels = channels,
+                selected = channel,
+                locked = locked,
+                onSelect = { next ->
+                    if (next != channel && next !in locked) {
+                        channel = next
+                        app.versionsFor(next).firstOrNull()?.let(onSelect)
+                    }
+                },
+                height = 40.dp,
+            )
             Spacer(Modifier.height(LabelGap))
             VersionDropdown(
                 versions = channelVersions,
@@ -309,17 +322,23 @@ private fun SheetBody(
                     Column(modifier = Modifier.padding(16.dp)) {
                         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                             changelog.forEach { line ->
+                                val heading = line.trimEnd().endsWith(":")
                                 Row(verticalAlignment = Alignment.Top) {
-                                    Text(
-                                        text = "\u2022",
-                                        style = MaterialTheme.typography.bodyMedium,
-                                        color = MaterialTheme.colorScheme.primary,
-                                        modifier = Modifier.width(BulletWidth),
-                                    )
+                                    if (heading) {
+                                        Spacer(Modifier.width(BulletWidth))
+                                    } else {
+                                        Text(
+                                            text = "\u2022",
+                                            style = MaterialTheme.typography.bodyMedium,
+                                            color = MaterialTheme.colorScheme.primary,
+                                            modifier = Modifier.width(BulletWidth),
+                                        )
+                                    }
                                     Text(
                                         text = line,
                                         style = MaterialTheme.typography.bodyMedium,
                                         color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                        fontWeight = if (heading) FontWeight.SemiBold else null,
                                         modifier = Modifier.weight(1f),
                                     )
                                 }
