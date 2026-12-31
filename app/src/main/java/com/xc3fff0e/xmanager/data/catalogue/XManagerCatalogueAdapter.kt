@@ -5,6 +5,7 @@ import com.xc3fff0e.xmanager.domain.model.CatalogueApp
 import com.xc3fff0e.xmanager.domain.model.CatalogueShape
 import com.xc3fff0e.xmanager.domain.model.PatchedVersion
 import com.xc3fff0e.xmanager.domain.model.RemoteMeta
+import com.xc3fff0e.xmanager.domain.model.ReleaseChannel
 import com.xc3fff0e.xmanager.domain.model.VariantKind
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonObject
@@ -18,6 +19,14 @@ object XManagerCatalogueAdapter {
         "AMOLED_CLONED" -> VariantKind.AMOLED_CLONED
         "OTHER" -> VariantKind.OTHER
         else -> VariantKind.STANDARD
+    }
+
+    fun channelKind(raw: String?, url: String): ReleaseChannel = when (raw?.trim()?.uppercase()) {
+        "BETA" -> ReleaseChannel.BETA
+        "STABLE" -> ReleaseChannel.STABLE
+        else -> if (url.substringBefore('?').substringAfter("://", "").substringAfter('/', "")
+                .substringBefore('/').equals("beta", ignoreCase = true)
+        ) ReleaseChannel.BETA else ReleaseChannel.STABLE
     }
 
     fun parse(
@@ -34,15 +43,20 @@ object XManagerCatalogueAdapter {
                     val versionObj = versionElement as? JsonObject ?: return@mapNotNull null
                     val url = versionObj.stringAny("url", "link", "download_url", "downloadUrl")
                         ?: return@mapNotNull null
+                    val channel = channelKind(
+                        versionObj.stringAny("channel", "track", "release_channel"),
+                        CatalogueHosts.normalize(url),
+                    )
                     val versionName = versionObj.stringAny(
                         "version_name", "versionName", "version", "name",
                     ) ?: url.substringAfterLast('/')
                     PatchedVersion(
-                        id = "${packageName.ifBlank { name }}:$versionName",
+                        id = "${packageName.ifBlank { name }}:$versionName:$channel",
                         title = versionName,
                         versionName = versionName,
                         versionCode = versionObj.int("version_code")
                             ?: versionObj.string("version")?.toIntOrNull() ?: 0,
+                        channel = channel,
                         downloadUrl = CatalogueHosts.normalize(url),
                         changelog = versionObj.string("changelog"),
                         releasedAt = versionObj.stringAny(
@@ -53,9 +67,10 @@ object XManagerCatalogueAdapter {
                             ?: versionObj.long("size")?.takeIf { it > 0 },
                     )
                 }
-                .distinctBy { it.versionName }
+                .distinctBy { it.channel to it.versionName }
                 .sortedWith(
-                    compareByDescending<PatchedVersion> { it.versionCode }
+                    compareBy<PatchedVersion> { it.channel.ordinal }
+                        .thenByDescending { it.versionCode }
                         .thenByDescending { it.versionName.length }
                         .thenByDescending { it.versionName }
                 )

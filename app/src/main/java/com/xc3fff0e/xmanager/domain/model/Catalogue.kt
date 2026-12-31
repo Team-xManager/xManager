@@ -15,11 +15,17 @@ enum class CatalogueShape {
     UNKNOWN,
 }
 
+enum class ReleaseChannel {
+    STABLE,
+    BETA,
+}
+
 data class PatchedVersion(
     val id: String,
     val title: String,
     val versionName: String,
     val versionCode: Int = 0,
+    val channel: ReleaseChannel = ReleaseChannel.STABLE,
     val downloadUrl: String = "",
     val mirrorUrl: String? = null,
     val changelog: String? = null,
@@ -52,6 +58,17 @@ data class CatalogueApp(
 ) {
     val latestVersion: PatchedVersion?
         get() = versions.firstOrNull()
+
+    val stableVersions: List<PatchedVersion>
+        get() = versions.filter { it.channel == ReleaseChannel.STABLE }
+
+    val betaVersions: List<PatchedVersion>
+        get() = versions.filter { it.channel == ReleaseChannel.BETA }
+
+    fun versionsFor(channel: ReleaseChannel): List<PatchedVersion> = when (channel) {
+        ReleaseChannel.STABLE -> stableVersions
+        ReleaseChannel.BETA -> betaVersions
+    }
 }
 
 data class RemoteMeta(
@@ -88,6 +105,7 @@ data class Catalogue(
                 result = 31 * result + app.variant.ordinal
                 app.versions.forEach { version ->
                     result = 31 * result + version.versionName.hashCode()
+                    result = 31 * result + version.channel.ordinal
                     result = 31 * result + version.downloadUrl.hashCode()
                     result = 31 * result + (version.changelog?.hashCode() ?: 0)
                 }

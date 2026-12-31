@@ -9,6 +9,7 @@ import com.xc3fff0e.xmanager.data.settings.SettingsRepository
 import com.xc3fff0e.xmanager.data.settings.SortOrder
 import com.xc3fff0e.xmanager.domain.model.Catalogue
 import com.xc3fff0e.xmanager.domain.model.CatalogueApp
+import com.xc3fff0e.xmanager.domain.model.ReleaseChannel
 import dagger.hilt.android.lifecycle.HiltViewModel
 import javax.inject.Inject
 import kotlinx.coroutines.delay
@@ -24,6 +25,7 @@ data class HomeUiState(
     val isRefreshing: Boolean = false,
     val fetchingFirst: Boolean = true,
     val apps: List<CatalogueApp> = emptyList(),
+    val channel: ReleaseChannel = ReleaseChannel.STABLE,
     val shape: String = "",
     val error: String? = null,
     val fromCache: Boolean = false,
@@ -31,6 +33,9 @@ data class HomeUiState(
 ) {
     val isEmpty: Boolean
         get() = apps.isEmpty() && !isLoading && !fetchingFirst && error == null
+
+    val channelApps: List<CatalogueApp>
+        get() = apps.filter { it.versionsFor(channel).isNotEmpty() }
 }
 
 @HiltViewModel
@@ -54,6 +59,11 @@ class HomeViewModel @Inject constructor(
     }
 
     fun refresh() = load(force = true, silent = false)
+
+    fun selectChannel(channel: ReleaseChannel) {
+        if (_uiState.value.channel == channel) return
+        _uiState.update { it.copy(channel = channel) }
+    }
 
     fun refreshIfStale() {
         val current = _uiState.value

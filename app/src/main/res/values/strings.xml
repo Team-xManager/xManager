@@ -267,6 +267,12 @@
     <string name="home_no_results">No apps match "%1$s"</string>
     <string name="home_refreshing">Refreshing…</string>
     <string name="home_fetching">Fetching catalogues…</string>
+    <string name="channel_stable">Stable</string>
+    <string name="channel_beta">Beta</string>
+    <string name="home_stable_empty_title">No stable builds</string>
+    <string name="home_stable_empty_body">Nothing has been published to the stable channel yet. Check back after the next build.</string>
+    <string name="home_beta_empty_title">No beta builds</string>
+    <string name="home_beta_empty_body">Nothing has been published to the beta channel yet. Check back after the next beta build.</string>
 
     <string name="sheet_missing_title">Build not found</string>
     <string name="sheet_missing_body">The catalogue was refreshed while this sheet was open.</string>

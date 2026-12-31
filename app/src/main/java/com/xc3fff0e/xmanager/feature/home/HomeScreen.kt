@@ -47,9 +47,11 @@ import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
 import com.xc3fff0e.xmanager.R
+import com.xc3fff0e.xmanager.core.designsystem.ChannelSwitchBar
 import com.xc3fff0e.xmanager.core.designsystem.RevealItem
 import com.xc3fff0e.xmanager.core.designsystem.XManagerColors
 import com.xc3fff0e.xmanager.domain.model.CatalogueApp
+import com.xc3fff0e.xmanager.domain.model.ReleaseChannel
 
 private val EmptyStateIconSize = 56.dp
 
@@ -68,12 +70,13 @@ fun HomeScreen(
 
     val reloading = state.isRefreshing
 
-    val filtered = remember(state.apps, query) {
+    val filtered = remember(state.apps, query, state.channel) {
         val needle = query.trim()
+        val pool = state.channelApps
         if (needle.isEmpty()) {
-            state.apps
+            pool
         } else {
-            state.apps.filter { app ->
+            pool.filter { app ->
                 app.name.contains(needle, ignoreCase = true) ||
                     app.packageName.contains(needle, ignoreCase = true)
             }
@@ -113,11 +116,17 @@ fun HomeScreen(
                 },
             )
             Spacer(Modifier.height(12.dp))
+            ChannelSwitchBar(
+                channels = ReleaseChannel.entries,
+                selected = state.channel,
+                onSelect = viewModel::selectChannel,
+            )
+            Spacer(Modifier.height(12.dp))
 
             val noResults =
-                filtered.isEmpty() && state.apps.isNotEmpty() && query.isNotBlank()
+                filtered.isEmpty() && state.channelApps.isNotEmpty() && query.isNotBlank()
 
-            if (state.error != null || state.fetchingFirst || state.isEmpty || noResults) {
+            if (state.error != null || state.fetchingFirst || state.isEmpty || state.channelApps.isEmpty() || noResults) {
                 CenteredState(modifier = Modifier.weight(1f)) {
                     when {
                         state.error != null -> ErrorCard(
@@ -128,6 +137,8 @@ fun HomeScreen(
                         state.fetchingFirst -> FetchingState()
 
                         state.isEmpty -> EmptyCard()
+
+                        state.channelApps.isEmpty() -> ChannelEmpty(channel = state.channel)
 
                         else -> Text(
                             text = stringResource(R.string.home_no_results, query.trim()),
@@ -148,7 +159,11 @@ fun HomeScreen(
                 ) {
                     itemsIndexed(filtered, key = { _, app -> app.id }) { index, app ->
                         RevealItem(index = index) {
-                            AppRow(app = app, onClick = { onAppClick(app.id) })
+                            AppRow(
+                                app = app,
+                                channel = state.channel,
+                                onClick = { onAppClick(app.id) },
+                            )
                         }
                     }
                 }
@@ -320,8 +335,50 @@ private fun EmptyCard() {
 }
 
 @Composable
-private fun AppRow(app: CatalogueApp, onClick: () -> Unit) {
-    val buildsLabel = stringResource(R.string.home_versions_count, app.versions.size)
+private fun ChannelEmpty(channel: ReleaseChannel) {
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 24.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Icon(
+            imageVector = Icons.Outlined.Inbox,
+            contentDescription = null,
+            modifier = Modifier.size(EmptyStateIconSize),
+            tint = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        Spacer(Modifier.height(12.dp))
+        Text(
+            text = stringResource(
+                when (channel) {
+                    ReleaseChannel.STABLE -> R.string.home_stable_empty_title
+                    ReleaseChannel.BETA -> R.string.home_beta_empty_title
+                },
+            ),
+            style = MaterialTheme.typography.titleMedium,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+        )
+        Spacer(Modifier.height(4.dp))
+        Text(
+            text = stringResource(
+                when (channel) {
+                    ReleaseChannel.STABLE -> R.string.home_stable_empty_body
+                    ReleaseChannel.BETA -> R.string.home_beta_empty_body
+                },
+            ),
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            textAlign = TextAlign.Center,
+        )
+    }
+}
+
+@Composable
+private fun AppRow(app: CatalogueApp, channel: ReleaseChannel, onClick: () -> Unit) {
+    val builds = remember(app.versions, channel) { app.versionsFor(channel) }
+    val buildsLabel = stringResource(R.string.home_versions_count, builds.size)
     Card(
         onClick = onClick,
         modifier = Modifier.fillMaxWidth(),
@@ -355,7 +412,7 @@ private fun AppRow(app: CatalogueApp, onClick: () -> Unit) {
                 Spacer(Modifier.height(4.dp))
                 Text(
                     text = buildString {
-                        app.latestVersion?.versionName?.let { append(it) }
+                        builds.firstOrNull()?.versionName?.let { append(it) }
                         append(" · ")
                         append(buildsLabel)
                     },

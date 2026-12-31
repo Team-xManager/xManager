@@ -53,7 +53,7 @@ object CatalogueParser {
                     CatalogueHosts.isSecure(it.downloadUrl) ||
                         (!it.mirrorUrl.isNullOrBlank() && CatalogueHosts.isSecure(it.mirrorUrl))
                 }
-                .distinctBy { it.versionName }
+                .distinctBy { it.channel to it.versionName }
             if (versions.isEmpty() || app.name.isBlank()) return@mapNotNull null
 
             val baseKey = app.packageName.ifBlank { app.name }.lowercase()

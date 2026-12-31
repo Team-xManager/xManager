@@ -68,6 +68,7 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
 import com.xc3fff0e.xmanager.R
+import com.xc3fff0e.xmanager.core.designsystem.ChannelSwitchBar
 import com.xc3fff0e.xmanager.core.designsystem.DropdownOption
 import com.xc3fff0e.xmanager.core.designsystem.XDropdown
 import com.xc3fff0e.xmanager.core.designsystem.XManagerColors
@@ -78,6 +79,7 @@ import com.xc3fff0e.xmanager.data.settings.SortOrder
 import com.xc3fff0e.xmanager.domain.model.BuildTag
 import com.xc3fff0e.xmanager.domain.model.CatalogueApp
 import com.xc3fff0e.xmanager.domain.model.PatchedVersion
+import com.xc3fff0e.xmanager.domain.model.ReleaseChannel
 import com.xc3fff0e.xmanager.domain.model.buildTagFor
 
 private val HeaderIconSize = 56.dp
@@ -228,6 +230,18 @@ private fun SheetBody(
     val selected = state.selected
     val uriHandler = LocalUriHandler.current
 
+    val availableChannels = remember(app.versions) {
+        ReleaseChannel.entries.filter { channel -> app.versionsFor(channel).isNotEmpty() }
+    }
+    var channel by remember(app.id) {
+        mutableStateOf(
+            selected?.channel
+                ?: availableChannels.firstOrNull()
+                ?: ReleaseChannel.STABLE,
+        )
+    }
+    val channelVersions = remember(app.versions, channel) { app.versionsFor(channel) }
+
     Column(
         modifier = Modifier
             .fillMaxWidth()
@@ -244,9 +258,23 @@ private fun SheetBody(
                 style = MaterialTheme.typography.labelLarge,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
+            if (availableChannels.size > 1) {
+                Spacer(Modifier.height(LabelGap))
+                ChannelSwitchBar(
+                    channels = availableChannels,
+                    selected = channel,
+                    onSelect = { next ->
+                        if (next != channel) {
+                            channel = next
+                            app.versionsFor(next).firstOrNull()?.let(onSelect)
+                        }
+                    },
+                    height = 40.dp,
+                )
+            }
             Spacer(Modifier.height(LabelGap))
             VersionDropdown(
-                versions = app.versions,
+                versions = channelVersions,
                 sort = sort,
                 selected = selected,
                 onSelect = onSelect,
