@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">기본</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">동적 색상</string>
-    <string name="dynamic_color_summary">기기에서 제공하는 색상 사용</string>
-    <string name="dynamic_color_needs_default">기본 Emerald 강조 색상에서만 사용할 수 있습니다</string>
+    <string name="dynamic_color_summary">기기에서 제공하는 색상을 사용합니다. 켜져 있는 동안 강조 색상이 꺼집니다.</string>
     <string name="accent_title">강조 색상</string>
-    <string name="accent_summary">앱의 강조 색상을 고르세요. Emerald를 선택하면 동적 색상을 사용할 수 있습니다.</string>
+    <string name="accent_summary">앱의 강조 색상을 선택합니다. 다이내믹 색상이 켜져 있어도 저장됩니다.</string>
     <string name="pure_black_title">순수 검정 테마</string>
     <string name="pure_black_summary">다크 테마에서 완전히 검은 배경 사용</string>
     <string name="language_title">언어</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">최신 릴리스가 바뀌면 앱 안에 메시지를 표시합니다.</string>
     <string name="updates_check_now">업데이트 확인</string>
     <string name="updates_download_update">업데이트 다운로드</string>
-    <string name="update_notifications_title">업데이트 알림</string>
-    <string name="update_notifications_summary">앱에 새로운 변경 사항이 생기면 알림 받기</string>
+    <string name="update_notifications_title">새 빌드 알림</string>
+    <string name="update_notifications_summary">새 빌드가 카탈로그에 추가되면 알림 받기</string>
 
     <string name="backend_title">백엔드</string>
     <string name="backend_summary">앱 카탈로그의 원본 링크 변경</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">root 권한 필요</string>
     <string name="install_default_locked">매번 묻기 옵션이 켜져 있어서 기본 설치 프로그램은 사용되지 않습니다.</string>
     <string name="perm_dialog_title">xManager에 필요한 권한</string>
-    <string name="perm_dialog_body">휴대폰 설정에 스위치 두 개가 있습니다. 다운로드와 설치가 문제없이 되도록 켜 주세요.</string>
+    <string name="perm_dialog_body">스위치는 휴대전화 설정에 있습니다. 다운로드, 설치, 새 빌드 알림이 문제없이 작동하도록 켜 주세요.</string>
     <string name="perm_install_title">알 수 없는 소스 허용</string>
     <string name="perm_install_summary">xManager가 다운로드한 빌드를 설치할 수 있게 합니다.</string>
     <string name="perm_battery_title">배터리 최적화</string>
     <string name="perm_battery_summary">화면이 꺼져 있어도 긴 다운로드가 계속되게 합니다.</string>
     <string name="perm_dialog_close">닫기</string>
     <string name="perm_waiting">휴대폰의 확인을 기다리는 중입니다.</string>
+    <string name="notification_channel_builds">새 빌드</string>
+    <string name="notification_channel_builds_summary">새 빌드가 추가되면 알림</string>
+    <string name="notification_new_build_title">새 빌드: %1$s</string>
+    <string name="notification_new_build_body">버전 %1$s을(를) 이제 사용할 수 있습니다</string>
+    <string name="perm_notify_title">알림 허용</string>
+    <string name="perm_notify_summary">새 빌드가 추가되면 xManager가 알려 줍니다.</string>
 </resources>

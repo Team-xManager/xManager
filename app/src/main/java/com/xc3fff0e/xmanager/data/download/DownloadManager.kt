@@ -139,20 +139,64 @@ class DownloadManager @Inject constructor(
 
 
     fun enqueue(task: DownloadTask): Boolean {
-        val queued = task.copy(status = DownloadStatus.QUEUED, fileName = safeName(task.fileName))
         val existing = _tasks.value.firstOrNull { it.id == task.id }
         if (existing != null) {
-            if (existing.status == DownloadStatus.COMPLETED && apkFile(existing).exists()) return false
             if (existing.status == DownloadStatus.RUNNING || existing.status == DownloadStatus.QUEUED) return false
+            if (existing.status == DownloadStatus.COMPLETED && apkFile(existing).exists()) {
+                return enqueueCopy(task)
+            }
+            val queued = task.copy(status = DownloadStatus.QUEUED, fileName = safeName(task.fileName))
             _tasks.update { list ->
                 list.map { if (it.id == task.id) queued else it }
             }
             persist()
             return true
         }
+        val queued = task.copy(status = DownloadStatus.QUEUED, fileName = safeName(task.fileName))
         _tasks.update { listOf(queued) + it }
         persist()
         return true
+    }
+
+    private fun enqueueCopy(task: DownloadTask): Boolean {
+        val base = safeName(task.fileName)
+        val takenNames = _tasks.value.map { it.fileName.lowercase() }.toSet()
+        val takenIds = _tasks.value.map { it.id }.toSet()
+        var index = 1
+        var copyName: String
+        var copyId: String
+        while (true) {
+            if (index > MAX_COPIES) return false
+            copyName = numbered(base, index)
+            copyId = "${task.id}#$index"
+            val onDisk = File(store.downloadDir, copyName).exists()
+            val inList = copyName.lowercase() in takenNames
+            if (!onDisk && !inList && copyId !in takenIds) break
+            index++
+        }
+        val copy = task.copy(
+            id = copyId,
+            appName = "${task.appName} ($index)",
+            fileName = copyName,
+            status = DownloadStatus.QUEUED,
+            downloadedBytes = 0L,
+            error = null,
+            installAsked = false,
+            createdAt = System.currentTimeMillis(),
+            completedAt = null,
+        )
+        _tasks.update { listOf(copy) + it }
+        persist()
+        return true
+    }
+
+    private fun numbered(name: String, index: Int): String {
+        val dot = name.lastIndexOf('.')
+        return if (dot > 0) {
+            name.substring(0, dot) + " ($index)" + name.substring(dot)
+        } else {
+            "$name ($index)"
+        }
     }
 
     fun pause(id: String) {
@@ -218,7 +262,10 @@ class DownloadManager @Inject constructor(
                 delay(250)
                 continue
             }
-            runTask(next.id)
+            runCatching { runTask(next.id) }.onFailure { error ->
+                setStatus(next.id, DownloadStatus.FAILED, error = friendly(error))
+                delay(500)
+            }
         }
     }
 
@@ -503,6 +550,8 @@ class DownloadManager @Inject constructor(
     private companion object {
         const val TICK_MS = 120L
         const val PERSIST_MS = 1000L
+
+        const val MAX_COPIES = 99
 
         const val FREE_SPACE_MARGIN_BYTES = 16L * 1024L * 1024L
     }

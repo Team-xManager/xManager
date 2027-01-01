@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Bawaan</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Warna dinamis</string>
-    <string name="dynamic_color_summary">Pakai warna dari perangkat kamu</string>
-    <string name="dynamic_color_needs_default">Hanya tersedia dengan aksen Emerald bawaan</string>
+    <string name="dynamic_color_summary">Gunakan warna dari perangkat Anda. Menonaktifkan warna aksen saat fitur ini aktif.</string>
     <string name="accent_title">Warna aksen</string>
-    <string name="accent_summary">Pilih warna aksen aplikasi. Emerald menjaga warna dinamis tetap tersedia.</string>
+    <string name="accent_summary">Pilih warna aksen aplikasi. Tetap tersimpan meski warna dinamis aktif.</string>
     <string name="pure_black_title">Tema hitam pekat</string>
     <string name="pure_black_summary">Pakai latar hitam pekat di tema gelap</string>
     <string name="language_title">Bahasa</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Tampilkan pesan di aplikasi saat versi terbaru berubah.</string>
     <string name="updates_check_now">Periksa pembaruan</string>
     <string name="updates_download_update">Unduh pembaruan</string>
-    <string name="update_notifications_title">Notifikasi pembaruan</string>
-    <string name="update_notifications_summary">Dapatkan pemberitahuan saat ada perubahan baru di aplikasi</string>
+    <string name="update_notifications_title">Notifikasi build baru</string>
+    <string name="update_notifications_summary">Dapatkan notifikasi saat build baru ditambahkan ke katalog</string>
 
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Ubah tautan sumber katalog aplikasi</string>
@@ -301,11 +300,17 @@
     <string name="install_auto_root">Butuh akses root</string>
     <string name="install_default_locked">Opsi Tanya setiap kali aktif, jadi penginstal default tidak dipakai.</string>
     <string name="perm_dialog_title">Izin yang dibutuhkan xManager</string>
-    <string name="perm_dialog_body">Ada dua sakelar di pengaturan ponselmu. Nyalakan biar unduhan dan instalasi berjalan lancar.</string>
+    <string name="perm_dialog_body">Sakelar berada di pengaturan ponsel Anda. Aktifkan agar unduhan, instalasi, dan pemberitahuan build baru berjalan lancar.</string>
     <string name="perm_install_title">Izinkan sumber tidak dikenal</string>
     <string name="perm_install_summary">Membuat xManager bisa memasang build yang kamu unduh.</string>
     <string name="perm_battery_title">Optimasi baterai</string>
     <string name="perm_battery_summary">Menjaga unduhan panjang tetap jalan saat layar mati.</string>
     <string name="perm_dialog_close">Tutup</string>
     <string name="perm_waiting">Menunggu konfirmasi dari ponselmu.</string>
+    <string name="notification_channel_builds">Build baru</string>
+    <string name="notification_channel_builds_summary">Peringatan saat build baru ditambahkan</string>
+    <string name="notification_new_build_title">Build baru: %1$s</string>
+    <string name="notification_new_build_body">Versi %1$s kini tersedia</string>
+    <string name="perm_notify_title">Izinkan notifikasi</string>
+    <string name="perm_notify_summary">Memungkinkan xManager memberi tahu Anda saat build baru ditambahkan.</string>
 </resources>

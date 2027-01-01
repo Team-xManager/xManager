@@ -22,6 +22,10 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 
+private const val DialogMaxHeightFraction = 0.7f
+
+private const val DialogBodyHeightFraction = 0.42f
+
 @Composable
 fun XDialog(
     onDismissRequest: () -> Unit,
@@ -30,6 +34,8 @@ fun XDialog(
     onConfirm: () -> Unit = {},
     dismissText: String? = null,
     onDismiss: (() -> Unit)? = null,
+    bodyFraction: Float = DialogBodyHeightFraction,
+    scrollable: Boolean = true,
     body: @Composable () -> Unit,
 ) {
     Dialog(
@@ -43,7 +49,7 @@ fun XDialog(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(horizontal = 28.dp)
-                .heightIn(max = (LocalConfiguration.current.screenHeightDp * 0.9f).dp),
+                .heightIn(max = (LocalConfiguration.current.screenHeightDp * DialogMaxHeightFraction).dp),
         ) {
             Column(
                 modifier = Modifier
@@ -55,12 +61,17 @@ fun XDialog(
                     style = MaterialTheme.typography.titleMedium,
                     color = MaterialTheme.colorScheme.onSurface,
                 )
+                val bodyModifier = Modifier
+                    .fillMaxWidth()
+                    .padding(top = 10.dp)
+                    .weight(1f, fill = false)
+                    .heightIn(max = (LocalConfiguration.current.screenHeightDp * bodyFraction).dp)
                 Column(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(top = 10.dp)
-                        .weight(1f, fill = false)
-                        .verticalScroll(rememberScrollState()),
+                    modifier = if (scrollable) {
+                        bodyModifier.verticalScroll(rememberScrollState())
+                    } else {
+                        bodyModifier
+                    },
                 ) {
                     body()
                 }

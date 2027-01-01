@@ -1,6 +1,8 @@
 package com.xc3fff0e.xmanager.feature.settings
 
 import androidx.activity.compose.BackHandler
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
@@ -62,6 +64,7 @@ fun SettingsScreen(
     val themeMode by viewModel.themeMode.collectAsStateWithLifecycle()
     val dynamicColor by viewModel.dynamicColor.collectAsStateWithLifecycle()
     val accent by viewModel.accent.collectAsStateWithLifecycle()
+    val customColor by viewModel.customColor.collectAsStateWithLifecycle()
     val wifiOnly by viewModel.wifiOnly.collectAsStateWithLifecycle()
     val language by viewModel.language.collectAsStateWithLifecycle()
     val homeSort by viewModel.homeSort.collectAsStateWithLifecycle()
@@ -95,6 +98,20 @@ fun SettingsScreen(
     val appContext = LocalContext.current
     val activity = appContext.findActivity()
     val openLink = rememberOpenLink()
+    val notificationPermission = rememberLauncherForActivityResult(
+        ActivityResultContracts.RequestPermission(),
+    ) { granted ->
+        if (granted) viewModel.setUpdateNotifications(true)
+    }
+    val toggleNotifications: (Boolean) -> Unit = { enabled ->
+        if (enabled && android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.TIRAMISU &&
+            !viewModel.notificationsAllowed()
+        ) {
+            notificationPermission.launch(android.Manifest.permission.POST_NOTIFICATIONS)
+        } else {
+            viewModel.setUpdateNotifications(enabled)
+        }
+    }
     val initialLanguage = remember { language }
 
     LaunchedEffect(Unit) {
@@ -164,6 +181,8 @@ fun SettingsScreen(
                                 onThemeMode = viewModel::setThemeMode,
                                 accent = accent,
                                 onAccent = viewModel::setAccent,
+                                customColor = customColor,
+                                onCustomColor = viewModel::setCustomColor,
                                 dynamicColor = dynamicColor,
                                 onDynamicColor = viewModel::setDynamicColor,
                                 wifiOnly = wifiOnly,
@@ -179,7 +198,7 @@ fun SettingsScreen(
                             )
                             SettingsSection.Updates -> updatesSection(
                                 updateNotifications = updateNotifications,
-                                onUpdateNotifications = viewModel::setUpdateNotifications,
+                                onUpdateNotifications = toggleNotifications,
                                 launchCheck = launchCheck,
                                 onLaunchCheck = viewModel::setLaunchCheck,
                                 lastCheckedAt = lastCheckedAt,
@@ -205,7 +224,7 @@ fun SettingsScreen(
                                 rewardedAds = rewardedAds,
                                 onRewardedAds = viewModel::setRewardedAds,
                                 updateNotifications = updateNotifications,
-                                onUpdateNotifications = viewModel::setUpdateNotifications,
+                                onUpdateNotifications = toggleNotifications,
                                 customUrls = customUrls,
                                 onSaveUrls = viewModel::saveCustomUrls,
                                 onExportBackup = viewModel::exportBackupJson,

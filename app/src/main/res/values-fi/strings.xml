@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Oletus</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Dynaamiset värit</string>
-    <string name="dynamic_color_summary">Käytä laitteen tarjoamia värejä</string>
-    <string name="dynamic_color_needs_default">Vain oletuskorostusvärin, smaragdin, kanssa</string>
+    <string name="dynamic_color_summary">Käyttää laitteesi värejä. Kytkee korostusvärin pois päältä, kun tämä on käytössä.</string>
     <string name="accent_title">Korostusväri</string>
-    <string name="accent_summary">Valitse sovelluksen korostusväri. Smaragdi pitää dynaamiset värit käytettävissä.</string>
+    <string name="accent_summary">Valitse sovelluksen korostusväri. Tallennetaan myös dynaamisen värin ollessa käytössä.</string>
     <string name="pure_black_title">Täysin musta teema</string>
     <string name="pure_black_summary">Käytä täysin mustia taustoja tummassa teemassa</string>
     <string name="language_title">Kieli</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Näytä ilmoitus sovelluksessa, kun uusin julkaisu vaihtuu.</string>
     <string name="updates_check_now">Tarkista päivitykset</string>
     <string name="updates_download_update">Lataa päivitys</string>
-    <string name="update_notifications_title">Päivitysilmoitukset</string>
-    <string name="update_notifications_summary">Saat ilmoituksen, kun sovellukseen tulee uusia muutoksia</string>
+    <string name="update_notifications_title">Uusien julkaisujen ilmoitukset</string>
+    <string name="update_notifications_summary">Saat ilmoituksen, kun luetteloon lisätään uusi julkaisu</string>
 
     <string name="backend_title">Taustapalvelu</string>
     <string name="backend_summary">Muuta sovellusluettelon lähdelinkkiä</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">Vaatii root-käyttöoikeuden</string>
     <string name="install_default_locked">Kysy joka kerta on päällä, joten oletusasentajaa ei käytetä.</string>
     <string name="perm_dialog_title">xManagerin tarvitsemat käyttöoikeudet</string>
-    <string name="perm_dialog_body">Puhelimen asetuksissa on kaksi kytkintä. Laita ne päälle, niin lataukset ja asennukset sujuvat vaivatta.</string>
+    <string name="perm_dialog_body">Kytkimet ovat puhelimesi asetuksissa. Kytke ne päälle, jotta lataukset, asennukset ja uusien koontiversioiden ilmoitukset toimivat ongelmitta.</string>
     <string name="perm_install_title">Salli tuntemattomat lähteet</string>
     <string name="perm_install_summary">Antaa xManagerin asentaa lataamasi versiot.</string>
     <string name="perm_battery_title">Akun optimointi</string>
     <string name="perm_battery_summary">Pitää pitkät lataukset käynnissä, kun näyttö on pois päältä.</string>
     <string name="perm_dialog_close">Sulje</string>
     <string name="perm_waiting">Odotetaan puhelimen vahvistusta.</string>
+    <string name="notification_channel_builds">Uudet julkaisut</string>
+    <string name="notification_channel_builds_summary">Hälytykset, kun uusi julkaisu lisätään</string>
+    <string name="notification_new_build_title">Uusi julkaisu: %1$s</string>
+    <string name="notification_new_build_body">Versio %1$s on nyt saatavilla</string>
+    <string name="perm_notify_title">Salli ilmoitukset</string>
+    <string name="perm_notify_summary">Antaa xManagerin ilmoittaa, kun uusi koontiversio lisätään.</string>
 </resources>

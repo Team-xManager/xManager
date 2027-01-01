@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">ડિફોલ્ટ</string>
     <string name="app_icon_monet_title">મોનેટ</string>
     <string name="dynamic_color_title">ડાયનેમિક રંગ</string>
-    <string name="dynamic_color_summary">તમારા ડિવાઇસ દ્વારા આપેલા રંગો વાપરો</string>
-    <string name="dynamic_color_needs_default">ફક્ત ડિફોલ્ટ એમરાલ્ડ એક્સેન્ટ સાથે ઉપલબ્ધ</string>
+    <string name="dynamic_color_summary">તમારા ઉપકરણના રંગોનો ઉપયોગ કરે છે. જ્યારે આ ચાલુ હોય ત્યારે એક્સેન્ટ રંગ બંધ થાય છે.</string>
     <string name="accent_title">એક્સેન્ટ રંગ</string>
-    <string name="accent_summary">એપનો એક્સેન્ટ રંગ પસંદ કરો. એમરાલ્ડ ડાયનેમિક રંગ ઉપલબ્ધ રાખે છે.</string>
+    <string name="accent_summary">એપનો એક્સેન્ટ રંગ પસંદ કરો. ડાયનેમિક રંગ ચાલુ હોય ત્યારે પણ સાચવવામાં આવે છે.</string>
     <string name="pure_black_title">પ્યોર બ્લેક થીમ</string>
     <string name="pure_black_summary">ડાર્ક થીમ માટે સાચી કાળી પૃષ્ઠભૂમિ વાપરો</string>
     <string name="language_title">ભાષા</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">નવી રિલીઝ બદલાય ત્યારે એપમાં સંદેશ બતાવો.</string>
     <string name="updates_check_now">અપડેટ ચેક કરો</string>
     <string name="updates_download_update">અપડેટ ડાઉનલોડ કરો</string>
-    <string name="update_notifications_title">અપડેટ નોટિફિકેશન</string>
-    <string name="update_notifications_summary">એપમાં નવા ફેરફાર દેખાય ત્યારે સૂચના મેળવો</string>
+    <string name="update_notifications_title">નવા બિલ્ડ માટેની સૂચનાઓ</string>
+    <string name="update_notifications_summary">કેટલોગમાં નવું બિલ્ડ ઉમેરાય ત્યારે સૂચના મેળવો</string>
 
     <string name="backend_title">બેકએન્ડ</string>
     <string name="backend_summary">એપ કેટલોગ સ્રોત લિંક બદલો</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">root ઍક્સેસ જરૂરી છે</string>
     <string name="install_default_locked">દર વખતે પૂછો ચાલુ છે, એટલે મૂળભૂત ઇન્સ્ટોલર વપરાતો નથી.</string>
     <string name="perm_dialog_title">xManager ને જરૂરી પરવાનગીઓ</string>
-    <string name="perm_dialog_body">તમારા ફોનની સેટિંગ્સમાં બે સ્વિચ છે. એ ચાલુ કરો જેથી ડાઉનલોડ અને ઇન્સ્ટોલ અડચણ વગર થાય.</string>
+    <string name="perm_dialog_body">સ્વિચ તમારા ફોનની સેટિંગ્સમાં છે. તેમને ચાલુ કરો જેથી ડાઉનલોડ, ઇન્સ્ટોલ અને નવા બિલ્ડની સૂચનાઓ વિના અડચણે કામ કરે.</string>
     <string name="perm_install_title">અજાણ્યા સ્રોતોને મંજૂરી આપો</string>
     <string name="perm_install_summary">xManager ને તમે ડાઉનલોડ કરેલા બિલ્ડ ઇન્સ્ટોલ કરવા દે છે.</string>
     <string name="perm_battery_title">બેટરી ઑપ્ટિમાઇઝેશન</string>
     <string name="perm_battery_summary">સ્ક્રીન બંધ હોય ત્યારે પણ લાંબા ડાઉનલોડ ચાલુ રાખે છે.</string>
     <string name="perm_dialog_close">બંધ કરો</string>
     <string name="perm_waiting">તમારા ફોનની પુષ્ટિની રાહ જોઈ રહ્યાં છીએ.</string>
+    <string name="notification_channel_builds">નવા બિલ્ડ</string>
+    <string name="notification_channel_builds_summary">નવું બિલ્ડ ઉમેરાય ત્યારે ચેતવણી</string>
+    <string name="notification_new_build_title">નવું બિલ્ડ: %1$s</string>
+    <string name="notification_new_build_body">આવૃત્તિ %1$s હવે ઉપલબ્ધ છે</string>
+    <string name="perm_notify_title">નોટિફિકેશનની મંજૂરી આપો</string>
+    <string name="perm_notify_summary">xManager ને નવું બિલ્ડ ઉમેરાય ત્યારે તમને જણાવવા દે છે.</string>
 </resources>

@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">இயல்பு</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">மாறும் நிறம்</string>
-    <string name="dynamic_color_summary">உங்கள் சாதனம் தரும் நிறங்களைப் பயன்படுத்தவும்</string>
-    <string name="dynamic_color_needs_default">இயல்பு Emerald அழுத்த நிறத்துடன் மட்டுமே கிடைக்கும்</string>
+    <string name="dynamic_color_summary">உங்கள் சாதனத்தின் வண்ணங்களைப் பயன்படுத்தவும். இது இயக்கத்தில் இருக்கும்போது சிறப்பு நிறத்தை அணைக்கும்.</string>
     <string name="accent_title">அழுத்த நிறம்</string>
-    <string name="accent_summary">ஆப்பின் அழுத்த நிறத்தைத் தேர்வு செய்யவும். Emerald வைத்தால் மாறும் நிறம் கிடைக்கும்.</string>
+    <string name="accent_summary">ஆப்பின் சிறப்பு நிறத்தைத் தேர்ந்தெடுக்கவும். மாறும் வண்ணம் இயக்கத்தில் இருந்தாலும் சேமிக்கப்படும்.</string>
     <string name="pure_black_title">முழு கருப்பு தீம்</string>
     <string name="pure_black_summary">இருள் தீமிற்கு முழு கருப்பு பின்னணியைப் பயன்படுத்தவும்</string>
     <string name="language_title">மொழி</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">சமீபத்திய வெளியீடு மாறும்போது ஆப்பிற்குள் செய்தியைக் காட்டவும்.</string>
     <string name="updates_check_now">புதுப்பிப்புகளைச் சரிபார்</string>
     <string name="updates_download_update">புதுப்பிப்பைப் பதிவிறக்கு</string>
-    <string name="update_notifications_title">புதுப்பிப்பு அறிவிப்புகள்</string>
-    <string name="update_notifications_summary">ஆப்பில் புதிய மாற்றங்கள் வரும்போது அறிவிப்பு பெறவும்</string>
+    <string name="update_notifications_title">புதிய பில்ட் அறிவிப்புகள்</string>
+    <string name="update_notifications_summary">புதிய பில்ட் பட்டியலில் சேர்க்கப்படும்போது அறிவிப்பைப் பெறுங்கள்</string>
 
     <string name="backend_title">பின்தளம்</string>
     <string name="backend_summary">ஆப் பட்டியல் மூல இணைப்பை மாற்றவும்</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">root அணுகல் தேவை</string>
     <string name="install_default_locked">ஒவ்வொரு முறையும் கேள் இயக்கத்தில் உள்ளதால், இயல்புநிலை நிறுவி பயன்படுத்தப்படாது.</string>
     <string name="perm_dialog_title">xManager-க்குத் தேவையான அனுமதிகள்</string>
-    <string name="perm_dialog_body">உங்கள் மொபைல் அமைப்புகளில் இரண்டு சுவிட்சுகள் உள்ளன. பதிவிறக்கங்களும் நிறுவல்களும் சுமுகமாக நடக்க அவற்றை இயக்கவும்.</string>
+    <string name="perm_dialog_body">இந்த சுவிட்சுகள் உங்கள் மொபைலின் அமைப்புகளில் உள்ளன. பதிவிறக்கங்கள், நிறுவல்கள் மற்றும் புதிய பில்ட் அறிவிப்புகள் சீராக வேலை செய்ய அவற்றை இயக்கவும்.</string>
     <string name="perm_install_title">அறியப்படாத மூலங்களை அனுமதி</string>
     <string name="perm_install_summary">நீங்கள் பதிவிறக்கும் பில்ட்களை xManager நிறுவ அனுமதிக்கும்.</string>
     <string name="perm_battery_title">பேட்டரி மேம்படுத்தல்</string>
     <string name="perm_battery_summary">திரை அணைந்திருக்கும்போது நீண்ட பதிவிறக்கங்கள் தொடர்ந்து நடக்க உதவும்.</string>
     <string name="perm_dialog_close">மூடு</string>
     <string name="perm_waiting">உங்கள் மொபைல் உறுதிப்படுத்தக் காத்திருக்கிறது.</string>
+    <string name="notification_channel_builds">புதிய பில்ட்கள்</string>
+    <string name="notification_channel_builds_summary">புதிய பில்ட் சேர்க்கப்படும்போது எச்சரிக்கைகள்</string>
+    <string name="notification_new_build_title">புதிய பில்ட்: %1$s</string>
+    <string name="notification_new_build_body">பதிப்பு %1$s இப்போது கிடைக்கிறது</string>
+    <string name="perm_notify_title">அறிவிப்புகளை அனுமதிக்கவும்</string>
+    <string name="perm_notify_summary">புதிய பில்ட் சேர்க்கப்பட்டால் xManager உங்களுக்குத் தெரிவிக்க அனுமதிக்கும்.</string>
 </resources>

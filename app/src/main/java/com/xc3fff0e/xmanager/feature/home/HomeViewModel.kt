@@ -5,6 +5,7 @@ import androidx.lifecycle.viewModelScope
 import com.xc3fff0e.xmanager.core.network.ApiResult
 import com.xc3fff0e.xmanager.core.util.sortedForHome
 import com.xc3fff0e.xmanager.data.catalogue.CatalogueRepository
+import com.xc3fff0e.xmanager.data.notify.BuildWatch
 import com.xc3fff0e.xmanager.data.settings.SettingsRepository
 import com.xc3fff0e.xmanager.data.settings.SortOrder
 import com.xc3fff0e.xmanager.domain.model.Catalogue
@@ -42,12 +43,15 @@ data class HomeUiState(
 class HomeViewModel @Inject constructor(
     private val repository: CatalogueRepository,
     private val settings: SettingsRepository,
+    private val watch: BuildWatch,
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(HomeUiState())
     val uiState: StateFlow<HomeUiState> = _uiState.asStateFlow()
 
     private var loadedApps: List<CatalogueApp> = emptyList()
+
+    private var inFlight: Boolean = false
 
     init {
         load(force = false, silent = true)
@@ -75,52 +79,66 @@ class HomeViewModel @Inject constructor(
         silent: Boolean,
         quiet: Boolean = false,
     ) {
+        if (inFlight) return
+        inFlight = true
         viewModelScope.launch {
-            val firstLoad = loadedApps.isEmpty()
-            _uiState.update { current ->
-                current.copy(
-                    isLoading = current.apps.isEmpty() && !silent,
-                    isRefreshing = if (quiet) false else (current.apps.isNotEmpty() || !silent),
-                    fetchingFirst = firstLoad,
-                    error = null,
-                )
-            }
-
-            val startedAt = System.currentTimeMillis()
-            val result = if (firstLoad) {
-                withTimeoutOrNull(FIRST_LOAD_TIMEOUT_MS) { repository.fetch(forceRefresh = force) }
-            } else {
-                repository.fetch(forceRefresh = force)
-            }
-
-            if (firstLoad) {
-                val elapsed = System.currentTimeMillis() - startedAt
-                if (elapsed < MIN_FIRST_LOAD_MS) delay(MIN_FIRST_LOAD_MS - elapsed)
-            }
-
-            when (result) {
-                is ApiResult.Success -> applyCatalogue(result.data)
-                is ApiResult.Error -> _uiState.update { current ->
-                    current.copy(
-                        isLoading = false,
-                        isRefreshing = false,
-                        fetchingFirst = false,
-                        error = if (quiet && current.apps.isNotEmpty()) null else result.message,
-                    )
-                }
-                null -> _uiState.update { current ->
-                    current.copy(
-                        isLoading = false,
-                        isRefreshing = false,
-                        fetchingFirst = false,
-                        error = null,
-                    )
-                }
+            try {
+                runLoad(force = force, silent = silent, quiet = quiet)
+            } finally {
+                inFlight = false
             }
         }
     }
 
-    private fun applyCatalogue(catalogue: Catalogue) {
+    private suspend fun runLoad(
+        force: Boolean,
+        silent: Boolean,
+        quiet: Boolean,
+    ) {
+        val firstLoad = loadedApps.isEmpty()
+        _uiState.update { current ->
+            current.copy(
+                isLoading = current.apps.isEmpty() && !silent,
+                isRefreshing = if (quiet) false else (current.apps.isNotEmpty() || !silent),
+                fetchingFirst = firstLoad,
+                error = null,
+            )
+        }
+
+        val startedAt = System.currentTimeMillis()
+        val result = if (firstLoad) {
+            withTimeoutOrNull(FIRST_LOAD_TIMEOUT_MS) { repository.fetch(forceRefresh = force) }
+        } else {
+            repository.fetch(forceRefresh = force)
+        }
+
+        if (firstLoad) {
+            val elapsed = System.currentTimeMillis() - startedAt
+            if (elapsed < MIN_FIRST_LOAD_MS) delay(MIN_FIRST_LOAD_MS - elapsed)
+        }
+
+        when (result) {
+            is ApiResult.Success -> applyCatalogue(result.data)
+            is ApiResult.Error -> _uiState.update { current ->
+                current.copy(
+                    isLoading = false,
+                    isRefreshing = false,
+                    fetchingFirst = false,
+                    error = if (quiet && current.apps.isNotEmpty()) null else result.message,
+                )
+            }
+            null -> _uiState.update { current ->
+                current.copy(
+                    isLoading = false,
+                    isRefreshing = false,
+                    fetchingFirst = false,
+                    error = null,
+                )
+            }
+        }
+    }
+
+    private suspend fun applyCatalogue(catalogue: Catalogue) {
         loadedApps = catalogue.apps
         val order = settings.homeSort.value
         _uiState.update { current ->
@@ -135,6 +153,7 @@ class HomeViewModel @Inject constructor(
                 lastLoadedAtMillis = System.currentTimeMillis(),
             )
         }
+        runCatching { watch.compare(catalogue) }
     }
 
     private companion object {

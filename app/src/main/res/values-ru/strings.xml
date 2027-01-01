@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">По умолчанию</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Динамический цвет</string>
-    <string name="dynamic_color_summary">Использовать цвета вашего устройства</string>
-    <string name="dynamic_color_needs_default">Доступно только со стандартным акцентом Emerald</string>
+    <string name="dynamic_color_summary">Использовать цвета вашего устройства. Отключает акцентный цвет, пока эта функция включена.</string>
     <string name="accent_title">Акцентный цвет</string>
-    <string name="accent_summary">Выберите акцентный цвет приложения. Динамический цвет остаётся доступным только с Emerald.</string>
+    <string name="accent_summary">Выберите акцентный цвет приложения. Сохраняется даже при включённом динамическом цвете.</string>
     <string name="pure_black_title">Чёрная тема</string>
     <string name="pure_black_summary">Использовать чисто чёрный фон в тёмной теме</string>
     <string name="language_title">Язык</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Показывать сообщение в приложении, когда появляется новый релиз.</string>
     <string name="updates_check_now">Проверить обновления</string>
     <string name="updates_download_update">Скачать обновление</string>
-    <string name="update_notifications_title">Уведомления об обновлениях</string>
-    <string name="update_notifications_summary">Получать уведомления о новых изменениях в приложении</string>
+    <string name="update_notifications_title">Уведомления о новых сборках</string>
+    <string name="update_notifications_summary">Получайте уведомление, когда в каталог добавляется новая сборка</string>
 
     <string name="backend_title">Бэкенд</string>
     <string name="backend_summary">Изменить ссылку на источник каталога приложений</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">Нужен root-доступ</string>
     <string name="install_default_locked">Включено «Спрашивать каждый раз», поэтому установщик по умолчанию не используется.</string>
     <string name="perm_dialog_title">Разрешения, нужные xManager</string>
-    <string name="perm_dialog_body">Два переключателя находятся в настройках телефона. Включите их, чтобы скачивание и установка работали без проблем.</string>
+    <string name="perm_dialog_body">Эти переключатели находятся в настройках телефона. Включите их, чтобы загрузки, установка и уведомления о новых сборках работали без проблем.</string>
     <string name="perm_install_title">Разрешить неизвестные источники</string>
     <string name="perm_install_summary">Позволяет xManager устанавливать скачанные сборки.</string>
     <string name="perm_battery_title">Оптимизация батареи</string>
     <string name="perm_battery_summary">Не даёт системе прерывать долгие загрузки, пока экран выключен.</string>
     <string name="perm_dialog_close">Закрыть</string>
     <string name="perm_waiting">Ждём подтверждения от телефона.</string>
+    <string name="notification_channel_builds">Новые сборки</string>
+    <string name="notification_channel_builds_summary">Оповещения при добавлении новой сборки</string>
+    <string name="notification_new_build_title">Новая сборка: %1$s</string>
+    <string name="notification_new_build_body">Версия %1$s теперь доступна</string>
+    <string name="perm_notify_title">Разрешить уведомления</string>
+    <string name="perm_notify_summary">Позволяет xManager сообщать вам, когда добавлена новая сборка.</string>
 </resources>

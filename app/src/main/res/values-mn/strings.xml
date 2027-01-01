@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Анхдагч</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Динамик өнгө</string>
-    <string name="dynamic_color_summary">Төхөөрөмжийн өгсөн өнгөнүүдийг ашиглах</string>
-    <string name="dynamic_color_needs_default">Зөвхөн анхдагч Emerald онцлох өнгөтэй үед боломжтой</string>
+    <string name="dynamic_color_summary">Төхөөрөмжийн өгсөн өнгийг ашиглана. Энэ асаалттай үед онцлох өнгө унтарна.</string>
     <string name="accent_title">Онцлох өнгө</string>
-    <string name="accent_summary">Аппын онцлох өнгийг сонгоно уу. Emerald нь динамик өнгийг боломжтой хэвээр үлдээнэ.</string>
+    <string name="accent_summary">Аппын онцлох өнгийг сонгоно. Динамик өнгө асаалттай үед ч хадгалагдана.</string>
     <string name="pure_black_title">Цэвэр хар загвар</string>
     <string name="pure_black_summary">Харанхуй загварт цэвэр хар дэвсгэр ашиглах</string>
     <string name="language_title">Хэл</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Хамгийн сүүлийн хувилбар өөрчлөгдөхөд апп дотор мэдэгдэл харуулна.</string>
     <string name="updates_check_now">Шинэчлэлт шалгах</string>
     <string name="updates_download_update">Шинэчлэлт татах</string>
-    <string name="update_notifications_title">Шинэчлэлтийн мэдэгдэл</string>
-    <string name="update_notifications_summary">Аппад шинэ өөрчлөлт гарч ирэхэд мэдэгдэл авах</string>
+    <string name="update_notifications_title">Шинэ бүтээцийн мэдэгдэл</string>
+    <string name="update_notifications_summary">Каталогт шинэ бүтээц нэмэгдэхэд мэдэгдэл авах</string>
 
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Аппын каталогийн эх сурвалжийн холбоосыг өөрчлөх</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">root эрх шаардлагатай</string>
     <string name="install_default_locked">Бүр асуух асаалттай тул өгөгдмөл суулгагчийг ашиглахгүй.</string>
     <string name="perm_dialog_title">xManager-д хэрэгтэй зөвшөөрөл</string>
-    <string name="perm_dialog_body">Утсаны тохиргоонд хоёр унтраалга байдаг. Таталт, суулгалт саадгүй ажиллахын тулд тэдгээрийг асаагаарай.</string>
+    <string name="perm_dialog_body">Унтраалга нь утасны тохиргоонд байдаг. Таталт, суулгалт, шинэ хувилбарын мэдэгдэл саадгүй ажиллахын тулд тэдгээрийг асаана уу.</string>
     <string name="perm_install_title">Тодорхойгүй эх сурвалжийг зөвшөөрөх</string>
     <string name="perm_install_summary">Татаж авсан суулгацуудыг xManager суулгахыг зөвшөөрнө.</string>
     <string name="perm_battery_title">Батерейны оновчлол</string>
     <string name="perm_battery_summary">Дэлгэц унтарсан ч урт таталтыг үргэлжлүүлэхэд тусална.</string>
     <string name="perm_dialog_close">Хаах</string>
     <string name="perm_waiting">Утас баталгаажуулахыг хүлээж байна.</string>
+    <string name="notification_channel_builds">Шинэ бүтээцүүд</string>
+    <string name="notification_channel_builds_summary">Шинэ бүтээц нэмэгдэхэд анхааруулга</string>
+    <string name="notification_new_build_title">Шинэ бүтээц: %1$s</string>
+    <string name="notification_new_build_body">Хувилбар %1$s одоо боломжтой</string>
+    <string name="perm_notify_title">Мэдэгдэл зөвшөөрөх</string>
+    <string name="perm_notify_summary">Шинэ хувилбар нэмэгдэхэд xManager танд мэдэгдэх боломжтой болно.</string>
 </resources>

@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">ค่าเริ่มต้น</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">สีแบบไดนามิก</string>
-    <string name="dynamic_color_summary">ใช้สีที่อุปกรณ์ของคุณกำหนดให้</string>
-    <string name="dynamic_color_needs_default">ใช้ได้เฉพาะกับสีเน้น Emerald ค่าเริ่มต้นเท่านั้น</string>
+    <string name="dynamic_color_summary">ใช้สีที่อุปกรณ์ของคุณมีให้ สีเน้นจะถูกปิดขณะเปิดใช้งาน</string>
     <string name="accent_title">สีเน้น</string>
-    <string name="accent_summary">เลือกสีเน้นของแอป การใช้ Emerald จะยังใช้สีแบบไดนามิกได้</string>
+    <string name="accent_summary">เลือกสีเน้นของแอป บันทึกไว้แม้ขณะเปิดใช้สีไดนามิก</string>
     <string name="pure_black_title">ธีมดำสนิท</string>
     <string name="pure_black_summary">ใช้พื้นหลังสีดำสนิทสำหรับธีมมืด</string>
     <string name="language_title">ภาษา</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">แสดงข้อความในแอปเมื่อรีลีสล่าสุดมีการเปลี่ยนแปลง</string>
     <string name="updates_check_now">ตรวจหาการอัปเดต</string>
     <string name="updates_download_update">ดาวน์โหลดการอัปเดต</string>
-    <string name="update_notifications_title">การแจ้งเตือนการอัปเดต</string>
-    <string name="update_notifications_summary">รับการแจ้งเตือนเมื่อมีการเปลี่ยนแปลงใหม่ในแอป</string>
+    <string name="update_notifications_title">การแจ้งเตือนบิลด์ใหม่</string>
+    <string name="update_notifications_summary">รับการแจ้งเตือนเมื่อมีบิลด์ใหม่เพิ่มในแคตตาล็อก</string>
 
     <string name="backend_title">แบ็กเอนด์</string>
     <string name="backend_summary">เปลี่ยนลิงก์แหล่งแคตตาล็อกของแอป</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">ต้องมีสิทธิ์ root</string>
     <string name="install_default_locked">เปิดใช้การถามทุกครั้งอยู่ จึงไม่ใช้ตัวติดตั้งเริ่มต้น</string>
     <string name="perm_dialog_title">สิทธิ์ที่ xManager ต้องใช้</string>
-    <string name="perm_dialog_body">มีสวิตช์สองตัวอยู่ในตั้งค่าโทรศัพท์ เปิดไว้เพื่อให้ดาวน์โหลดและติดตั้งทำงานได้ลื่นไหล</string>
+    <string name="perm_dialog_body">สวิตช์เหล่านี้อยู่ในการตั้งค่าโทรศัพท์ของคุณ เปิดไว้เพื่อให้การดาวน์โหลด การติดตั้ง และการแจ้งเตือนบิลด์ใหม่ทำงานได้ราบรื่น</string>
     <string name="perm_install_title">อนุญาตแหล่งที่ไม่รู้จัก</string>
     <string name="perm_install_summary">ให้ xManager ติดตั้งบิลด์ที่คุณดาวน์โหลด</string>
     <string name="perm_battery_title">การเพิ่มประสิทธิภาพแบตเตอรี่</string>
     <string name="perm_battery_summary">ทำให้ดาวน์โหลดยาวๆ ทำงานต่อได้ขณะปิดหน้าจอ</string>
     <string name="perm_dialog_close">ปิด</string>
     <string name="perm_waiting">กำลังรอโทรศัพท์ยืนยัน</string>
+    <string name="notification_channel_builds">บิลด์ใหม่</string>
+    <string name="notification_channel_builds_summary">แจ้งเตือนเมื่อมีบิลด์ใหม่เพิ่มเข้ามา</string>
+    <string name="notification_new_build_title">บิลด์ใหม่: %1$s</string>
+    <string name="notification_new_build_body">เวอร์ชัน %1$s เปิดให้ใช้งานแล้ว</string>
+    <string name="perm_notify_title">อนุญาตการแจ้งเตือน</string>
+    <string name="perm_notify_summary">ให้ xManager แจ้งเตือนคุณเมื่อมีบิลด์ใหม่</string>
 </resources>

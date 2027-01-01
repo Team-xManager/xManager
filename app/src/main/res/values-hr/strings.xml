@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Zadano</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Dinamične boje</string>
-    <string name="dynamic_color_summary">Koristi boje tvog uređaja</string>
-    <string name="dynamic_color_needs_default">Dostupno samo sa zadanim naglaskom Emerald</string>
+    <string name="dynamic_color_summary">Koristi boje vašeg uređaja. Isključuje boju naglaska dok je ova opcija uključena.</string>
     <string name="accent_title">Boja naglaska</string>
-    <string name="accent_summary">Odaberi boju naglaska aplikacije. Dinamične boje ostaju dostupne samo uz Emerald.</string>
+    <string name="accent_summary">Odaberite boju naglaska aplikacije. Sprema se čak i dok je dinamična boja uključena.</string>
     <string name="pure_black_title">Potpuno crna tema</string>
     <string name="pure_black_summary">Koristi potpuno crnu pozadinu u tamnoj temi</string>
     <string name="language_title">Jezik</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Prikaži poruku unutar aplikacije kad se pojavi novo izdanje.</string>
     <string name="updates_check_now">Provjeri ažuriranja</string>
     <string name="updates_download_update">Preuzmi ažuriranje</string>
-    <string name="update_notifications_title">Obavijesti o ažuriranjima</string>
-    <string name="update_notifications_summary">Primaj obavijesti kad se pojave nove promjene u aplikaciji</string>
+    <string name="update_notifications_title">Obavijesti o novim izdanjima</string>
+    <string name="update_notifications_summary">Primite obavijest kada se u katalog doda novo izdanje</string>
 
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Promijeni poveznicu na izvor kataloga aplikacija</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">Potreban je root pristup</string>
     <string name="install_default_locked">Pitaj svaki put je uključeno, pa se zadani instalater ne koristi.</string>
     <string name="perm_dialog_title">Dopuštenja koja xManager treba</string>
-    <string name="perm_dialog_body">Dva prekidača su u postavkama tvog telefona. Uključi ih kako bi preuzimanja i instalacije radile bez problema.</string>
+    <string name="perm_dialog_body">Prekidači se nalaze u postavkama vašeg telefona. Uključite ih kako bi preuzimanja, instalacije i obavijesti o novoj verziji radile bez problema.</string>
     <string name="perm_install_title">Dopusti nepoznate izvore</string>
     <string name="perm_install_summary">Dopušta xManageru da instalira buildove koje preuzmeš.</string>
     <string name="perm_battery_title">Optimizacija baterije</string>
     <string name="perm_battery_summary">Drži duga preuzimanja aktivnima i kad je ekran isključen.</string>
     <string name="perm_dialog_close">Zatvori</string>
     <string name="perm_waiting">Čekamo potvrdu tvog telefona.</string>
+    <string name="notification_channel_builds">Nova izdanja</string>
+    <string name="notification_channel_builds_summary">Upozorenja kada se doda novo izdanje</string>
+    <string name="notification_new_build_title">Novo izdanje: %1$s</string>
+    <string name="notification_new_build_body">Verzija %1$s je sada dostupna</string>
+    <string name="perm_notify_title">Dopusti obavijesti</string>
+    <string name="perm_notify_summary">Omogućuje xManageru da vas obavijesti kada se doda nova verzija.</string>
 </resources>

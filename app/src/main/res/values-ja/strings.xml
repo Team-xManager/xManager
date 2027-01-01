@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">デフォルト</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">ダイナミックカラー</string>
-    <string name="dynamic_color_summary">端末が提供する色を使用する</string>
-    <string name="dynamic_color_needs_default">デフォルトの Emerald アクセントでのみ利用できます</string>
+    <string name="dynamic_color_summary">端末が提供する色を使います。オンにするとアクセントカラーはオフになります。</string>
     <string name="accent_title">アクセントカラー</string>
-    <string name="accent_summary">アプリのアクセントカラーを選びます。Emerald を選ぶとダイナミックカラーが使えます。</string>
+    <string name="accent_summary">アプリのアクセントカラーを選びます。ダイナミックカラーのオン中も保存されます。</string>
     <string name="pure_black_title">純黒テーマ</string>
     <string name="pure_black_summary">ダークテーマで純黒の背景を使用する</string>
     <string name="language_title">言語</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">最新リリースが変わったときにアプリ内メッセージを表示します。</string>
     <string name="updates_check_now">アップデートを確認</string>
     <string name="updates_download_update">アップデートをダウンロード</string>
-    <string name="update_notifications_title">アップデート通知</string>
-    <string name="update_notifications_summary">アプリに新しい変更が現れたときに通知を受け取る</string>
+    <string name="update_notifications_title">新しいビルドの通知</string>
+    <string name="update_notifications_summary">新しいビルドがカタログに追加されたときに通知を受け取る</string>
 
     <string name="backend_title">バックエンド</string>
     <string name="backend_summary">アプリカタログの取得元リンクを変更</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">root 権限が必要</string>
     <string name="install_default_locked">「毎回確認する」がオンなので、デフォルトのインストーラーは使われません。</string>
     <string name="perm_dialog_title">xManager に必要な権限</string>
-    <string name="perm_dialog_body">スマートフォンの設定に 2 つのスイッチがあります。ダウンロードとインストールがスムーズに動くようにオンにしてください。</string>
+    <string name="perm_dialog_body">スイッチは端末の設定にあります。ダウンロード、インストール、新しいビルドの通知がスムーズに動くよう、オンにしてください。</string>
     <string name="perm_install_title">提供元不明のアプリを許可</string>
     <string name="perm_install_summary">xManager がダウンロードしたビルドをインストールできるようにします。</string>
     <string name="perm_battery_title">バッテリーの最適化</string>
     <string name="perm_battery_summary">画面がオフの間も長いダウンロードを続けます。</string>
     <string name="perm_dialog_close">閉じる</string>
     <string name="perm_waiting">スマートフォンの確認を待っています。</string>
+    <string name="notification_channel_builds">新しいビルド</string>
+    <string name="notification_channel_builds_summary">新しいビルドが追加されたときの通知</string>
+    <string name="notification_new_build_title">新しいビルド: %1$s</string>
+    <string name="notification_new_build_body">バージョン %1$s が利用可能になりました</string>
+    <string name="perm_notify_title">通知を許可</string>
+    <string name="perm_notify_summary">新しいビルドが追加されたときに xManager がお知らせします。</string>
 </resources>

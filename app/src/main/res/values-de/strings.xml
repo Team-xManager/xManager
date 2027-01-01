@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Standard</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Dynamische Farben</string>
-    <string name="dynamic_color_summary">Farben deines Geräts verwenden</string>
-    <string name="dynamic_color_needs_default">Nur mit der Standard-Akzentfarbe Smaragd verfügbar</string>
+    <string name="dynamic_color_summary">Nutze die Farben deines Geräts. Schaltet die Akzentfarbe aus, solange es aktiv ist.</string>
     <string name="accent_title">Akzentfarbe</string>
-    <string name="accent_summary">Wähle die Akzentfarbe der App. Nur Smaragd erlaubt dynamische Farben.</string>
+    <string name="accent_summary">Wähle die Akzentfarbe der App. Wird auch gespeichert, während dynamische Farben aktiv sind.</string>
     <string name="pure_black_title">Reines Schwarz</string>
     <string name="pure_black_summary">Rein schwarze Hintergründe im dunklen Design verwenden</string>
     <string name="language_title">Sprache</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Eine Meldung in der App zeigen, wenn sich die neueste Version ändert.</string>
     <string name="updates_check_now">Nach Updates suchen</string>
     <string name="updates_download_update">Update herunterladen</string>
-    <string name="update_notifications_title">Update-Benachrichtigungen</string>
-    <string name="update_notifications_summary">Benachrichtigung bei neuen Änderungen in der App</string>
+    <string name="update_notifications_title">Benachrichtigungen für neue Builds</string>
+    <string name="update_notifications_summary">Benachrichtigung erhalten, wenn der Katalog um einen neuen Build ergänzt wird</string>
 
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Quelllink des App-Katalogs ändern</string>
@@ -301,11 +300,17 @@
     <string name="install_auto_root">Benötigt Root-Zugriff</string>
     <string name="install_default_locked">Jedes Mal fragen ist an, daher wird der Standard-Installer nicht verwendet.</string>
     <string name="perm_dialog_title">Berechtigungen für xManager</string>
-    <string name="perm_dialog_body">Zwei Schalter stecken in den Einstellungen deines Handys. Schalte sie ein, damit Downloads und Installationen reibungslos laufen.</string>
+    <string name="perm_dialog_body">Die Schalter findest du in den Einstellungen deines Telefons. Schalte sie ein, damit Downloads, Installationen und Hinweise auf neue Builds reibungslos funktionieren.</string>
     <string name="perm_install_title">Unbekannte Quellen erlauben</string>
     <string name="perm_install_summary">Erlaubt xManager, die heruntergeladenen Builds zu installieren.</string>
     <string name="perm_battery_title">Akku-Optimierung</string>
     <string name="perm_battery_summary">Hält lange Downloads am Laufen, während der Bildschirm aus ist.</string>
     <string name="perm_dialog_close">Schließen</string>
     <string name="perm_waiting">Warte auf die Bestätigung deines Handys.</string>
+    <string name="notification_channel_builds">Neue Builds</string>
+    <string name="notification_channel_builds_summary">Hinweis, wenn ein neuer Build hinzugefügt wird</string>
+    <string name="notification_new_build_title">Neuer Build: %1$s</string>
+    <string name="notification_new_build_body">Version %1$s ist jetzt verfügbar</string>
+    <string name="perm_notify_title">Benachrichtigungen erlauben</string>
+    <string name="perm_notify_summary">Ermöglicht xManager, dich zu benachrichtigen, wenn ein neuer Build hinzugefügt wird.</string>
 </resources>

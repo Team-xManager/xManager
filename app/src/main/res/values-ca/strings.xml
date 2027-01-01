@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Per defecte</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Color dinàmic</string>
-    <string name="dynamic_color_summary">Utilitza els colors que ofereix el teu dispositiu</string>
-    <string name="dynamic_color_needs_default">Només disponible amb l\'accent maragda per defecte</string>
+    <string name="dynamic_color_summary">Utilitza els colors que ofereix el dispositiu. Desactiva el color d\'accent mentre està activat.</string>
     <string name="accent_title">Color d\'accent</string>
-    <string name="accent_summary">Tria el color d\'accent de l\'app. El maragda manté el color dinàmic disponible.</string>
+    <string name="accent_summary">Tria el color d\'accent de l\'aplicació. Es desa fins i tot mentre el color dinàmic està activat.</string>
     <string name="pure_black_title">Tema negre pur</string>
     <string name="pure_black_summary">Utilitza fons negre pur per al tema fosc</string>
     <string name="language_title">Idioma</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Mostra un missatge a l\'app quan canvia la darrera versió.</string>
     <string name="updates_check_now">Comprova actualitzacions</string>
     <string name="updates_download_update">Descarrega l\'actualització</string>
-    <string name="update_notifications_title">Notificacions d\'actualització</string>
-    <string name="update_notifications_summary">Rep una notificació quan apareguin canvis nous a l\'app</string>
+    <string name="update_notifications_title">Notificacions de compilacions noves</string>
+    <string name="update_notifications_summary">Rep una notificació quan s\'afegeixi una compilació nova al catàleg</string>
 
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Canvia l\'enllaç d\'origen del catàleg d\'apps</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">Cal accés root</string>
     <string name="install_default_locked">Amb «Pregunta cada vegada» activat, no es fa servir el instal·lador per defecte.</string>
     <string name="perm_dialog_title">Permisos que necessita xManager</string>
-    <string name="perm_dialog_body">Hi ha dos interruptors als ajustos del telèfon. Activa els dos perquè les descàrregues i les instal·lacions vagin bé.</string>
+    <string name="perm_dialog_body">Els interruptors són a la configuració del telèfon. Activa\'ls perquè les baixades, les instal·lacions i els avisos de noves compilacions funcionin sense problemes.</string>
     <string name="perm_install_title">Permet orígens desconeguts</string>
     <string name="perm_install_summary">Permet que xManager instal·li les versions que descarregues.</string>
     <string name="perm_battery_title">Optimització de bateria</string>
     <string name="perm_battery_summary">Manté les descàrregues llargues en marxa amb la pantalla apagada.</string>
     <string name="perm_dialog_close">Tanca</string>
     <string name="perm_waiting">Esperant que el telèfon ho confirmi.</string>
+    <string name="notification_channel_builds">Compilacions noves</string>
+    <string name="notification_channel_builds_summary">Avisos quan s\'afegeix una compilació nova</string>
+    <string name="notification_new_build_title">Compilació nova: %1$s</string>
+    <string name="notification_new_build_body">La versió %1$s ja està disponible</string>
+    <string name="perm_notify_title">Permet les notificacions</string>
+    <string name="perm_notify_summary">Permet que xManager t\'avisi quan s\'afegeixi una nova compilació.</string>
 </resources>

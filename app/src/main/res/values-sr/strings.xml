@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Подразумевано</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Динамичне боје</string>
-    <string name="dynamic_color_summary">Користи боје вашег уређаја</string>
-    <string name="dynamic_color_needs_default">Доступно само са подразумеваним акцентом Emerald</string>
+    <string name="dynamic_color_summary">Користи боје које обезбеђује ваш уређај. Искључује боју акцента док је омогућено.</string>
     <string name="accent_title">Акцентна боја</string>
-    <string name="accent_summary">Изаберите акцентну боју апликације. Динамичне боје остају доступне само са Emerald.</string>
+    <string name="accent_summary">Изаберите боју акцента апликације. Чува се чак и док је динамичка боја укључена.</string>
     <string name="pure_black_title">Потпуно црна тема</string>
     <string name="pure_black_summary">Користи потпуно црну позадину у тамној теми</string>
     <string name="language_title">Језик</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Прикажи поруку у апликацији када се појави ново издање.</string>
     <string name="updates_check_now">Провери ажурирања</string>
     <string name="updates_download_update">Преузми ажурирање</string>
-    <string name="update_notifications_title">Обавештења о ажурирањима</string>
-    <string name="update_notifications_summary">Примај обавештења када се појаве нове промене у апликацији</string>
+    <string name="update_notifications_title">Обавештења о новим издањима</string>
+    <string name="update_notifications_summary">Примите обавештење када се у каталог дода ново издање</string>
 
     <string name="backend_title">Бекенд</string>
     <string name="backend_summary">Промени везу ка извору каталога апликација</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">Потребан је root приступ</string>
     <string name="install_default_locked">Укључено је Питај сваки пут, па се подразумевани инсталатер не користи.</string>
     <string name="perm_dialog_title">Дозволе које xManager тражи</string>
-    <string name="perm_dialog_body">Два прекидача су у подешавањима телефона. Укључите их да преузимања и инсталације раде без проблема.</string>
+    <string name="perm_dialog_body">Ови прекидачи се налазе у подешавањима телефона. Укључите их да би преузимања, инсталације и обавештења о новим верзијама радили без проблема.</string>
     <string name="perm_install_title">Дозволи непознате изворе</string>
     <string name="perm_install_summary">Омогућава xManager-у да инсталира градње које преузмете.</string>
     <string name="perm_battery_title">Оптимизација батерије</string>
     <string name="perm_battery_summary">Одржава дуга преузимања активним док је екран искључен.</string>
     <string name="perm_dialog_close">Затвори</string>
     <string name="perm_waiting">Чекамо потврду телефона.</string>
+    <string name="notification_channel_builds">Нова издања</string>
+    <string name="notification_channel_builds_summary">Упозорења када се дода ново издање</string>
+    <string name="notification_new_build_title">Ново издање: %1$s</string>
+    <string name="notification_new_build_body">Верзија %1$s је сада доступна</string>
+    <string name="perm_notify_title">Дозволи обавештења</string>
+    <string name="perm_notify_summary">Омогућава xManager да вас обавести када се дода нова верзија.</string>
 </resources>

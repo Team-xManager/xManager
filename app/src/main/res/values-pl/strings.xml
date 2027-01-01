@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Domyślna</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Dynamiczne kolory</string>
-    <string name="dynamic_color_summary">Używaj kolorów twojego urządzenia</string>
-    <string name="dynamic_color_needs_default">Dostępne tylko z domyślnym akcentem Emerald</string>
+    <string name="dynamic_color_summary">Używaj kolorów dostarczanych przez urządzenie. Wyłącza kolor akcentu, gdy jest włączone.</string>
     <string name="accent_title">Kolor akcentu</string>
-    <string name="accent_summary">Wybierz kolor akcentu aplikacji. Dynamiczne kolory są dostępne tylko z Emerald.</string>
+    <string name="accent_summary">Wybierz kolor akcentu aplikacji. Jest zapisywany nawet przy włączonych kolorach dynamicznych.</string>
     <string name="pure_black_title">Motyw czystej czerni</string>
     <string name="pure_black_summary">Używaj czysto czarnego tła w ciemnym motywie</string>
     <string name="language_title">Język</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Pokazuj komunikat w aplikacji, gdy pojawi się nowe wydanie.</string>
     <string name="updates_check_now">Sprawdź aktualizacje</string>
     <string name="updates_download_update">Pobierz aktualizację</string>
-    <string name="update_notifications_title">Powiadomienia o aktualizacjach</string>
-    <string name="update_notifications_summary">Otrzymuj powiadomienia, gdy w aplikacji pojawią się nowe zmiany</string>
+    <string name="update_notifications_title">Powiadomienia o nowych wersjach</string>
+    <string name="update_notifications_summary">Otrzymuj powiadomienie, gdy w katalogu pojawi się nowa wersja</string>
 
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Zmień link do źródła katalogu aplikacji</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">Wymaga dostępu root</string>
     <string name="install_default_locked">Opcja Pytaj za każdym razem jest włączona, więc domyślny instalator nie jest używany.</string>
     <string name="perm_dialog_title">Uprawnienia potrzebne xManagerowi</string>
-    <string name="perm_dialog_body">Dwa przełączniki są w ustawieniach telefonu. Włącz je, żeby pobieranie i instalowanie działały bez przeszkód.</string>
+    <string name="perm_dialog_body">Przełączniki znajdują się w ustawieniach telefonu. Włącz je, aby pobieranie, instalacje i powiadomienia o nowych kompilacjach działały bez przeszkód.</string>
     <string name="perm_install_title">Zezwól na nieznane źródła</string>
     <string name="perm_install_summary">Pozwala xManagerowi instalować pobrane buildy.</string>
     <string name="perm_battery_title">Optymalizacja baterii</string>
     <string name="perm_battery_summary">Pozwala długim pobraniom trwać, gdy ekran jest wyłączony.</string>
     <string name="perm_dialog_close">Zamknij</string>
     <string name="perm_waiting">Czekam, aż telefon potwierdzi.</string>
+    <string name="notification_channel_builds">Nowe wersje</string>
+    <string name="notification_channel_builds_summary">Alerty, gdy dodano nową wersję</string>
+    <string name="notification_new_build_title">Nowa wersja: %1$s</string>
+    <string name="notification_new_build_body">Wersja %1$s jest już dostępna</string>
+    <string name="perm_notify_title">Zezwól na powiadomienia</string>
+    <string name="perm_notify_summary">Pozwala xManager informować Cię o dodaniu nowej kompilacji.</string>
 </resources>

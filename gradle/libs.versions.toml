@@ -13,6 +13,7 @@ serialization = "1.9.0"
 okhttp = "4.12.0"
 coil = "3.3.0"
 playServicesAds = "24.6.0"
+colorPickerView = "2.1.5"
 
 [libraries]
 androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "coreKtx" }
@@ -41,6 +42,7 @@ coil-compose = { module = "io.coil-kt.coil3:coil-compose", version.ref = "coil" 
 coil-gif = { module = "io.coil-kt.coil3:coil-gif", version.ref = "coil" }
 coil-network-okhttp = { module = "io.coil-kt.coil3:coil-network-okhttp", version.ref = "coil" }
 play-services-ads = { module = "com.google.android.gms:play-services-ads", version.ref = "playServicesAds" }
+colorpickerview = { module = "com.github.skydoves:colorpickerview", version.ref = "colorPickerView" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }

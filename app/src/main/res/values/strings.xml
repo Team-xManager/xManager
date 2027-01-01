@@ -99,10 +99,9 @@
     <string name="app_icon_default_title">Default</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Dynamic color</string>
-    <string name="dynamic_color_summary">Use colors provided by your device</string>
-    <string name="dynamic_color_needs_default">Only available with the default Emerald accent</string>
+    <string name="dynamic_color_summary">Use colors provided by your device. Turns the color accent off while it is on.</string>
     <string name="accent_title">Color accent</string>
-    <string name="accent_summary">Pick the app accent color. Emerald keeps dynamic color available.</string>
+    <string name="accent_summary">Pick the app accent color. Saved even while dynamic color is on.</string>
     <string name="pure_black_title">Pure black theme</string>
     <string name="pure_black_summary">Use pure black backgrounds for dark theme</string>
     <string name="language_title">Language</string>
@@ -130,8 +129,12 @@
     <string name="updates_launch_message_summary">Display an in-app message when the latest release changes.</string>
     <string name="updates_check_now">Check for updates</string>
     <string name="updates_download_update">Download update</string>
-    <string name="update_notifications_title">Update notifications</string>
-    <string name="update_notifications_summary">Get notified when new changes appear in the app</string>
+    <string name="notification_channel_builds">New builds</string>
+    <string name="notification_channel_builds_summary">Alerts when a new build is added</string>
+    <string name="notification_new_build_title">New build: %1$s</string>
+    <string name="notification_new_build_body">Version %1$s is now available</string>
+    <string name="update_notifications_title">New build notifications</string>
+    <string name="update_notifications_summary">Get a notification when a new build is added to the catalogue</string>
 
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Change the app catalog source link</string>
@@ -312,11 +315,13 @@
     <string name="install_default_locked">Ask every time is on, so the default installer is not used.</string>
 
     <string name="perm_dialog_title">Permissions xManager needs</string>
-    <string name="perm_dialog_body">Two switches live in your phone\'s settings. Turn them on so downloads and installs work without a hitch.</string>
+    <string name="perm_dialog_body">Switches live in your phone\'s settings. Turn them on so downloads, installs and new build alerts work without a hitch.</string>
     <string name="perm_install_title">Allow unknown sources</string>
     <string name="perm_install_summary">Lets xManager install the builds you download.</string>
     <string name="perm_battery_title">Battery optimization</string>
     <string name="perm_battery_summary">Keeps long downloads running while the screen is off.</string>
     <string name="perm_dialog_close">Close</string>
+    <string name="perm_notify_title">Allow notifications</string>
+    <string name="perm_notify_summary">Lets xManager tell you when a new build is added.</string>
     <string name="perm_waiting">Waiting for your phone to confirm.</string>
 </resources>

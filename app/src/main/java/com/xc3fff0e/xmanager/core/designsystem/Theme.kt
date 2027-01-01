@@ -9,6 +9,7 @@ import androidx.compose.material3.dynamicDarkColorScheme
 import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import com.xc3fff0e.xmanager.data.settings.Accent
 import com.xc3fff0e.xmanager.data.settings.ThemeMode
@@ -102,6 +103,7 @@ private fun amoledScheme(palette: AccentPalette): ColorScheme = darkScheme(palet
 fun XManagerTheme(
     themeMode: ThemeMode = ThemeMode.SYSTEM,
     accent: Accent = Accent.EMERALD,
+    customColor: Color = XManagerColors.Emerald,
     dynamicColor: Boolean = false,
     content: @Composable () -> Unit,
 ) {
@@ -111,15 +113,13 @@ fun XManagerTheme(
         ThemeMode.LIGHT -> false
         ThemeMode.DARK, ThemeMode.AMOLED -> true
     }
-    val palette = accent.palette
+    val palette = accentPalette(accent, customColor)
     val base = when {
         themeMode == ThemeMode.AMOLED -> amoledScheme(palette)
         darkTheme -> darkScheme(palette)
         else -> lightScheme(palette)
     }
-    val useDynamic = dynamicColor &&
-        accent == Accent.EMERALD &&
-        Build.VERSION.SDK_INT >= Build.VERSION_CODES.S
+    val useDynamic = dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S
 
     val colorScheme = if (useDynamic) {
         val dynamic = if (darkTheme) {

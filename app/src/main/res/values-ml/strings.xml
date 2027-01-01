@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">സ്ഥിരസ്ഥിതി</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">ഡൈനാമിക് നിറം</string>
-    <string name="dynamic_color_summary">നിങ്ങളുടെ ഉപകരണം നൽകുന്ന നിറങ്ങൾ ഉപയോഗിക്കുക</string>
-    <string name="dynamic_color_needs_default">സ്ഥിരസ്ഥിതിയായ Emerald ആക്സെന്റിനൊപ്പം മാത്രം ലഭ്യം</string>
+    <string name="dynamic_color_summary">നിങ്ങളുടെ ഉപകരണത്തിൽ നിന്നുള്ള നിറങ്ങൾ ഉപയോഗിക്കുക. ഇത് ഓണായിരിക്കുമ്പോൾ ആക്സന്റ് നിറം ഓഫാകും.</string>
     <string name="accent_title">ആക്സെന്റ് നിറം</string>
-    <string name="accent_summary">ആപ്പിന്റെ ആക്സെന്റ് നിറം തിരഞ്ഞെടുക്കുക. Emerald നിലനിർത്തിയാൽ ഡൈനാമിക് നിറം ലഭ്യമായിരിക്കും.</string>
+    <string name="accent_summary">ആപ്പിന്റെ ആക്സന്റ് നിറം തിരഞ്ഞെടുക്കുക. ഡൈനാമിക് നിറം ഓണായിരിക്കുമ്പോഴും ഇത് സേവ് ചെയ്യും.</string>
     <string name="pure_black_title">ശുദ്ധ കറുത്ത തീം</string>
     <string name="pure_black_summary">ഡാർക്ക് തീമിന് ശുദ്ധ കറുത്ത പശ്ചാത്തലം ഉപയോഗിക്കുക</string>
     <string name="language_title">ഭാഷ</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">ഏറ്റവും പുതിയ റിലീസ് മാറുമ്പോൾ ആപ്പിനുള്ളിൽ സന്ദേശം കാണിക്കുക.</string>
     <string name="updates_check_now">അപ്ഡേറ്റുകൾ പരിശോധിക്കുക</string>
     <string name="updates_download_update">അപ്ഡേറ്റ് ഡൗൺലോഡ് ചെയ്യുക</string>
-    <string name="update_notifications_title">അപ്ഡേറ്റ് അറിയിപ്പുകൾ</string>
-    <string name="update_notifications_summary">ആപ്പിൽ പുതിയ മാറ്റങ്ങൾ വരുമ്പോൾ അറിയിപ്പ് ലഭിക്കുക</string>
+    <string name="update_notifications_title">പുതിയ ബിൽഡ് അറിയിപ്പുകൾ</string>
+    <string name="update_notifications_summary">കാറ്റലോഗിൽ പുതിയ ബിൽഡ് ചേർക്കുമ്പോൾ അറിയിപ്പ് ലഭിക്കുക</string>
 
     <string name="backend_title">ബാക്കെൻഡ്</string>
     <string name="backend_summary">ആപ്പ് കാറ്റലോഗ് ഉറവിടത്തിന്റെ ലിങ്ക് മാറ്റുക</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">root ആക്സസ് വേണം</string>
     <string name="install_default_locked">എപ്പോഴും ചോദിക്കുക ഓണായിരിക്കുന്നു, അതിനാൽ സ്ഥിര ഇൻസ്റ്റാളർ ഉപയോഗിക്കില്ല.</string>
     <string name="perm_dialog_title">xManager ന് വേണ്ട അനുമതികൾ</string>
-    <string name="perm_dialog_body">ഫോണിന്റെ സെറ്റിംഗ്സിൽ രണ്ട് സ്വിച്ചുകളുണ്ട്. ഡൗൺലോഡും ഇൻസ്റ്റലേഷനും തടസ്സമില്ലാതെ നടക്കാൻ അവ ഓണാക്കുക.</string>
+    <string name="perm_dialog_body">ഈ സ്വിച്ചുകൾ ഫോണിന്റെ സെറ്റിംഗ്സിലാണ്. ഡൗൺലോഡുകൾ, ഇൻസ്റ്റാളുകൾ, പുതിയ ബിൽഡ് അറിയിപ്പുകൾ എന്നിവ തടസ്സമില്ലാതെ പ്രവർത്തിക്കാൻ അവ ഓണാക്കുക.</string>
     <string name="perm_install_title">അജ്ഞാത സ്രോതസ്സുകൾ അനുവദിക്കുക</string>
     <string name="perm_install_summary">നീ ഡൗൺലോഡ് ചെയ്യുന്ന ബിൽഡുകൾ ഇൻസ്റ്റാൾ ചെയ്യാൻ xManager നെ അനുവദിക്കുന്നു.</string>
     <string name="perm_battery_title">ബാറ്ററി ഒപ്റ്റിമൈസേഷൻ</string>
     <string name="perm_battery_summary">സ്ക്രീൻ ഓഫായിരിക്കുമ്പോഴും നീണ്ട ഡൗൺലോഡുകൾ തുടരാൻ സഹായിക്കുന്നു.</string>
     <string name="perm_dialog_close">അടയ്ക്കുക</string>
     <string name="perm_waiting">ഫോൺ സ്ഥിരീകരിക്കുന്നതിനായി കാത്തിരിക്കുന്നു.</string>
+    <string name="notification_channel_builds">പുതിയ ബിൽഡുകൾ</string>
+    <string name="notification_channel_builds_summary">പുതിയ ബിൽഡ് ചേർക്കുമ്പോൾ മുന്നറിയിപ്പ്</string>
+    <string name="notification_new_build_title">പുതിയ ബിൽഡ്: %1$s</string>
+    <string name="notification_new_build_body">പതിപ്പ് %1$s ഇപ്പോൾ ലഭ്യമാണ്</string>
+    <string name="perm_notify_title">അറിയിപ്പുകൾ അനുവദിക്കുക</string>
+    <string name="perm_notify_summary">പുതിയ ബിൽഡ് ചേർക്കുമ്പോൾ xManager നിങ്ങളെ അറിയിക്കാൻ അനുവദിക്കുന്നു.</string>
 </resources>

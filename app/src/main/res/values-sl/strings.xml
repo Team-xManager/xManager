@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Privzeta</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Dinamične barve</string>
-    <string name="dynamic_color_summary">Uporabi barve tvoje naprave</string>
-    <string name="dynamic_color_needs_default">Na voljo le s privzetim poudarkom Emerald</string>
+    <string name="dynamic_color_summary">Uporabi barve, ki jih ponuja naprava. Medtem ko je vklopljeno, izklopi poudarjeno barvo.</string>
     <string name="accent_title">Barva poudarka</string>
-    <string name="accent_summary">Izberi barvo poudarka aplikacije. Dinamične barve ostanejo na voljo samo z Emerald.</string>
+    <string name="accent_summary">Izberite poudarjeno barvo aplikacije. Shrani se tudi, ko je dinamična barva vklopljena.</string>
     <string name="pure_black_title">Povsem črna tema</string>
     <string name="pure_black_summary">Uporabi povsem črno ozadje v temni temi</string>
     <string name="language_title">Jezik</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Prikaži sporočilo v aplikaciji, ko se pojavi nova izdaja.</string>
     <string name="updates_check_now">Preveri posodobitve</string>
     <string name="updates_download_update">Prenesi posodobitev</string>
-    <string name="update_notifications_title">Obvestila o posodobitvah</string>
-    <string name="update_notifications_summary">Prejemaj obvestila, ko se v aplikaciji pojavijo nove spremembe</string>
+    <string name="update_notifications_title">Obvestila o novih gradnjah</string>
+    <string name="update_notifications_summary">Prejmite obvestilo, ko je v katalog dodana nova gradnja</string>
 
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Spremeni povezavo do vira kataloga aplikacij</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">Potreben je root dostop</string>
     <string name="install_default_locked">Vklopljeno je Vsakič vprašaj, zato se privzeti namestilnik ne uporablja.</string>
     <string name="perm_dialog_title">Dovoljenja, ki jih xManager potrebuje</string>
-    <string name="perm_dialog_body">Dve stikali sta v nastavitvah telefona. Vklopite ju, da bodo prenosi in namestitve delovali brez težav.</string>
+    <string name="perm_dialog_body">Ta stikala so v nastavitvah telefona. Vklopite jih, da bodo prenosi, namestitve in obvestila o novih gradnjah delovali brez težav.</string>
     <string name="perm_install_title">Dovoli neznane vire</string>
     <string name="perm_install_summary">Omogoči xManagerju, da namesti gradnje, ki jih prenesete.</string>
     <string name="perm_battery_title">Optimizacija baterije</string>
     <string name="perm_battery_summary">Ohranja dolge prenose v teku, tudi ko je zaslon ugasnjen.</string>
     <string name="perm_dialog_close">Zapri</string>
     <string name="perm_waiting">Čakamo na potrditev telefona.</string>
+    <string name="notification_channel_builds">Nove gradnje</string>
+    <string name="notification_channel_builds_summary">Opozorila, ko je dodana nova gradnja</string>
+    <string name="notification_new_build_title">Nova gradnja: %1$s</string>
+    <string name="notification_new_build_body">Različica %1$s je zdaj na voljo</string>
+    <string name="perm_notify_title">Dovoli obvestila</string>
+    <string name="perm_notify_summary">Omogoča, da vas xManager obvesti, ko je dodan nov build.</string>
 </resources>

@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">За замовчуванням</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Динамічний колір</string>
-    <string name="dynamic_color_summary">Використовувати кольори вашого пристрою</string>
-    <string name="dynamic_color_needs_default">Доступно лише зі стандартним акцентом Emerald</string>
+    <string name="dynamic_color_summary">Використовує кольори вашого пристрою. Поки цей режим увімкнено, акцентний колір вимкнено.</string>
     <string name="accent_title">Акцентний колір</string>
-    <string name="accent_summary">Виберіть акцентний колір застосунку. Динамічний колір лишається доступним тільки з Emerald.</string>
+    <string name="accent_summary">Виберіть акцентний колір застосунку. Зберігається, навіть коли динамічні кольори ввімкнено.</string>
     <string name="pure_black_title">Чиста чорна тема</string>
     <string name="pure_black_summary">Використовувати чисто чорний фон у темній темі</string>
     <string name="language_title">Мова</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Показувати повідомлення в застосунку, коли з’являється новий реліз.</string>
     <string name="updates_check_now">Перевірити оновлення</string>
     <string name="updates_download_update">Завантажити оновлення</string>
-    <string name="update_notifications_title">Сповіщення про оновлення</string>
-    <string name="update_notifications_summary">Отримувати сповіщення про нові зміни в застосунку</string>
+    <string name="update_notifications_title">Сповіщення про нові збірки</string>
+    <string name="update_notifications_summary">Отримуйте сповіщення, коли до каталогу додають нову збірку</string>
 
     <string name="backend_title">Бекенд</string>
     <string name="backend_summary">Змінити посилання на джерело каталогу застосунків</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">Потрібен доступ root</string>
     <string name="install_default_locked">Увімкнено «Питати щоразу», тому типовий інсталятор не використовується.</string>
     <string name="perm_dialog_title">Дозволи, потрібні xManager</string>
-    <string name="perm_dialog_body">У налаштуваннях телефону є два перемикачі. Увімкніть їх, щоб завантаження й встановлення працювали без збоїв.</string>
+    <string name="perm_dialog_body">Ці перемикачі розташовані в налаштуваннях телефону. Увімкніть їх, щоб завантаження, встановлення та сповіщення про нові збірки працювали без перешкод.</string>
     <string name="perm_install_title">Дозволити невідомі джерела</string>
     <string name="perm_install_summary">Дозволяє xManager встановлювати завантажені збірки.</string>
     <string name="perm_battery_title">Оптимізація батареї</string>
     <string name="perm_battery_summary">Не дає довгим завантаженням спинятися, коли екран вимкнено.</string>
     <string name="perm_dialog_close">Закрити</string>
     <string name="perm_waiting">Чекаємо на підтвердження від телефону.</string>
+    <string name="notification_channel_builds">Нові збірки</string>
+    <string name="notification_channel_builds_summary">Сповіщення про додавання нової збірки</string>
+    <string name="notification_new_build_title">Нова збірка: %1$s</string>
+    <string name="notification_new_build_body">Версія %1$s уже доступна</string>
+    <string name="perm_notify_title">Дозволити сповіщення</string>
+    <string name="perm_notify_summary">Дозволяє xManager повідомляти вам, коли додано нову збірку.</string>
 </resources>

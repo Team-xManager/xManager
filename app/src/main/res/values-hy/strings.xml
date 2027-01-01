@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Կանխադրված</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Դինամիկ գույն</string>
-    <string name="dynamic_color_summary">Օգտագործել սարքի տրամադրած գույները</string>
-    <string name="dynamic_color_needs_default">Հասանելի է միայն կանխադրված Emerald շեշտադրումով</string>
+    <string name="dynamic_color_summary">Օգտագործեք ձեր սարքի տրամադրած գույները։ Միացված վիճակում անջատում է շեշտադրության գույնը։</string>
     <string name="accent_title">Շեշտադրման գույն</string>
-    <string name="accent_summary">Ընտրեք հավելվածի շեշտադրման գույնը։ Emerald-ը պահպանում է դինամիկ գույնի հնարավորությունը։</string>
+    <string name="accent_summary">Ընտրեք հավելվածի շեշտադրության գույնը։ Պահպանվում է նույնիսկ դինամիկ գույների միացված ժամանակ։</string>
     <string name="pure_black_title">Մաքուր սև թեմա</string>
     <string name="pure_black_summary">Մուգ թեմայում օգտագործել մաքուր սև ֆոն</string>
     <string name="language_title">Լեզու</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Ցույց տալ հավելվածի ներսում հաղորդագրություն, երբ վերջին թողարկումը փոխվում է։</string>
     <string name="updates_check_now">Ստուգել թարմացումները</string>
     <string name="updates_download_update">Ներբեռնել թարմացումը</string>
-    <string name="update_notifications_title">Թարմացումների ծանուցումներ</string>
-    <string name="update_notifications_summary">Ծանուցում ստանալ, երբ հավելվածում նոր փոփոխություններ են հայտնվում</string>
+    <string name="update_notifications_title">Նոր բիլդների ծանուցումներ</string>
+    <string name="update_notifications_summary">Ստացեք ծանուցում, երբ կատալոգում ավելանում է նոր բիլդ</string>
 
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Փոխել հավելվածի կատալոգի աղբյուրի հղումը</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">Պահանջվում է root հասանելիություն</string>
     <string name="install_default_locked">«Ամեն անգամ հարցնել»-ը միացված է, ուստի կանխադրված տեղադրիչը չի օգտագործվում։</string>
     <string name="perm_dialog_title">xManager-ին անհրաժեշտ թույլտվությունները</string>
-    <string name="perm_dialog_body">Հեռախոսի կարգավորումներում երկու անջատիչ կա։ Միացրու դրանք, որ ներբեռնումներն ու տեղադրումները անխափան աշխատեն։</string>
+    <string name="perm_dialog_body">Անջատիչները գտնվում են ձեր հեռախոսի կարգավորումներում։ Միացրեք դրանք, որպեսզի ներբեռնումները, տեղադրումները և նոր build-երի ծանուցումները անխափան աշխատեն։</string>
     <string name="perm_install_title">Թույլատրել անհայտ աղբյուրները</string>
     <string name="perm_install_summary">Թույլ է տալիս xManager-ին տեղադրել ներբեռնված թողարկումները։</string>
     <string name="perm_battery_title">Մարտկոցի օպտիմիզացում</string>
     <string name="perm_battery_summary">Պահում է երկար ներբեռնումները, երբ էկրանն անջատված է։</string>
     <string name="perm_dialog_close">Փակել</string>
     <string name="perm_waiting">Սպասում ենք, որ հեռախոսը հաստատի։</string>
+    <string name="notification_channel_builds">Նոր բիլդներ</string>
+    <string name="notification_channel_builds_summary">Ծանուցում, երբ ավելանում է նոր բիլդ</string>
+    <string name="notification_new_build_title">Նոր բիլդ՝ %1$s</string>
+    <string name="notification_new_build_body">%1$s տարբերակն այժմ հասանելի է</string>
+    <string name="perm_notify_title">Թույլատրել ծանուցումները</string>
+    <string name="perm_notify_summary">Թույլ է տալիս xManager-ին տեղեկացնել ձեզ, երբ ավելացվում է նոր build։</string>
 </resources>

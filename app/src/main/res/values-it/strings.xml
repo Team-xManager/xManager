@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Predefinita</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Colore dinamico</string>
-    <string name="dynamic_color_summary">Usa i colori forniti dal tuo dispositivo</string>
-    <string name="dynamic_color_needs_default">Disponibile solo con l\'accento Smeraldo predefinito</string>
+    <string name="dynamic_color_summary">Usa i colori del tuo dispositivo. Disattiva il colore d\'accento mentre è attivo.</string>
     <string name="accent_title">Colore d\'accento</string>
-    <string name="accent_summary">Scegli il colore d\'accento dell\'app. Smeraldo tiene attivo il colore dinamico.</string>
+    <string name="accent_summary">Scegli il colore d\'accento dell\'app. Viene salvato anche con i colori dinamici attivi.</string>
     <string name="pure_black_title">Tema nero pieno</string>
     <string name="pure_black_summary">Usa sfondi neri pieni nel tema scuro</string>
     <string name="language_title">Lingua</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Mostra un messaggio nell\'app quando l\'ultima versione cambia.</string>
     <string name="updates_check_now">Controlla aggiornamenti</string>
     <string name="updates_download_update">Scarica aggiornamento</string>
-    <string name="update_notifications_title">Notifiche aggiornamenti</string>
-    <string name="update_notifications_summary">Ricevi avvisi quando compaiono nuove modifiche nell\'app</string>
+    <string name="update_notifications_title">Notifiche nuove build</string>
+    <string name="update_notifications_summary">Ricevi una notifica quando una nuova build viene aggiunta al catalogo</string>
 
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Cambia il link sorgente del catalogo</string>
@@ -301,11 +300,17 @@
     <string name="install_auto_root">Richiede accesso root</string>
     <string name="install_default_locked">Con Chiedi ogni volta attivo, l\'installer predefinito non viene usato.</string>
     <string name="perm_dialog_title">Permessi necessari a xManager</string>
-    <string name="perm_dialog_body">Due interruttori sono nelle impostazioni del telefono. Attivali per far funzionare download e installazioni senza intoppi.</string>
+    <string name="perm_dialog_body">Gli interruttori si trovano nelle impostazioni del telefono. Attivali per far funzionare senza problemi download, installazioni e avvisi di nuove build.</string>
     <string name="perm_install_title">Consenti sorgenti sconosciute</string>
     <string name="perm_install_summary">Permette a xManager di installare le build che scarichi.</string>
     <string name="perm_battery_title">Ottimizzazione batteria</string>
     <string name="perm_battery_summary">Mantiene attivi i download lunghi mentre lo schermo è spento.</string>
     <string name="perm_dialog_close">Chiudi</string>
     <string name="perm_waiting">In attesa di conferma dal telefono.</string>
+    <string name="notification_channel_builds">Nuove build</string>
+    <string name="notification_channel_builds_summary">Avvisi quando viene aggiunta una nuova build</string>
+    <string name="notification_new_build_title">Nuova build: %1$s</string>
+    <string name="notification_new_build_body">La versione %1$s è ora disponibile</string>
+    <string name="perm_notify_title">Consenti notifiche</string>
+    <string name="perm_notify_summary">Permette a xManager di avvisarti quando viene aggiunta una nuova build.</string>
 </resources>

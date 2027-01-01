@@ -66,10 +66,12 @@ private fun PermissionRow(
     val title = when (permission) {
         AppPermission.INSTALL_APPS -> stringResource(R.string.perm_install_title)
         AppPermission.BATTERY_UNRESTRICTED -> stringResource(R.string.perm_battery_title)
+        AppPermission.NOTIFICATIONS -> stringResource(R.string.perm_notify_title)
     }
     val summary = when (permission) {
         AppPermission.INSTALL_APPS -> stringResource(R.string.perm_install_summary)
         AppPermission.BATTERY_UNRESTRICTED -> stringResource(R.string.perm_battery_summary)
+        AppPermission.NOTIFICATIONS -> stringResource(R.string.perm_notify_summary)
     }
     Row(
         modifier = Modifier

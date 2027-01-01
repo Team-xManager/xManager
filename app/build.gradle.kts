@@ -120,4 +120,7 @@ dependencies {
     implementation(libs.coil.network.okhttp)
 
     implementation(libs.play.services.ads)
+    implementation(libs.colorpickerview) {
+        exclude(group = "androidx.appcompat")
+    }
 }

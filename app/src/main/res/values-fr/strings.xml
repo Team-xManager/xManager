@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Par défaut</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Couleurs dynamiques</string>
-    <string name="dynamic_color_summary">Utiliser les couleurs fournies par ton appareil</string>
-    <string name="dynamic_color_needs_default">Disponible uniquement avec l\'accent Émeraude par défaut</string>
+    <string name="dynamic_color_summary">Utilise les couleurs de votre appareil. Désactive la couleur d\'accent tant que cette option est activée.</string>
     <string name="accent_title">Couleur d\'accent</string>
-    <string name="accent_summary">Choisis la couleur d\'accent de l\'appli. Émeraude garde les couleurs dynamiques disponibles.</string>
+    <string name="accent_summary">Choisissez la couleur d\'accent de l\'application. Enregistrée même lorsque les couleurs dynamiques sont activées.</string>
     <string name="pure_black_title">Thème noir pur</string>
     <string name="pure_black_summary">Utiliser des fonds noirs purs dans le thème sombre</string>
     <string name="language_title">Langue</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Afficher un message dans l\'appli quand la dernière version change.</string>
     <string name="updates_check_now">Chercher les mises à jour</string>
     <string name="updates_download_update">Télécharger la mise à jour</string>
-    <string name="update_notifications_title">Notifications de mise à jour</string>
-    <string name="update_notifications_summary">Être averti quand de nouveaux changements apparaissent dans l\'appli</string>
+    <string name="update_notifications_title">Notifications de nouvelles compilations</string>
+    <string name="update_notifications_summary">Recevez une notification lorsqu\'une nouvelle compilation est ajoutée au catalogue</string>
 
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Changer le lien source du catalogue</string>
@@ -301,11 +300,17 @@
     <string name="install_auto_root">Nécessite un accès root</string>
     <string name="install_default_locked">Demander à chaque fois est activé, donc pas de recours au réglage par défaut.</string>
     <string name="perm_dialog_title">Autorisations dont xManager a besoin</string>
-    <string name="perm_dialog_body">Deux interrupteurs se trouvent dans les réglages de votre téléphone. Activez-les pour que téléchargements et installations se passent sans souci.</string>
+    <string name="perm_dialog_body">Les interrupteurs se trouvent dans les paramètres de votre téléphone. Activez-les pour que les téléchargements, les installations et les alertes de nouvelle version fonctionnent sans problème.</string>
     <string name="perm_install_title">Autoriser les sources inconnues</string>
     <string name="perm_install_summary">Laisse xManager installer les versions que vous téléchargez.</string>
     <string name="perm_battery_title">Optimisation de batterie</string>
     <string name="perm_battery_summary">Garde les longs téléchargements en cours quand votre écran est éteint.</string>
     <string name="perm_dialog_close">Fermer</string>
     <string name="perm_waiting">Attente de confirmation de votre téléphone.</string>
+    <string name="notification_channel_builds">Nouvelles compilations</string>
+    <string name="notification_channel_builds_summary">Alertes lorsqu\'une nouvelle compilation est ajoutée</string>
+    <string name="notification_new_build_title">Nouvelle compilation : %1$s</string>
+    <string name="notification_new_build_body">La version %1$s est maintenant disponible</string>
+    <string name="perm_notify_title">Autoriser les notifications</string>
+    <string name="perm_notify_summary">Permet à xManager de vous prévenir lorsqu\'une nouvelle version est ajoutée.</string>
 </resources>

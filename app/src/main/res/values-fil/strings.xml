@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Default</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Dynamic na kulay</string>
-    <string name="dynamic_color_summary">Gamitin ang kulay na ibinibigay ng device mo</string>
-    <string name="dynamic_color_needs_default">Available lang sa default na Emerald accent</string>
+    <string name="dynamic_color_summary">Gumagamit ng mga kulay mula sa iyong device. Pinapatay ang accent color habang naka-on ito.</string>
     <string name="accent_title">Accent na kulay</string>
-    <string name="accent_summary">Piliin ang accent color ng app. Ang Emerald lang ang may dynamic color.</string>
+    <string name="accent_summary">Piliin ang accent color ng app. Naka-save pa rin kahit naka-on ang dynamic color.</string>
     <string name="pure_black_title">Purong itim na tema</string>
     <string name="pure_black_summary">Gamitin ang purong itim na background sa dark theme</string>
     <string name="language_title">Wika</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Magpakita ng mensahe sa app kapag may bagong release.</string>
     <string name="updates_check_now">Mag-check ng update</string>
     <string name="updates_download_update">I-download ang update</string>
-    <string name="update_notifications_title">Notification ng update</string>
-    <string name="update_notifications_summary">Bigyan ka ng abiso kapag may bagong pagbabago sa app</string>
+    <string name="update_notifications_title">Mga notification sa bagong build</string>
+    <string name="update_notifications_summary">Makatanggap ng notification kapag may bagong build na naidagdag sa katalogo</string>
 
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Palitan ang source link ng catalogue ng app</string>
@@ -301,11 +300,17 @@
     <string name="install_auto_root">Kailangan ng root access</string>
     <string name="install_default_locked">Naka-on ang Itanong bawat beses, kaya hindi ginagamit ang default installer.</string>
     <string name="perm_dialog_title">Mga permission na kailangan ng xManager</string>
-    <string name="perm_dialog_body">May dalawang switch sa settings ng phone mo. I-on ang mga ito para walang aberya ang download at install.</string>
+    <string name="perm_dialog_body">Nasa Settings ng iyong telepono ang mga switch. I-on ang mga ito para gumana nang maayos ang mga download, install, at alerto sa bagong build.</string>
     <string name="perm_install_title">Payagan ang unknown sources</string>
     <string name="perm_install_summary">Pinapayagan ang xManager na i-install ang mga build na dina-download mo.</string>
     <string name="perm_battery_title">Battery optimization</string>
     <string name="perm_battery_summary">Pinapatuloy ang mahahabang download kahit nakapatay ang screen.</string>
     <string name="perm_dialog_close">Isara</string>
     <string name="perm_waiting">Naghihintay ng confirmation mula sa phone mo.</string>
+    <string name="notification_channel_builds">Mga bagong build</string>
+    <string name="notification_channel_builds_summary">Mga alerto kapag may bagong build na naidagdag</string>
+    <string name="notification_new_build_title">Bagong build: %1$s</string>
+    <string name="notification_new_build_body">Available na ang bersyon %1$s</string>
+    <string name="perm_notify_title">Payagan ang mga notification</string>
+    <string name="perm_notify_summary">Pinapayagan ang xManager na ipaalam sa iyo kapag may bagong build.</string>
 </resources>

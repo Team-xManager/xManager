@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">ברירת מחדל</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">צבעים דינמיים</string>
-    <string name="dynamic_color_summary">השתמשו בצבעים שהמכשיר מספק</string>
-    <string name="dynamic_color_needs_default">זמין רק עם צבע ההדגשה הברירת-מחדל אזמרגד</string>
+    <string name="dynamic_color_summary">השתמשו בצבעים שהמכשיר מספק. מכבה את צבע ההדגשה כל עוד הוא פעיל.</string>
     <string name="accent_title">צבע הדגשה</string>
-    <string name="accent_summary">בחרו את צבע ההדגשה של האפליקציה. אזמרגד משאיר את הצבעים הדינמיים זמינים.</string>
+    <string name="accent_summary">בחרו את צבע ההדגשה של האפליקציה. נשמר גם כשהצבעים הדינמיים פעילים.</string>
     <string name="pure_black_title">ערכת נושא שחור מוחלט</string>
     <string name="pure_black_summary">השתמשו ברקע שחור מוחלט בערכת הנושא הכהה</string>
     <string name="language_title">שפה</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">הצג הודעה בתוך האפליקציה כשהגרסה האחרונה משתנה.</string>
     <string name="updates_check_now">בדוק עדכונים</string>
     <string name="updates_download_update">הורד עדכון</string>
-    <string name="update_notifications_title">התראות עדכון</string>
-    <string name="update_notifications_summary">קבלו התראה כשמופיעים שינויים חדשים באפליקציה</string>
+    <string name="update_notifications_title">התראות על בילדים חדשים</string>
+    <string name="update_notifications_summary">קבלו התראה כשבילד חדש נוסף לקטלוג</string>
 
     <string name="backend_title">שרת</string>
     <string name="backend_summary">שנו את קישור המקור של קטלוג האפליקציות</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">דורש גישת root</string>
     <string name="install_default_locked">האפשרות שאל כל פעם פעילה, ולכן לא משתמשים במתקין ברירת המחדל.</string>
     <string name="perm_dialog_title">הרשאות ש xManager צריך</string>
-    <string name="perm_dialog_body">שני מתגים נמצאים בהגדרות הטלפון. הפעל אותם כדי שההורדות וההתקנות יעבדו בלי תקלות.</string>
+    <string name="perm_dialog_body">המתגים נמצאים בהגדרות הטלפון. הפעילו אותם כדי שהורדות, התקנות והתראות על build חדש יעבדו בלי תקלות.</string>
     <string name="perm_install_title">אפשר מקורות לא ידועים</string>
     <string name="perm_install_summary">מאפשר ל xManager להתקין את הגרסאות שהורדת.</string>
     <string name="perm_battery_title">אופטימיזציית סוללה</string>
     <string name="perm_battery_summary">שומר שהורדות ארוכות ימשיכו גם כשהמסך כבוי.</string>
     <string name="perm_dialog_close">סגור</string>
     <string name="perm_waiting">מחכה שהטלפון יאשר.</string>
+    <string name="notification_channel_builds">בילדים חדשים</string>
+    <string name="notification_channel_builds_summary">התראה כשנוסף בילד חדש</string>
+    <string name="notification_new_build_title">בילד חדש: %1$s</string>
+    <string name="notification_new_build_body">גרסה %1$s זמינה כעת</string>
+    <string name="perm_notify_title">אפשר התראות</string>
+    <string name="perm_notify_summary">מאפשר ל-xManager ליידע אתכם כשמתווסף build חדש.</string>
 </resources>

@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Standard</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Dynamesch Faarwen</string>
-    <string name="dynamic_color_summary">Faarwe vun dengem Apparat benotzen</string>
-    <string name="dynamic_color_needs_default">Nëmmen mat dem Standard-Akzent Smaragd verfügbar</string>
+    <string name="dynamic_color_summary">Benotz d\'Faarwen, déi däin Apparat liwwert. Schalt d\'Akzentfaarf aus, soulaang et un ass.</string>
     <string name="accent_title">Akzentfaarf</string>
-    <string name="accent_summary">Wiel d\'Akzentfaarf vun der App. Smaragd behält dynamesch Faarwen disponibel.</string>
+    <string name="accent_summary">Wiel d\'Akzentfaarf vun der App. Gëtt och gespäichert, wann déi dynamesch Faarwen un sinn.</string>
     <string name="pure_black_title">Rein schwaarzt Thema</string>
     <string name="pure_black_summary">Rein schwaarz Hannergrënn am dunkelen Thema benotzen</string>
     <string name="language_title">Sprooch</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Eng Meldung an der App weisen, wann déi neist Release ännert.</string>
     <string name="updates_check_now">No Updates sichen</string>
     <string name="updates_download_update">Update eroflueden</string>
-    <string name="update_notifications_title">Update-Notifikatiounen</string>
-    <string name="update_notifications_summary">Eng Notifikatioun kréien, wann nei Ännerungen an der App erschéngen</string>
+    <string name="update_notifications_title">Notifikatioune fir nei Builds</string>
+    <string name="update_notifications_summary">Eng Notifikatioun kréien, wann en neie Build an de Katalog bäikënnt</string>
 
     <string name="backend_title">Backend</string>
     <string name="backend_summary">De Quell-Link vum App-Katalog änneren</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">Root-Zougang néideg</string>
     <string name="install_default_locked">D\'Optioun All Kéier froen ass un, dofir gëtt den Standard-Installer net benotzt.</string>
     <string name="perm_dialog_title">Permissiounen, déi xManager brauch</string>
-    <string name="perm_dialog_body">Zwee Schalteren an den Astellunge vum Telefon. Schalt se un, sou datt Downloads an Installatiounen ouni Problemer funktionéieren.</string>
+    <string name="perm_dialog_body">D\'Schalter sinn an den Astellunge vun däinem Telefon. Schalt se an, sou datt Downloads, Installatiounen an Hinweise fir nei Builds ouni Problemer funktionéieren.</string>
     <string name="perm_install_title">Onbekannt Quellen erlaben</string>
     <string name="perm_install_summary">Léisst xManager déi erofgeluede Builds installéieren.</string>
     <string name="perm_battery_title">Batterie-Optimiséierung</string>
     <string name="perm_battery_summary">Hält laang Downloads am Gaang, wann den Écran aus ass.</string>
     <string name="perm_dialog_close">Zoumaachen</string>
     <string name="perm_waiting">Waard op d\'Bestätegung vum Telefon.</string>
+    <string name="notification_channel_builds">Nei Builds</string>
+    <string name="notification_channel_builds_summary">Alert wann en neie Build dobäikënnt</string>
+    <string name="notification_new_build_title">Neie Build: %1$s</string>
+    <string name="notification_new_build_body">Versioun %1$s ass elo disponibel</string>
+    <string name="perm_notify_title">Notifikatioune erlaaben</string>
+    <string name="perm_notify_summary">Erlaabt et xManager, dir ze soen, wann en neie Build derbäi kënnt.</string>
 </resources>

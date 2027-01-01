@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Alapértelmezett</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Dinamikus színek</string>
-    <string name="dynamic_color_summary">Az eszközöd által kínált színek használata</string>
-    <string name="dynamic_color_needs_default">Csak az alapértelmezett smaragd kiemelőszínnel érhető el</string>
+    <string name="dynamic_color_summary">A készüléked által biztosított színeket használja. Bekapcsolva kikapcsolja a kiemelőszínt.</string>
     <string name="accent_title">Kiemelőszín</string>
-    <string name="accent_summary">Válaszd ki az app kiemelőszínét. A smaragd megtartja a dinamikus színeket.</string>
+    <string name="accent_summary">Válaszd ki az alkalmazás kiemelőszínét. A dinamikus színek bekapcsolása közben is megjegyzi.</string>
     <string name="pure_black_title">Teljesen fekete téma</string>
     <string name="pure_black_summary">Teljesen fekete háttér használata a sötét témában</string>
     <string name="language_title">Nyelv</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Üzenet megjelenítése az appban, amikor a legújabb kiadás változik.</string>
     <string name="updates_check_now">Frissítések keresése</string>
     <string name="updates_download_update">Frissítés letöltése</string>
-    <string name="update_notifications_title">Frissítési értesítések</string>
-    <string name="update_notifications_summary">Értesítés, amikor új változások jelennek meg az appban</string>
+    <string name="update_notifications_title">Értesítés új buildekről</string>
+    <string name="update_notifications_summary">Kapj értesítést, ha új build kerül a katalógusba</string>
 
     <string name="backend_title">Háttérrendszer</string>
     <string name="backend_summary">Az appkatalógus forráslinkjének módosítása</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">root hozzáférés szükséges</string>
     <string name="install_default_locked">A „Mindig rákérdez” be van kapcsolva, ezért nem az alapértelmezett telepítőt használja.</string>
     <string name="perm_dialog_title">Az xManager engedélyei</string>
-    <string name="perm_dialog_body">Két kapcsoló található a telefon beállításaiban. Kapcsold be őket, hogy a letöltések és a telepítések zökkenőmentesen működjenek.</string>
+    <string name="perm_dialog_body">A kapcsolók a telefonod beállításaiban vannak. Kapcsold be őket, hogy a letöltések, a telepítések és az új buildek értesítései gördülékenyen működjenek.</string>
     <string name="perm_install_title">Ismeretlen források engedélyezése</string>
     <string name="perm_install_summary">Engedi, hogy az xManager telepítse a letöltött buildeket.</string>
     <string name="perm_battery_title">Akkumulátor-optimalizálás</string>
     <string name="perm_battery_summary">Életben tartja a hosszú letöltéseket, amikor a képernyő ki van kapcsolva.</string>
     <string name="perm_dialog_close">Bezárás</string>
     <string name="perm_waiting">Várunk a telefon megerősítésére.</string>
+    <string name="notification_channel_builds">Új buildek</string>
+    <string name="notification_channel_builds_summary">Figyelmeztetés új build hozzáadásakor</string>
+    <string name="notification_new_build_title">Új build: %1$s</string>
+    <string name="notification_new_build_body">A %1$s verzió már elérhető</string>
+    <string name="perm_notify_title">Értesítések engedélyezése</string>
+    <string name="perm_notify_summary">Lehetővé teszi, hogy az xManager jelezze, ha új build kerül fel.</string>
 </resources>

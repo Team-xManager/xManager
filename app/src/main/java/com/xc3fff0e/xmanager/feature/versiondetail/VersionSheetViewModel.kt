@@ -85,9 +85,13 @@ class VersionSheetViewModel @Inject constructor(
     }
 
     fun open(id: String, channel: ReleaseChannel = ReleaseChannel.STABLE) {
-        if (id == appId && _uiState.value.app != null && this.channel == channel) return
+        val same = id == appId && _uiState.value.app != null && this.channel == channel
         appId = id
         this.channel = channel
+        if (same) {
+            load(keepSelection = true)
+            return
+        }
         _uiState.update { VersionSheetUiState() }
         load()
     }
@@ -129,16 +133,26 @@ class VersionSheetViewModel @Inject constructor(
         return downloads.enqueue(task)
     }
 
-    private fun load() {
+    private fun load(keepSelection: Boolean = false) {
         viewModelScope.launch {
             val app = catalogue.cached()?.apps?.firstOrNull { it.id == appId }
             if (app == null) {
                 _uiState.update { it.copy(app = null) }
                 return@launch
             }
-            val newest = app.versionsFor(channel).firstOrNull() ?: app.latestVersion
-            _uiState.update { it.copy(app = app, selected = newest) }
-            newest?.let(::checkLink)
+            val previous = _uiState.value.selected
+            val pool = app.versionsFor(channel)
+            val newest = pool.firstOrNull() ?: app.latestVersion
+            val kept = if (keepSelection && previous != null) {
+                pool.firstOrNull { it.id == previous.id }
+            } else {
+                null
+            }
+            val selected = kept ?: newest
+            val changed = selected?.id != previous?.id ||
+                selected?.downloadUrl != previous?.downloadUrl
+            _uiState.update { it.copy(app = app, selected = selected) }
+            if (selected != null && changed) checkLink(selected)
         }
     }
 

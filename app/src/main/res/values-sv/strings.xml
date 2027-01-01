@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Standard</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Dynamiska färger</string>
-    <string name="dynamic_color_summary">Använd färger som din enhet tillhandahåller</string>
-    <string name="dynamic_color_needs_default">Finns bara med standardaccenten smaragd</string>
+    <string name="dynamic_color_summary">Använd färger från din enhet. Stänger av accentfärgen medan detta är på.</string>
     <string name="accent_title">Accentfärg</string>
-    <string name="accent_summary">Välj appens accentfärg. Smaragd behåller dynamiska färger tillgängliga.</string>
+    <string name="accent_summary">Välj appens accentfärg. Sparas även medan dynamisk färg är på.</string>
     <string name="pure_black_title">Helt svart tema</string>
     <string name="pure_black_summary">Använd helt svarta bakgrunder i mörkt tema</string>
     <string name="language_title">Språk</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Visa ett meddelande i appen när den senaste utgåvan ändras.</string>
     <string name="updates_check_now">Sök efter uppdateringar</string>
     <string name="updates_download_update">Ladda ner uppdatering</string>
-    <string name="update_notifications_title">Uppdateringsnotiser</string>
-    <string name="update_notifications_summary">Få en notis när nya ändringar dyker upp i appen</string>
+    <string name="update_notifications_title">Aviseringar om nya byggen</string>
+    <string name="update_notifications_summary">Få en avisering när ett nytt bygge läggs till i katalogen</string>
 
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Ändra länken till appkatalogens källa</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">Kräver root-åtkomst</string>
     <string name="install_default_locked">Fråga varje gång är på, så standardinstalleraren används inte.</string>
     <string name="perm_dialog_title">Behörigheter som xManager behöver</string>
-    <string name="perm_dialog_body">Två reglage finns i telefonens inställningar. Slå på dem så att nedladdningar och installationer fungerar utan problem.</string>
+    <string name="perm_dialog_body">Reglagen finns i telefonens inställningar. Slå på dem så att nedladdningar, installationer och aviseringar om nya versioner fungerar utan problem.</string>
     <string name="perm_install_title">Tillåt okända källor</string>
     <string name="perm_install_summary">Låter xManager installera byggena du laddar ner.</string>
     <string name="perm_battery_title">Batterioptimering</string>
     <string name="perm_battery_summary">Håller långa nedladdningar igång medan skärmen är av.</string>
     <string name="perm_dialog_close">Stäng</string>
     <string name="perm_waiting">Väntar på att telefonen ska bekräfta.</string>
+    <string name="notification_channel_builds">Nya byggen</string>
+    <string name="notification_channel_builds_summary">Aviseringar när ett nytt bygge läggs till</string>
+    <string name="notification_new_build_title">Nytt bygge: %1$s</string>
+    <string name="notification_new_build_body">Version %1$s är nu tillgänglig</string>
+    <string name="perm_notify_title">Tillåt aviseringar</string>
+    <string name="perm_notify_summary">Låter xManager meddela dig när en ny version har lagts till.</string>
 </resources>

@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">По подразбиране</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Динамични цветове</string>
-    <string name="dynamic_color_summary">Използване на цветовете на твоето устройство</string>
-    <string name="dynamic_color_needs_default">Налично само със стандартния акцент Emerald</string>
+    <string name="dynamic_color_summary">Използвайте цветовете, предоставени от устройството. Изключва акцентния цвят, докато е включено.</string>
     <string name="accent_title">Акцентен цвят</string>
-    <string name="accent_summary">Избери акцентния цвят на приложението. Динамичните цветове остават налични само с Emerald.</string>
+    <string name="accent_summary">Изберете акцентния цвят на приложението. Запазва се дори когато динамичните цветове са включени.</string>
     <string name="pure_black_title">Чисто черна тема</string>
     <string name="pure_black_summary">Използване на чисто черен фон в тъмната тема</string>
     <string name="language_title">Език</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Показвай съобщение в приложението, когато се появи нов release.</string>
     <string name="updates_check_now">Провери за актуализации</string>
     <string name="updates_download_update">Изтегли актуализацията</string>
-    <string name="update_notifications_title">Известия за актуализации</string>
-    <string name="update_notifications_summary">Получавай известия при нови промени в приложението</string>
+    <string name="update_notifications_title">Известия за нови версии</string>
+    <string name="update_notifications_summary">Получавайте известие, когато в каталога се добави нова версия</string>
 
     <string name="backend_title">Бекенд</string>
     <string name="backend_summary">Промени връзката към източника на каталога с приложения</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">Изисква root достъп</string>
     <string name="install_default_locked">„Питай всеки път“ е включено, затова инсталаторът по подразбиране не се използва.</string>
     <string name="perm_dialog_title">Разрешения, които xManager иска</string>
-    <string name="perm_dialog_body">Два превключвателя са в настройките на телефона ти. Включи ги, за да работят изтеглянията и инсталациите безпроблемно.</string>
+    <string name="perm_dialog_body">Превключвателите се намират в настройките на телефона. Включете ги, за да работят изтеглянията, инсталациите и известията за нови компилации без проблем.</string>
     <string name="perm_install_title">Разреши неизвестни източници</string>
     <string name="perm_install_summary">Позволява на xManager да инсталира изтеглените издания.</string>
     <string name="perm_battery_title">Оптимизация на батерията</string>
     <string name="perm_battery_summary">Пази дългите изтегляния да вървят, докато екранът е изключен.</string>
     <string name="perm_dialog_close">Затвори</string>
     <string name="perm_waiting">Изчакване телефонът ти да потвърди.</string>
+    <string name="notification_channel_builds">Нови версии</string>
+    <string name="notification_channel_builds_summary">Известия при добавяне на нова версия</string>
+    <string name="notification_new_build_title">Нова версия: %1$s</string>
+    <string name="notification_new_build_body">Версия %1$s вече е налична</string>
+    <string name="perm_notify_title">Разрешаване на известията</string>
+    <string name="perm_notify_summary">Позволява на xManager да ви уведомява, когато бъде добавена нова компилация.</string>
 </resources>

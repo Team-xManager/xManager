@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Προεπιλογή</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Δυναμικά χρώματα</string>
-    <string name="dynamic_color_summary">Χρήση των χρωμάτων που παρέχει η συσκευή σας</string>
-    <string name="dynamic_color_needs_default">Διαθέσιμο μόνο με την προεπιλεγμένη πράσινη τονισμένη απόχρωση</string>
+    <string name="dynamic_color_summary">Χρησιμοποιήστε τα χρώματα που παρέχει η συσκευή σας. Απενεργοποιεί το χρώμα έμφασης όσο είναι ενεργό.</string>
     <string name="accent_title">Χρώμα τονισμού</string>
-    <string name="accent_summary">Επιλέξτε το χρώμα τονισμού της εφαρμογής. Το σμαραγδί διατηρεί διαθέσιμα τα δυναμικά χρώματα.</string>
+    <string name="accent_summary">Επιλέξτε το χρώμα έμφασης της εφαρμογής. Αποθηκεύεται ακόμα και όταν τα δυναμικά χρώματα είναι ενεργά.</string>
     <string name="pure_black_title">Θέμα απόλυτου μαύρου</string>
     <string name="pure_black_summary">Χρήση φόντου απόλυτου μαύρου στο σκοτεινό θέμα</string>
     <string name="language_title">Γλώσσα</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Εμφάνιση μηνύματος μέσα στην εφαρμογή όταν αλλάζει η τελευταία έκδοση.</string>
     <string name="updates_check_now">Έλεγχος για ενημερώσεις</string>
     <string name="updates_download_update">Λήψη ενημέρωσης</string>
-    <string name="update_notifications_title">Ειδοποιήσεις ενημερώσεων</string>
-    <string name="update_notifications_summary">Ειδοποίηση όταν εμφανίζονται νέες αλλαγές στην εφαρμογή</string>
+    <string name="update_notifications_title">Ειδοποιήσεις νέων εκδόσεων</string>
+    <string name="update_notifications_summary">Λάβετε ειδοποίηση όταν προστίθεται νέα έκδοση στον κατάλογο</string>
 
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Αλλαγή του συνδέσμου πηγής του καταλόγου εφαρμογών</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">Απαιτεί πρόσβαση root</string>
     <string name="install_default_locked">Το «Ερώτηση κάθε φορά» είναι ενεργό, οπότε δεν χρησιμοποιείται ο προεπιλεγμένος εγκαταστάτης.</string>
     <string name="perm_dialog_title">Άδειες που χρειάζεται το xManager</string>
-    <string name="perm_dialog_body">Δύο διακόπτες βρίσκονται στις ρυθμίσεις του τηλεφώνου σου. Άναψέ τους για να δουλεύουν οι λήψεις και οι εγκαταστάσεις χωρίς προβλήματα.</string>
+    <string name="perm_dialog_body">Οι διακόπτες βρίσκονται στις ρυθμίσεις του τηλεφώνου σας. Ενεργοποιήστε τους για να λειτουργούν ομαλά οι λήψεις, οι εγκαταστάσεις και οι ειδοποιήσεις για νέα builds.</string>
     <string name="perm_install_title">Να επιτρέπονται άγνωστες πηγές</string>
     <string name="perm_install_summary">Επιτρέπει στο xManager να εγκαθιστά τις εκδόσεις που κατεβάζεις.</string>
     <string name="perm_battery_title">Βελτιστοποίηση μπαταρίας</string>
     <string name="perm_battery_summary">Κρατά τις μεγάλες λήψεις ζωντανές όσο η οθόνη είναι κλειστή.</string>
     <string name="perm_dialog_close">Κλείσιμο</string>
     <string name="perm_waiting">Αναμονή επιβεβαίωσης από το τηλέφωνό σου.</string>
+    <string name="notification_channel_builds">Νέες εκδόσεις</string>
+    <string name="notification_channel_builds_summary">Ειδοποιήσεις όταν προστίθεται νέα έκδοση</string>
+    <string name="notification_new_build_title">Νέα έκδοση: %1$s</string>
+    <string name="notification_new_build_body">Η έκδοση %1$s είναι πλέον διαθέσιμη</string>
+    <string name="perm_notify_title">Να επιτρέπονται οι ειδοποιήσεις</string>
+    <string name="perm_notify_summary">Επιτρέπει στο xManager να σας ειδοποιεί όταν προστίθεται νέο build.</string>
 </resources>

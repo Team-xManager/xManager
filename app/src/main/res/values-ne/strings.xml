@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">पूर्वनिर्धारित</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">गतिशील रङ</string>
-    <string name="dynamic_color_summary">तपाईंको यन्त्रले दिने रङ प्रयोग गर्नुहोस्</string>
-    <string name="dynamic_color_needs_default">पूर्वनिर्धारित Emerald एक्सेन्टसँग मात्र उपलब्ध</string>
+    <string name="dynamic_color_summary">तपाईंको यन्त्रले दिने रङहरू प्रयोग गर्नुहोस्। यो सक्रिय हुँदा एक्सेन्ट रङ बन्द हुन्छ।</string>
     <string name="accent_title">एक्सेन्ट रङ</string>
-    <string name="accent_summary">एपको एक्सेन्ट रङ छान्नुहोस्। Emerald राख्दा गतिशील रङ उपलब्ध रहन्छ।</string>
+    <string name="accent_summary">एपको एक्सेन्ट रङ छान्नुहोस्। डाइनामिक रङ सक्रिय हुँदा पनि सुरक्षित रहन्छ।</string>
     <string name="pure_black_title">शुद्ध कालो थिम</string>
     <string name="pure_black_summary">अँध्यारो थिमका लागि शुद्ध कालो पृष्ठभूमि प्रयोग गर्नुहोस्</string>
     <string name="language_title">भाषा</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">नवीनतम रिलिज परिवर्तन भएमा एपभित्र सन्देश देखाउनुहोस्।</string>
     <string name="updates_check_now">अपडेट जाँच गर्नुहोस्</string>
     <string name="updates_download_update">अपडेट डाउनलोड गर्नुहोस्</string>
-    <string name="update_notifications_title">अपडेट सूचना</string>
-    <string name="update_notifications_summary">एपमा नयाँ परिवर्तन आएपछि जानकारी पाउनुहोस्</string>
+    <string name="update_notifications_title">नयाँ बिल्ड सूचनाहरू</string>
+    <string name="update_notifications_summary">क्याटलगमा नयाँ बिल्ड थपिँदा सूचना पाउनुहोस्</string>
 
     <string name="backend_title">ब्याकएन्ड</string>
     <string name="backend_summary">एप क्याटलग स्रोतको लिंक परिवर्तन गर्नुहोस्</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">root पहुँच आवश्यक</string>
     <string name="install_default_locked">हरेक पटक सोध्ने अन छ, त्यसैले पूर्वनिर्धारित इन्स्टलर प्रयोग हुँदैन।</string>
     <string name="perm_dialog_title">xManager लाई चाहिने अनुमति</string>
-    <string name="perm_dialog_body">फोनको सेटिङमा दुई स्विच छन्। डाउनलोड र इन्स्टल बिना अवरोध चल्न ती अन गर्नुहोस्।</string>
+    <string name="perm_dialog_body">यी स्विचहरू फोनको सेटिङमा हुन्छन्। डाउनलोड, इन्स्टल र नयाँ बिल्ड सूचनाहरू बिना अवरोध काम गर्न तिनीहरूलाई खोल्नुहोस्।</string>
     <string name="perm_install_title">अज्ञात स्रोतलाई अनुमति दिनुहोस्</string>
     <string name="perm_install_summary">तपाईंले डाउनलोड गरेका बिल्ड इन्स्टल गर्न xManager लाई अनुमति दिन्छ।</string>
     <string name="perm_battery_title">ब्याट्री अप्टिमाइजेसन</string>
     <string name="perm_battery_summary">स्क्रिन बन्द हुँदा पनि लामो डाउनलोड चलिरहन मद्दत गर्छ।</string>
     <string name="perm_dialog_close">बन्द गर्नुहोस्</string>
     <string name="perm_waiting">फोनले पुष्टि गर्ने प्रतीक्षामा छ।</string>
+    <string name="notification_channel_builds">नयाँ बिल्डहरू</string>
+    <string name="notification_channel_builds_summary">नयाँ बिल्ड थपिँदा सूचना</string>
+    <string name="notification_new_build_title">नयाँ बिल्ड: %1$s</string>
+    <string name="notification_new_build_body">संस्करण %1$s अब उपलब्ध छ</string>
+    <string name="perm_notify_title">सूचनाहरू अनुमति दिनुहोस्</string>
+    <string name="perm_notify_summary">नयाँ बिल्ड थपिँदा xManager ले तपाईंलाई जानकारी दिन सक्छ।</string>
 </resources>

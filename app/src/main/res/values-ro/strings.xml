@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Implicită</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Culori dinamice</string>
-    <string name="dynamic_color_summary">Folosește culorile oferite de dispozitivul tău</string>
-    <string name="dynamic_color_needs_default">Disponibilă doar cu accentul implicit smarald</string>
+    <string name="dynamic_color_summary">Folosește culorile oferite de dispozitiv. Dezactivează culoarea de accent cât timp este pornită.</string>
     <string name="accent_title">Culoare de accent</string>
-    <string name="accent_summary">Alege culoarea de accent a aplicației. Smaraldul păstrează culorile dinamice disponibile.</string>
+    <string name="accent_summary">Alege culoarea de accent a aplicației. Se salvează chiar și cât timp culoarea dinamică este pornită.</string>
     <string name="pure_black_title">Temă negru pur</string>
     <string name="pure_black_summary">Folosește fundaluri negru pur în tema întunecată</string>
     <string name="language_title">Limbă</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Afișează un mesaj în aplicație când se schimbă cea mai recentă versiune.</string>
     <string name="updates_check_now">Verifică actualizările</string>
     <string name="updates_download_update">Descarcă actualizarea</string>
-    <string name="update_notifications_title">Notificări de actualizare</string>
-    <string name="update_notifications_summary">Primești o notificare când apar modificări noi în aplicație</string>
+    <string name="update_notifications_title">Notificări pentru versiuni noi</string>
+    <string name="update_notifications_summary">Primește o notificare când se adaugă o versiune nouă în catalog</string>
 
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Schimbă linkul sursei catalogului de aplicații</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">Necesită acces root</string>
     <string name="install_default_locked">Opțiunea Întreabă de fiecare dată este activă, deci instalatorul implicit nu este folosit.</string>
     <string name="perm_dialog_title">Permisiuni de care xManager are nevoie</string>
-    <string name="perm_dialog_body">Două comutatoare se află în setările telefonului. Activează-le ca descărcările și instalările să funcționeze fără probleme.</string>
+    <string name="perm_dialog_body">Comutatoarele se află în setările telefonului. Activează-le pentru ca descărcările, instalările și alertele despre versiunile noi să funcționeze fără probleme.</string>
     <string name="perm_install_title">Permite surse necunoscute</string>
     <string name="perm_install_summary">Permite xManager să instaleze versiunile pe care le descarci.</string>
     <string name="perm_battery_title">Optimizarea bateriei</string>
     <string name="perm_battery_summary">Menține descărcările lungi active cât timp ecranul este stins.</string>
     <string name="perm_dialog_close">Închide</string>
     <string name="perm_waiting">Se așteaptă confirmarea telefonului.</string>
+    <string name="notification_channel_builds">Versiuni noi</string>
+    <string name="notification_channel_builds_summary">Alerte când se adaugă o versiune nouă</string>
+    <string name="notification_new_build_title">Versiune nouă: %1$s</string>
+    <string name="notification_new_build_body">Versiunea %1$s este acum disponibilă</string>
+    <string name="perm_notify_title">Permite notificările</string>
+    <string name="perm_notify_summary">Permite xManager să te anunțe când este adăugată o versiune nouă.</string>
 </resources>

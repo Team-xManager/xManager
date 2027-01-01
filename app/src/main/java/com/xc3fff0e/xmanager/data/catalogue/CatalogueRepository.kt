@@ -37,7 +37,7 @@ class CatalogueRepository @Inject constructor(
         var lastError: String? = null
 
         for (url in backends.candidateUrls()) {
-            when (val attempt = fetchFrom(url)) {
+            when (val attempt = fetchFrom(url, bust = forceRefresh)) {
                 is ApiResult.Success -> {
                     lastGood = attempt.data
                     return@withContext attempt
@@ -66,12 +66,19 @@ class CatalogueRepository @Inject constructor(
         cache.clear()
     }
 
-    private fun fetchFrom(url: String): ApiResult<Catalogue> {
+    private fun fetchFrom(url: String, bust: Boolean): ApiResult<Catalogue> {
         return try {
+            val target = if (bust) {
+                val separator = if (url.contains('?')) '&' else '?'
+                "$url${separator}_=${System.currentTimeMillis()}"
+            } else {
+                url
+            }
             val request = Request.Builder()
-                .url(url)
+                .url(target)
                 .header("Accept", "application/json")
-                .header("Cache-Control", "no-cache")
+                .header("Cache-Control", "no-cache, no-store")
+                .header("Pragma", "no-cache")
                 .header("User-Agent", USER_AGENT)
                 .build()
 

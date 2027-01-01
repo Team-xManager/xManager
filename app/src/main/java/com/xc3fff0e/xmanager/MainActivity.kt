@@ -15,6 +15,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.graphics.Color
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.xc3fff0e.xmanager.core.designsystem.XManagerTheme
@@ -58,10 +59,12 @@ class MainActivity : ComponentActivity() {
             val themeMode by settings.themeMode.collectAsStateWithLifecycle()
             val dynamicColor by settings.dynamicColor.collectAsStateWithLifecycle()
             val accent by settings.accent.collectAsStateWithLifecycle()
+            val customColor by settings.customColor.collectAsStateWithLifecycle()
 
             XManagerTheme(
                 themeMode = themeMode,
                 accent = accent,
+                customColor = Color(customColor),
                 dynamicColor = dynamicColor,
             ) {
                 var showIntro by rememberSaveable { mutableStateOf(true) }

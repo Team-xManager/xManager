@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">डीफॉल्ट</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">डायनॅमिक रंग</string>
-    <string name="dynamic_color_summary">तुमच्या डिव्हाइसने दिलेले रंग वापरा</string>
-    <string name="dynamic_color_needs_default">फक्त डीफॉल्ट Emerald अ‍ॅक्सेंटसह उपलब्ध</string>
+    <string name="dynamic_color_summary">तुमच्या डिव्हाइसने दिलेले रंग वापरा. ते सुरू असताना अॅक्सेंट रंग बंद होतो.</string>
     <string name="accent_title">अ‍ॅक्सेंट रंग</string>
-    <string name="accent_summary">अ‍ॅपचा अ‍ॅक्सेंट रंग निवडा. Emerald ठेवल्यास डायनॅमिक रंग उपलब्ध राहतो.</string>
+    <string name="accent_summary">अॅपचा अॅक्सेंट रंग निवडा. डायनॅमिक रंग सुरू असतानाही तो जतन केला जातो.</string>
     <string name="pure_black_title">शुद्ध काळी थीम</string>
     <string name="pure_black_summary">गडद थीमसाठी शुद्ध काळी पार्श्वभूमी वापरा</string>
     <string name="language_title">भाषा</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">नवीनतम रिलीज बदलल्यावर अ‍ॅपमध्ये संदेश दाखवा.</string>
     <string name="updates_check_now">अपडेट तपासा</string>
     <string name="updates_download_update">अपडेट डाउनलोड करा</string>
-    <string name="update_notifications_title">अपडेट सूचना</string>
-    <string name="update_notifications_summary">अ‍ॅपमध्ये नवीन बदल आल्यावर सूचना मिळवा</string>
+    <string name="update_notifications_title">नवीन बिल्ड सूचना</string>
+    <string name="update_notifications_summary">कॅटलॉगमध्ये नवीन बिल्ड जोडल्यावर सूचना मिळवा</string>
 
     <string name="backend_title">बॅकएंड</string>
     <string name="backend_summary">अ‍ॅप कॅटलॉग स्रोताची लिंक बदला</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">root प्रवेश आवश्यक</string>
     <string name="install_default_locked">प्रत्येक वेळी विचारा सुरू आहे, म्हणून डीफॉल्ट इन्स्टॉलर वापरला जात नाही.</string>
     <string name="perm_dialog_title">xManager ला लागणाऱ्या परवानग्या</string>
-    <string name="perm_dialog_body">फोनच्या सेटिंग्जमध्ये दोन स्विचेस आहेत. डाउनलोड आणि इन्स्टॉल अडवणूक न होता चालण्यासाठी ते सुरू करा.</string>
+    <string name="perm_dialog_body">हे स्विच तुमच्या फोनच्या सेटिंग्जमध्ये असतात. डाउनलोड, इन्स्टॉल आणि नवीन बिल्ड सूचना अडचणीशिवाय काम करण्यासाठी ते सुरू करा.</string>
     <string name="perm_install_title">अज्ञात स्रोतांना परवानगी द्या</string>
     <string name="perm_install_summary">तुम्ही डाउनलोड केलेले बिल्ड इन्स्टॉल करण्याची xManager ला परवानगी देते.</string>
     <string name="perm_battery_title">बॅटरी ऑप्टिमायझेशन</string>
     <string name="perm_battery_summary">स्क्रीन बंद असतानाही लांब डाउनलोड सुरू ठेवते.</string>
     <string name="perm_dialog_close">बंद करा</string>
     <string name="perm_waiting">फोन कन्फर्म करण्याची वाट पाहत आहे.</string>
+    <string name="notification_channel_builds">नवीन बिल्ड</string>
+    <string name="notification_channel_builds_summary">नवीन बिल्ड जोडल्यावर सूचना</string>
+    <string name="notification_new_build_title">नवीन बिल्ड: %1$s</string>
+    <string name="notification_new_build_body">आवृत्ती %1$s आता उपलब्ध आहे</string>
+    <string name="perm_notify_title">सूचना अनुमती द्या</string>
+    <string name="perm_notify_summary">नवीन बिल्ड जोडले जाते तेव्हा xManager तुम्हाला सांगू शकतो.</string>
 </resources>

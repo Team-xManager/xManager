@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">ডিফল্ট</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">ডাইনামিক রং</string>
-    <string name="dynamic_color_summary">আপনার ডিভাইসের দেওয়া রং ব্যবহার করুন</string>
-    <string name="dynamic_color_needs_default">শুধু ডিফল্ট Emerald অ্যাকসেন্টের সাথেই উপলব্ধ</string>
+    <string name="dynamic_color_summary">আপনার ডিভাইসের দেওয়া রং ব্যবহার করুন। এটি চালু থাকলে অ্যাকসেন্ট রং বন্ধ থাকে।</string>
     <string name="accent_title">অ্যাকসেন্ট রং</string>
-    <string name="accent_summary">অ্যাপের অ্যাকসেন্ট রং বেছে নিন। Emerald রাখলে ডাইনামিক রং উপলব্ধ থাকে।</string>
+    <string name="accent_summary">অ্যাপের অ্যাকসেন্ট রং বেছে নিন। ডায়নামিক রং চালু থাকলেও এটি সংরক্ষিত থাকে।</string>
     <string name="pure_black_title">নিখুঁত কালো থিম</string>
     <string name="pure_black_summary">গাঢ় থিমে নিখুঁত কালো ব্যাকগ্রাউন্ড ব্যবহার করুন</string>
     <string name="language_title">ভাষা</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">সর্বশেষ রিলিজ বদলালে অ্যাপের ভেতরে বার্তা দেখান।</string>
     <string name="updates_check_now">আপডেট যাচাই করুন</string>
     <string name="updates_download_update">আপডেট ডাউনলোড করুন</string>
-    <string name="update_notifications_title">আপডেট নোটিফিকেশন</string>
-    <string name="update_notifications_summary">অ্যাপে নতুন পরিবর্তন এলে জানিয়ে রাখুন</string>
+    <string name="update_notifications_title">নতুন বিল্ডের বিজ্ঞপ্তি</string>
+    <string name="update_notifications_summary">ক্যাটালগে নতুন বিল্ড যোগ হলে বিজ্ঞপ্তি পান</string>
 
     <string name="backend_title">ব্যাকএন্ড</string>
     <string name="backend_summary">অ্যাপ ক্যাটালগের সোর্স লিংক বদলান</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">root অ্যাক্সেস দরকার</string>
     <string name="install_default_locked">“প্রতিবার জিজ্ঞাসা” চালু আছে, তাই ডিফল্ট ইনস্টলার ব্যবহার হয় না।</string>
     <string name="perm_dialog_title">xManager যে অনুমতিগুলো চায়</string>
-    <string name="perm_dialog_body">আপনার ফোনের সেটিংসে দুটি সুইচ আছে। ডাউনলোড ও ইনস্টল ঠিকঠাক চলতে সেগুলো চালু করুন।</string>
+    <string name="perm_dialog_body">সুইচগুলো আপনার ফোনের সেটিংসে থাকে। ডাউনলোড, ইনস্টল ও নতুন বিল্ডের সতর্কতা নির্বিঘ্নে কাজ করতে এগুলো চালু করুন।</string>
     <string name="perm_install_title">অজানা উৎস অনুমোদন করুন</string>
     <string name="perm_install_summary">xManager-কে আপনার ডাউনলোড করা বিল্ড ইনস্টল করতে দেয়।</string>
     <string name="perm_battery_title">ব্যাটারি অপটিমাইজেশন</string>
     <string name="perm_battery_summary">স্ক্রিন বন্ধ থাকলেও লম্বা ডাউনলোড চলতে রাখে।</string>
     <string name="perm_dialog_close">বন্ধ করুন</string>
     <string name="perm_waiting">আপনার ফোনের নিশ্চিতকরণের অপেক্ষা।</string>
+    <string name="notification_channel_builds">নতুন বিল্ড</string>
+    <string name="notification_channel_builds_summary">নতুন বিল্ড যোগ হলে সতর্কতা</string>
+    <string name="notification_new_build_title">নতুন বিল্ড: %1$s</string>
+    <string name="notification_new_build_body">সংস্করণ %1$s এখন উপলব্ধ</string>
+    <string name="perm_notify_title">নোটিফিকেশন অনুমতি দিন</string>
+    <string name="perm_notify_summary">নতুন বিল্ড যোগ হলে xManager আপনাকে জানাতে পারে।</string>
 </resources>

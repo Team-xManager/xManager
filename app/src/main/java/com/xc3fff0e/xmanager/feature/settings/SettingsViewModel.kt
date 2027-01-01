@@ -13,6 +13,8 @@ import com.xc3fff0e.xmanager.data.github.GitHubContributor
 import com.xc3fff0e.xmanager.data.github.GitHubRepository
 import com.xc3fff0e.xmanager.data.install.ExternalInstallers
 import com.xc3fff0e.xmanager.data.install.InstallerApp
+import com.xc3fff0e.xmanager.data.notify.BuildNotifier
+import com.xc3fff0e.xmanager.data.notify.BuildWatchScheduler
 import com.xc3fff0e.xmanager.data.kofi.KoFiRepository
 import com.xc3fff0e.xmanager.data.settings.Accent
 import com.xc3fff0e.xmanager.data.settings.InstallMode
@@ -56,6 +58,7 @@ class SettingsViewModel @Inject constructor(
     val themeMode: StateFlow<ThemeMode> = settings.themeMode
     val dynamicColor: StateFlow<Boolean> = settings.dynamicColor
     val accent: StateFlow<Accent> = settings.accent
+    val customColor: StateFlow<Int> = settings.customColor
     val wifiOnly: StateFlow<Boolean> = settings.wifiOnly
     val language: StateFlow<String> = settings.language
     val homeSort: StateFlow<SortOrder> = settings.homeSort
@@ -101,6 +104,8 @@ class SettingsViewModel @Inject constructor(
 
     fun setAccent(accent: Accent) = settings.setAccent(accent)
 
+    fun setCustomColor(color: Int) = settings.setCustomColor(color)
+
     fun setWifiOnly(enabled: Boolean) = settings.setWifiOnly(enabled)
 
     fun setLanguage(tag: String) = settings.setLanguage(tag)
@@ -111,7 +116,16 @@ class SettingsViewModel @Inject constructor(
 
     fun setDownloadSort(order: SortOrder) = settings.setDownloadSort(order)
 
-    fun setUpdateNotifications(enabled: Boolean) = settings.setUpdateNotifications(enabled)
+    fun setUpdateNotifications(enabled: Boolean) {
+        settings.setUpdateNotifications(enabled)
+        if (enabled) {
+            BuildWatchScheduler.enable(context)
+        } else {
+            BuildWatchScheduler.disable(context)
+        }
+    }
+
+    fun notificationsAllowed(): Boolean = BuildNotifier.canNotify(context)
 
     fun setLaunchCheck(enabled: Boolean) = settings.setLaunchCheck(enabled)
 

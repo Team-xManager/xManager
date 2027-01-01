@@ -1,7 +1,10 @@
 package com.xc3fff0e.xmanager.core.designsystem
 
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.toArgb
 import com.xc3fff0e.xmanager.data.settings.Accent
+import kotlin.math.max
+import kotlin.math.min
 
 object XManagerColors {
     val Emerald = Color(0xFF10B981)
@@ -76,25 +79,40 @@ val Accent.palette: AccentPalette
             containerDark = Color(0xFF3A2110),
             containerLight = Color(0xFFFFEDD5),
         )
-        Accent.AMBER -> AccentPalette(
-            primary = Color(0xFFF59E0B),
-            bright = Color(0xFFFBBF24),
-            dim = Color(0xFFB45309),
-            containerDark = Color(0xFF3A2A0C),
-            containerLight = Color(0xFFFEF3C7),
-        )
-        Accent.RED -> AccentPalette(
-            primary = Color(0xFFEF4444),
-            bright = Color(0xFFF87171),
-            dim = Color(0xFFB91C1C),
-            containerDark = Color(0xFF3B1414),
-            containerLight = Color(0xFFFEE2E2),
-        )
-        Accent.CYAN -> AccentPalette(
-            primary = Color(0xFF06B6D4),
-            bright = Color(0xFF22D3EE),
-            dim = Color(0xFF0E7490),
-            containerDark = Color(0xFF0F2F38),
-            containerLight = Color(0xFFCFFAFE),
-        )
+        Accent.CUSTOM -> Accent.EMERALD.palette
     }
+
+fun accentPalette(accent: Accent, custom: Color): AccentPalette =
+    if (accent == Accent.CUSTOM) customPalette(custom) else accent.palette
+
+fun customPalette(base: Color): AccentPalette {
+    val hsv = FloatArray(3)
+    android.graphics.Color.colorToHSV(base.toArgb(), hsv)
+    val hue = hsv[0]
+    val sat = hsv[1]
+    val value = hsv[2]
+    val primary = Color(android.graphics.Color.HSVToColor(floatArrayOf(hue, sat, value)))
+    val bright = Color(
+        android.graphics.Color.HSVToColor(
+            floatArrayOf(hue, sat * 0.85f, min(1f, value + 0.12f)),
+        ),
+    )
+    val dim = Color(
+        android.graphics.Color.HSVToColor(
+            floatArrayOf(hue, min(1f, sat * 1.05f), max(0.2f, value * 0.74f)),
+        ),
+    )
+    return AccentPalette(
+        primary = primary,
+        bright = bright,
+        dim = dim,
+        containerDark = blend(primary, XManagerColors.Graphite950, 0.22f),
+        containerLight = blend(primary, XManagerColors.PaperElevated, 0.16f),
+    )
+}
+
+private fun blend(over: Color, under: Color, amount: Float): Color = Color(
+    red = under.red + (over.red - under.red) * amount,
+    green = under.green + (over.green - under.green) * amount,
+    blue = under.blue + (over.blue - under.blue) * amount,
+)

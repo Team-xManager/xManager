@@ -5,6 +5,8 @@ import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.widget.Toast
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.AnimatedContentTransitionScope
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.animateDpAsState
@@ -60,6 +62,7 @@ import com.xc3fff0e.xmanager.feature.settings.SettingsScreen
 import com.xc3fff0e.xmanager.core.util.Links
 import com.xc3fff0e.xmanager.core.util.LocalLinkOpener
 import com.xc3fff0e.xmanager.feature.browser.WebScreen
+import com.xc3fff0e.xmanager.data.permissions.AppPermission
 import com.xc3fff0e.xmanager.feature.permissions.PermissionsDialog
 import com.xc3fff0e.xmanager.feature.permissions.PermissionsViewModel
 import com.xc3fff0e.xmanager.feature.update.UpdateDialog
@@ -91,6 +94,20 @@ fun XManagerNavHost() {
     val lifecycleOwner = LocalLifecycleOwner.current
     val permissionsViewModel: PermissionsViewModel = hiltViewModel()
     val permissionsState by permissionsViewModel.state.collectAsStateWithLifecycle()
+    val notificationPermission = rememberLauncherForActivityResult(
+        ActivityResultContracts.RequestPermission(),
+    ) { granted ->
+        permissionsViewModel.markWaiting(AppPermission.NOTIFICATIONS)
+        permissionsViewModel.refresh()
+        if (granted) permissionsViewModel.onNotificationsGranted()
+    }
+    val onPermissionToggle: (AppPermission) -> Unit = { permission ->
+        if (permission == AppPermission.NOTIFICATIONS && permissionsViewModel.needsRuntimeRequest(permission)) {
+            notificationPermission.launch(android.Manifest.permission.POST_NOTIFICATIONS)
+        } else {
+            permissionsViewModel.toggle(permission)
+        }
+    }
 
     DisposableEffect(lifecycleOwner) {
         val observer = LifecycleEventObserver { _, event ->
@@ -237,7 +254,7 @@ fun XManagerNavHost() {
 
     PermissionsDialog(
         state = permissionsState,
-        onToggle = permissionsViewModel::toggle,
+        onToggle = onPermissionToggle,
         onDismiss = permissionsViewModel::dismiss,
     )
 

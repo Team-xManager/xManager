@@ -1,10 +1,14 @@
 package com.xc3fff0e.xmanager.feature.permissions
 
+import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.xc3fff0e.xmanager.data.notify.BuildWatchScheduler
 import com.xc3fff0e.xmanager.data.permissions.AppPermission
 import com.xc3fff0e.xmanager.data.permissions.AppPermissions
+import com.xc3fff0e.xmanager.data.settings.SettingsRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
+import dagger.hilt.android.qualifiers.ApplicationContext
 import javax.inject.Inject
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -20,6 +24,8 @@ data class PermissionsUiState(
 @HiltViewModel
 class PermissionsViewModel @Inject constructor(
     private val permissions: AppPermissions,
+    private val settings: SettingsRepository,
+    @ApplicationContext private val appContext: Context,
 ) : ViewModel() {
 
     private val _state = MutableStateFlow(PermissionsUiState())
@@ -52,6 +58,17 @@ class PermissionsViewModel @Inject constructor(
         if (permissions.openSettings(permission)) {
             _state.update { it.copy(waitingFor = permission) }
         }
+    }
+
+    fun needsRuntimeRequest(permission: AppPermission): Boolean =
+        permissions.needsRuntimeRequest(permission)
+
+    fun markWaiting(permission: AppPermission) {
+        _state.update { it.copy(waitingFor = permission) }
+    }
+
+    fun onNotificationsGranted() {
+        if (settings.notificationsWanted()) BuildWatchScheduler.enable(appContext)
     }
 
     fun dismiss() {

@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">پیش‌فرض</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">رنگ پویا</string>
-    <string name="dynamic_color_summary">استفاده از رنگ‌های ارائه‌شده توسط دستگاه شما</string>
-    <string name="dynamic_color_needs_default">فقط با رنگ تأکید پیش‌فرض زمردی در دسترس است</string>
+    <string name="dynamic_color_summary">از رنگ‌های دستگاه شما استفاده می‌کند. تا وقتی روشن است، رنگ تأکیدی خاموش می‌شود.</string>
     <string name="accent_title">رنگ تأکید</string>
-    <string name="accent_summary">رنگ تأکید اپ را انتخاب کنید. زمردی، رنگ پویا را در دسترس نگه می‌دارد.</string>
+    <string name="accent_summary">رنگ تأکیدی برنامه را انتخاب کنید. حتی وقتی رنگ پویا روشن است هم ذخیره می‌شود.</string>
     <string name="pure_black_title">پوستهٔ سیاه مطلق</string>
     <string name="pure_black_summary">استفاده از پس‌زمینهٔ سیاه مطلق برای پوستهٔ تیره</string>
     <string name="language_title">زبان</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">وقتی آخرین انتشار تغییر کرد، پیامی درون اپ نمایش داده شود.</string>
     <string name="updates_check_now">بررسی به‌روزرسانی‌ها</string>
     <string name="updates_download_update">دانلود به‌روزرسانی</string>
-    <string name="update_notifications_title">اعلان‌های به‌روزرسانی</string>
-    <string name="update_notifications_summary">وقتی تغییرات تازه در اپ ظاهر شد، مطلع شوید</string>
+    <string name="update_notifications_title">اعلان‌های نسخه جدید</string>
+    <string name="update_notifications_summary">با افزوده شدن نسخه جدید به فهرست، اعلان دریافت کنید</string>
 
     <string name="backend_title">بک‌اند</string>
     <string name="backend_summary">تغییر پیوند منبع کاتالوگ اپ</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">به دسترسی root نیاز دارد</string>
     <string name="install_default_locked">«هر بار بپرس» روشن است، پس نصب‌کننده پیش‌فرض استفاده نمی‌شود.</string>
     <string name="perm_dialog_title">دسترسی‌هایی که xManager لازم دارد</string>
-    <string name="perm_dialog_body">دو کلید در تنظیمات گوشی شما هست. روشنشان کنید تا دانلود و نصب بی‌مشکل انجام شود.</string>
+    <string name="perm_dialog_body">کلیدها در تنظیمات گوشی شما هستند. آن‌ها را روشن کنید تا دانلودها، نصب‌ها و هشدارهای ساخت جدید بدون مشکل کار کنند.</string>
     <string name="perm_install_title">اجازه دادن به منابع ناشناس</string>
     <string name="perm_install_summary">می‌گذارد xManager بیلدهایی را که دانلود می‌کنید نصب کند.</string>
     <string name="perm_battery_title">بهینه‌سازی باتری</string>
     <string name="perm_battery_summary">دانلودهای طولانی را وقتی صفحه خاموش است ادامه می‌دهد.</string>
     <string name="perm_dialog_close">بستن</string>
     <string name="perm_waiting">منتظر تأیید گوشی شما.</string>
+    <string name="notification_channel_builds">نسخه‌های جدید</string>
+    <string name="notification_channel_builds_summary">هشدار هنگام افزوده شدن نسخه جدید</string>
+    <string name="notification_new_build_title">نسخه جدید: %1$s</string>
+    <string name="notification_new_build_body">نسخه %1$s اکنون در دسترس است</string>
+    <string name="perm_notify_title">اجازه دادن به اعلان‌ها</string>
+    <string name="perm_notify_summary">به xManager اجازه می‌دهد وقتی ساخت جدیدی اضافه می‌شود به شما اطلاع دهد.</string>
 </resources>

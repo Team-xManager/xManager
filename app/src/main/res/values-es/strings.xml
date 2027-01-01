@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Predeterminado</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Color dinámico</string>
-    <string name="dynamic_color_summary">Usar los colores que ofrece tu dispositivo</string>
-    <string name="dynamic_color_needs_default">Solo disponible con el acento esmeralda predeterminado</string>
+    <string name="dynamic_color_summary">Usa los colores de tu dispositivo. Desactiva el color de acento mientras está activado.</string>
     <string name="accent_title">Color de acento</string>
-    <string name="accent_summary">Elige el color de acento de la app. Esmeralda mantiene disponible el color dinámico.</string>
+    <string name="accent_summary">Elige el color de acento de la app. Se guarda aunque el color dinámico esté activado.</string>
     <string name="pure_black_title">Tema negro puro</string>
     <string name="pure_black_summary">Usar fondos negros puros en el tema oscuro</string>
     <string name="language_title">Idioma</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Mostrar un mensaje dentro de la app cuando cambie la última versión.</string>
     <string name="updates_check_now">Buscar actualizaciones</string>
     <string name="updates_download_update">Descargar actualización</string>
-    <string name="update_notifications_title">Notificaciones de actualización</string>
-    <string name="update_notifications_summary">Recibir avisos cuando haya cambios nuevos en la app</string>
+    <string name="update_notifications_title">Notificaciones de nuevas compilaciones</string>
+    <string name="update_notifications_summary">Recibe una notificación cuando se añada una nueva compilación al catálogo</string>
 
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Cambiar el enlace de origen del catálogo</string>
@@ -301,11 +300,17 @@
     <string name="install_auto_root">Requiere acceso root</string>
     <string name="install_default_locked">Preguntar cada vez está activado, así que no se usa el instalador predeterminado.</string>
     <string name="perm_dialog_title">Permisos que xManager necesita</string>
-    <string name="perm_dialog_body">Hay dos interruptores en los ajustes de tu teléfono. Actívalos para que las descargas e instalaciones funcionen sin problemas.</string>
+    <string name="perm_dialog_body">Los interruptores están en los ajustes de tu teléfono. Actívalos para que las descargas, las instalaciones y los avisos de nuevas compilaciones funcionen sin problemas.</string>
     <string name="perm_install_title">Permitir orígenes desconocidos</string>
     <string name="perm_install_summary">Permite que xManager instale las compilaciones que descargas.</string>
     <string name="perm_battery_title">Optimización de batería</string>
     <string name="perm_battery_summary">Mantiene las descargas largas activas con la pantalla apagada.</string>
     <string name="perm_dialog_close">Cerrar</string>
     <string name="perm_waiting">Esperando a que tu teléfono confirme.</string>
+    <string name="notification_channel_builds">Nuevas compilaciones</string>
+    <string name="notification_channel_builds_summary">Avisos cuando se añade una nueva compilación</string>
+    <string name="notification_new_build_title">Nueva compilación: %1$s</string>
+    <string name="notification_new_build_body">La versión %1$s ya está disponible</string>
+    <string name="perm_notify_title">Permitir notificaciones</string>
+    <string name="perm_notify_summary">Permite que xManager te avise cuando se añada una nueva compilación.</string>
 </resources>

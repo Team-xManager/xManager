@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">පෙරනිමිය</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">ගතික වර්ණ</string>
-    <string name="dynamic_color_summary">ඔබේ උපාංගය දෙන වර්ණ භාවිත කරන්න</string>
-    <string name="dynamic_color_needs_default">පෙරනිමි Emerald උද්දීපනය සමඟ පමණක් ලබා ගත හැක</string>
+    <string name="dynamic_color_summary">ඔබේ උපාංගය සපයන වර්ණ භාවිත කරන්න. මෙය ක්‍රියාත්මක වන විට තේමා වර්ණය අක්‍රිය වේ.</string>
     <string name="accent_title">උද්දීපන වර්ණය</string>
-    <string name="accent_summary">යෙදුමේ උද්දීපන වර්ණය තෝරන්න. Emerald තැබුවහොත් ගතික වර්ණය ලබා ගත හැක.</string>
+    <string name="accent_summary">යෙදුමේ තේමා වර්ණය තෝරන්න. ගතික වර්ණය ක්‍රියාත්මක වන විටද එය සුරැකේ.</string>
     <string name="pure_black_title">පිරිසිදු කළු තේමාව</string>
     <string name="pure_black_summary">අඳුරු තේමාව සඳහා පිරිසිදු කළු පසුබිම් භාවිත කරන්න</string>
     <string name="language_title">භාෂාව</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">නවතම නිකුතුව වෙනස් වූ විට යෙදුම තුළ පණිවිඩයක් පෙන්වන්න.</string>
     <string name="updates_check_now">යාවත්කාලීන පරීක්ෂා කරන්න</string>
     <string name="updates_download_update">යාවත්කාලීනය බාගන්න</string>
-    <string name="update_notifications_title">යාවත්කාලීන දැනුම්දීම්</string>
-    <string name="update_notifications_summary">යෙදුමේ නව වෙනස්කම් ඇති වූ විට දැනුම් දෙන්න</string>
+    <string name="update_notifications_title">නව ගොඩනැගීම් දැනුම්දීම්</string>
+    <string name="update_notifications_summary">නව ගොඩනැගීමක් නාමාවලියට එකතු වූ විට දැනුම්දීමක් ලබා ගන්න</string>
 
     <string name="backend_title">පසුබිම</string>
     <string name="backend_summary">යෙදුම් නාමාවලි මූලාශ්‍ර සබැඳිය වෙනස් කරන්න</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">root ප්‍රවේශය අවශ්‍යයි</string>
     <string name="install_default_locked">සෑම විටම අසන්න සක්‍රීය නිසා පෙරනිමි ස්ථාපකය භාවිත නොවේ.</string>
     <string name="perm_dialog_title">xManager ට අවශ්‍ය අවසර</string>
-    <string name="perm_dialog_body">ස්විච් දෙකක් ඔබේ දුරකථනයේ සැකසුම් තුළ ඇත. බාගැනීම් සහ ස්ථාපන ගැටලුවකින් තොරව ක්‍රියා කිරීමට ඒවා සක්‍රීය කරන්න.</string>
+    <string name="perm_dialog_body">මෙම ස්විච් ඔබේ දුරකථනයේ සැකසුම් තුළ පිහිටා ඇත. බාගැනීම්, ස්ථාපනයන් සහ නව build දැනුම්දීම් නිසි ලෙස ක්‍රියා කිරීමට ඒවා ක්‍රියාත්මක කරන්න.</string>
     <string name="perm_install_title">නොදන්නා මූලාශ්‍රවලට ඉඩ දෙන්න</string>
     <string name="perm_install_summary">ඔබ බාගන්නා ගොඩනැගිලි ස්ථාපනය කිරීමට xManager ට ඉඩ දෙයි.</string>
     <string name="perm_battery_title">බැටරි ප්‍රශස්තකරණය</string>
     <string name="perm_battery_summary">තිරය නිවී ඇති විට දිගු බාගැනීම් දිගටම ක්‍රියා කරයි.</string>
     <string name="perm_dialog_close">වසන්න</string>
     <string name="perm_waiting">ඔබේ දුරකථනය තහවුරු කරන තෙක් රැඳී සිටී.</string>
+    <string name="notification_channel_builds">නව ගොඩනැගීම්</string>
+    <string name="notification_channel_builds_summary">නව ගොඩනැගීමක් එකතු වූ විට අනතුරු ඇඟවීම්</string>
+    <string name="notification_new_build_title">නව ගොඩනැගීම: %1$s</string>
+    <string name="notification_new_build_body">අනුවාදය %1$s දැන් ලබා ගත හැක</string>
+    <string name="perm_notify_title">දැනුම්දීම් අනුමත කරන්න</string>
+    <string name="perm_notify_summary">නව build එකක් එකතු කළ විට xManager ඔබට දැන්වීමට ඉඩ දෙයි.</string>
 </resources>

@@ -24,7 +24,7 @@ enum class InstallMode {
     AUTO,
 }
 
-enum class Accent { EMERALD, BLUE, VIOLET, PINK, ORANGE, AMBER, RED, CYAN }
+enum class Accent { EMERALD, BLUE, VIOLET, PINK, ORANGE, CUSTOM }
 
 @Singleton
 class SettingsRepository @Inject constructor(
@@ -40,6 +40,9 @@ class SettingsRepository @Inject constructor(
 
     private val _accent = MutableStateFlow(readAccent())
     val accent: StateFlow<Accent> = _accent.asStateFlow()
+
+    private val _customColor = MutableStateFlow(readCustomColor())
+    val customColor: StateFlow<Int> = _customColor.asStateFlow()
 
     private val _wifiOnly = MutableStateFlow(prefs.getBoolean(KEY_WIFI_ONLY, false))
     val wifiOnly: StateFlow<Boolean> = _wifiOnly.asStateFlow()
@@ -104,18 +107,23 @@ class SettingsRepository @Inject constructor(
     }
 
     fun setDynamicColor(enabled: Boolean) {
-        val next = enabled && _accent.value == Accent.EMERALD
-        prefs.edit { putBoolean(KEY_DYNAMIC, next) }
-        _dynamicColor.value = next
+        prefs.edit { putBoolean(KEY_DYNAMIC, enabled) }
+        _dynamicColor.value = enabled
     }
 
     fun setAccent(accent: Accent) {
-        prefs.edit {
-            putString(KEY_ACCENT, accent.name)
-            if (accent != Accent.EMERALD) putBoolean(KEY_DYNAMIC, false)
-        }
+        prefs.edit { putString(KEY_ACCENT, accent.name) }
         _accent.value = accent
-        if (accent != Accent.EMERALD) _dynamicColor.value = false
+    }
+
+    fun setCustomColor(color: Int) {
+        val opaque = color or OPAQUE
+        prefs.edit {
+            putInt(KEY_CUSTOM_COLOR, opaque)
+            putString(KEY_ACCENT, Accent.CUSTOM.name)
+        }
+        _customColor.value = opaque
+        _accent.value = Accent.CUSTOM
     }
 
     fun setWifiOnly(enabled: Boolean) {
@@ -144,6 +152,8 @@ class SettingsRepository @Inject constructor(
         prefs.edit { putString(KEY_DOWNLOAD_SORT, order.name) }
         _downloadSort.value = order
     }
+
+    fun notificationsWanted(): Boolean = prefs.getBoolean(KEY_UPDATE_NOTIFY, true)
 
     fun setUpdateNotifications(enabled: Boolean) {
         prefs.edit { putBoolean(KEY_UPDATE_NOTIFY, enabled) }
@@ -250,6 +260,7 @@ class SettingsRepository @Inject constructor(
         KEY_THEME to _themeMode.value.name,
         KEY_DYNAMIC to _dynamicColor.value,
         KEY_ACCENT to _accent.value.name,
+        KEY_CUSTOM_COLOR to _customColor.value,
         KEY_WIFI_ONLY to _wifiOnly.value,
         KEY_LANGUAGE to _language.value,
         KEY_HOME_SORT to _homeSort.value.name,
@@ -269,6 +280,7 @@ class SettingsRepository @Inject constructor(
         values[KEY_ACCENT]?.toString()?.let { stored ->
             Accent.entries.firstOrNull { it.name == stored }?.let(::setAccent)
         }
+        (values[KEY_CUSTOM_COLOR] as? Number)?.toInt()?.let(::setCustomColor)
         (values[KEY_DYNAMIC] as? Boolean)?.let(::setDynamicColor)
         (values[KEY_WIFI_ONLY] as? Boolean)?.let(::setWifiOnly)
         values[KEY_LANGUAGE]?.toString()?.let(::setLanguage)
@@ -305,6 +317,8 @@ class SettingsRepository @Inject constructor(
         return Accent.entries.firstOrNull { it.name == stored } ?: Accent.EMERALD
     }
 
+    private fun readCustomColor(): Int = prefs.getInt(KEY_CUSTOM_COLOR, DEFAULT_CUSTOM) or OPAQUE
+
     private fun readSort(key: String, fallback: SortOrder = SortOrder.NEWEST): SortOrder {
         val stored = prefs.getString(key, null)
         return SortOrder.entries.firstOrNull { it.name == stored } ?: fallback
@@ -314,9 +328,12 @@ class SettingsRepository @Inject constructor(
         private val LANGUAGE_TAG = Regex("^[A-Za-z]{2,8}([-_][A-Za-z0-9]{2,8})*$")
 
         private const val PREFS = "xmanager_settings"
+        private const val OPAQUE = -0x1000000
+        private const val DEFAULT_CUSTOM = -7643914
         private const val KEY_THEME = "theme_mode"
         private const val KEY_DYNAMIC = "dynamic_color"
         private const val KEY_ACCENT = "accent"
+        private const val KEY_CUSTOM_COLOR = "accent_custom_color"
         private const val KEY_WIFI_ONLY = "wifi_only"
         private const val KEY_LANGUAGE = "language"
         private const val KEY_HOME_SORT = "home_sort"

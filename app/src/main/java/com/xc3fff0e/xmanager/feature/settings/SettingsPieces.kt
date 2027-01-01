@@ -67,6 +67,10 @@ internal val LabelIconSize = 18.dp
 internal val CardPadH = 16.dp
 internal val CardPadV = 18.dp
 
+internal val SwatchSize = 44.dp
+
+internal val DimmedAlpha = 0.45f
+
 
 @Composable
 internal fun SectionLabel(icon: ImageVector, text: String) {

@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">الافتراضي</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">الألوان الديناميكية</string>
-    <string name="dynamic_color_summary">استخدام الألوان التي يوفّرها جهازك</string>
-    <string name="dynamic_color_needs_default">متاح فقط مع لون الزمرد الافتراضي</string>
+    <string name="dynamic_color_summary">استخدم الألوان التي يوفرها جهازك. يُعطّل لون التمييز أثناء تشغيله.</string>
     <string name="accent_title">لون التمييز</string>
-    <string name="accent_summary">اختر لون تمييز التطبيق. يحافظ الزمرد على توفر الألوان الديناميكية.</string>
+    <string name="accent_summary">اختر لون تمييز التطبيق. يُحفظ حتى أثناء تشغيل الألوان الديناميكية.</string>
     <string name="pure_black_title">سمة الأسود النقي</string>
     <string name="pure_black_summary">استخدام خلفيات سوداء نقية للسمة الداكنة</string>
     <string name="language_title">اللغة</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">عرض رسالة داخل التطبيق عند تغيّر أحدث إصدار.</string>
     <string name="updates_check_now">التحقق من التحديثات</string>
     <string name="updates_download_update">تنزيل التحديث</string>
-    <string name="update_notifications_title">إشعارات التحديث</string>
-    <string name="update_notifications_summary">احصل على إشعار عند ظهور تغييرات جديدة في التطبيق</string>
+    <string name="update_notifications_title">إشعارات البناءات الجديدة</string>
+    <string name="update_notifications_summary">احصل على إشعار عند إضافة بناء جديد إلى الكتالوج</string>
 
     <string name="backend_title">الخادم الخلفي</string>
     <string name="backend_summary">تغيير رابط مصدر كتالوج التطبيقات</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">يتطلب صلاحية root</string>
     <string name="install_default_locked">خيار «اسأل في كل مرة» مُفعّل، لذا لا يُستخدم المثبّت الافتراضي.</string>
     <string name="perm_dialog_title">الأذونات التي يحتاجها xManager</string>
-    <string name="perm_dialog_body">مفتاحان موجودان في إعدادات هاتفك. شغّلهما ليعمل التنزيل والتثبيت بلا مشاكل.</string>
+    <string name="perm_dialog_body">توجد المفاتيح في إعدادات هاتفك. فعّلها لتعمل التنزيلات والتثبيتات وتنبيهات البناء الجديد بسلاسة.</string>
     <string name="perm_install_title">السماح بالمصادر غير المعروفة</string>
     <string name="perm_install_summary">يسمح لـ xManager بتثبيت الإصدارات التي تنزّلها.</string>
     <string name="perm_battery_title">تحسين البطارية</string>
     <string name="perm_battery_summary">يحافظ على استمرار التنزيلات الطويلة أثناء إيقاف الشاشة.</string>
     <string name="perm_dialog_close">إغلاق</string>
     <string name="perm_waiting">بانتظار تأكيد هاتفك.</string>
+    <string name="notification_channel_builds">البناءات الجديدة</string>
+    <string name="notification_channel_builds_summary">تنبيهات عند إضافة بناء جديد</string>
+    <string name="notification_new_build_title">بناء جديد: %1$s</string>
+    <string name="notification_new_build_body">الإصدار %1$s متاح الآن</string>
+    <string name="perm_notify_title">السماح بالإشعارات</string>
+    <string name="perm_notify_summary">يتيح لـ xManager إخبارك عند إضافة بناء جديد.</string>
 </resources>

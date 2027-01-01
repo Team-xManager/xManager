@@ -96,6 +96,8 @@ private val InfoLabelWidth = 104.dp
 
 private val InfoStateMinHeight = 64.dp
 
+private val ChangelogMaxHeight = 216.dp
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun VersionSheet(
@@ -319,28 +321,37 @@ private fun SheetBody(
                         containerColor = MaterialTheme.colorScheme.surfaceVariant,
                     ),
                 ) {
-                    Column(modifier = Modifier.padding(16.dp)) {
+                    Column(
+                        modifier = Modifier
+                            .heightIn(max = ChangelogMaxHeight)
+                            .verticalScroll(rememberScrollState())
+                            .padding(16.dp),
+                    ) {
                         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                             changelog.forEach { line ->
-                                val heading = line.trimEnd().endsWith(":")
-                                Row(verticalAlignment = Alignment.Top) {
-                                    if (heading) {
-                                        Spacer(Modifier.width(BulletWidth))
-                                    } else {
+                                if (line.isEmpty()) {
+                                    Spacer(Modifier.height(LabelGap))
+                                } else {
+                                    val heading = line.endsWith(":")
+                                    val bulleted = line.startsWith("\u2022")
+                                    val body = if (bulleted) line.trimStart('\u2022').trimStart() else line
+                                    Row(verticalAlignment = Alignment.Top) {
+                                        if (bulleted) {
+                                            Text(
+                                                text = "\u2022",
+                                                style = MaterialTheme.typography.bodyMedium,
+                                                color = MaterialTheme.colorScheme.primary,
+                                                modifier = Modifier.width(BulletWidth),
+                                            )
+                                        }
                                         Text(
-                                            text = "\u2022",
+                                            text = body,
                                             style = MaterialTheme.typography.bodyMedium,
-                                            color = MaterialTheme.colorScheme.primary,
-                                            modifier = Modifier.width(BulletWidth),
+                                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                            fontWeight = if (heading) FontWeight.SemiBold else null,
+                                            modifier = Modifier.weight(1f),
                                         )
                                     }
-                                    Text(
-                                        text = line,
-                                        style = MaterialTheme.typography.bodyMedium,
-                                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                        fontWeight = if (heading) FontWeight.SemiBold else null,
-                                        modifier = Modifier.weight(1f),
-                                    )
                                 }
                             }
                         }

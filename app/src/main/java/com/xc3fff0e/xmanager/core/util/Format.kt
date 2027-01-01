@@ -21,9 +21,19 @@ fun formatBytes(bytes: Long?): String? {
 
 fun changelogLines(text: String?): List<String> {
     if (text.isNullOrBlank()) return emptyList()
-    return text.split('\n')
-        .map { line -> line.trim().trimStart('•', '\u0007', '-', '*', '–', '—').trim() }
-        .filter { it.isNotEmpty() }
+    val lines = text.replace("\r\n", "\n").replace('\r', '\n')
+        .split('\n')
+        .map { line ->
+            val trimmed = line.trim()
+            val marker = trimmed.firstOrNull()
+            if (marker == '-' || marker == '*' || marker == '\u2022') {
+                val rest = trimmed.drop(1).trimStart()
+                if (rest.isEmpty()) "" else "\u2022 $rest"
+            } else {
+                trimmed
+            }
+        }
+    return lines.dropWhile { it.isEmpty() }.dropLastWhile { it.isEmpty() }
 }
 
 fun versionLabel(versionName: String, fallback: String): String =

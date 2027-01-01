@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">默认</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">动态取色</string>
-    <string name="dynamic_color_summary">使用设备提供的颜色</string>
-    <string name="dynamic_color_needs_default">仅在默认的 Emerald 强调色下可用</string>
+    <string name="dynamic_color_summary">使用设备提供的颜色。开启时会关闭强调色。</string>
     <string name="accent_title">强调色</string>
-    <string name="accent_summary">选择应用的强调色。使用 Emerald 时才能启用动态取色。</string>
+    <string name="accent_summary">选择应用强调色。即使动态颜色开启也会保存。</string>
     <string name="pure_black_title">纯黑主题</string>
     <string name="pure_black_summary">深色主题使用纯黑背景</string>
     <string name="language_title">语言</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">当最新版本发生变化时，在应用内显示一条消息。</string>
     <string name="updates_check_now">检查更新</string>
     <string name="updates_download_update">下载更新</string>
-    <string name="update_notifications_title">更新通知</string>
-    <string name="update_notifications_summary">应用中出现新变化时接收通知</string>
+    <string name="update_notifications_title">新构建通知</string>
+    <string name="update_notifications_summary">当有新构建添加到目录时接收通知</string>
 
     <string name="backend_title">后端</string>
     <string name="backend_summary">更改应用目录的来源链接</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">需要 root 权限</string>
     <string name="install_default_locked">已开启“每次都问”，所以不使用默认安装器。</string>
     <string name="perm_dialog_title">xManager 需要的权限</string>
-    <string name="perm_dialog_body">手机设置里有两个开关。把它们打开，下载和安装才能顺利进行。</string>
+    <string name="perm_dialog_body">这些开关位于手机的设置中。开启后，下载、安装和新版本通知即可顺利工作。</string>
     <string name="perm_install_title">允许安装未知来源应用</string>
     <string name="perm_install_summary">让 xManager 安装你下载的安装包。</string>
     <string name="perm_battery_title">电池优化</string>
     <string name="perm_battery_summary">息屏时也能让长时间下载继续运行。</string>
     <string name="perm_dialog_close">关闭</string>
     <string name="perm_waiting">正在等待手机确认。</string>
+    <string name="notification_channel_builds">新构建</string>
+    <string name="notification_channel_builds_summary">添加新构建时提醒</string>
+    <string name="notification_new_build_title">新构建：%1$s</string>
+    <string name="notification_new_build_body">版本 %1$s 现已可用</string>
+    <string name="perm_notify_title">允许通知</string>
+    <string name="perm_notify_summary">让 xManager 在有新版本时通知你。</string>
 </resources>

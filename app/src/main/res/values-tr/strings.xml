@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Varsayılan</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Dinamik renk</string>
-    <string name="dynamic_color_summary">Cihazının sağladığı renkleri kullan</string>
-    <string name="dynamic_color_needs_default">Yalnızca varsayılan Zümrüt vurgu rengiyle kullanılabilir</string>
+    <string name="dynamic_color_summary">Cihazınızın sağladığı renkleri kullanır. Açıkken renk vurgusunu kapatır.</string>
     <string name="accent_title">Vurgu rengi</string>
-    <string name="accent_summary">Uygulamanın vurgu rengini seç. Zümrüt, dinamik rengi kullanılabilir tutar.</string>
+    <string name="accent_summary">Uygulama vurgu rengini seçin. Dinamik renk açıkken de kaydedilir.</string>
     <string name="pure_black_title">Saf siyah tema</string>
     <string name="pure_black_summary">Koyu temada saf siyah arka planlar kullan</string>
     <string name="language_title">Dil</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">En son sürüm değiştiğinde uygulama içinde bir ileti göster.</string>
     <string name="updates_check_now">Güncellemeleri denetle</string>
     <string name="updates_download_update">Güncellemeyi indir</string>
-    <string name="update_notifications_title">Güncelleme bildirimleri</string>
-    <string name="update_notifications_summary">Uygulamada yeni değişiklikler göründüğünde bildirim al</string>
+    <string name="update_notifications_title">Yeni yapı bildirimleri</string>
+    <string name="update_notifications_summary">Kataloğa yeni bir yapı eklendiğinde bildirim alın</string>
 
     <string name="backend_title">Sunucu</string>
     <string name="backend_summary">Uygulama kataloğunun kaynak bağlantısını değiştir</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">Root erişimi gerekir</string>
     <string name="install_default_locked">Her seferinde sor açık, bu yüzden varsayılan yükleyici kullanılmıyor.</string>
     <string name="perm_dialog_title">xManager için gereken izinler</string>
-    <string name="perm_dialog_body">Telefonunun ayarlarında iki anahtar var. İndirme ve kurulumlar sorunsuz çalışsın diye bunları aç.</string>
+    <string name="perm_dialog_body">Bu anahtarlar telefonunuzun ayarlarında bulunur. İndirmeler, yüklemeler ve yeni derleme bildirimlerinin sorunsuz çalışması için bunları açın.</string>
     <string name="perm_install_title">Bilinmeyen kaynaklara izin ver</string>
     <string name="perm_install_summary">İndirdiğin sürümleri xManager kurar.</string>
     <string name="perm_battery_title">Pil optimizasyonu</string>
     <string name="perm_battery_summary">Ekran kapalıyken uzun indirmelerin devam etmesini sağlar.</string>
     <string name="perm_dialog_close">Kapat</string>
     <string name="perm_waiting">Telefonunun onay vermesi bekleniyor.</string>
+    <string name="notification_channel_builds">Yeni yapılar</string>
+    <string name="notification_channel_builds_summary">Yeni bir yapı eklendiğinde uyarı verir</string>
+    <string name="notification_new_build_title">Yeni yapı: %1$s</string>
+    <string name="notification_new_build_body">Sürüm %1$s artık kullanılabilir</string>
+    <string name="perm_notify_title">Bildirimlere izin ver</string>
+    <string name="perm_notify_summary">xManager yeni bir derleme eklendiğinde sizi bilgilendirebilir.</string>
 </resources>

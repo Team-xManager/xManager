@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Výchozí</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Dynamické barvy</string>
-    <string name="dynamic_color_summary">Používat barvy tvého zařízení</string>
-    <string name="dynamic_color_needs_default">Dostupné jen s výchozím akcentem Emerald</string>
+    <string name="dynamic_color_summary">Používejte barvy poskytnuté zařízením. Dokud je zapnuto, vypne barvu akcentu.</string>
     <string name="accent_title">Akcentní barva</string>
-    <string name="accent_summary">Vyber akcentní barvu aplikace. Dynamické barvy zůstávají dostupné jen s Emerald.</string>
+    <string name="accent_summary">Vyberte barvu akcentu aplikace. Uloží se, i když jsou dynamické barvy zapnuté.</string>
     <string name="pure_black_title">Čistě černý motiv</string>
     <string name="pure_black_summary">Používat čistě černé pozadí v tmavém motivu</string>
     <string name="language_title">Jazyk</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Zobrazit zprávu v aplikaci, když se objeví nové vydání.</string>
     <string name="updates_check_now">Zkontrolovat aktualizace</string>
     <string name="updates_download_update">Stáhnout aktualizaci</string>
-    <string name="update_notifications_title">Upozornění na aktualizace</string>
-    <string name="update_notifications_summary">Dostávat upozornění, když se v aplikaci objeví nové změny</string>
+    <string name="update_notifications_title">Upozornění na nová sestavení</string>
+    <string name="update_notifications_summary">Dostávejte upozornění, když se do katalogu přidá nové sestavení</string>
 
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Změnit odkaz na zdroj katalogu aplikací</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">Vyžaduje přístup root</string>
     <string name="install_default_locked">Možnost „Ptát se pokaždé“ je zapnutá, takže výchozí instalátor se nepoužije.</string>
     <string name="perm_dialog_title">Oprávnění, která xManager potřebuje</string>
-    <string name="perm_dialog_body">V nastavení telefonu jsou dva přepínače. Zapni je, ať stahování a instalace běží bez problému.</string>
+    <string name="perm_dialog_body">Přepínače najdete v nastavení telefonu. Zapněte je, aby stahování, instalace a upozornění na nové sestavení fungovaly bez problémů.</string>
     <string name="perm_install_title">Povolit neznámé zdroje</string>
     <string name="perm_install_summary">Umožní, aby xManager instaloval sestavení, která stáhneš.</string>
     <string name="perm_battery_title">Optimalizace baterie</string>
     <string name="perm_battery_summary">Nechá dlouhá stahování běžet i se zhasnutou obrazovkou.</string>
     <string name="perm_dialog_close">Zavřít</string>
     <string name="perm_waiting">Čeká se na potvrzení z telefonu.</string>
+    <string name="notification_channel_builds">Nová sestavení</string>
+    <string name="notification_channel_builds_summary">Upozornění při přidání nového sestavení</string>
+    <string name="notification_new_build_title">Nové sestavení: %1$s</string>
+    <string name="notification_new_build_body">Verze %1$s je nyní dostupná</string>
+    <string name="perm_notify_title">Povolit oznámení</string>
+    <string name="perm_notify_summary">Umožní aplikaci xManager vás upozornit, když se přidá nové sestavení.</string>
 </resources>

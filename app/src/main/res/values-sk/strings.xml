@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Predvolená</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Dynamické farby</string>
-    <string name="dynamic_color_summary">Používať farby tvojho zariadenia</string>
-    <string name="dynamic_color_needs_default">Dostupné len s predvoleným akcentom Emerald</string>
+    <string name="dynamic_color_summary">Použiť farby poskytnuté zariadením. Počas zapnutia vypne akcentovú farbu.</string>
     <string name="accent_title">Akcentová farba</string>
-    <string name="accent_summary">Vyber akcentovú farbu aplikácie. Dynamické farby zostávajú dostupné len s Emerald.</string>
+    <string name="accent_summary">Vyberte akcentovú farbu aplikácie. Uloží sa aj vtedy, keď je dynamická farba zapnutá.</string>
     <string name="pure_black_title">Čisto čierna téma</string>
     <string name="pure_black_summary">Používať čisto čierne pozadie v tmavej téme</string>
     <string name="language_title">Jazyk</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Zobraziť správu v aplikácii, keď sa objaví nové vydanie.</string>
     <string name="updates_check_now">Skontrolovať aktualizácie</string>
     <string name="updates_download_update">Stiahnuť aktualizáciu</string>
-    <string name="update_notifications_title">Upozornenia na aktualizácie</string>
-    <string name="update_notifications_summary">Dostávať upozornenia, keď sa v aplikácii objavia nové zmeny</string>
+    <string name="update_notifications_title">Upozornenia na nové zostavy</string>
+    <string name="update_notifications_summary">Dostávajte upozornenie, keď pribudne nová zostava v katalógu</string>
 
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Zmeniť odkaz na zdroj katalógu aplikácií</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">Vyžaduje root prístup</string>
     <string name="install_default_locked">Je zapnuté Vždy sa spýtať, preto sa predvolený inštalátor nepoužíva.</string>
     <string name="perm_dialog_title">Povolenia, ktoré xManager potrebuje</string>
-    <string name="perm_dialog_body">Dva prepínače sú v nastaveniach telefónu. Zapnite ich, aby sťahovanie a inštalácia fungovali bez problémov.</string>
+    <string name="perm_dialog_body">Tieto prepínače nájdete v nastaveniach telefónu. Zapnite ich, aby sťahovanie, inštalácie a upozornenia na nové zostavy fungovali bez problémov.</string>
     <string name="perm_install_title">Povoliť neznáme zdroje</string>
     <string name="perm_install_summary">Umožní xManageru nainštalovať zostavy, ktoré stiahnete.</string>
     <string name="perm_battery_title">Optimalizácia batérie</string>
     <string name="perm_battery_summary">Udrží dlhé sťahovania v chode, aj keď je displej vypnutý.</string>
     <string name="perm_dialog_close">Zavrieť</string>
     <string name="perm_waiting">Čaká sa na potvrdenie z telefónu.</string>
+    <string name="notification_channel_builds">Nové zostavy</string>
+    <string name="notification_channel_builds_summary">Upozornenia pri pridaní novej zostavy</string>
+    <string name="notification_new_build_title">Nová zostava: %1$s</string>
+    <string name="notification_new_build_body">Verzia %1$s je teraz dostupná</string>
+    <string name="perm_notify_title">Povoliť notifikácie</string>
+    <string name="perm_notify_summary">Umožní xManager oznámiť vám, keď pribudne nová zostava.</string>
 </resources>

@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Mặc định</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Màu động</string>
-    <string name="dynamic_color_summary">Dùng màu do thiết bị của bạn cung cấp</string>
-    <string name="dynamic_color_needs_default">Chỉ có với màu nhấn Emerald mặc định</string>
+    <string name="dynamic_color_summary">Dùng màu do thiết bị cung cấp. Tắt màu nhấn khi tính năng này đang bật.</string>
     <string name="accent_title">Màu nhấn</string>
-    <string name="accent_summary">Chọn màu nhấn của ứng dụng. Emerald giữ màu động luôn khả dụng.</string>
+    <string name="accent_summary">Chọn màu nhấn của ứng dụng. Vẫn được lưu khi màu động đang bật.</string>
     <string name="pure_black_title">Chủ đề đen tuyệt đối</string>
     <string name="pure_black_summary">Dùng nền đen tuyệt đối cho chủ đề tối</string>
     <string name="language_title">Ngôn ngữ</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Hiển thị thông báo trong ứng dụng khi bản mới nhất thay đổi.</string>
     <string name="updates_check_now">Kiểm tra cập nhật</string>
     <string name="updates_download_update">Tải bản cập nhật</string>
-    <string name="update_notifications_title">Thông báo cập nhật</string>
-    <string name="update_notifications_summary">Nhận thông báo khi có thay đổi mới trong ứng dụng</string>
+    <string name="update_notifications_title">Thông báo bản dựng mới</string>
+    <string name="update_notifications_summary">Nhận thông báo khi có bản dựng mới được thêm vào danh mục</string>
 
     <string name="backend_title">Backend</string>
     <string name="backend_summary">Đổi liên kết nguồn danh mục ứng dụng</string>
@@ -301,11 +300,17 @@
     <string name="install_auto_root">Cần quyền root</string>
     <string name="install_default_locked">Đang bật Hỏi mỗi lần nên trình cài đặt mặc định không được dùng.</string>
     <string name="perm_dialog_title">Quyền xManager cần</string>
-    <string name="perm_dialog_body">Có hai công tắc trong phần cài đặt của điện thoại. Hãy bật lên để việc tải và cài đặt chạy trơn tru.</string>
+    <string name="perm_dialog_body">Các công tắc này nằm trong Cài đặt của điện thoại. Bật chúng để tải xuống, cài đặt và thông báo bản dựng mới hoạt động trơn tru.</string>
     <string name="perm_install_title">Cho phép nguồn không rõ</string>
     <string name="perm_install_summary">Để xManager cài các bản dựng bạn tải về.</string>
     <string name="perm_battery_title">Tối ưu hóa pin</string>
     <string name="perm_battery_summary">Giúp tải lâu không bị dừng khi tắt màn hình.</string>
     <string name="perm_dialog_close">Đóng</string>
     <string name="perm_waiting">Đang chờ điện thoại xác nhận.</string>
+    <string name="notification_channel_builds">Bản dựng mới</string>
+    <string name="notification_channel_builds_summary">Cảnh báo khi có bản dựng mới được thêm vào</string>
+    <string name="notification_new_build_title">Bản dựng mới: %1$s</string>
+    <string name="notification_new_build_body">Phiên bản %1$s đã sẵn sàng</string>
+    <string name="perm_notify_title">Cho phép thông báo</string>
+    <string name="perm_notify_summary">Cho phép xManager báo cho bạn khi có bản dựng mới.</string>
 </resources>

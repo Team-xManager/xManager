@@ -75,10 +75,9 @@
     <string name="app_icon_default_title">Noklusējums</string>
     <string name="app_icon_monet_title">Monet</string>
     <string name="dynamic_color_title">Dinamiskās krāsas</string>
-    <string name="dynamic_color_summary">Izmantot tavas ierīces nodrošinātās krāsas</string>
-    <string name="dynamic_color_needs_default">Pieejama tikai ar noklusējuma smaragda akcentu</string>
+    <string name="dynamic_color_summary">Izmanto ierīces nodrošinātās krāsas. Kamēr tas ir ieslēgts, akcenta krāsa tiek izslēgta.</string>
     <string name="accent_title">Akcenta krāsa</string>
-    <string name="accent_summary">Izvēlies lietotnes akcenta krāsu. Smaragds saglabā dinamiskās krāsas pieejamas.</string>
+    <string name="accent_summary">Izvēlieties lietotnes akcenta krāsu. Saglabāta arī tad, kad dinamiskā krāsa ir ieslēgta.</string>
     <string name="pure_black_title">Tīri melns motīvs</string>
     <string name="pure_black_summary">Izmantot tīri melnu fonu tumšajā motīvā</string>
     <string name="language_title">Valoda</string>
@@ -106,8 +105,8 @@
     <string name="updates_launch_message_summary">Rādīt ziņojumu lietotnē, kad mainās jaunākais laidiena numurs.</string>
     <string name="updates_check_now">Pārbaudīt atjauninājumus</string>
     <string name="updates_download_update">Lejupielādēt atjauninājumu</string>
-    <string name="update_notifications_title">Atjauninājumu paziņojumi</string>
-    <string name="update_notifications_summary">Saņem paziņojumu, kad lietotnē parādās jaunas izmaiņas</string>
+    <string name="update_notifications_title">Paziņojumi par jauniem būvējumiem</string>
+    <string name="update_notifications_summary">Saņemiet paziņojumu, kad katalogā tiek pievienots jauns būvējums</string>
 
     <string name="backend_title">Aizmugursistēma</string>
     <string name="backend_summary">Mainīt lietotņu kataloga avota saiti</string>
@@ -302,11 +301,17 @@
     <string name="install_auto_root">Nepieciešama root piekļuve</string>
     <string name="install_default_locked">Ir ieslēgta opcija Jautāt katru reizi, tāpēc noklusējuma instalētājs netiek lietots.</string>
     <string name="perm_dialog_title">Atļaujas, kas vajadzīgas xManager</string>
-    <string name="perm_dialog_body">Divi slēdži ir tālruņa iestatījumos. Ieslēdz tos, lai lejupielādes un instalēšana strādātu bez aizķeršanās.</string>
+    <string name="perm_dialog_body">Slēdži atrodas tālruņa iestatījumos. Ieslēdziet tos, lai lejupielādes, instalēšana un jaunu būvējumu paziņojumi darbotos bez aizķeršanās.</string>
     <string name="perm_install_title">Atļaut nezināmus avotus</string>
     <string name="perm_install_summary">Ļauj xManager instalēt lejupielādētos būvējumus.</string>
     <string name="perm_battery_title">Akumulatora optimizācija</string>
     <string name="perm_battery_summary">Ļauj ilgām lejupielādēm turpināties, kamēr ekrāns ir izslēgts.</string>
     <string name="perm_dialog_close">Aizvērt</string>
     <string name="perm_waiting">Gaida, kad tālrunis apstiprinās.</string>
+    <string name="notification_channel_builds">Jauni būvējumi</string>
+    <string name="notification_channel_builds_summary">Brīdinājumi, kad tiek pievienots jauns būvējums</string>
+    <string name="notification_new_build_title">Jauns būvējums: %1$s</string>
+    <string name="notification_new_build_body">Versija %1$s tagad ir pieejama</string>
+    <string name="perm_notify_title">Atļaut paziņojumus</string>
+    <string name="perm_notify_summary">Ļauj xManager paziņot, kad pievienots jauns būvējums.</string>
 </resources>

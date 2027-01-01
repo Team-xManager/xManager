@@ -54,7 +54,11 @@ class AdsManager @Inject constructor(
 
     private var pendingAppOpen: Pending? = null
 
-    private class Pending(val activity: Activity, val onResult: (AdOutcome) -> Unit)
+    private class Pending(activity: Activity, val onResult: (AdOutcome) -> Unit) {
+        private val ref = java.lang.ref.WeakReference(activity)
+
+        fun activity(): Activity? = ref.get()
+    }
 
     @Volatile
     private var unitId: String = context.getString(R.string.admob_rewarded_unit_id)
@@ -144,7 +148,8 @@ class AdsManager @Inject constructor(
                         rewardedAd = ad
                         pendingRewarded?.let { pending ->
                             pendingRewarded = null
-                            presentRewarded(pending.activity, ad, pending.onResult)
+                            val target = pending.activity() ?: return@let
+                            presentRewarded(target, ad, pending.onResult)
                         }
                     }
 
@@ -184,13 +189,13 @@ class AdsManager @Inject constructor(
                 return@post
             }
             pendingRewarded?.let { it.onResult(AdOutcome.Unavailable("Superseded")) }
-            pendingRewarded = Pending(activity, onResult)
+            val pending = Pending(activity, onResult)
+            pendingRewarded = pending
             loadRewarded()
             main.postDelayed({
-                val waiting = pendingRewarded
-                if (waiting != null && waiting.activity === activity) {
+                if (pendingRewarded === pending) {
                     pendingRewarded = null
-                    waiting.onResult(AdOutcome.Unavailable("No ad is ready right now"))
+                    pending.onResult(AdOutcome.Unavailable("No ad is ready right now"))
                 }
             }, REWARDED_WAIT_MS)
         }
@@ -311,7 +316,8 @@ class AdsManager @Inject constructor(
                         appOpenAd = ad
                         pendingAppOpen?.let { pending ->
                             pendingAppOpen = null
-                            presentAppOpen(pending.activity, ad, pending.onResult)
+                            val target = pending.activity() ?: return@let
+                            presentAppOpen(target, ad, pending.onResult)
                         }
                     }
 
@@ -346,10 +352,11 @@ class AdsManager @Inject constructor(
                 presentAppOpen(activity, ad) {}
                 return@post
             }
-            pendingAppOpen = Pending(activity) {}
+            val pending = Pending(activity) {}
+            pendingAppOpen = pending
             loadAppOpen()
             main.postDelayed({
-                if (pendingAppOpen?.activity === activity) pendingAppOpen = null
+                if (pendingAppOpen === pending) pendingAppOpen = null
             }, APP_OPEN_WAIT_MS)
         }
     }
