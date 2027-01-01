@@ -2,6 +2,33 @@
 
 All notable changes to xManager. Newest first.
 
+## 6.3
+
+A look and feel release. You can pick your own accent colour, dialogs stay a sensible size, downloads no longer stall on a repeat, and the app can now tell you when a new build lands.
+
+### Added
+
+- A custom accent colour. Five presets plus a colour picker with a hue wheel and a brightness bar, and the rest of the palette is worked out from the colour you pick
+- New build notifications. Turn the switch on in Settings, allow the permission, and xManager checks the catalogue in the background and tells you when an app gets a new build
+- The notifications permission in the startup dialog, so the switch can be turned on from there
+
+### Changed
+
+- Dynamic colour works over any accent. Turning it on pauses your accent without changing it, and turning it off brings your previous pick straight back
+- The accent swatches sit centred in their card
+- Long dialogs are capped in height and their body scrolls, so the changelog no longer fills the screen
+- The changelog keeps the spacing you typed. A blank line stays a blank line, a line ending in a colon reads as a heading, and a leading dash becomes a bullet
+- Refreshing Home really refetches the catalogue instead of reading a cached copy
+- Downloading a build you already have makes a numbered copy, Spotify (1), Spotify (2), instead of doing nothing
+- The brightness bar in the colour picker is a rounded pill and its handle stays inside the track
+
+### Fixed
+
+- The version sheet opened the stable build even when you tapped from the Beta section
+- The ads manager held the screen it was opened from, which could leak it
+- One failed download could stop the download worker for good
+- Pressing refresh repeatedly could start overlapping catalogue loads
+
 ## 6.2
 
 The beta channel. Builds now live in two sections, Stable and Beta, and the app keeps both visible so you always know which one you are looking at.
